@@ -1,0 +1,5551 @@
+# translation of sk.po to Slovak
+# Slovak translations for mtpaint package.
+# Copyright (C) 2005 THE mtpaint'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the mtpaint package.
+#
+# Jozef Riha <jose1711@gmail.com>, 2007, 2021.
+msgid ""
+msgstr ""
+"Project-Id-Version: sk\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2021-01-24 21:36+0100\n"
+"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
+"Language-Team: Slovak <sk@li.org>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 2.4.1\n"
+
+msgid "Animation Preview"
+msgstr "Náhľad animácie"
+
+msgid "Play"
+msgstr "Prehrať"
+
+msgid "Fix"
+msgstr "Zafixovať"
+
+msgid "Close"
+msgstr "Zavrieť"
+
+msgid "Error"
+msgstr "Chyba"
+
+msgid "Unable to create output directory"
+msgstr "Nepodarilo sa vytvoriť výstupný adresár"
+
+msgid "Creating Animation Frames"
+msgstr "Vytváram snímky animácie"
+
+msgid "Unable to save image"
+msgstr "Nepodarilo sa uložiť obrázok"
+
+msgid "Warning"
+msgstr "Varovanie"
+
+msgid "Do you really want to clear all of the position and cycle data for all of the layers?"
+msgstr "Naozaj chcete vyčistiť všetky údaje o pozíciach a cykloch pre všetky vrstvy?"
+
+msgid "No"
+msgstr "Nie"
+
+msgid "Yes"
+msgstr "Áno"
+
+msgid "Set Key Frame"
+msgstr "Nastaviť kľúčovú snímku"
+
+msgid "Configure Animation"
+msgstr "Nastaviť animáciu"
+
+msgid "Output Files"
+msgstr "Výstupné súbory"
+
+msgid "Start frame"
+msgstr "Prvá snímka"
+
+msgid "End frame"
+msgstr "Posledná snímka"
+
+msgid "Delay"
+msgstr "Oneskorenie"
+
+msgid "Output path"
+msgstr "Výstupná cesta"
+
+msgid "Select Directory"
+msgstr "Vyberte adresár"
+
+msgid "File prefix"
+msgstr "Predpona súboru"
+
+msgid "File Format"
+msgstr "Typ súboru"
+
+msgid "Positions"
+msgstr "Pozície"
+
+msgid "Cycling"
+msgstr "Cyklus"
+
+msgid "Save"
+msgstr "Uložiť"
+
+msgid "Preview"
+msgstr "Náhľad"
+
+msgid "Create Frames"
+msgstr "Vytvoriť snímky"
+
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Na vytvorenie animácie potrebujete aspoň 2 vrstvy"
+
+msgid "You must save your layers file before creating an animation"
+msgstr "Pred vytvorením animácie musíte najprv uložiť súbor vrstiev"
+
+msgid "The image is too large to transform."
+msgstr "Obrázok je pre transformáciu príliš veľký."
+
+msgid "Gradient"
+msgstr "Prechod"
+
+msgid "Palette"
+msgstr "Paleta"
+
+msgid "Clipboard"
+msgstr "Schránka"
+
+msgid "Value"
+msgstr "Jas"
+
+msgid "Red"
+msgstr "Červená"
+
+msgid "Green"
+msgstr "Zelená"
+
+msgid "Blue"
+msgstr "Modrá"
+
+msgid "From "
+msgstr "Od "
+
+msgid "To "
+msgstr "Do "
+
+msgid "Map"
+msgstr "Mapa"
+
+msgid "MT"
+msgstr "MT"
+
+msgid "Sobel"
+msgstr "Sobel"
+
+msgid "Prewitt"
+msgstr "Prewitt"
+
+msgid "Kirsch"
+msgstr "Kirsch"
+
+msgid "Roberts"
+msgstr "Roberts"
+
+msgid "Laplace"
+msgstr "Laplace"
+
+msgid "Morphological"
+msgstr "Morfologické"
+
+msgid "Edge Detect"
+msgstr "Detekcia hrán"
+
+msgid "Edge Sharpen"
+msgstr "Zaostrenie hrán"
+
+msgid "Edge Soften"
+msgstr "Zjemnenie hrán"
+
+msgid "Different X/Y"
+msgstr "Rozdielne X/Y"
+
+msgid "Gamma corrected"
+msgstr "S Gamma korekciou"
+
+msgid "Gaussian Blur"
+msgstr "Gaussove rozmazanie"
+
+msgid "Radius"
+msgstr "Polomer"
+
+msgid "Amount"
+msgstr "Množstvo"
+
+msgid "Threshold "
+msgstr "Prah "
+
+msgid "Unsharp Mask"
+msgstr "Zaostrovacia maska"
+
+msgid "Outer radius"
+msgstr "Vonkajší polomer"
+
+msgid "Inner radius"
+msgstr "Vnútorný polomer"
+
+msgid "Normalize"
+msgstr "Normalizovať"
+
+msgid "Difference of Gaussians"
+msgstr "Gaussov rozdiel"
+
+msgid "Protect details"
+msgstr "Chrániť podrobnosti"
+
+msgid "Kuwahara-Nagao Blur"
+msgstr "Rozostrenie Kuwahara-Nagao"
+
+msgid "The image is too large for this rotation."
+msgstr "Obrázok je príliš veľký pre túto rotáciu."
+
+msgid "Smooth"
+msgstr "Vyhladiť"
+
+msgid "Free Rotate"
+msgstr "Ľubovoľná rotácia"
+
+msgid "Not enough memory to create clipboard"
+msgstr "Nedostatok pamäte na vytvorenie schránky"
+
+msgid "You have not allocated enough memory in the Preferences window to undo this action."
+msgstr "V nastaveniach ste nepridelili dostatok pamäte na vrátenie tejto operácie."
+
+msgid "Invalid palette file"
+msgstr "Neplatný súbor palety"
+
+msgid "Invalid channel file."
+msgstr "Neplatný súbor kanálov."
+
+msgid "Raw frames"
+msgstr "Nespracované snímky"
+
+msgid "Composited frames"
+msgstr "Zložené snímky"
+
+msgid "Composited frames with nonzero delay"
+msgstr "Zložené snímky s nenulovým oneskorením"
+
+msgid "Load Frames"
+msgstr "Načítať snímky"
+
+msgid "Load into Layers"
+msgstr "Načítať do vrstiev"
+
+msgid "Load First Frame"
+msgstr "Načítať prvú snímku"
+
+msgid "Explode Frames"
+msgstr "Rozbaliť snímky"
+
+msgid "View Animation"
+msgstr "Zobraziť animáciu"
+
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Toto je animovaný súbor %s."
+
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Toto je viacstranový súbor %s."
+
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Súbor je príliš veľký, musí byť <= šírka=%i výška=%i"
+
+msgid "Unable to explode frames"
+msgstr "Nie je možné rozbaliť snímky"
+
+msgid "Unable to load file"
+msgstr "Nie je možné načítať súbor"
+
+msgid "The file import library had to terminate due to a problem with the file (possibly corrupt image data or a truncated file). I have managed to load some data as the header seemed fine, but I would suggest you save this image to a new file to ensure this does not happen again."
+msgstr "Knižnica pre import súborov skončila z dôvodu problémov so súborom (možno poškodené obrazové dáta alebo skrátený súbor). Podarilo sa načítať nejaké údaje, pretože hlavička vyzerá byť v poriadku, ale doporučujem uložiť tento obrázok do nového súboru, aby sa situácia neopakovala."
+
+msgid "The animation is too long to load all of it into layers."
+msgstr "Animácia je príliš dlhá na to, aby ju bolo celú možné nahrať do vrstiev."
+
+msgid "Could not explode all the frames in the animation."
+msgstr "Nepodarilo sa rozbaliť všetky snímky v animácii."
+
+msgid "Size"
+msgstr "Veľkosť"
+
+msgid "Width"
+msgstr "Šírka"
+
+msgid "Height"
+msgstr "Výška"
+
+msgid "Cancel"
+msgstr "Zrušiť"
+
+msgid "OK"
+msgstr "OK"
+
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Toto je škálovateľný súbor %s."
+
+msgid "Cannot open file"
+msgstr "Nie je možné otvoriť súbor"
+
+msgid "Unsupported file format"
+msgstr "Nepodporovaný typ súboru"
+
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Súbor: %s už existuje. Chcete ho prepísať?"
+
+msgid "File Found"
+msgstr "Súbor nájdený"
+
+msgid "NO"
+msgstr "NIE"
+
+msgid "YES"
+msgstr "ÁNO"
+
+msgid "Unable to export undo images"
+msgstr "Nepodarilo sa exportovať obrázky histórie"
+
+msgid "Unable to export ASCII file"
+msgstr "Nepodarilo sa exportovať do ASCII súboru"
+
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Nepodarilo sa uložiť súbor: %s"
+
+msgid "Transparency index"
+msgstr "Index priehľadnosti"
+
+msgid "TIFF Compression"
+msgstr "Kompresia TIFF"
+
+msgid "JPEG Save Quality (100=High)"
+msgstr "Kvalita ukladania JPEGu (100=Vysoká)"
+
+msgid "ZIP Compression (0=None)"
+msgstr "Kompresia SIP (0=Žiadna)"
+
+msgid "PNG Compression (0=None)"
+msgstr "Kompresia PNG (0=Žiadna)"
+
+msgid "LZMA2 Compression (0=None)"
+msgstr "Kompresia LZMA2 (0=Žiadna)"
+
+msgid "ZSTD Compression Level"
+msgstr "Úroveň kompresie ZSTD"
+
+msgid "TGA RLE Compression"
+msgstr "Kompresia TGA RLE"
+
+msgid "LBM PackBits Compression"
+msgstr "Kompresia LBM PackBits"
+
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "Kompresia JPEG2000 (0=Bezstratová)"
+
+msgid "WebP Compression"
+msgstr "Kompresia WebP"
+
+msgid "WebP Save Quality (100=High)"
+msgstr "Kvalita ukladania WebP (100=Vysoká)"
+
+msgid "V8 Save Quality (100=High)"
+msgstr "Kvalita ukladania V8 (100=Vysoká)"
+
+msgid "V8L Compression (0=None)"
+msgstr "Kompresia V8L (0=Žiadna)"
+
+msgid "Hotspot at X ="
+msgstr "Aktívny bod na X ="
+
+msgid "Y ="
+msgstr "Y ="
+
+msgid "Animation delay"
+msgstr "Oneskorenie animácie"
+
+msgid "Undoable"
+msgstr "Vrátiteľné"
+
+msgid "Apply colour profile"
+msgstr "Použiť farebný profil"
+
+msgid "Load Image File"
+msgstr "Načítať súbor s obrázkom"
+
+msgid "Save Image File"
+msgstr "Uložiť súbor s obrázkom"
+
+msgid "Load Palette File"
+msgstr "Načítať súbor s paletou"
+
+msgid "Save Palette File"
+msgstr "Uložiť súbor s paletou"
+
+msgid "Export Undo Images"
+msgstr "Exportovať obrázky histórie"
+
+msgid "Export Undo Images (reversed)"
+msgstr "Exportovať obrázky histórie (reverzne)"
+
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "Ak chcete exportovať ASCII kresbu, vaša paleta môže obsahovať nanajvýš 16 farieb."
+
+msgid "Export ASCII Art"
+msgstr "Exportovať ako ASCII kresbu"
+
+msgid "Save Layer Files"
+msgstr "Uložiť súbor vrstiev"
+
+msgid "Choose frames directory"
+msgstr "Vyberte adresár snímkov"
+
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "Aby ste vytvorili animovaný GIF, musíte uložiť aspoň jednu snímku."
+
+msgid "Export GIF animation"
+msgstr "Exportovať GIF animáciu"
+
+msgid "Load Channel"
+msgstr "Načítať kanál"
+
+msgid "Save Channel"
+msgstr "Uložiť kanál"
+
+msgid "Save Composite Image"
+msgstr "Uložiť kompozitný obrázok"
+
+msgid "Create Channel"
+msgstr "Vytvoriť kanál"
+
+msgid "Channel Type"
+msgstr "Typ kanála"
+
+msgid "Initial Channel State"
+msgstr "Počiatočný stav kanála"
+
+msgid "Inverted"
+msgstr "Invertovaný"
+
+msgid "Cleared"
+msgstr "Vynulovaný"
+
+msgid "Set"
+msgstr "Nastavený"
+
+msgid "Set colour A radius B"
+msgstr "Nastavená farba A polomer B"
+
+msgid "Set blend A to B"
+msgstr "Nastavené miešanie A do B"
+
+msgid "Image Red"
+msgstr "Červená obrázka"
+
+msgid "Image Green"
+msgstr "Zelená obrázka"
+
+msgid "Image Blue"
+msgstr "Modrá obrázka"
+
+msgid "Alpha"
+msgstr "Alfa"
+
+msgid "Selection"
+msgstr "Výber"
+
+msgid "Mask"
+msgstr "Maska"
+
+msgid "Delete Channels"
+msgstr "Vymazať kanály"
+
+msgid "Threshold Channel"
+msgstr "Prah kanála"
+
+msgid "Hue"
+msgstr "Odtieň"
+
+msgid "Saturation"
+msgstr "Saturácia"
+
+msgid "Hex"
+msgstr "Hex"
+
+msgid "Opacity"
+msgstr "Nepriehľadnosť"
+
+msgid "Creating Font Index"
+msgstr "Vytvára sa zoznam s písmami"
+
+msgid "You must select at least one directory to search for fonts."
+msgstr "Musíte vybrať aspoň jeden adresár, v ktorom sa budú hľadať písma."
+
+msgid "Paste Text"
+msgstr "Prilepiť text"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Font"
+msgstr "Písmo"
+
+msgid "Style"
+msgstr "Štýl"
+
+msgid "Filename"
+msgstr "Názov súboru"
+
+msgid "Face"
+msgstr "Rez"
+
+msgid "Antialias"
+msgstr "Vyhladenie"
+
+msgid "Invert"
+msgstr "Invertovať"
+
+msgid "Background colour ="
+msgstr "Farba pozadia ="
+
+msgid "DPI ="
+msgstr "DPI ="
+
+msgid "Oblique"
+msgstr "Šikmé"
+
+msgid "Angle of rotation ="
+msgstr "Uhol rotácie ="
+
+msgid "Align"
+msgstr "Zarovnať"
+
+msgid "Spacing"
+msgstr "Rozostupy"
+
+msgid "Font Directories"
+msgstr "Adresáre s písmom"
+
+msgid "Directory"
+msgstr "Adresár"
+
+msgid "New Directory"
+msgstr "Nový adresár"
+
+msgid "Add"
+msgstr "Pridať"
+
+msgid "Remove"
+msgstr "Odstrániť"
+
+msgid "Create Index"
+msgstr "Vytvoriť zoznam"
+
+msgid "Enter Text Here"
+msgstr "Sem zadajte text"
+
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Prístup do adresára %s nie je možný"
+
+msgid "Delete"
+msgstr "Odstrániť"
+
+msgid "Rename"
+msgstr "Premenovať"
+
+msgid "Create"
+msgstr "Vytvoriť"
+
+msgid "Enter the new filename"
+msgstr "Zadajte nový názov súboru"
+
+msgid "Create Directory"
+msgstr "Vytvoriť adresár"
+
+msgid "Enter the name of the new directory"
+msgstr "Zadajte nový názov adresára"
+
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Naozaj chcete odstrániť \"%s\" ?"
+
+msgid "Unable to delete"
+msgstr "Nepodarilo sa odstrániť"
+
+msgid "Unable to rename"
+msgstr "Nepodarilo sa premenovať"
+
+msgid "Unable to create directory"
+msgstr "Nepodarilo sa vytvoriť adresár"
+
+msgid "Up"
+msgstr "Hore"
+
+msgid "Home"
+msgstr "Domovský adresár"
+
+msgid "Create New Directory"
+msgstr "Vytvoriť nový adresár"
+
+msgid "Show Hidden Files"
+msgstr "Zobraziť skryté súbory"
+
+msgid "Case Insensitive Sort"
+msgstr "Triedenie bez rozlišovania veľkosti písmen"
+
+msgid "Name"
+msgstr "Názov"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Modified"
+msgstr "Zmenené"
+
+msgid "General"
+msgstr "Všeobecné"
+
+msgid "Keyboard shortcuts"
+msgstr "Klávesové skratky"
+
+msgid "Mouse shortcuts"
+msgstr "Skratky myši"
+
+msgid "Credits"
+msgstr "Poďakovanie"
+
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (mtPaint 3.51) - Copyright (C) 2004-2026 Autori\n"
+
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Zoznam autorov nájdete v záložke Poďakovanie.\n"
+
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "AndyPop je slobodný software; môžete ho šíriť a/alebo modifikovať v súlade s GNU General Public Licenciou tak, ako bola publikovaná Free Software Foundation: buď verziou 3 alebo (podľa vášho uváženia) akoukoľvek ďalšou verziou.\n"
+
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "AndyPop je distribuovaný v nádeji, že bude používaný, ale BEZ AKEJKOĽVEK ZÁRUKY; a taktiež bez samozrejmej záruky PREDAJNOSTI alebo SCHOPNOSTI PLNIŤ ŠPECIÁLNE ÚČELY. Pre ďalšie podrobnosti si prečítajte GNU General Public Licenciu.\n"
+
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "AndyPop je maliarsky program pre GTK3 určený na tvorbu ikon a bitmapovej grafiky. Vie upravovať obrázky s indexovanou paletou aj 24-bitové RGB a ponúka základné nástroje na maľovanie a prácu s paletou. Má aj výkonnejšie funkcie, ako sú kanály, vrstvy a animácia, a tiež grafické efekty bez externých závislostí a začlenenie do pracovného postupu „Print“ s exportmi CMYK. Vďaka svojej jednoduchosti dobre funguje v GNU/Linuxe, vo Windows aj na starších počítačoch.\n"
+
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "Kompletná dokumentácia funkcií AndyPopu je k dispozícii v príručke. Ak ju ešte nemáte, môžete si ju stiahnuť z webových stránok AndyPopu.\n"
+
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "Ak sa vám AndyPop páči a chcete mať vždy najnovšiu verziu alebo chcete dať vedieť svoj názor, môže byť pre vás zaujímava táto mailová konferencia:\n"
+
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Vytvoriť nový obrázok"
+
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Otvoriť obrázok"
+
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            Uložiť obrázok"
+
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      Uložiť súbor vrstiev"
+
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Ukončiť program\n"
+
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            Vybrať celý obrázok"
+
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            Zrušiť výber, zrušiť oblasť"
+
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Výber lasom\n"
+
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Skopírovať výber do schránky"
+
+msgid "  Ctrl-X            Copy selection to clipboard, and then paint current pattern to selection area"
+msgstr "  Ctrl-X            Skopírovať výber do schránky a potom vyplniť oblasť výberu aktuálnym vzorom"
+
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Vložiť obsah schránky do stredu obrázka"
+
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            Vložiť obsah schránky na miesto, odkiaľ bola kopírovaná"
+
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Vložiť obsah schránky do novej vrstvy"
+
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Potvrdiť vloženie na plátno"
+
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  Potvrdiť vloženie a vymeniť plátno do schránky\n"
+
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Klávesy šipiek       Režim kreslenia - Presunúť kurzor myši"
+
+msgid "  Arrow keys        Selection Mode - Nudge selection box or paste box by one pixel"
+msgstr "  Klávesy šipiek       Režim výberu - Posun oblasti výberu alebo vkladania o jeden pixel"
+
+msgid "  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x pixels - x is defined by the Preferences window"
+msgstr "  Shift+šípky  Posunúť kurzor myši, oblasti výberu alebo vkladanie o x pixelov - x je definované v okne s nastaveniami"
+
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+šípky       Presunúť vrstvu alebo zmeniť veľkosť oblasti výberu"
+
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Arrows  Presunúť vrstvu alebo zmeniť veľkosť oblasti výberu o x pixelov\n"
+
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      Režim kreslenia - Napodobniť kliknutie ľavým tlačidlom"
+
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         Režim kreslenia - Napodobniť kliknutie pravým tlačidlom\n"
+
+msgid "  [ or ]            Change colour A to the next or previous palette item"
+msgstr "  [ or ]            Zmeniť farbu A na ďalšiu alebo predchádzajúcu položku palety"
+
+msgid "  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr "  Shift+[ or ]      Zmeniť farbu B na ďalšiu alebo predchádzajúcu položku palety\n"
+
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            Orezať obrázok podľa výberu"
+
+msgid "  Insert            Transform colours - i.e. Brightness, Contrast, Saturation, Posterize, Gamma"
+msgstr "  Insert            Transformovať farby - t. j. jas, kontrast, saturáciu, bitov na farbu, Gammu"
+
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Previesť do šedej škály"
+
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G       Prevést do šedej škály (S Gamma korekciou)"
+
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            Zrkadliť obrázok"
+
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      Invertovať obrázok\n"
+
+msgid "  Ctrl-T            Draw a rectangle around the selection area with the current fill"
+msgstr "  Ctrl-T            Nakresliť obdĺžnik okolo oblasti výberu aktuálnou výplňou"
+
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T            Vyplniť oblasť výberu aktuálnou výplňou"
+
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            Nakresliť elipsu vnútri oblasti výberu"
+
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      Nakresliť vyplnenú elipsu vnútri oblasti výberu\n"
+
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            Upraviť RGB hodnoty pre farby A a B"
+
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            Upraviť všetky farby palety\n"
+
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Nastavenia"
+
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Informácie\n"
+
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            Vrátiť poslednú akciu"
+
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            Znovu vykonať vrátenú akciu\n"
+
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Nástroj textu (GTK+)"
+
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Nástroj textu (FreeType)\n"
+
+msgid "  V                 View Window"
+msgstr "  V                 Okno zobrazenia"
+
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Okno vrstiev\n"
+
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            Prepnúť režim skrytia obrázka"
+
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 Prepnúť režim prichytávania na mriežku\n"
+
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Prehodiť farby A a B"
+
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Vybrať farbu\n"
+
+msgid "  A                 Draw open arrow head when using the line tool (size set by flow setting)"
+msgstr "  A                 Pri použití nástroja čiary kresliť otvorenú šípku (veľkosť určená nastavením toku)"
+
+msgid "  S                 Draw closed arrow head when using the line tool (size set by flow setting)\n"
+msgstr "  S                 Pri použití nástroja čiary kresliť uzatvorenú šípku (veľkosť určená nastavením toku)\n"
+
+msgid "  D                 Line Tool"
+msgstr "  D                 Nástroj čiary"
+
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Nástroj pre vyplnenie farbou\n"
+
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Hlavné editačné okno - Priblížiť"
+
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Hlavné editačné okno - Oddialiť"
+
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         Okno zobrazenia - Priblížiť"
+
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           Okno zobrazenía - Oddialiť\n"
+
+#, no-c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 10% priblíženie"
+
+#, no-c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 25% priblíženie"
+
+#, no-c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 50% priblíženie"
+
+#, no-c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 100% priblíženie"
+
+#, no-c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 400% priblíženie"
+
+#, no-c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 800% priblíženie"
+
+#, no-c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 1200% priblíženie"
+
+#, no-c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 1600% priblíženie"
+
+#, no-c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 2000% priblíženie\n"
+
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         Upraviť kanál obrázka"
+
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         Upraviť alfakanál"
+
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         Upraviť kanál výberu"
+
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         Upraviť kanál masky\n"
+
+msgid "  F1                Help"
+msgstr "  F1                 Pomocník"
+
+msgid "  F2                Choose Pattern"
+msgstr "  F2                 Vybrať vzor"
+
+msgid "  F3                Choose Brush"
+msgstr "  F3                 Vybrať štetec"
+
+msgid "  F4                Paint Tool"
+msgstr "  F4                 Nástroj maľovania"
+
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                 Hlavná lišta"
+
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                 Nástrojová lišta"
+
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                 Lišta nastavení"
+
+msgid "  F8                Toggle Palette"
+msgstr "  F8                 Paleta"
+
+msgid "  F9                Selection Tool"
+msgstr "  F9                 Nástroj výberu"
+
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Zapnúť/vypnúť oblasť ukotvenia\n"
+
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Uloží aktuálnu schránku do súboru 1-12"
+
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Načíta súbor 1-12 do schránky\n"
+
+msgid "  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad numbers)"
+msgstr "  Ctrl + 1, 2, ... , 0  Nastaví nepriesvitnosť na 10%, 20%, ... , 100% (hlavná aj numerická klávesnica)"
+
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =     Zvýši nepriesvitnosť o 1"
+
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Zníži nepriesvitnosť o 1\n"
+
+msgid "  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr "  Home              Zobrazí alebo skryje hlavnú ponuku, panely, nástroje a paletu"
+
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           Zmena mierky obrázka"
+
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Zmena veľkosti plátna"
+
+msgid "  End               Pan Window"
+msgstr "  End               Prehľadové okno"
+
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Ľavé tlačidlo          Maľuje na plátno pomocou vybraného nástroja"
+
+msgid "  Middle button        Selects the point which will be the centre of the image after the next zoom"
+msgstr "  Stredné tlačidlo        Nastaví bod, ktorý bude stredom obrázku pri ďalšej zmene zoomu"
+
+msgid "  Right button         Commit paste to canvas / Stop drawing current line / Cancel selection\n"
+msgstr "  Pravé tlačidlo         Potvrdí vloženie na plátno / Preruší kreslenie čiary / Zruší výber oblasti\n"
+
+msgid "  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in or out via the Preferences window\n"
+msgstr "  Koliesko myši        V GTK+2/3 môže používateľ použiť koliesko na zmenu priblíženia nastavením v okne volieb\n"
+
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Ľavé tlačidlo     Výber farby A spod kurzora myši"
+
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Ľavé tlačidlo   Nástroj pečiatky - Výber zdroja"
+
+msgid "  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour in A (RGB images only)"
+msgstr "  Ctrl+Stredné tlačidlo Vytvorenie farby A/B a vzoru založenéno na RGB farbe v A (iba RGB obrázky)"
+
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Pravé tlačidlo    Výber farby B spod kurzora myši"
+
+msgid "  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest point"
+msgstr "  Ctrl+Pravé tlačidlo  Nástroj polygónu - Odstráni posledný bod/Odstráni najbližší bod"
+
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+koliesko          Posúva hlavné editačné okno doľava alebo doprava\n"
+
+msgid "  Ctrl+Double click    Set colour A or B to average colour under brush square or selection marquee (RGB only)\n"
+msgstr "  Ctrl+Dvojklik        Nastaví farbu A alebo B na priemer farby pod štvorcom štetca alebo v označenej oblasti (iba RGB)\n"
+
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the image after the next zoom\n"
+"\n"
+msgstr ""
+"  Shift+Pravé tlačidlo   Nastaví bod, ktorý bude stredom obrázku pri ďalšej zmene priblíženie\n"
+"\n"
+
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Pri posúvaní myši môžete zablokovať osi X/Y takto:\n"
+
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Obmedzí posuny myší na vertikálnu os"
+
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Obmedzí posuny myší na horizontálnu os"
+
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint aktuálne spravuje Dmitry Groshev.\n"
+
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+msgid ""
+"The following people (in alphabetical order) have contributed directly to the project, and are therefore worthy of gracious thanks for their generosity and hard work:\n"
+"\n"
+msgstr ""
+"Nasledujúci ľudia (v abecednom poradí) sa priamo podieľajú na projekte a preto im patrí veľká vďaka za ich veľkorysosť a ťažkú prácu:\n"
+"\n"
+
+msgid "Authors\n"
+msgstr "Autori\n"
+
+msgid "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+msgstr "Dmitry Groshev - Prispievajúci vývojár pre verziu 2.30. Vedúci vývojár a správca od verze 3.00 do dneška."
+
+msgid "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+msgstr "Mark Tyler - Pôvodný autor a správca do verzie 3.00 a od toho času občasný prispievateľ."
+
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n"
+"\n"
+msgstr ""
+"Xiaolin Wu - Napísal Wu quantovaciu metódu - viac informácií v súbore wu.c\n"
+"\n"
+
+msgid "General Contributions (Feedback and Ideas for improvements unless otherwise stated)\n"
+msgstr "Základní prispievatelia (Spätná väzba a nápady na vylepšenie, ak nie je uvedené inak)\n"
+
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - Redesign stránok - apríl 2005"
+
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+msgid "Charlie Ledocq"
+msgstr "Charlie Ledocq"
+
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+msgid "Donald White"
+msgstr "Donald White"
+
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+msgid "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr "Eddie Kohler - Vytvoril Gifsicle, který je potrebný na vytvorenie a zobrazenie animovaných GIFov http://www.lcdf.org/gifsicle/"
+
+msgid "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+msgstr "Guadalinex Team (Junta de Andalucia) - manuálová stránka, Launchpad/Rosetta registrácia"
+
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+msgid "Pasi Kallinen"
+msgstr "Pasi Kallinen"
+
+msgid "Pavel Ruzicka"
+msgstr "Pavel Ruzicka"
+
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+msgid "Victor Copovi"
+msgstr "Victor Copovi"
+
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+"William Kern\n"
+"\n"
+
+msgid "Translations\n"
+msgstr "Preklady\n"
+
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Brazílska Portugalčina - Paulo Trevizan, Valter Nazianzeno"
+
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "Čeština - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Holandčina - Hans Strijards, Pjotr"
+
+msgid "French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+msgstr "Francúzština - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Galícijčina - Miguel Anxo Bouzada"
+
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Nemčina - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+msgid "Hungarian - Ur Balazs"
+msgstr "Maďarčina - Urs Balazs"
+
+msgid "Italian - Angelo Gemmi"
+msgstr "Taliančina - Angelo Gemmi"
+
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Japončina - Norihiro YONEDA"
+
+msgid "Kabyle - Yacine Bouklif"
+msgstr "Kabyle - Yacine Bouklif"
+
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Poľština - Bartosz Kaszubowski, LucaS"
+
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Portugalčina - Israel G. Lugo, Tiago Silva"
+
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Ruština - Sergey Irupin, Dmitry Groshev"
+
+msgid "Simplified Chinese - Cecc"
+msgstr "Zjednodušená čínština - Cecc"
+
+msgid "Slovak - Jozef Riha"
+msgstr "Slovenčina - Jozef Riha"
+
+msgid "Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr "Španielčina - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "Švédčina - Daniel Nylander, Daniel Eriksson"
+
+msgid "Tagalog - Anjelo delCarmen"
+msgstr "Tagalog - Anjelo delCarmen"
+
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Taiwanská čínština - Wei-Lun Chao"
+
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Turečtina - Muhammet Kara, Tutku Dalmaz"
+
+msgid "Information"
+msgstr "Informácie"
+
+msgid "Memory"
+msgstr "Pamäť"
+
+msgid "Total memory for main + undo images"
+msgstr "Celková pamäť pre hlavné obrázky a históriu"
+
+msgid "Undo / Redo / Max levels used"
+msgstr "Späť / Znovu / Max počet úrovní"
+
+msgid "Unused"
+msgstr "Nepoužité"
+
+msgid "Unique RGB pixels"
+msgstr "Unikátnych RGB pixelov"
+
+msgid "Layers"
+msgstr "Vrstvy"
+
+msgid "Total layer memory usage"
+msgstr "Spotreba pamäte všetkých vrstiev"
+
+msgid "Colour Histogram"
+msgstr "Histogram farieb"
+
+msgid "Index"
+msgstr "Index"
+
+msgid "Canvas pixels"
+msgstr "Pixelov na plátne"
+
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Schránka = %i x %i"
+
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Schránka = %i x %i x RGB"
+
+msgid "Orphans"
+msgstr "Sirôt"
+
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Farebný index celkom - použité %i z %i"
+
+msgid "Could not find home directory. Using current directory as home directory."
+msgstr "Nepodarilo sa nájsť domovský adresár. Použijem aktuálny adresár ako domovský."
+
+msgid "Background"
+msgstr "Pozadie"
+
+msgid "(Modified)"
+msgstr "(Zmenené)"
+
+msgid "Untitled"
+msgstr "Bez názvu"
+
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Skutočne chcete odstrániť vrstvu %i (%s)?"
+
+msgid "One or more of the layers contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Jedna alebo viacero vrstiev obsahuje zmeny, ktoré neboli uložené. Skutočne ich chcete stratiť?"
+
+msgid "Cancel Operation"
+msgstr "Zrušiť akciu"
+
+msgid "Lose Changes"
+msgstr "Zahodiť zmeny"
+
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d vrstiev sa nepodarilo načítať"
+
+msgid "One or more of the image layers has not been saved.  You must save each image individually before saving the layers text file in order to load this composite image in the future."
+msgstr "Jedna alebo viacero vrstiev nebolo uložených. Musíte uložiť každý obrázok samostatne predtým, než uložíte textový súbor s vrstvami, aby ste mohli v budúcnosti otvoriť tento zložený obrázok."
+
+msgid "Do you really want to delete all of the layers?"
+msgstr "Skutočne chcete odstrániť všetky vrstvy?"
+
+msgid "You cannot add any more layers."
+msgstr "Nemôžete už pridať žiadne ďalšie vrstvy."
+
+msgid "New Layer"
+msgstr "Nová vrstva"
+
+msgid "Raise"
+msgstr "Vyššie"
+
+msgid "Lower"
+msgstr "Nižšie"
+
+msgid "Duplicate Layer"
+msgstr "Duplikovať vrstvu"
+
+msgid "Centralise Layer"
+msgstr "Vycentrovať vrstvu"
+
+msgid "Delete Layer"
+msgstr "Odstrániť vrstvu"
+
+msgid "Close Layers Window"
+msgstr "Zavrieť okno vrstiev"
+
+msgid "Layer Name"
+msgstr "Názov vrstvy"
+
+msgid "Position"
+msgstr "Pozícia"
+
+msgid "Transparent Colour"
+msgstr "Priehľadná farba"
+
+msgid "Show all layers in main window"
+msgstr "Zobraziť všetky vrstvy v hlavnom okne"
+
+msgid "Image"
+msgstr "Obrázok"
+
+msgid "RGB"
+msgstr "RGB"
+
+msgid "sRGB"
+msgstr "sRGB"
+
+msgid "There were no unused colours to remove!"
+msgstr "Nie sú žiadne nepoužité farby na odstránenie!"
+
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Paleta neobsahuje žiadne farby s identickými RGB hodnotami"
+
+#, c-format
+msgid "The palette contains %i colours that have identical RGB values.  Do you really want to merge them into one index and realign the canvas?"
+msgstr "Paleta obsahuje %i farieb s rovnakými RGB hodnotami. Skutočne ich chcete zlúčiť do jednej a upraviť plátno?"
+
+msgid "indexed"
+msgstr "indexované"
+
+#, c-format
+msgid "You are trying to save an %s image to an %s file which is not possible.  I would suggest you save with a PNG extension."
+msgstr "Pokúšate sa uložiť %s obrázok do súboru %s, čo nie je možné.  Navrhujem vám uložiť ho s príponou PNG."
+
+#, c-format
+msgid "You are trying to save an %s file with a palette of more than %d colours.  Either use another format or reduce the palette to %d colours."
+msgstr "Pokúšate sa uložiť %s obrázok s paletou obsahujúcou viac ako %d farieb.  Buď použite inýformát alebo znížte počet farieb v palete na %d farieb."
+
+msgid "Unable to load clipboard"
+msgstr "Nie je možné načítať schránku"
+
+msgid "Unable to save clipboard"
+msgstr "Nie je možné uložiť schránku"
+
+msgid "Zoom in"
+msgstr "Priblížiť"
+
+msgid "Zoom out"
+msgstr "Oddialiť"
+
+#, no-c-format
+msgid "10% zoom"
+msgstr "10% priblíženie"
+
+#, no-c-format
+msgid "25% zoom"
+msgstr "25% priblíženie"
+
+#, no-c-format
+msgid "50% zoom"
+msgstr "50% priblíženie"
+
+#, no-c-format
+msgid "100% zoom"
+msgstr "100% priblíženie"
+
+#, no-c-format
+msgid "400% zoom"
+msgstr "400% priblíženie"
+
+#, no-c-format
+msgid "600% zoom"
+msgstr "600% priblíženie"
+
+#, no-c-format
+msgid "800% zoom"
+msgstr "800% priblíženie"
+
+#, no-c-format
+msgid "1000% zoom"
+msgstr "1000% priblíženie"
+
+#, no-c-format
+msgid "1200% zoom"
+msgstr "1200% priblíženie"
+
+#, no-c-format
+msgid "1600% zoom"
+msgstr "1600% priblíženie"
+
+#, no-c-format
+msgid "2000% zoom"
+msgstr "2000% priblíženie"
+
+#, no-c-format
+msgid "4000% zoom"
+msgstr "4000% priblíženie"
+
+#, no-c-format
+msgid "8000% zoom"
+msgstr "8000% priblíženie"
+
+#, no-c-format
+msgid "10% opacity"
+msgstr "10% nepriehľadnosť"
+
+#, no-c-format
+msgid "20% opacity"
+msgstr "20% nepriehľadnosť"
+
+#, no-c-format
+msgid "30% opacity"
+msgstr "30% nepriehľadnosť"
+
+#, no-c-format
+msgid "40% opacity"
+msgstr "40% nepriehľadnosť"
+
+#, no-c-format
+msgid "50% opacity"
+msgstr "50% nepriehľadnosť"
+
+#, no-c-format
+msgid "60% opacity"
+msgstr "60% nepriehľadnosť"
+
+#, no-c-format
+msgid "70% opacity"
+msgstr "70% nepriehľadnosť"
+
+#, no-c-format
+msgid "80% opacity"
+msgstr "80% nepriehľadnosť"
+
+#, no-c-format
+msgid "90% opacity"
+msgstr "90% nepriehľadnosť"
+
+#, no-c-format
+msgid "100% opacity"
+msgstr "100% nepriehľadnosť"
+
+msgid "Increase opacity"
+msgstr "Zvýšiť nepriehľadnosť"
+
+msgid "Decrease opacity"
+msgstr "Znížiť nepriehľadnosť"
+
+msgid "Draw open arrow head"
+msgstr "Nakresliť otvorenú šípku"
+
+msgid "Draw closed arrow head"
+msgstr "Nakresliť uzatvorenú šípku"
+
+msgid "Previous colour A"
+msgstr "Predchádzajúca farba A"
+
+msgid "Next colour A"
+msgstr "Nasledujúca farba A"
+
+msgid "Previous colour B"
+msgstr "Predchádzajúca farba B"
+
+msgid "Next colour B"
+msgstr "Nasledujúca farba B"
+
+msgid "Previous pattern"
+msgstr "Predchádzajúci vzor"
+
+msgid "Next pattern"
+msgstr "Nasledujúci vzor"
+
+msgid "Larger brush"
+msgstr "Väčší štetec"
+
+msgid "Smaller brush"
+msgstr "Menší štetec"
+
+msgid "View window - Zoom in"
+msgstr "Okno zobrazenia - Priblížiť"
+
+msgid "View window - Zoom out"
+msgstr "Okno zobrazenia - Oddialiť"
+
+msgid "This canvas/palette contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Plátno/paleta obsahuje neuložené zmeny. Skutočne o ne chcete prísť?"
+
+msgid "Do you really want to quit?"
+msgstr "Skutočne chcete skončiť?"
+
+msgid "Empty string or broken quoting"
+msgstr "Prázdny reťazec alebo chýbajúce párové úvodzovky"
+
+msgid "Script must begin with a command"
+msgstr "Skript musí začínať príkazom"
+
+msgid "Script nesting limit exceeded"
+msgstr "Skript prekročil limit vnorení"
+
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' nezodpovedá žiadnej položke"
+
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' zodpovedá neskriptovateľnej položke"
+
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' zodpovedá vypnutej položke"
+
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "Hodnota '%s' nie je vhodná pre túto položku"
+
+msgid "Script"
+msgstr "Skript"
+
+msgid "Action"
+msgstr "Akcia"
+
+msgid "Execute"
+msgstr "Spustiť"
+
+msgid "Unable to load script"
+msgstr "Nepodarilo sa načítať skript"
+
+msgid "/_File"
+msgstr "/_Súbor"
+
+msgid "//New"
+msgstr "//Nový"
+
+msgid "//Open ..."
+msgstr "//Otvoriť..."
+
+msgid "//Save"
+msgstr "//Uložiť"
+
+msgid "//Save As ..."
+msgstr "//Uložiť ako..."
+
+msgid "//Export Undo Images ..."
+msgstr "//Exportovať obrázky histórie..."
+
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Exportovať obrázky histórie (v opačnom poradí)..."
+
+msgid "//Export ASCII Art ..."
+msgstr "//Exportovať ako ASCII kresbu..."
+
+msgid "//Export Animated GIF ..."
+msgstr "//Exportovať ako animovaný GIF..."
+
+msgid "//Actions"
+msgstr "//Akcie"
+
+msgid "///Configure"
+msgstr "///Nastaviť"
+
+msgid "//Quit"
+msgstr "//Ukončiť"
+
+msgid "/_Edit"
+msgstr "/_Upraviť"
+
+msgid "//Undo"
+msgstr "//Späť"
+
+msgid "//Redo"
+msgstr "//Dopredu"
+
+msgid "//Cut"
+msgstr "//Vystrihnúť"
+
+msgid "//Copy"
+msgstr "//Kopírovať"
+
+msgid "//Copy To Palette"
+msgstr "//Kopírovať do palety"
+
+msgid "//Paste To Centre"
+msgstr "//Prilepiť do stredu"
+
+msgid "//Paste To New Layer"
+msgstr "//Prilepiť ako novú vrstvu"
+
+msgid "//Paste"
+msgstr "//Prilepiť"
+
+msgid "//Paste Text"
+msgstr "//Prilepiť text"
+
+msgid "//Paste Text (FreeType)"
+msgstr "//Prilepiť text (FreeType)"
+
+msgid "//Paste Palette"
+msgstr "//Prilepiť paletu"
+
+msgid "//Load Clipboard"
+msgstr "//Načítať schránku"
+
+msgid "//Save Clipboard"
+msgstr "//Uložiť schránku"
+
+msgid "//Import Clipboard from System"
+msgstr "//Importovať schránku zo systému"
+
+msgid "//Export Clipboard to System"
+msgstr "//Exportovať schránku do systému"
+
+msgid "//Choose Pattern ..."
+msgstr "//Vybrať vzor..."
+
+msgid "//Choose Brush ..."
+msgstr "//Vybrať štetec..."
+
+msgid "//Choose Colour ..."
+msgstr "//Vybrať farbu..."
+
+msgid "/_View"
+msgstr "/_Zobraziť"
+
+msgid "//Show Main Toolbar"
+msgstr "//Zobraziť hlavnú lištu"
+
+msgid "//Show Tools Toolbar"
+msgstr "//Zobraziť nástrojovú lištu"
+
+msgid "//Show Settings Toolbar"
+msgstr "//Zobraziť lištu nastavení"
+
+msgid "//Show Dock"
+msgstr "//Zobraziť oblasť ukotvenia"
+
+msgid "//Show Palette"
+msgstr "//Zobraziť paletu"
+
+msgid "//Show Status Bar"
+msgstr "//Zobraziť stavovú lištu"
+
+msgid "//Toggle Image View"
+msgstr "//Prepnúť zobrazenie obrázka"
+
+msgid "//Centralize Image"
+msgstr "//Vycentrovať obrázok"
+
+msgid "//Show Zoom Grid"
+msgstr "//Raster pri zväčšení"
+
+msgid "//Snap To Tile Grid"
+msgstr "//Prichytávať k mriežke dlaždíc"
+
+msgid "//Configure Grid ..."
+msgstr "//Nastaviť mriežku..."
+
+msgid "//Tracing Image ..."
+msgstr "//Obkresliť obrázok..."
+
+msgid "//View Window"
+msgstr "//Okno zobrazenia"
+
+msgid "//Horizontal Split"
+msgstr "//Vodorovné delenie"
+
+msgid "//Focus View Window"
+msgstr "//Okno priblíženia"
+
+msgid "//Pan Window"
+msgstr "//Prehľadové okno"
+
+msgid "//Layers Window"
+msgstr "//Okno vrstiev"
+
+msgid "/_Image"
+msgstr "/_Obrázok"
+
+msgid "//Convert To RGB"
+msgstr "//Previesť na RGB"
+
+msgid "//Convert To Indexed ..."
+msgstr "//Previesť na indexovaný..."
+
+msgid "//Scale Canvas ..."
+msgstr "//Zmeniť mierku plátna..."
+
+msgid "//Resize Canvas ..."
+msgstr "//Zmeniť veľkosť plátna..."
+
+msgid "//Crop"
+msgstr "//Orezať"
+
+msgid "//Flip Vertically"
+msgstr "//Otočiť zvisle"
+
+msgid "//Flip Horizontally"
+msgstr "//Otočiť vodorovne"
+
+msgid "//Rotate Clockwise"
+msgstr "//Otočiť v smere ručičiek"
+
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Otočiť proti smeru ručičiek"
+
+msgid "//Free Rotate ..."
+msgstr "//Otočiť ľubovoľne..."
+
+msgid "//Skew ..."
+msgstr "//Nakloniť..."
+
+msgid "//Segment ..."
+msgstr "//Rozdeliť na časti..."
+
+msgid "//Script ..."
+msgstr "//Skript..."
+
+msgid "//Scripts"
+msgstr "//Skripty"
+
+msgid "//Information ..."
+msgstr "//Informácie..."
+
+msgid "//Preferences ..."
+msgstr "//Nastavenia..."
+
+msgid "/_Selection"
+msgstr "/_Výber"
+
+msgid "//Select All"
+msgstr "//Vybrať všetko"
+
+msgid "//Select None (Esc)"
+msgstr "//Zrušiť výber (Esc)"
+
+msgid "//Lasso Selection"
+msgstr "//Výber lasom"
+
+msgid "//Lasso Selection Cut"
+msgstr "//Vystrihnúť lasom"
+
+msgid "//Outline Selection"
+msgstr "//Orámovať výber"
+
+msgid "//Fill Selection"
+msgstr "//Vyplniť výber"
+
+msgid "//Outline Ellipse"
+msgstr "//Orámovať elipsu"
+
+msgid "//Fill Ellipse"
+msgstr "//Vyplniť elipsu"
+
+msgid "//Horizontal Ramp"
+msgstr "//Vodorovná rampa"
+
+msgid "//Vertical Ramp"
+msgstr "//Zvislá rampa"
+
+msgid "//Alpha Blend A,B"
+msgstr "//Alfa prechod medzi A,B"
+
+msgid "//Move Alpha to Mask"
+msgstr "//Presun Alfa do masky"
+
+msgid "//Mask Colour A,B"
+msgstr "//Maskovať farby A,B"
+
+msgid "//Unmask Colour A,B"
+msgstr "//Odmaskovať farby A,B"
+
+msgid "//Mask All Colours"
+msgstr "//Maskovať všetky farby"
+
+msgid "//Clear Mask"
+msgstr "//Zrušiť masku"
+
+msgid "/_Palette"
+msgstr "/_Paleta"
+
+msgid "//Load ..."
+msgstr "//Načítať..."
+
+msgid "//Load Default"
+msgstr "//Načítať predvolenú"
+
+msgid "//Mask All"
+msgstr "//Maskovať všetky farby"
+
+msgid "//Mask None"
+msgstr "//Nemaskovať žiadnu farbu"
+
+msgid "//Swap A & B"
+msgstr "//Prehodiť A a B"
+
+msgid "//Edit Colour A & B ..."
+msgstr "//Upraviť farby A a B..."
+
+msgid "//Dither A"
+msgstr "//Raster A"
+
+msgid "//Palette Editor ..."
+msgstr "//Editor farieb..."
+
+msgid "//Set Palette Size ..."
+msgstr "//Nastaviť počet farieb..."
+
+msgid "//Merge Duplicate Colours"
+msgstr "//Zlúčiť duplicitné farby"
+
+msgid "//Remove Unused Colours"
+msgstr "//Odstrániť nepoužité farby"
+
+msgid "//Create Quantized ..."
+msgstr "//Vytvoriť kvantované..."
+
+msgid "//Sort Colours ..."
+msgstr "//Usporiadať farby..."
+
+msgid "//Palette Shifter ..."
+msgstr "//Posunovač palety ..."
+
+msgid "//Pick Gradient ..."
+msgstr "//Vybrať prechod..."
+
+msgid "/Effe_cts"
+msgstr "/_Efekty"
+
+msgid "//Transform Colour ..."
+msgstr "//Transformovať farby..."
+
+msgid "//Invert"
+msgstr "//Invertovať"
+
+msgid "//Greyscale"
+msgstr "//Šedá škála"
+
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Šedá škála (s Gamma korekciou)"
+
+msgid "//Normalize"
+msgstr "//Normalizovať"
+
+msgid "//Threshold ..."
+msgstr "//Prah..."
+
+msgid "//Map ..."
+msgstr "//Mapa..."
+
+msgid "//Isometric Transformation"
+msgstr "//Izometrická transformácia"
+
+msgid "///Left Side Down"
+msgstr "///Ľavá strana dole"
+
+msgid "///Right Side Down"
+msgstr "///Pravá strana dole"
+
+msgid "///Top Side Right"
+msgstr "///Horná strana vpravo"
+
+msgid "///Bottom Side Right"
+msgstr "///Spodná strana vpravo"
+
+msgid "//Edge Detect ..."
+msgstr "//Detekcia hrán..."
+
+msgid "//Difference of Gaussians ..."
+msgstr "//Gaussov rozdiel..."
+
+msgid "//Sharpen ..."
+msgstr "//Zaostriť..."
+
+msgid "//Unsharp Mask ..."
+msgstr "//Zaostrovacia maska..."
+
+msgid "//Soften ..."
+msgstr "//Zjemniť..."
+
+msgid "//Gaussian Blur ..."
+msgstr "//Gaussove rozmazanie..."
+
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Rozmazanie Kuwahara-Nagao"
+
+msgid "//Emboss"
+msgstr "//Reliéfy"
+
+msgid "//Dilate"
+msgstr "//Deliatovať"
+
+msgid "//Erode"
+msgstr "//Erodovať"
+
+msgid "///Solid Noise ..."
+msgstr "///Pevný šum..."
+
+msgid "///Bacteria ..."
+msgstr "///Baktérie..."
+
+msgid "/Cha_nnels"
+msgstr "/Ka_nály"
+
+msgid "//New ..."
+msgstr "//Nový..."
+
+msgid "//Delete ..."
+msgstr "//Odstrániť..."
+
+msgid "//Edit Image"
+msgstr "//Upraviť obrázok"
+
+msgid "//Edit Alpha"
+msgstr "//Upraviť alfakanál"
+
+msgid "//Edit Selection"
+msgstr "//Upraviť výber"
+
+msgid "//Edit Mask"
+msgstr "//Upraviť masku"
+
+msgid "//Hide Image"
+msgstr "//Skryť obrázok"
+
+msgid "//Disable Alpha"
+msgstr "//Vypnúť alfakanál"
+
+msgid "//Disable Selection"
+msgstr "//Vypnúť výber"
+
+msgid "//Disable Mask"
+msgstr "//Vypnúť masku"
+
+msgid "//Couple RGBA Operations"
+msgstr "//Párovať RGBA operácie"
+
+msgid "//Unassociate Alpha"
+msgstr "//Nespojitá Alfa"
+
+msgid "//View Alpha as an Overlay"
+msgstr "//Zobraziť alfakanál ako prekrytie"
+
+msgid "//Configure Overlays ..."
+msgstr "//Konfigurovať prekrytia..."
+
+msgid "/_Layers"
+msgstr "/_Vrstvy"
+
+msgid "//New Layer"
+msgstr "//Nová vrstva"
+
+msgid "//Save Composite Image ..."
+msgstr "//Uložiť kompozitný obrázok..."
+
+msgid "//Composite to New Layer"
+msgstr "//Spojiť do novej vrstvy"
+
+msgid "//Remove All Layers"
+msgstr "//Odstrániť všetky vrstvy"
+
+msgid "//Configure Animation ..."
+msgstr "//Nastaviť animáciu..."
+
+msgid "//Preview Animation ..."
+msgstr "//Náhľad animácie..."
+
+msgid "//Set Key Frame ..."
+msgstr "//Nastaviť kľúčovú snímku..."
+
+msgid "//Remove All Key Frames ..."
+msgstr "//Odstrániť všetky kľúčové snímky..."
+
+msgid "/More..."
+msgstr "/Viac..."
+
+msgid "/_Help"
+msgstr "/Po_mocník"
+
+msgid "//Documentation"
+msgstr "//Dokumentácia"
+
+msgid "//About"
+msgstr "//O programe"
+
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Klávesové skratky..."
+
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//Previazať klávesové skratky"
+
+msgid "Quantize Pass 1"
+msgstr "Prechod kvantizácie 1"
+
+msgid "Quantize Pass 2"
+msgstr "Prechod kvantizácie 2"
+
+msgid "Converting to Indexed Palette"
+msgstr "Prevádza sa na indexovanú paletu"
+
+msgid "Bacteria Effect"
+msgstr "Efekt baktérie"
+
+msgid "Rotating"
+msgstr "Otáča sa"
+
+msgid "Free Rotation"
+msgstr "Voľné otáčanie"
+
+msgid "Scaling Image"
+msgstr "Mení sa mierku obrázka"
+
+msgid "Counting Unique RGB Pixels"
+msgstr "Počítajú sa unikátne RGB pixely"
+
+msgid "Applying Effect"
+msgstr "Aplikuje sa efekt"
+
+msgid "Kuwahara-Nagao Filter"
+msgstr "Filter Kuwahara-Nagao"
+
+msgid "Skew"
+msgstr "Nakloniť"
+
+msgid "Segmentation Pass 1"
+msgstr "Prechod rozdelenia na časti 1"
+
+msgid "Segmentation Pass 2"
+msgstr "Prechod rozdelenia na časti 2"
+
+msgid "Solid Noise"
+msgstr "Pevný šum"
+
+msgid "Please Wait ..."
+msgstr "Prosím čakajte..."
+
+msgid "STOP"
+msgstr "ZASTAVIŤ"
+
+msgid "Disabled"
+msgstr "Vypnuté"
+
+msgid "Screen"
+msgstr "Obraz"
+
+msgid "Window"
+msgstr "Okno"
+
+msgid "Input"
+msgstr "Vstup"
+
+msgid "Device:"
+msgstr "Zariadenie:"
+
+msgid "Mode:"
+msgstr "Režim:"
+
+msgid "Axes"
+msgstr "Osi"
+
+msgid "X:"
+msgstr "X:"
+
+msgid "Y:"
+msgstr "Y:"
+
+msgid "Pressure:"
+msgstr "Tlak:"
+
+msgid "X tilt:"
+msgstr "Naklonenie X:"
+
+msgid "Y tilt:"
+msgstr "Naklonenie Y:"
+
+msgid "Wheel:"
+msgstr "Koliesko:"
+
+msgid "none"
+msgstr "žiadne"
+
+msgid "24 bit RGB"
+msgstr "24bitové RGB"
+
+msgid "Greyscale"
+msgstr "Šedá škála"
+
+msgid "Indexed Palette"
+msgstr "Indexovaná paleta"
+
+msgid "From Clipboard"
+msgstr "Zo schránky"
+
+msgid "Grab Screenshot"
+msgstr "Urobiť snímku obrazovky"
+
+msgid "New Image"
+msgstr "Nový obrázok"
+
+msgid "Colours"
+msgstr "Farieb"
+
+msgid "Pattern Chooser"
+msgstr "Výber vzoru"
+
+msgid "Set Palette Size"
+msgstr "Nastaviť počet farieb"
+
+msgid "Apply"
+msgstr "Použiť"
+
+msgid "Luminance"
+msgstr "Jas"
+
+msgid "Brightness"
+msgstr "Jas"
+
+msgid "Distance to A"
+msgstr "Vzdialenosť k A"
+
+msgid "Projection to A->B"
+msgstr "Projekcia do A->B"
+
+msgid "Frequency"
+msgstr "Frekvencia"
+
+msgid "Sort Palette Colours"
+msgstr "Zoradiť farby v palete"
+
+msgid "Start Index"
+msgstr "Od indexu"
+
+msgid "End Index"
+msgstr "Do indexu"
+
+msgid "Reverse Order"
+msgstr "Opačné radenie"
+
+msgid "Bitwise"
+msgstr "Bitový"
+
+msgid "Truncated"
+msgstr "Skrátený"
+
+msgid "Rounded"
+msgstr "Zaokrúhlený"
+
+msgid "Transform Colour"
+msgstr "Transformovať farby"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Posterize"
+msgstr "Posterizovať"
+
+msgid "Show Detail"
+msgstr "Zobraziť podrobnosti"
+
+msgid "Posterize type"
+msgstr "Typ posterizácie"
+
+msgid "Auto-Preview"
+msgstr "Automatický náhľad"
+
+msgid "Reset"
+msgstr "Obnoviť"
+
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Nové rozmery sú rovnaké ako pôvodné - nie je čo robiť."
+
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Operačný systém nemôže alokovať pamäť pre túto operáciu."
+
+msgid "You have not allocated enough memory in the Preferences window for this operation."
+msgstr "Pre túto operáciu ste nealokovali dostatok pamäte v okne Voľby."
+
+msgid "Mirror"
+msgstr "Zrkadlovo"
+
+msgid "Tile"
+msgstr "Dlaždice"
+
+msgid "Void"
+msgstr "Prázdne"
+
+msgid "Clear"
+msgstr "Vyčistiť"
+
+msgid "Mirror tile"
+msgstr "Zrkadlové dlaždice"
+
+msgid "Nearest Neighbour"
+msgstr "Najbližší sused"
+
+msgid "Bilinear / Area Mapping"
+msgstr "Bilineárne / Mapovanie oblasti"
+
+msgid "Bicubic"
+msgstr "Bikubické"
+
+msgid "Bicubic edged"
+msgstr "Bikubické s hranami"
+
+msgid "Bicubic better"
+msgstr "Lepšie bikubické"
+
+msgid "Bicubic sharper"
+msgstr "Bikubické ostrejšie"
+
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+msgid "Scale Canvas"
+msgstr "Zmeniť mierku obrázka"
+
+msgid "Resize Canvas"
+msgstr "Zmena veľkosti plátna"
+
+msgid "Original      "
+msgstr "Originál      "
+
+msgid "New"
+msgstr "Nový"
+
+msgid "Width     "
+msgstr "Šírka     "
+
+msgid "Height    "
+msgstr "Výška    "
+
+msgid "Offset"
+msgstr "Posun"
+
+msgid "Centre"
+msgstr "Vycentrovať"
+
+msgid "Fix Aspect Ratio"
+msgstr "Dodržať pomer strán"
+
+msgid "Settings"
+msgstr "Nastavenia"
+
+msgid "Sharper image reduction"
+msgstr "Čisté zmenšenie obrázka"
+
+msgid "Boundary extension"
+msgstr "Rozšírenie hraníc"
+
+msgid "HSV"
+msgstr "HSV"
+
+msgid "Highlight"
+msgstr "Zvýraznenie"
+
+msgid "Limit"
+msgstr "Limit"
+
+msgid "Sphere"
+msgstr "Guľa"
+
+msgid "Angle"
+msgstr "Uhol"
+
+msgid "Cube"
+msgstr "Kocka"
+
+msgid "Opaque"
+msgstr "Nepriehľadné"
+
+msgid "Border"
+msgstr "Okraj"
+
+msgid "Transparent"
+msgstr "Priehľadné"
+
+msgid "Tile "
+msgstr "Dlaždica "
+
+msgid "Segment"
+msgstr "Segment"
+
+msgid "Scale"
+msgstr "Mierka"
+
+msgid "From"
+msgstr "Od"
+
+msgid "To"
+msgstr "Do"
+
+msgid "Range"
+msgstr "Rozsah"
+
+msgid "Inverse"
+msgstr "Inverzia"
+
+msgid "Smart grid"
+msgstr "Inteligentná mriežka"
+
+msgid "Tile grid"
+msgstr "Mriežka dlaždice"
+
+msgid "Minimum grid zoom"
+msgstr "Raster pri priblížení aspoň"
+
+msgid "Tile width"
+msgstr "Šírka dlaždice"
+
+msgid "Tile height"
+msgstr "Výška dlaždice"
+
+msgid "Palette Editor"
+msgstr "Editor farieb"
+
+msgid "Configure Overlays"
+msgstr "Nastaviť prekrytia"
+
+msgid "Colour Editor"
+msgstr "Editor farieb"
+
+msgid "Colour-Selective Mode"
+msgstr "Režim výberu farby"
+
+msgid "Configure Grid"
+msgstr "Nastaviť mriežku"
+
+msgid "Exact Conversion"
+msgstr "Presná konverzia"
+
+msgid "Use Current Palette"
+msgstr "Použiť aktuálnu paletu"
+
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN kvantizácia (pomalšia, lepšia kvalita)"
+
+msgid "Wu Quantize (fast)"
+msgstr "Wu kvantizácia (rýchla)"
+
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Max-Min kvantizácia (najlepšia pre palety s malým množstvom farieb a dithering)"
+
+msgid "None"
+msgstr "Žiadny"
+
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+msgid "Stucki"
+msgstr "Stucki"
+
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (rýchly)"
+
+msgid "Dithered (effect)"
+msgstr "Rozmazaný (efekt)"
+
+msgid "Scattered (effect)"
+msgstr "Rozptýlený (efekt)"
+
+msgid "Gamut"
+msgstr "Gamut"
+
+msgid "Weakly"
+msgstr "Slabo"
+
+msgid "Strongly"
+msgstr "Silno"
+
+msgid "Off"
+msgstr "Vypnuté"
+
+msgid "Separate/Sum"
+msgstr "Separovať/Sčítať"
+
+msgid "Separate/Split"
+msgstr "Separovať/Rozdeliť"
+
+msgid "Length/Sum"
+msgstr "Dĺžka/Sčítať"
+
+msgid "Length/Split"
+msgstr "Dĺžka/Rozdeliť"
+
+msgid "Largest (Linf)"
+msgstr "Najväčší (Linf)"
+
+msgid "Sum (L1)"
+msgstr "Suma (L1)"
+
+msgid "Euclidean (L2)"
+msgstr "Euklidovský (L2)"
+
+msgid "Create Quantized"
+msgstr "Vytvoriť kvantované"
+
+msgid "Convert To Indexed"
+msgstr "Prevod na indexovaný"
+
+msgid "Indexed Colours To Use"
+msgstr "Počet indexovaných farieb"
+
+msgid "Truncate palette"
+msgstr "Skrátiť paletu"
+
+msgid "Diameter based weighting"
+msgstr "Váha založená na priemere"
+
+msgid "Dither"
+msgstr "Rozochvieť"
+
+msgid "Colour space"
+msgstr "Farebný priestor"
+
+msgid "Difference measure"
+msgstr "Rozdiel merania"
+
+msgid "Reduce colour bleed"
+msgstr "Redukovať plytvanie farbami"
+
+msgid "Serpentine scan"
+msgstr "Serpentínový sken"
+
+msgid "Error propagation, %"
+msgstr "Chyba propagácie, %"
+
+msgid "Selective error propagation"
+msgstr "Selektívna chyba propagácie"
+
+msgid "Full error precision"
+msgstr "Plná chybová presnosť"
+
+msgid "Backward HSV"
+msgstr "Spätný HSV"
+
+msgid "Constant"
+msgstr "Konštantný"
+
+msgid "Edit Gradient"
+msgstr "Upraviť prechod"
+
+msgid "Points:"
+msgstr "Bodov:"
+
+msgid "Linear"
+msgstr "Lineárny"
+
+msgid "Bilinear"
+msgstr "Bilineárny"
+
+msgid "Radial"
+msgstr "Radiálny"
+
+msgid "Square"
+msgstr "Štvorcový"
+
+msgid "Angular"
+msgstr "Uhlový"
+
+msgid "Conical"
+msgstr "Kuželový"
+
+msgid "Level "
+msgstr "Úroveň "
+
+msgid "Repeat"
+msgstr "Opakovať"
+
+msgid "A to B"
+msgstr "A do B"
+
+msgid "A to B (RGB)"
+msgstr "A do B (RGB)"
+
+msgid "A to B (sRGB)"
+msgstr "A do B (sRGB)"
+
+msgid "A to B (HSV)"
+msgstr "A do B (HSV)"
+
+msgid "A to B (backward HSV)"
+msgstr "A do B (spätne HSV)"
+
+msgid "A only"
+msgstr "Iba A"
+
+msgid "Custom"
+msgstr "Vlastný"
+
+msgid "Current to 0"
+msgstr "Aktuálny do 0"
+
+msgid "Current only"
+msgstr "Iba aktuálny"
+
+msgid "Configure Gradient"
+msgstr "Nastavenie prechodu"
+
+msgid "Channel"
+msgstr "Kanál"
+
+msgid "Length"
+msgstr "Dĺžka"
+
+msgid "Repeat length"
+msgstr "Dĺžka opakovania"
+
+msgid "Gradient type"
+msgstr "Typ prechodu"
+
+msgid "Extension type"
+msgstr "Typ rozšírenia"
+
+msgid "Distance type"
+msgstr "Typ vzdialenosti"
+
+msgid "Preview opacity"
+msgstr "Nepriehľadnosť náhľadu"
+
+msgid "Reverse"
+msgstr "Obrátene"
+
+msgid "Edit Custom"
+msgstr "Upraviť vlastný"
+
+msgid "Pick Gradient"
+msgstr "Vybrať prechod"
+
+msgid "Horizontal "
+msgstr "Vodorovný"
+
+msgid "At distance"
+msgstr "Vo vzdialenosti"
+
+msgid "Vertical"
+msgstr "Zvislý"
+
+msgid "Unchanged"
+msgstr "Nezmenený"
+
+msgid "Tracing Image"
+msgstr "Obkreslenie obrázka"
+
+msgid "Source"
+msgstr "Zdroj"
+
+msgid "Origin"
+msgstr "Pôvod"
+
+msgid "Relative scale"
+msgstr "Relatívna mierka"
+
+msgid "Display"
+msgstr "Zobraziť"
+
+msgid "Segment Image"
+msgstr "Rozdeliť obrázok na časti"
+
+msgid "Threshold"
+msgstr "Prah"
+
+msgid "Level"
+msgstr "Úroveň"
+
+msgid "Minimum size"
+msgstr "Najmenšia veľkosť"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Threshold Image"
+msgstr "Prah obrázka"
+
+msgid "Seed"
+msgstr "Náhodná báza"
+
+msgid "X span"
+msgstr "X rozpätie"
+
+msgid "Y span"
+msgstr "Y rozpätie"
+
+msgid "Octaves"
+msgstr "Oktávy"
+
+#, c-format
+msgid "Saving %s image"
+msgstr "Ukladá sa obrázok %s"
+
+#, c-format
+msgid "Loading %s image"
+msgstr "Načítava sa obrázok %s"
+
+msgid "Layer"
+msgstr "Vrstva"
+
+msgid "Lossless"
+msgstr "Bezstratový"
+
+msgid "Default"
+msgstr "Predvolený"
+
+msgid "Picture"
+msgstr "Obrázok"
+
+msgid "Photo"
+msgstr "Fotografia"
+
+msgid "Drawing"
+msgstr "Kresba"
+
+msgid "Icon"
+msgstr "Ikona"
+
+msgid "Applying colour profile"
+msgstr "Aplikuje sa farebný profil"
+
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d z %d snímok sa nepodarilo uložiť ako %s - miesto toho boli uložené ako PNG"
+
+msgid "Explode frames"
+msgstr "Rozbaliť snímky"
+
+msgid "Default System Language"
+msgstr "Predvolený jazyk systému"
+
+msgid "Chinese (Simplified)"
+msgstr "Čínsky (Zjednodušená)"
+
+msgid "Chinese (Taiwanese)"
+msgstr "Čínsky (Taiwan)"
+
+msgid "Czech"
+msgstr "Česky"
+
+msgid "Dutch"
+msgstr "Holandsky"
+
+msgid "English (UK)"
+msgstr "Anglicky (UK)"
+
+msgid "French"
+msgstr "Francúzsky"
+
+msgid "Galician"
+msgstr "Galícijsky"
+
+msgid "German"
+msgstr "Nemecky"
+
+msgid "Hungarian"
+msgstr "Maďarsky"
+
+msgid "Italian"
+msgstr "Taliansky"
+
+msgid "Japanese"
+msgstr "Japonsky"
+
+msgid "Kabyle"
+msgstr "Kabyle"
+
+msgid "Polish"
+msgstr "Poľsky"
+
+msgid "Portuguese"
+msgstr "Portugalsky"
+
+msgid "Portuguese (Brazilian)"
+msgstr "Portugalsky (Brazília)"
+
+msgid "Russian"
+msgstr "Rusky"
+
+msgid "Slovak"
+msgstr "Slovensky"
+
+msgid "Spanish"
+msgstr "Španielsky"
+
+msgid "Swedish"
+msgstr "Švédsky"
+
+msgid "Tagalog"
+msgstr "Tagalogsky"
+
+msgid "Turkish"
+msgstr "Turecky"
+
+msgid "Current Device"
+msgstr "Aktuálne zariadenie"
+
+msgid "Pressure"
+msgstr "Tlak"
+
+msgid "Preferences"
+msgstr "Voľby"
+
+msgid "Max threads (0 to autodetect)"
+msgstr "Najviac vlákien (0 pre autodetekciu)"
+
+msgid "Min kpixels per render thread"
+msgstr "Najmenej kpixelov na vlákno vykresľovania"
+
+msgid "Max memory used for undo (MB)"
+msgstr "Najväčšie množstvo pamäte použitá pre históriu (MB)"
+
+msgid "Max undo levels"
+msgstr "Najväčší počet krokov späť"
+
+msgid "Communal layer undo space (%)"
+msgstr "Vrátiteľný priestor spoločný pre všetky vrstvy (%)"
+
+msgid "Bayer master pattern"
+msgstr "Hlavná Bayerova šablóna"
+
+msgid "Use gamma correction by default"
+msgstr "Použiť gamma korekciu ako predvolenú"
+
+msgid "Use gamma correction when painting"
+msgstr "Pri kreslení používať korekciu Gamma"
+
+msgid "Separate patterns for A & B"
+msgstr "Samostatné vzory pre A a B"
+
+msgid "Optimize alpha chequers"
+msgstr "Optimalizovať šachovnicu alfakanálu"
+
+msgid "Disable view window transparencies"
+msgstr "Vypnúť priehľadnosť v okne zobrazenia"
+
+msgid "Enable overlays by layer"
+msgstr "Povoliť prekrytie podľa vrstvy"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Vyberte váš obľúbený jazyk\n"
+"\n"
+"Aby se prejavili všetky zmeny,\n"
+"je potrebné mtPaint reštartovať."
+
+msgid "Interface"
+msgstr "Rozhranie"
+
+msgid "Greyscale backdrop"
+msgstr "Odtieň šedého pozadia"
+
+msgid "Selection nudge pixels"
+msgstr "Posun pixelov výberu"
+
+msgid "Max Pan Window Size"
+msgstr "Veľkosť prehľadového okna"
+
+msgid "Display clipboard while pasting"
+msgstr "Zobrazovať schránku pri vkladaní"
+
+msgid "Mouse cursor = Tool"
+msgstr "Kurzor myši = Nástroj"
+
+msgid "Confirm Exit"
+msgstr "Potvrdiť ukončenie"
+
+msgid "Q key quits AndyPop"
+msgstr "Kláves Q ukončí AndyPop"
+
+msgid "Arrow keys scroll canvas"
+msgstr "Kurzorové šípky posúvajú plátno"
+
+msgid "Changing tool commits paste"
+msgstr "Zmena nástroja potvrdí prilepenie"
+
+msgid "Centre tool settings dialogs"
+msgstr "Vystrediť dialógy nastavenia nástrojov"
+
+msgid "New image sets zoom to 100%"
+msgstr "Nový obrázok nastaví priblíženie na 100%"
+
+msgid "Zoom on cursor position"
+msgstr "Priblížiť pri pozícii kurzora"
+
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Koliesko myši = Priblíženie"
+
+msgid "Use menu icons"
+msgstr "Použiť ikony ponuky"
+
+msgid "Files"
+msgstr "Súbory"
+
+msgid "XBM X hotspot"
+msgstr "XBM X aktívny bod"
+
+msgid "XBM Y hotspot"
+msgstr "XBM Y aktívny bod"
+
+msgid "Recently Used Files"
+msgstr "Naposledy použité súbory"
+
+msgid "Progress bar silence limit"
+msgstr "Tichý limit ukazateľa priebehu"
+
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Načítať 16bitové obrázky TGA ako 5:6:5 BGR"
+
+msgid "Write TGAs in bottom-up row order"
+msgstr "Zapísať obrázky TGA zospodu nahor"
+
+msgid "Undoable image loading"
+msgstr "Vrátiteľné načítanie obrázka"
+
+msgid "Compression (RGB)"
+msgstr "Kompresia (RGB)"
+
+msgid "Compression (indexed)"
+msgstr "Kompresia (indexovaný)"
+
+msgid "Compression (monochrome)"
+msgstr "Kompresia (monochromatický)"
+
+msgid "Enable predictor"
+msgstr "Povoliť prediktor"
+
+msgid "Compression mode"
+msgstr "Režim kompresie"
+
+msgid "Channel for Mask Plane"
+msgstr "Kanál pre plochu masky"
+
+msgid "Ignore Transparent Colour"
+msgstr "Ignorovať priesvitnú farbu"
+
+msgid "PackBits Compression"
+msgstr "Kompresia PackBits"
+
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Zapísať indexovanú ako planárnu bitmapu (PBM)"
+
+msgid "Paths"
+msgstr "Cesty"
+
+msgid "Clipboard Files"
+msgstr "Súbory schránky"
+
+msgid "Select Clipboard File"
+msgstr "Výber súboru schránky"
+
+msgid "HTML Browser Program"
+msgstr "HTML Prehliadač"
+
+msgid "Select Browser Program"
+msgstr "Vyberte webový prehliadač"
+
+msgid "Location of Handbook index"
+msgstr "Umiestnenie indexu príručky"
+
+msgid "Select Handbook Index File"
+msgstr "Vyberte index súboru príručky"
+
+msgid "Default Palette"
+msgstr "Predvolená palenta"
+
+msgid "Select Default Palette"
+msgstr "Vyberte predvolenú paletu"
+
+msgid "Default Patterns"
+msgstr "Predvolené vzory"
+
+msgid "Select Default Patterns File"
+msgstr "Vyberte súbor s predvolenými vzormi"
+
+msgid "Default CSS"
+msgstr "Predvolené CSS štýly"
+
+msgid "Select Default CSS File"
+msgstr "Vyberte súbor s predvolenými CSS štýlmi"
+
+msgid "Default Theme"
+msgstr "Predvolený motív"
+
+msgid "Select Default Theme File"
+msgstr "Vyberte súbor s predvoleným motívom"
+
+msgid "Status Bar"
+msgstr "Stavová lišta"
+
+msgid "Canvas Geometry"
+msgstr "Geometria plátna"
+
+msgid "Cursor X,Y"
+msgstr "Kurzor X,Y"
+
+msgid "Pixel [I] {RGB}"
+msgstr "Pixel [I] {RGB}"
+
+msgid "Selection Geometry"
+msgstr "Geometria výberu"
+
+msgid "Undo / Redo"
+msgstr "Späť / Vpred"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Device Settings"
+msgstr "Nastavenia zariadenia"
+
+msgid "Configure Device"
+msgstr "Konfigurácia zariadenia"
+
+msgid "Tool Variable"
+msgstr "Variabilita nástroja"
+
+msgid "Flow"
+msgstr "Tok"
+
+msgid "Test Area"
+msgstr "Testovacia plocha"
+
+msgid "Factor"
+msgstr "Koeficient"
+
+msgid "This key is builtin"
+msgstr "Tento kláves je vstavaný"
+
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+"Tento kláves je namapovaný na:\n"
+"\"%s\""
+
+msgid "Remap"
+msgstr "Premapovať"
+
+msgid "Keyboard Shortcuts"
+msgstr "Klávesové skratky"
+
+msgid "Frames"
+msgstr "Snímkov"
+
+msgid "Palette Shifter"
+msgstr "Posunovač palety"
+
+msgid "Start"
+msgstr "Štart"
+
+msgid "Finish"
+msgstr "Koniec"
+
+msgid "Fix Palette"
+msgstr "Upraviť paletu"
+
+msgid "Configure File Actions"
+msgstr "Nastaviť operácie so súbormi"
+
+msgid "Command"
+msgstr "Príkaz"
+
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Nastala chyba %i pri pokuse o spustenie %s"
+
+msgid "I am unable to find the documentation.  Either you need to download the mtPaint Handbook from the web site and install it, or you need to set the correct location in the Preferences window."
+msgstr "Nie je možné nájsť dokumentáciu. Buď potrebujete stiahnuť príručku mtPaintu z webu a nainštalovať ju alebo musíte nastaviť správnu cestu v okne s nastaveniami."
+
+msgid "There was a problem running the HTML browser.  You need to set the correct program name in the Preferences window."
+msgstr "Objavil sa problém so spustením HTML prehliadača. Musíte nastaviť správny názov programu v okne s nastaveniami."
+
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "Vlákno pomocníka neodpovedá. Uložte prácu a ukončite program."
+
+msgid "RGB Cube"
+msgstr "RGB kocka"
+
+msgid "By image channel"
+msgstr "Kanálom obrázku"
+
+msgid "Progressive tolerance"
+msgstr "Progresívna tolerancia"
+
+msgid "Fill settings"
+msgstr "Nastavenie výplne"
+
+msgid "Respect opacity mode"
+msgstr "Rešpektovať režim nepriehľadnosti"
+
+msgid "Smudge settings"
+msgstr "Nastavenie rozmazania"
+
+msgid "Aligned"
+msgstr "Zarovnané"
+
+msgid "Clone settings"
+msgstr "Nastavenie pečiatky"
+
+msgid "By selection channel"
+msgstr "Podľa kanálu výberu"
+
+msgid "Lasso settings"
+msgstr "Nastavenia lasa"
+
+msgid "Brush spacing"
+msgstr "Odstupy štetca"
+
+msgid "Normal"
+msgstr "Normálne"
+
+msgid "Colour"
+msgstr "Farba"
+
+msgid "Saturate More"
+msgstr "Viac sýtosti"
+
+msgid "Multiply"
+msgstr "Násobenie"
+
+msgid "Divide"
+msgstr "Delenie"
+
+msgid "Dodge"
+msgstr "Zosvetliť"
+
+msgid "Burn"
+msgstr "Stmaviť"
+
+msgid "Hard Light"
+msgstr "Ostré svetlo"
+
+msgid "Soft Light"
+msgstr "Mierne svetlo"
+
+msgid "Difference"
+msgstr "Rozdiely"
+
+msgid "Darken"
+msgstr "Len stmavenie"
+
+msgid "Lighten"
+msgstr "Len zosvetlenie"
+
+msgid "Grain Extract"
+msgstr "Extrakcia zrnitosti"
+
+msgid "Grain Merge"
+msgstr "Zlúčenie zrnitosti"
+
+msgid "Blend mode"
+msgstr "Režim miešania"
+
+msgid "Continuous Mode"
+msgstr "Súvislý režim"
+
+msgid "Opacity Mode"
+msgstr "Režim nepriesvitnosti"
+
+msgid "Tint Mode"
+msgstr "Režim kolorovania"
+
+msgid "Tint +-"
+msgstr "Kolorovanie +-"
+
+msgid "Blend Mode"
+msgstr "Režim miešania"
+
+msgid "Disable All Masks"
+msgstr "Vypnúť všetky masky"
+
+msgid "Gradient Mode"
+msgstr "Režim prechodu"
+
+msgid "Settings Toolbar"
+msgstr "Lišta nastavení"
+
+msgid "Cut"
+msgstr "Vystrihnúť"
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Paste"
+msgstr "Prilepiť"
+
+msgid "Undo"
+msgstr "Späť"
+
+msgid "Redo"
+msgstr "Vpred"
+
+msgid "Pan Window"
+msgstr "Prehľadové okno"
+
+msgid "More..."
+msgstr "Viac..."
+
+msgid "Paint"
+msgstr "Maľovanie"
+
+msgid "Shuffle"
+msgstr "Poprehadzovanie"
+
+msgid "Flood Fill"
+msgstr "Vyplnenie"
+
+msgid "Straight Line"
+msgstr "Rovná čiara"
+
+msgid "Smudge"
+msgstr "Rozmazať"
+
+msgid "Clone"
+msgstr "Klonovať"
+
+msgid "Make Selection"
+msgstr "Označiť výber"
+
+msgid "Polygon Selection"
+msgstr "Výber polygónom"
+
+msgid "Place Gradient"
+msgstr "Vložiť prechod"
+
+msgid "Lasso Selection"
+msgstr "Výber lasom"
+
+msgid "Ellipse Outline"
+msgstr "Prázdna elipsa"
+
+msgid "Filled Ellipse"
+msgstr "Vyplnená elipsa"
+
+msgid "Outline Selection"
+msgstr "Orámovať výber"
+
+msgid "Fill Selection"
+msgstr "Vyplniť výber"
+
+msgid "Flip Selection Vertically"
+msgstr "Otočiť výber vertikálne"
+
+msgid "Flip Selection Horizontally"
+msgstr "Otočiť výber horizontálne"
+
+msgid "Rotate Selection Clockwise"
+msgstr "Otočiť výber v smere ručičiek"
+
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Otočiť výber proti smeru ručičiek"
+
+msgid "Browse"
+msgstr "Prehliadať"
+
+msgid "New key ..."
+msgstr "Nový kláves..."
+
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' nezodpovedá žiadnemu ovládaciemu prvku"
+
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "Hodnota '%s' sa nehodí k ovládaciemu prvku '%s'"
+
+msgid "About"
+msgstr "O programe"
+
+msgid "No font selected"
+msgstr "Nevybrali ste žiadne písmo"
+
+msgid "Left"
+msgstr "Doľava"
+
+msgid "Right"
+msgstr "Doprava"
+
+#~ msgid "Create GIF frames"
+#~ msgstr "Vytvoriť snímky GIF"
+
+#~ msgid "File: %s invalid - palette not updated"
+#~ msgstr "Súbor: %s je neplatný - paleta nebola aktualizovaná"
+
+#~ msgid "Distance to A+B"
+#~ msgstr "Vzdialenosť k A+B"
+
+#~ msgid "Edit Frames"
+#~ msgstr "Upraviť snímky"
+
+#~ msgid "  C                 Command Line Window"
+#~ msgstr "  C                 Okno príkazového riadka"
+
+#~ msgid "The palette does not contain enough colours to do a merge"
+#~ msgstr "Paleta neobsahuje dostatok farieb pre uskutočnenie zlúčenia"
+
+#~ msgid "There are too many identical palette items to be reduced."
+#~ msgstr "Príliš mnoho identických položiek palety k redukcii."
+
+#~ msgid "/View/Command Line Window"
+#~ msgstr "/Zobraziť/Okno príkazového riadku"
+
+#~ msgid "Grid colour RGB"
+#~ msgstr "RGB farba rastra"
+
+#~ msgid "Zoom"
+#~ msgstr "Zoom"
+
+#~ msgid "%i Files on Command Line"
+#~ msgstr "%i súborov na príkazovom riadku"
+
+#~ msgid "Not enough memory to rotate image"
+#~ msgstr "Nedostatok pamäte pre rotáciu obrázku"
+
+#~ msgid "Not enough memory to rotate clipboard"
+#~ msgstr "Nedostatok pamäte pre rotáciu schránky"
+
+#~ msgid "File is too big, must be <= to width=%i height=%i : %s"
+#~ msgstr "Súbor je príliš veľký, musí byť <= šírka=%i výška=%i : %s"
+
+#~ msgid "Dennis Lee - Wrote the two quantizing methods DL1 & 3 - see quantizer.c for more information."
+#~ msgstr "Dennis Lee - napísal dve kvantovacie metódy DL1 & 3 - Pre viac informácii sa pozrite do quantizer.c"
+
+#~ msgid "Magnus Hjorth - Wrote inifile.c/h, from mhWaveEdit 1.3.0."
+#~ msgstr "Magnus Hjorth - Napísal inifile.c/h, v programe mhWaveEdit 1.3.0."
+
+#~ msgid "Could not open %s: %s"
+#~ msgstr "Nepodarilo sa otvoriť %s: %s"
+
+#~ msgid "Error closing %s: %s"
+#~ msgstr "Chyba pri zatváraní %s: %s"
+
+#~ msgid "Could not write to %s: %s"
+#~ msgstr "Nepodarilo sa zapísať do %s: %s"
+
+#~ msgid "patterns_user.c could not be opened in current directory"
+#~ msgstr "patterns_user.c sa nepodarilo otvoriť v aktuálnom adresári"
+
+#~ msgid "Done"
+#~ msgstr "Hotovo"
+
+#~ msgid "patterns_user.c created in current directory"
+#~ msgstr "patterns_user.c vytvorené v aktuálnom adresári"
+
+#~ msgid "Current image is not 94x94x3 so I cannot create patterns_user.c"
+#~ msgstr "Aktuálny obrázok nie je 94x94x3, takže nie je možné vytvoriť patterns_user.c"
+
+#~ msgid "You are trying to save an RGB image to an XPM file which is not possible.  I would suggest you save with a PNG extension."
+#~ msgstr "Pokúšate sa uložiť RGB obrázok do XPM súboru, čo nie je možné. Doporučujem uložiť s príponou PNG."
+
+#~ msgid "You are trying to save an RGB image to a GIF file which is not possible.  I would suggest you save with a PNG extension."
+#~ msgstr "Pokúšate sa uložiť RGB obrázok do GIF souboru, čo nie je možné. Doporučujem uložiť s príponou PNG."
+
+#~ msgid "You are trying to save an XBM file with a palette of more than 2 colours.  Either use another format or reduce the palette to 2 colours."
+#~ msgstr "Pokúšate sa uložiť XBM súbor s paletou s viac než 2 farbami. Použite iný formát alebo znížte počet farieb v palete na 2."
+
+#~ msgid "You are trying to save an indexed canvas to a JPEG file which is not possible.  I would suggest you save with a PNG extension."
+#~ msgstr "Pokúšate sa uložiť indexované plátno do JPEG súboru, čo nie je možné. Doporučujem uložiť s príponou PNG."
+
+#~ msgid "You are trying to save an LSS16 file with a palette of more than 16 colours.  Either use another format or reduce the palette to 16 colours."
+#~ msgstr "Pokúšate sa uložiť LSS16 súbor s paletou s viac než 16 farbami. Použite iný formát alebo znížte počet farieb v palete na 16."
+
+#~ msgid "/Edit/Create Patterns"
+#~ msgstr "/Upraviť/Vytvoriť vzory"
+
+#~ msgid "/Palette/Create Quantized (DL1)"
+#~ msgstr "/Paleta/Vytvoriť kvantované (DL1)"
+
+#~ msgid "/Palette/Create Quantized (DL3)"
+#~ msgstr "/Paleta/Vytvoriť kvantované (DL3)"
+
+#~ msgid "/Palette/Create Quantized (Wu)"
+#~ msgstr "/Paleta/Vytvoriť kvantované (Wu)"
+
+#~ msgid "/File/%i"
+#~ msgstr "/Súbor/%i"
+
+#~ msgid "Lanczos3"
+#~ msgstr "Lanczos3"
+
+#~ msgid "DL1 Quantize (fastest)"
+#~ msgstr "DL1 Kvantovanie (najrýchlejšie)"
+
+#~ msgid "DL3 Quantize (very slow, better quality)"
+#~ msgstr "DL3 Kvantovanie (veľmi pomalé, lepšia kvalita)"
+
+#~ msgid "Wu Quantize (best method for small palettes)"
+#~ msgstr "Wu Kvantovanie (najlepšia metóda pre malé palety)"
+
+#~ msgid "Loading PNG image"
+#~ msgstr "Načítam PNG obrázok"
+
+#~ msgid "Loading clipboard image"
+#~ msgstr "Načítam obrázok zo schránky"
+
+#~ msgid "Saving PNG image"
+#~ msgstr "Ukladám PNG obrázok"
+
+#~ msgid "Saving Clipboard image"
+#~ msgstr "Ukladám obrázok zo schránky"
+
+#~ msgid "Saving Layer image"
+#~ msgstr "Uloženie obrázku vrstvy"
+
+#~ msgid "Saving Channel image"
+#~ msgstr "Ukladám kanálový obrázok"
+
+#~ msgid "Loading GIF image"
+#~ msgstr "Načítam GIF obrázok"
+
+#~ msgid "Saving GIF image"
+#~ msgstr "Ukladám GIF obrázok"
+
+#~ msgid "Loading JPEG image"
+#~ msgstr "Načítam JPEG obrázok"
+
+#~ msgid "Saving JPEG image"
+#~ msgstr "Ukladám JPEG obrázok"
+
+#~ msgid "Loading TIFF image"
+#~ msgstr "Načítam TIFF obrázok"
+
+#~ msgid "Saving TIFF image"
+#~ msgstr "Ukladám TIFF obrázok"
+
+#~ msgid "Loading BMP image"
+#~ msgstr "Načítam BMP obrázok"
+
+#~ msgid "Saving BMP image"
+#~ msgstr "Ukladám BMP obrázok"
+
+#~ msgid "Loading XPM image"
+#~ msgstr "Načítam XPM obrázok"
+
+#~ msgid "Saving XPM image"
+#~ msgstr "Ukladám XPM obrázok"
+
+#~ msgid "Loading XBM image"
+#~ msgstr "Načítam XBM obrázok"
+
+#~ msgid "Saving XBM image"
+#~ msgstr "Ukladám XBM obrázok"
+
+#~ msgid "Loading LSS16 image"
+#~ msgstr "Načítam LSS16 obrázok"
+
+#~ msgid "Saving LSS16 image"
+#~ msgstr "Ukladám LSS16 obrázok"
+
+#~ msgid "Saving UNDO images"
+#~ msgstr "Ukladám obrázky histórie"
+
+#~ msgid "JPEG Save Quality (100=High)   "
+#~ msgstr "JPEG Kvalita ukladania (100=Najlepšia)   "
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "Kvalita ukladania AVIF (100=vysoká)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "Rýchlosť AVIF (0=pomalá/najlepšia)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "Kvalita ukladania JPEG XL (100=vysoká)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "Úsilie JPEG XL (1=rýchle, 9=najlepšie)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "Automatická úprava (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "Odstrániť vrstvy"
+
+msgid "Composite to New Layer"
+msgstr "Zložiť do novej vrstvy"
+
+msgid "Save Composite Image ..."
+msgstr "Uložiť zložený obrázok ..."
+
+msgid "Remove All Layers"
+msgstr "Odstrániť všetky vrstvy"
+
+msgid "Please save the image to a file first"
+msgstr "Najskôr uložte obrázok do súboru"
+
+msgid "CMYK profile paths are not configured.\nSet them in Preferences, under the \"Paths\" tab."
+msgstr "Cesty k profilom CMYK nie sú nastavené.\nNastavte ich vo Voľbách na karte \"Cesty\"."
+
+msgid "CMYK export failed: %s"
+msgstr "Export CMYK zlyhal: %s"
+
+msgid "unknown error"
+msgstr "neznáma chyba"
+
+msgid "Exported to: %s"
+msgstr "Exportované do: %s"
+
+msgid "Success"
+msgstr "Úspech"
+
+msgid "//Export CMYK"
+msgstr "//Exportovať CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///Percepčný ..."
+
+msgid "///Relative ..."
+msgstr "///Relatívny ..."
+
+msgid "///Grayscale ..."
+msgstr "///Odtiene sivej ..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//Zobraziť panel režimov"
+
+msgid "//Show Effects Bar"
+msgstr "//Zobraziť panel efektov"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//Zobraziť tlačidlá prevrátenia/otočenia"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//Zobraziť tlačidlá kanálov (RGB/Alfa)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//Zobraziť tlačidlá kanálov (Výber/Maska)"
+
+msgid "//Show Settings && Layers"
+msgstr "//Zobraziť Nastavenia && Vrstvy"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//Automatická úprava (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "Nastavenia && Vrstvy"
+
+msgid "Show tile grid"
+msgstr "Zobraziť mriežku dlaždíc"
+
+msgid "Max (L∞)"
+msgstr "Max (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "Eukl. (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "Iba výber (obrázok zostane RGB)"
+
+msgid "Gradient shape"
+msgstr "Tvar prechodu"
+
+msgid "Gradient fill"
+msgstr "Výplň prechodom"
+
+msgid "Gradient length"
+msgstr "Dĺžka prechodu"
+
+msgid "Fixed position"
+msgstr "Pevná poloha"
+
+msgid "Gradient colours"
+msgstr "Farby prechodu"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "Plochá zóna prechodu"
+
+msgid "Gradient band width"
+msgstr "Šírka pásma prechodu"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "Dĺžka prechodu (v stupňoch pri uhlových tvaroch)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "Šírka pásma, ktoré sa opakuje, keď sa výplň opakuje alebo zrkadlí"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "Dĺžka jednolitej farby A pred začiatkom prechodu"
+
+msgid "Opacity start"
+msgstr "Začiatočná nepriehľadnosť"
+
+msgid "Opacity end"
+msgstr "Koncová nepriehľadnosť"
+
+msgid "Adapt"
+msgstr "Prispôsobiť"
+
+msgid "Latvian"
+msgstr "Lotyština"
+
+msgid "Save Quality (100=High)"
+msgstr "Kvalita ukladania (100=vysoká)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "Rýchlosť kodéra (0=pomalá/najlepšia, 10=rýchla)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "Úsilie kodéra (1=rýchle, 9=pomalé/najlepšie)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "Export CMYK: zdrojový profil ICC"
+
+msgid "Select Source ICC Profile"
+msgstr "Vybrať zdrojový profil ICC"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "Export CMYK: profil ICC CMYK"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "Vybrať cieľový profil ICC CMYK"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "Export CMYK: profil ICC odtieňov sivej"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "Vybrať cieľový profil ICC odtieňov sivej"
+
+msgid "View: %d%%"
+msgstr "Zobrazenie: %d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "Hodnota kanála"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "Režim prechodu: nástroje na kreslenie a výplň používajú prechod (pravé tlačidlo: nastavenia)"
+
+msgid "Edit Image"
+msgstr "Upraviť obrázok"
+
+msgid "Hide Image"
+msgstr "Skryť obrázok"
+
+msgid "Edit Alpha"
+msgstr "Upraviť alfa"
+
+msgid "Disable Alpha"
+msgstr "Zakázať alfa"
+
+msgid "Edit Selection"
+msgstr "Upraviť výber"
+
+msgid "Disable Selection"
+msgstr "Zakázať výber"
+
+msgid "Edit Mask"
+msgstr "Upraviť masku"
+
+msgid "Disable Mask"
+msgstr "Zakázať masku"
+
+msgid "Layer opacity"
+msgstr "Nepriehľadnosť vrstvy"
+
+msgid "Tool size"
+msgstr "Veľkosť nástroja"
+
+msgid "Tool flow"
+msgstr "Tok nástroja"
+
+msgid "Tool opacity"
+msgstr "Nepriehľadnosť nástroja"
+
+msgid "Alpha channel transparency"
+msgstr "Priehľadnosť alfa kanála"
+
+msgid "Selection channel transparency"
+msgstr "Priehľadnosť kanála výberu"
+
+msgid "Protection channel transparency"
+msgstr "Priehľadnosť ochranného kanála"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "Snímky boli vytvorené v histórii vrátenia (na obrazovke sa nezobrazujú). Ak ich chcete uložiť ako obrazové súbory, použite Súbor -> Exportovať obrázky vrátenia ..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "Najskôr umiestnite alebo zrušte vloženú oblasť"
+
+msgid "//Polygon from Channel"
+msgstr "//Mnohouholník z kanála"
+
+msgid "///Selection"
+msgstr "///Výber"
+
+msgid "///Alpha"
+msgstr "///Alfa"
+
+msgid "///Mask"
+msgstr "///Maska"
+
+msgid "There is no %s channel"
+msgstr "Kanál %s neexistuje"
+
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "Kanál %s nemá dostatočne veľkú oblasť na vytvorenie mnohouholníka"
+
+msgid "The %s channel is empty"
+msgstr "Kanál %s je prázdny"
+
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "Bola prevedená iba najväčšia oblasť kanála %s: ostatné oblasti sa ignorovali"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "Odtiene sivej (s korekciou gama)"
+
+msgid "Unsharp Mask ..."
+msgstr "Maska neostrosti ..."
+
+msgid "Gaussian Blur ..."
+msgstr "Gaussovo rozmazanie ..."
+
+msgid "Dilate"
+msgstr "Dilatácia"
+
+msgid "Erode"
+msgstr "Erózia"
+
+msgid "//Save Current Image"
+msgstr "//Uložiť aktuálny obrázok"
+
+msgid "//Save Current Image As ..."
+msgstr "//Uložiť aktuálny obrázok ako ..."
+
+msgid "//Save Current Composition"
+msgstr "//Uložiť aktuálnu kompozíciu"
+
+msgid "//Save Current Composition As ..."
+msgstr "//Uložiť aktuálnu kompozíciu ako ..."
+
+msgid "Save Current Image"
+msgstr "Uložiť aktuálny obrázok"
+
+msgid "Save Composition"
+msgstr "Uložiť kompozíciu"
+
+msgid "Square brush"
+msgstr "Štvorcový štetec"
+
+msgid "Round brush"
+msgstr "Okrúhly štetec"
+
+msgid "Spray brush"
+msgstr "Sprejový štetec"
+
+msgid "Diagonal lines brush"
+msgstr "Štetec s uhlopriečnymi čiarami"
+
+msgid "Arrow head size"
+msgstr "Veľkosť hrotu šípky"
+
+msgid "Tolerance"
+msgstr "Tolerancia"
+
+msgid "//Show Tile Grid"
+msgstr "//Zobraziť mriežku dlaždíc"
+
+msgid "Backward diagonal lines brush"
+msgstr "Štetec so spätnými uhlopriečnymi čiarami"
+
+msgid "Horizontal lines brush"
+msgstr "Štetec s vodorovnými čiarami"
+
+msgid "Vertical lines brush"
+msgstr "Štetec so zvislými čiarami"
+
+msgid "Right-click for other directions"
+msgstr "Pravé tlačidlo pre ďalšie smery"
+
+msgid "Pattern A"
+msgstr "Vzor A"
+
+msgid "Pattern B"
+msgstr "Vzor B"
+
+msgid "//Animation Editor ..."
+msgstr "//Editor animácie ..."
+
+msgid "Animation"
+msgstr "Animácia"
+
+msgid "Frame %i / %i  -  %i ms"
+msgstr "Snímka %i / %i  -  %i ms"
+
+msgid "%i frames, %.2f s"
+msgstr "%i snímok, %.2f s"
+
+msgid "Delay (ms)"
+msgstr "Oneskorenie (ms)"
+
+msgid "Include background"
+msgstr "Zahrnúť pozadie"
+
+msgid "Loop"
+msgstr "Opakovať"
+
+msgid "All delays (ms)"
+msgstr "Všetky oneskorenia (ms)"
+
+msgid "Export animated WebP ..."
+msgstr "Exportovať animovaný WebP ..."
+
+msgid "Export animated WebP"
+msgstr "Exportovať animovaný WebP"
+
+msgid "Play / Pause"
+msgstr "Prehrať / Pozastaviť"
+
+msgid "Previous frame"
+msgstr "Predchádzajúca snímka"
+
+msgid "Next frame"
+msgstr "Nasledujúca snímka"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "Na vytvorenie animácie potrebujete aspoň 2 vrstvy"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "Táto zostava nepodporuje animovaný WebP (chýba libwebpmux)"
+
+msgid "Exporting frame %i / %i"
+msgstr "Exportuje sa snímka %i / %i"
+
+msgid "Animation saved"
+msgstr "Animácia uložená"
+
+msgid "Export ..."
+msgstr "Exportovať ..."
+
+msgid "Export animation"
+msgstr "Exportovať animáciu"
+
+msgid "Unable to save file"
+msgstr "Súbor sa nepodarilo uložiť"
+
+msgid "Transition after frame %i:"
+msgstr "Prechod po snímke %i:"
+
+msgid "Cross-fade"
+msgstr "Prelínanie"
+
+msgid "Move"
+msgstr "Posun"
+
+msgid "Move + fade"
+msgstr "Posun + prelínanie"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "Prelínanie: táto snímka vybledne, zatiaľ čo sa objaví nasledujúca. Posun: táto snímka sa presunie na polohu a nepriehľadnosť nasledujúcej"
+
+msgid "Number of in-between images"
+msgstr "Počet medziobrázkov"
+
+msgid "images"
+msgstr "obrázkov"
+
+msgid "Apply to all"
+msgstr "Použiť na všetky"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "Snímka %i / %i (+%i/%i)  -  %i ms"
+
+msgid "One layer per image"
+msgstr "Jedna vrstva na obrázok"
+
+msgid "Layers stay"
+msgstr "Vrstvy zostávajú"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "Jedna vrstva na obrázok: každá vrstva je jeden obrázok animácie. Vrstvy zostávajú: vrstvy prichádzajú jedna po druhej alebo naraz a zostávajú na svojom mieste"
+
+msgid "Image %i / %i  -  %i ms"
+msgstr "Obrázok %i / %i  -  %i ms"
+
+msgid "Layer %i:"
+msgstr "Vrstva %i:"
+
+msgid "Starts at image"
+msgstr "Začína pri obrázku"
+
+msgid "Image where this layer starts to move"
+msgstr "Obrázok, pri ktorom sa táto vrstva začne pohybovať"
+
+msgid "No. of images"
+msgstr "Počet obrázkov"
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "Počet obrázkov, počas ktorých pohyb trvá; 0 = objaví sa naraz"
+
+msgid "Comes from"
+msgstr "Prichádza z"
+
+msgid "From the left, outside the picture"
+msgstr "Zľava, mimo záberu"
+
+msgid "From the right, outside the picture"
+msgstr "Sprava, mimo záberu"
+
+msgid "From the top, outside the picture"
+msgstr "Zhora, mimo záberu"
+
+msgid "From the bottom, outside the picture"
+msgstr "Zdola, mimo záberu"
+
+msgid "Start position"
+msgstr "Začiatočná poloha"
+
+msgid "Opacity %"
+msgstr "Nepriehľadnosť %"
+
+msgid "Opacity at the start"
+msgstr "Nepriehľadnosť na začiatku"
+
+msgid "No movement"
+msgstr "Bez pohybu"
+
+msgid "Total images"
+msgstr "Obrázkov celkom"
+
+msgid "Length of the animation"
+msgstr "Dĺžka animácie"
+
+msgid "Delay of each image (ms)"
+msgstr "Oneskorenie každého obrázka (ms)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "Nepriehľadnosť na začiatku; ak sa zhoduje s vlastnou nepriehľadnosťou vrstvy, nie je žiadne prelínanie"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "Odstrániť začiatočnú polohu; nastavenie nepriehľadnosti sa zachová"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "Nepriehľadnosť pri príchode: vlastná nepriehľadnosť vrstvy, zobrazená aj v okne vrstiev"
+
+msgid "Arrival"
+msgstr "Príchod"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "Trvanie každého obrázka v milisekundách"
+
+msgid "Enters from"
+msgstr "Vstupuje z"
+
+msgid "Opacity at the start of the movement"
+msgstr "Nepriehľadnosť na začiatku pohybu"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "Poloha pri príchode: vlastná poloha vrstvy, zobrazená aj v okne vrstiev"
+
+msgid "Play this layer"
+msgstr "Prehrať túto vrstvu"
+
+msgid "Play this frame"
+msgstr "Prehrať túto snímku"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "Prehrať iba pohyb vybranej vrstvy na obrázkoch, ktoré jej boli priradené"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "Prehrať iba vybranú snímku a jej prechod počas jej vlastného trvania"
+
+msgid "Selected layer only"
+msgstr "Iba vybraná vrstva"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "Iba náhľad: skryje ostatné vrstvy (voľba pozadia sa stále uplatňuje). Exporty nie sú ovplyvnené"
+
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "Obrázok %i / %i  -  %i ms  -  celkom %.2f s"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "Snímka %i / %i (+%i/%i)  -  %i ms  -  %i obrázkov, %.2f s"
+
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "Snímka %i / %i  -  %i ms  -  %i obrázkov, %.2f s"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "ZAP: prehrať iba pohyb vybranej vrstvy na obrázkoch, ktoré jej boli priradené (opakuje sa, ak je zaškrtnuté Opakovať). VYP: zastaviť"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "ZAP: prehrať iba vybranú snímku a jej prechod počas jej vlastného trvania (opakuje sa, ak je zaškrtnuté Opakovať). VYP: zastaviť"
+
+msgid "Animation (%i x %i px)"
+msgstr "Animácia (%i x %i px)"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "Vrstva %i  -  obrázok %i: X %i, Y %i, nepriehľadnosť %i %%"
+
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "Vrstva %i%s  -  obrázok %i: ešte tam nie je"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "spustiť simuláciu, oranžový rámik je animácia"
+
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i x %i px"
+
+msgid "Point %i"
+msgstr "Bod %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "Medzibod: vrstva ním prechádza pri danom obrázku"
+
+msgid "Image where the layer is on this point"
+msgstr "Obrázok, pri ktorom je vrstva na tomto bode"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "Odstrániť začiatočnú polohu a medzibody, vycentrovať vrstvu na vrstvu 0 a vrátiť nepriehľadnosť a zväčšenie na 100"
+
+msgid "Quality"
+msgstr "Kvalita"
+
+msgid "Colours (4 to 256)"
+msgstr "Farby (4 až 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "Farby (0 = všetky, inak 4 až 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "Dokonalý obrázok, väčší súbor. Nezaškrtnuté: menší súbor s určitou stratou"
+
+msgid "Fewer colours give a smaller file"
+msgstr "Menej farieb dáva menší súbor"
+
+msgid "Dithering"
+msgstr "Rozptyl"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "Zjemňuje prechody pevným vzorom; súbor je o niečo väčší"
+
+msgid "Zoom %"
+msgstr "Zväčšenie %"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "Vrstva %i  -  obrázok %i: X %i, Y %i, nepriehľadnosť %i %%, zväčšenie %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "Zväčšenie na začiatku pohybu okolo stredu vrstvy (100 = jej veľkosť)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "Zväčšenie pri príchode okolo stredu vrstvy; vrstva si potom túto veľkosť ponechá (100 = jej veľkosť)"
+
+msgid "Start position (centre of the layer)"
+msgstr "Začiatočná poloha (stred vrstvy)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "Poloha pri príchode (stred vrstvy): je to vlastná poloha vrstvy, okno vrstiev zobrazuje jej ľavý horný roh"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "Iba náhľad: skryje ostatné vrstvy okrem pozadia. Exporty nie sú ovplyvnené"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "Vrstva 0  -  pozadie animácie: nie je tu čo animovať"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "Snímka 1 je vrstva 0, referencia animácie: nie je tu čo nastavovať"
+
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "Snímka %i  -  poloha, nepriehľadnosť a zväčšenie jej vrstvy"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "Poloha (stred vrstvy); okno vrstiev zobrazuje jej ľavý horný roh"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "Nepriehľadnosť vrstvy, zobrazená aj v okne vrstiev"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "Zväčšenie okolo stredu vrstvy (100 = jej veľkosť)"
+
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Obrázok %i / %i  -  %i ms (%.1f fps)  -  celkom %.2f s"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "Vrstva %i%s  -  obrázok %i: X %i, Y %i, nepriehľadnosť %i %%, zväčšenie %i %%  -  %.1f fps"
+
+msgid "Colours (0 = all)"
+msgstr "Farby (0 = všetky)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "Algoritmus palety. Wu: rýchly. PNN: pomalý, lepšia kvalita. Max-Min: najlepší pre malé palety a rozptyl"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//Editor animácie: vrstvy zostávajú ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//Editor animácie: jedna vrstva na obrázok ..."
+
+msgid "Play from the start"
+msgstr "Prehrať od začiatku"
+
+msgid "Fixed background"
+msgstr "Pevné pozadie"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "Vrstva 0 zostáva pod každým obrázkom počas celej animácie. Animácia potom začína vrstvou 1"
+
+msgid "Centre the layer on layer 0"
+msgstr "Vycentrovať vrstvu na vrstvu 0"
+
+msgid "Initial"
+msgstr "Pôvodná"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "Vrátiť vrstvu tam, kde bola pri prvom otvorení editora"
+
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "Snímka %i  -  prechodový obrázok %i / %i (hodnoty tohto obrázka)"
+
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Vrstva %i / %i (+%i/%i, %i %%)  -  obrázok %i / %i  -  %i ms (%.1f fps)  -  celkom %.2f s"
+
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Vrstva %i / %i  -  obrázok %i / %i  -  %i ms (%.1f fps)  -  celkom %.2f s"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "Vrátiť každú vrstvu na jej východiskové hodnoty (vycentrovaná, nepriehľadnosť 100, zväčšenie 100, bez prechodu)?"
+
+msgid "Reset all"
+msgstr "Obnoviť všetko"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "Každá vrstva sa vráti na východiskové hodnoty: vycentrovaná, nepriehľadnosť 100, zväčšenie 100, bez prechodu"
+
+msgid "Give this delay to every frame"
+msgstr "Použiť toto oneskorenie na každú snímku"
+
+msgid "Transition"
+msgstr "Prechod"
+
+msgid "after frame %i:"
+msgstr "po snímke %i:"
+
+msgid "Save animation"
+msgstr "Uložiť animáciu"
+
+msgid "Higher quality gives a heavier file"
+msgstr "Vyššia kvalita dáva väčší súbor"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "Video sa samo neopakuje: animácia sa opakuje toľkokrát"
+
+msgid "White background"
+msgstr "Biele pozadie"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0: plná farba. Inak paleta zdieľaná všetkými obrázkami (grafický vzhľad; súbor nie je ľahší)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "Mieša farby palety, aby napodobnil ostatné, za cenu viditeľného vzoru a približne trikrát väčšieho videa"
+
+msgid "Free"
+msgstr "Voľný"
+
+msgid "Google Ads GIF"
+msgstr "GIF pre Google Ads"
+
+msgid "IAB 15 s max"
+msgstr "IAB max. 15 s"
+
+msgid "Smooth (25 fps)"
+msgstr "Plynulý (25 obrázkov/s)"
+
+msgid "Format"
+msgstr "Formát"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "Oneskorenie a dĺžka animácie pre bežný reklamný formát. Informačný riadok upozorní, keď je animácia dlhšia, než formát dovoľuje"
+
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  viac ako %i s formátu"
+
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "Animácia uložená  -  %i KB: viac než 150 KB, ktoré sa zvyčajne vyžadujú pre reklamné bannery"
+
+msgid "Play from the first image / Pause"
+msgstr "Prehrať od prvej snímky / Pozastaviť"
+
+msgid "Ordered (stable)"
+msgstr "Usporiadaný (stabilný)"
+
+msgid "Print effect (stable)"
+msgstr "Reliéf (stabilný)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg (môže blikať)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki (môže blikať)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "Rozptyl napodobňuje chýbajúce farby bodkami. Usporiadaný a reliéf zachovávajú pevný vzor. Floyd-Steinberg, Stucki, Atkinson, Burkes a Sierra Lite rozširujú chybu: tam, kde sa obrázok mení, sa bodky pohybujú a animácia môže blikať. Rozptyl zväčšuje súbory, pri videu až trojnásobne"
+
+msgid "//Show Animation Buttons"
+msgstr "//Zobraziť tlačidlá animácie"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "Editor animácie: jedna vrstva na obrázok"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "Editor animácie: vrstvy zostávajú"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "Vrátiť každú vrstvu na jej východiskové hodnoty (bez pohybu, po jednom obrázku, vycentrovaná, nepriehľadnosť 100, zväčšenie 100)?"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "Každá vrstva sa vráti na východiskové hodnoty: bez pohybu, po jednom obrázku, vycentrovaná, nepriehľadnosť 100, zväčšenie 100. Formát sa vráti na Voľný"
+
+msgid "ms"
+msgstr "ms"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "Rovnaká dráha v milisekundách (obrázky x oneskorenie); zaokrúhlené na celý počet obrázkov"
+
+msgid "Image delay"
+msgstr "Oneskorenie obrázka"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "Oneskorenie každého obrázka tejto dráhy v milisekundách. Kde sa viaceré dráhy prekrývajú, použije sa najkratšie oneskorenie"
+
+msgid "How the durations are calculated"
+msgstr "Ako sa počítajú dĺžky"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "Animácia je séria obrázkov. Každý obrázok zostáva na obrazovke určitý čas, svoje oneskorenie. Celková dĺžka je súčet týchto oneskorení."
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "Každá vrstva je jeden obrázok. Oneskorenie každého obrázka nastavíte vy (\"Všetky oneskorenia\" dá všetkým rovnaké oneskorenie). Celková dĺžka = počet vrstiev x oneskorenie. Príklad: 7 obrázkov x 250 ms = 1,75 s."
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "Vrstvy vstupujú a pohybujú sa cez viacero obrázkov. Nastavíte celkový počet obrázkov, oneskorenie každého obrázka a pre každú vrstvu jej začiatočný obrázok a počet obrázkov jej dráhy. Celková dĺžka = celkový počet obrázkov x oneskorenie. Príklad: 120 obrázkov x 250 ms = 30 s."
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "Vrstva môže mať vlastné oneskorenie. Kde sa viaceré vrstvy pohybujú naraz, obrázok preberie najkratšie oneskorenie, aby najrýchlejší pohyb zostal plynulý. Obrázky, na ktorých sa nepohybuje žiadna vrstva, si ponechajú všeobecné oneskorenie."
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "Zmena súčtu iba pridá alebo odstráni rezervu za poslednou vrstvou: vrstvy sa nepohnú, pokiaľ ich nový súčet neoreže."
+
+msgid "Ad formats"
+msgstr "Reklamný formát"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "Formát iba nastavuje hodnoty. Jedna vrstva na obrázok: nastaví oneskorenie a počet obrázkov je počet vrstiev. Vrstvy zostávajú: nastaví oneskorenie a súčet a vrstvy sa proporčne rozložia na túto dĺžku. Ak potom zmeníte jednu z týchto hodnôt, formát sa vráti na Voľný."
+
+msgid "//Animation Help ..."
+msgstr "//Pomocník k animácii ..."
+
+msgid "Help on the Animation window"
+msgstr "Pomocník k oknu animácie"
+
+msgid "Ordered (Bayer)"
+msgstr "Usporiadaný (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson (môže blikať)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes (môže blikať)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite (môže blikať)"
+
+msgid "All visible layers"
+msgstr "Všetky viditeľné vrstvy"
+
+msgid "Selected layers"
+msgstr "Vybrané vrstvy"
+
+msgid "//Undo Batch"
+msgstr "//Vrátiť dávku"
+
+msgid "//Redo Batch"
+msgstr "//Znova dávku"
+
+msgid "Convert To RGB"
+msgstr "Previesť na RGB"
+
+msgid "Convert to RGB"
+msgstr "Previesť na RGB"
+
+msgid "Common palette"
+msgstr "Spoločná paleta"
+
+msgid "Individual palette"
+msgstr "Individuálna paleta"
+
+msgid "Palette of selected layers"
+msgstr "Paleta vybraných vrstiev"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "Niektoré viditeľné vrstvy boli preskočené: operácia sa na ich typ nevzťahuje."
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "Spoločnú paletu sa nepodarilo vytvoriť: príliš veľa farieb na presný prevod."
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "Zdroj režimu miešania musí byť Normálny, aby sa vyplnili všetky vrstvy."
+
+msgid "Show the image of this row in the viewer"
+msgstr "Zobraziť obrázok tohto riadka v prehliadači"
+
+msgid "Sound"
+msgstr "Zvuk"
+
+msgid "Sound track"
+msgstr "Zvuková stopa"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "Zvuk pridaný k videu (mp3, ogg, wav, flac, m4a ...); predvolene zvuková stopa montáže, ak existuje"
+
+msgid "No sound"
+msgstr "Bez zvuku"
+
+msgid "Offset (ms)"
+msgstr "Posun (ms)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "Kladný: zvuk začína neskôr ako video. Záporný: začiatok zvuku sa preskočí"
+
+msgid "Fade-out (ms)"
+msgstr "Zoslabenie na konci (ms)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "Zvuk sa na konci videa postupne stíši"
+
+msgid "Loop the sound"
+msgstr "Opakovať zvuk"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "Ak je zvuk kratší ako video, začne odznova. Inak nasleduje ticho; dlhší zvuk sa vždy oreže"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "Na otvorenie videa sú potrebné ffmpeg a ffprobe"
+
+msgid "Cannot read this video"
+msgstr "Toto video sa nepodarilo prečítať"
+
+msgid "Open a video"
+msgstr "Otvoriť video"
+
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i x %i, %.2f obrázkov/s, %.2f s"
+
+msgid "Start (s)"
+msgstr "Začiatok (s)"
+
+msgid "End (s)"
+msgstr "Koniec (s)"
+
+msgid "Maximum width (0 = original)"
+msgstr "Maximálna šírka (0 = pôvodná)"
+
+msgid "One image out of"
+msgstr "Jeden obrázok z"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "Maximálna šírka obrázkov. Ak sa dosiahne limit pamäte, počet obrázkov sa zníži"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "Ponechať jeden obrázok z toľkých. Minimum určuje limit vrstiev a pamäť"
+
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "Úryvok: %.2f s pri %.2f obrázkoch/s = %i obrázkov. Ponechaný je jeden obrázok z %i: %i vrstiev, oneskorenie %i ms na vrstvu"
+
+msgid "The end must be after the start"
+msgstr "Koniec musí byť po začiatku"
+
+msgid "ffmpeg could not extract the images"
+msgstr "ffmpeg nedokázal extrahovať obrázky"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "Keď je zaškrtnuté \"Iba vybraná vrstva\", pretiahnite vrstvu sem, keď je zobrazený obrázok riadkom tabuľky (začiatok, body, príchod)"
+
+msgid "Show the others, faded"
+msgstr "Zobraziť ostatné, stlmené"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "Zobrazí ostatné vrstvy stlmene, aby pomohli umiestniť vybranú vrstvu. Tu sa nedajú ani vybrať, ani presúvať"
+
+msgid "Proportional (sizes and positions)"
+msgstr "Proporčne (veľkosti a polohy)"
+
+msgid "Disappears after image"
+msgstr "Zmizne po obrázku"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "Posledný obrázok, na ktorom je vrstva viditeľná; potom náhle zmizne; 0 = zostane do konca. Nemôže byť pred koncom jej pohybu"
+
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "Vrstva %i%s  -  obrázok %i: zmizla"
+
+msgid "Short 3 s (10 fps)"
+msgstr "Krátke 3 s (10 obrázkov/s)"
+
+msgid "Light (12 fps)"
+msgstr "Ľahké (12 obrázkov/s)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "Prezentácia (1 s na obrázok)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "Každá vrstva vstúpi a potom zostáva na obrazovke do konca animácie. Pri nastavení \"Zmizne po obrázku\" je viditeľná do tohto obrázka a potom náhle zmizne; nemôže zmiznúť pred koncom svojho pohybu. 0 znamená, že zostane do konca."
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "Každá vrstva má zväčšenie na začiatku pohybu a zväčšenie pri príchode (v percentách, okolo stredu vrstvy) a dva voliteľné medzibody. Zväčšenie pre \"Jedna vrstva na obrázok\" a pre \"Vrstvy zostávajú\" je nezávislé: každý režim si pri prepnutí ponechá vlastné hodnoty."
+
+msgid "Space starts or stops the playback."
+msgstr "Medzerník spustí alebo zastaví prehrávanie."
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "Tlačidlo + vedľa zoznamu uloží aktuálne oneskorenie a dĺžku (oneskorenie iba v režime Jedna vrstva na obrázok) pod zvoleným názvom; formát sa potom zobrazí v zozname. Tlačidlo - odstráni vybraný vlastný formát."
+
+msgid "Heavy animations"
+msgstr "Ťažké animácie"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "Po dekódovaní zaberá každý obrázok šírka x výška x 4 bajty pamäte v prehliadači, ktorý ho prehráva. Veľká animácia (napríklad 1500 x 833 pixelov na 125 obrázkoch, približne 600 MB) sa môže načítavať dlho alebo niektoré prehliadače zablokovať. Zmenšenie obrázka (Obrázok > Zmeniť mierku plátna so zaškrtnutým Proporčne) ho výrazne odľahčí."
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "Ponechať aktuálne oneskorenie a dĺžku ako vlastný formát, ktorý sa pridá do zoznamu"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "Odstrániť vybraný vlastný formát (vstavané sa nedajú odstrániť)"
+
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "Môžete ponechať najviac %i vlastných formátov: najprv jeden odstráňte"
+
+msgid "%i images x %i ms"
+msgstr "%i obrázkov x %i ms"
+
+msgid "%i ms per image"
+msgstr "%i ms na obrázok"
+
+msgid "Save as format"
+msgstr "Uložiť ako formát"
+
+msgid "Name of the format"
+msgstr "Názov formátu"
+
+msgid "This name is already used by a built-in format"
+msgstr "Tento názov už používa vstavaný formát"
+
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "Táto animácia je ťažká: %i obrázkov s rozmermi %i x %i px zaberie po dekódovaní približne %i MB. Niektoré prehliadače budú pomalé alebo sa zablokujú. Najprv obrázok zmenšite (Obrázok > Zmeniť mierku plátna, Proporčne), výrazne sa odľahčí. Napriek tomu exportovať?"
+
+msgid "Colour A: click to edit"
+msgstr "Farba A: kliknutím upravte"
+
+msgid "Colour B: click to edit"
+msgstr "Farba B: kliknutím upravte"
+
+msgid "Previous layer"
+msgstr "Predchádzajúca vrstva"
+
+msgid "Next layer"
+msgstr "Nasledujúca vrstva"
+
+msgid "Exporting the video ..."
+msgstr "Exportuje sa video ..."
+
+msgid "Finishing the video ..."
+msgstr "Dokončuje sa video ..."
+
+msgid "Export cancelled"
+msgstr "Export bol zrušený"
+
+msgid "Colours and patterns common to all layers"
+msgstr "Farby a vzory spoločné pre všetky vrstvy"
+
+msgid "Do you really want to delete these %i layers ?"
+msgstr "Naozaj chcete odstrániť týchto %i vrstiev?"
+
+msgid "Sepia"
+msgstr "Sépia"
+
+msgid "Warm"
+msgstr "Teplý"
+
+msgid "Cold"
+msgstr "Studený"
+
+msgid "Teal and orange"
+msgstr "Modrozelená a oranžová"
+
+msgid "Black and white (contrast)"
+msgstr "Čiernobiely (kontrast)"
+
+msgid "Faded"
+msgstr "Vyblednutý"
+
+msgid "Old film"
+msgstr "Starý film"
+
+msgid "Pop colours"
+msgstr "Pop farby"
+
+msgid "Look (LUT)"
+msgstr "Vzhľad (LUT)"
+
+msgid "Intensity"
+msgstr "Intenzita"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "Vzhľady (LUT): priečinok so súbormi .cube"
+
+msgid "Select LUT Folder"
+msgstr "Vybrať priečinok LUT"
+
+msgid "Golden hour"
+msgstr "Zlatá hodinka"
+
+msgid "Day for night"
+msgstr "Deň za noc"
+
+msgid "Cross process"
+msgstr "Krížové spracovanie"
+
+msgid "Bleach bypass"
+msgstr "Bleach bypass"
+
+msgid "Cyanotype"
+msgstr "Kyanotypia"
+
+msgid "Soft black and white"
+msgstr "Jemný čiernobiely"
+
+msgid "Idx"
+msgstr "Idx"
+
+msgid "Indexed"
+msgstr "Indexovaný"
+
+msgid "%s : %s, %i x %i"
+msgstr "%s : %s, %i x %i"
+
+msgid "Show Selected Layers"
+msgstr "Zobraziť vybrané vrstvy"
+
+msgid "Hide Selected Layers"
+msgstr "Skryť vybrané vrstvy"
+
+msgid "Show Only Selected Layers"
+msgstr "Zobraziť iba vybrané vrstvy"
+
+msgid "Select All Layers"
+msgstr "Vybrať všetky vrstvy"
+
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+msgid "%i MB"
+msgstr "%i MB"
+
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "Pamäť: približne %s z %s (%i vrstiev s rozmermi %i x %i px)"
+
+msgid "Saving layers"
+msgstr "Ukladajú sa vrstvy"
+
+msgid "Saving layers: %i / %i"
+msgstr "Ukladajú sa vrstvy: %i / %i"
+
+msgid "Writing the file"
+msgstr "Zapisuje sa súbor"
+
+msgid "Opening layers"
+msgstr "Otvárajú sa vrstvy"
+
+msgid "Opening layers: %i / %i"
+msgstr "Otvárajú sa vrstvy: %i / %i"
+
+msgid "Extracting images"
+msgstr "Extrahujú sa obrázky"
+
+msgid "Extracting images: %i / %i"
+msgstr "Extrahujú sa obrázky: %i / %i"
+
+msgid "Rotation °"
+msgstr "Otočenie °"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "Vrstva %i%s  -  obrázok %i: X %i, Y %i, nepriehľadnosť %i %%, zväčšenie %i %%, otočenie %i °  -  %.1f fps"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "Otočenie na začiatku pohybu, v stupňoch v smere hodinových ručičiek, okolo stredu vrstvy (360 = jedna celá otáčka)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "Otočenie pri príchode, v stupňoch v smere hodinových ručičiek, okolo stredu vrstvy; vrstva si potom tento uhol ponechá"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "Odstrániť začiatočnú polohu a medzibody, vycentrovať vrstvu na vrstvu 0 a vrátiť nepriehľadnosť a zväčšenie na 100 a otočenie na 0"
+
+msgid "Curves"
+msgstr "Krivky"
+
+msgid "Save as LUT"
+msgstr "Uložiť ako LUT"
+
+msgid "Save as LUT ..."
+msgstr "Uložiť ako LUT ..."
+
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "Ukladajú sa vrstvy: %i / %i (%i nezmenených)"
+
+msgid "Approximate settings"
+msgstr "Hrubé úpravy"
+
+msgid "Affected channels"
+msgstr "Ovplyvnené kanály"
+
+msgid "Channel off"
+msgstr "Kanál zakázaný"
+
+msgid "Palette range"
+msgstr "Rozsah palety"
+
+msgid "Levels"
+msgstr "Úrovne"
+
+msgid "Output"
+msgstr "Výstup"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Pick the black point in the image"
+msgstr "Vybrať čierny bod v obrázku"
+
+msgid "Pick the white point in the image"
+msgstr "Vybrať biely bod v obrázku"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "Pridať bod krivky z pixelu obrázka"
+
+msgid "Print proof"
+msgstr "Nátlačok"
+
+msgid "Relative"
+msgstr "Relatívny"
+
+msgid "Perceptual"
+msgstr "Percepčný"
+
+msgid "Gamut warning"
+msgstr "Upozornenie na gamut"
+
+msgid "Grayscale"
+msgstr "Odtiene sivej"
+
+msgid "Paint colour"
+msgstr "Farba maľovania"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "Odkiaľ farba pochádza. Farba maľovania: farba A (alebo farba B pravým tlačidlom); režim ju spojí s obrázkom. Vrstva: pixely tejto vrstvy na rovnakom mieste."
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "Farba maľovania (alebo pixely prevzaté zo zdroja) prechádza farebnými úpravami skôr, než sa zmieša. So zdrojom Obrázok štetec retušuje farby toho, čo maľuje."
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "Ponechá tieto nastavenia a aktivuje režim miešania: môžete s ním teraz maľovať, vypĺňať obdĺžniky a elipsy alebo kresliť čiary."
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "Zobrazí celý obrázok namaľovaný farbou A v tomto režime miešania, iba na obrazovke: obrázok sa nemení. Nezobrazuje sa so zdrojom inom než Normálny ani pri Transformácii farby."
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "Simulácia iba na obrazovke: ukazuje, ako by obrázok vyzeral vytlačený. Samotný obrázok sa nemení."
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "Po kliknutí na Použiť skutočne zmení farby obrázka: farby, ktoré tlačiareň nedokáže reprodukovať, sa privedú do jej gamutu. Na kontrolu výsledku použite nátlačok (Upozornenie na gamut)."
+
+msgid "The grayscale ICC profile is not configured.\nSet it in Preferences, under the \"Paths\" tab."
+msgstr "Profil ICC pre odtiene sivej nie je nastavený.\nNastavte ho vo Voľbách na karte \"Cesty\"."
+
+msgid "The ICC profiles cannot be used.\nCheck them in Preferences, under the \"Paths\" tab."
+msgstr "Profily ICC sa nedajú použiť.\nSkontrolujte ich vo Voľbách na karte \"Cesty\"."
+
+msgid "Bring into gamut"
+msgstr "Previesť do gamutu"
+
+msgid "Soft portrait"
+msgstr "Jemný portrét"
+
+msgid "Vivid landscape"
+msgstr "Živá krajina"
+
+msgid "Matte"
+msgstr "Matný"
+
+msgid "Forest"
+msgstr "Les"
+
+msgid "Seventies"
+msgstr "Sedemdesiate roky"
+
+msgid "High key"
+msgstr "High key"
+
+msgid "Photo Effects"
+msgstr "Fotografické efekty"
+
+msgid "Photo Effects ..."
+msgstr "Fotografické efekty ..."
+
+msgid "Vignette"
+msgstr "Vinetácia"
+
+msgid "Softness"
+msgstr "Jemnosť"
+
+msgid "Roundness"
+msgstr "Okrúhlosť"
+
+msgid "Glow"
+msgstr "Žiara"
+
+msgid "Strength"
+msgstr "Intenzita"
+
+msgid "Mode"
+msgstr "Režim"
+
+msgid "Artistic Effects"
+msgstr "Umelecké efekty"
+
+msgid "Pencil Sketch ..."
+msgstr "Ceruzková kresba ..."
+
+msgid "Watercolour ..."
+msgstr "Akvarel ..."
+
+msgid "Halftone ..."
+msgstr "Polotón ..."
+
+msgid "Duotone ..."
+msgstr "Duotón ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "Chromatická aberácia ..."
+
+msgid "Pencil Sketch"
+msgstr "Ceruzková kresba"
+
+msgid "Watercolour"
+msgstr "Akvarel"
+
+msgid "Halftone"
+msgstr "Polotón"
+
+msgid "Duotone"
+msgstr "Duotón"
+
+msgid "Chromatic Aberration"
+msgstr "Chromatická aberácia"
+
+msgid "Edges"
+msgstr "Hrany"
+
+msgid "Paper"
+msgstr "Papier"
+
+msgid "Balance"
+msgstr "Rovnováha"
+
+msgid "Clear centre"
+msgstr "Svetlý stred"
+
+msgid "Black dots"
+msgstr "Čierne bodky"
+
+msgid "Colour dots"
+msgstr "Farebné bodky"
+
+msgid "Pixels"
+msgstr "Pixely"
+
+msgid "Blue and gold"
+msgstr "Modrá a zlatá"
+
+msgid "Purple and yellow"
+msgstr "Fialová a žltá"
+
+msgid "Red and cream"
+msgstr "Červená a krémová"
+
+msgid "Green and pink"
+msgstr "Zelená a ružová"
+
+msgid "Colours A and B"
+msgstr "Farby A a B"
+
+msgid "Ink A, paper B"
+msgstr "Atrament A, papier B"
+
+msgid "Grey pencil"
+msgstr "Sivá ceruzka"
+
+msgid "Image colours"
+msgstr "Farby obrázka"
+
+msgid "Outlines in A"
+msgstr "Obrysy vo farbe A"
+
+msgid "Horizontal"
+msgstr "Vodorovne"
+
+msgid "Oil Painting ..."
+msgstr "Olej ..."
+
+msgid "Pointillism ..."
+msgstr "Pointilizmus ..."
+
+msgid "Frosted Glass ..."
+msgstr "Matné sklo ..."
+
+msgid "Comic ..."
+msgstr "Séria ..."
+
+msgid "Oil Painting"
+msgstr "Olej"
+
+msgid "Pointillism"
+msgstr "Pointilizmus"
+
+msgid "Frosted Glass"
+msgstr "Matné sklo"
+
+msgid "Comic"
+msgstr "Séria"
+
+msgid "Relief"
+msgstr "Reliéf"
+
+msgid "Coverage"
+msgstr "Pokrytie"
+
+msgid "Variation"
+msgstr "Variácia"
+
+msgid "Grain"
+msgstr "Zrno"
+
+msgid "Outlines"
+msgstr "Obrysy"
+
+msgid "Smoothing"
+msgstr "Vyhladenie"
+
+msgid "White paper"
+msgstr "Biely papier"
+
+msgid "Black paper"
+msgstr "Čierny papier"
+
+msgid "Cream paper"
+msgstr "Krémový papier"
+
+msgid "//Artistic Effects"
+msgstr "//Umelecké efekty"
+
+msgid "///Pencil Sketch ..."
+msgstr "///Ceruzková kresba ..."
+
+msgid "///Watercolour ..."
+msgstr "///Akvarel ..."
+
+msgid "///Halftone ..."
+msgstr "///Polotón ..."
+
+msgid "///Duotone ..."
+msgstr "///Duotón ..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///Chromatická aberácia ..."
+
+msgid "///Oil Painting ..."
+msgstr "///Olej ..."
+
+msgid "///Pointillism ..."
+msgstr "///Pointilizmus ..."
+
+msgid "///Frosted Glass ..."
+msgstr "///Matné sklo ..."
+
+msgid "///Comic ..."
+msgstr "///Séria ..."
+
+msgid "///Poster ..."
+msgstr "///Plagát ..."
+
+msgid "Poster"
+msgstr "Plagát"
+
+msgid "Tones"
+msgstr "Tóny"
+
+msgid "Red, cream and blue"
+msgstr "Červená, krémová a modrá"
+
+msgid "Black, red and cream"
+msgstr "Čierna, červená a krémová"
+
+msgid "Pop yellow and violet"
+msgstr "Popová žltá a fialová"
+
+msgid "Green and sand"
+msgstr "Zelená a piesková"
+
+msgid "Shades of blue"
+msgstr "Modré tóny"
+
+msgid "Black and white"
+msgstr "Čiernobiely"
+
+msgid "///Photo Effects ..."
+msgstr "///Fotografické efekty ..."
+
+msgid "The CMYK export uses the saved file, and this image has changes that have not been saved.\nSave the RGB image first?"
+msgstr "Export CMYK používa uložený súbor a tento obrázok má neuložené zmeny.\nUložiť najprv obrázok RGB?"
+
+msgid "Save and export"
+msgstr "Uložiť a exportovať"
+
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "Limit pamäte: %i MB. Šírka a počet obrázkov sa navzájom prispôsobujú."
+
+msgid "Video import memory (MB)"
+msgstr "Pamäť pre import videa (MB)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "Vrstvy majú v animácii vlastné časovanie, ktoré môže mať teraz dieru. Tlačidlom obnovenia v okne animácie vrátite obrázky do súvislého poradia"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "Umiestniť editor animácie do samostatného okna"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "Ukotviť editor animácie v hlavnom okne vedľa obrázka"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "Posunúť vybrané obrázky o krok späť. Ctrl + kliknutie alebo Shift + kliknutie na miniatúry vyberie viacero"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "Posunúť vybrané obrázky o krok dopredu"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "Odstrániť vybrané obrázky, ktoré sú vrstvami: najprv sa vás opýta"
+
+msgid "Select Sound File"
+msgstr "Vybrať zvukový súbor"
+
+msgid "Fade-in (ms)"
+msgstr "Postupné zosilnenie (ms)"
+
+msgid "Fade-out"
+msgstr "Zoslabenie na konci"
+
+msgid "The sound fades in at the start of the video"
+msgstr "Zvuk sa na začiatku videa postupne zosilní"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "Krivka: napätie v %, 0 pre priamku"
+
+msgid "Smooth outline"
+msgstr "Hladký obrys"
+
+msgid "Tension (%)"
+msgstr "Napätie (%)"
+
+msgid "Show the curve as outline"
+msgstr "Zobraziť krivku ako obrys"
+
+msgid "Curve"
+msgstr "Krivka"
+
+msgid "//Show Painting Tools"
+msgstr "//Zobraziť nástroje na maľovanie"
+
+msgid "Send to the Animation editor"
+msgstr "Odoslať do editora animácie"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "Nie je čo odoslať: dajte aspoň jednému riadku začiatok odlišný od jeho konca."
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "Cyklus je dlhší, než editor akceptuje: oreže sa na 2000 obrázkov."
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "Pre obrázky cyklu nie je miesto (vrstvy alebo pamäť)."
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "Cyklus je príliš dlhý pre limity vrstiev a pamäte: z viacerých polôh sa ponechá jedna a každý obrázok trvá dlhšie."
+
+msgid "Number of images x duration"
+msgstr "Obrázky x dĺžka"
+
+msgid "Total duration (ms)"
+msgstr "Celková dĺžka (ms)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "Dĺžka celej animácie: oneskorenie každého obrázka sa z nej odvodí. Zmena celkového počtu obrázkov rozloží vrstvy na novú dĺžku a ponechá túto dĺžku"
+
+msgid "Start index"
+msgstr "Začiatočný index"
+
+msgid "Finish index"
+msgstr "Koncový index"
+
+msgid "Delay (frames)"
+msgstr "Oneskorenie (snímky)"
+
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "Celý cyklus = %i snímok  -  PRÍLIŠ VEĽA (max. %i): ponechá sa 1 z %i"
+
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "Celý cyklus = %i snímok  -  V EDITORE UŽ NIE JE MIESTO"
+
+msgid "//Show Selected Layers"
+msgstr "//Zobraziť vybrané vrstvy"
+
+msgid "//Hide Selected Layers"
+msgstr "//Skryť vybrané vrstvy"
+
+msgid "//Show Only Selected Layers"
+msgstr "//Zobraziť iba vybrané vrstvy"
+
+msgid "Clear rows"
+msgstr "Vymazať riadky"
+
+msgid "Set every row of the table back to zero"
+msgstr "Vynulovať všetky riadky tabuľky"
+
+msgid "Keep this position"
+msgstr "Ponechať túto polohu"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "Paleta zobrazená v polohe posuvníka sa stane paletou obrázka (dá sa vrátiť)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "Z tejto vrstvy sa pre každú polohu cyklu vytvorí vrstva a nad nimi sa otvorí editor animácie"
+
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "Celý cyklus = %i snímok (riadky sa opäť zhodujú: %s)"
+
+msgid "Full cycle = %i frames"
+msgstr "Celý cyklus = %i snímok"
+
+msgid "Frames per row"
+msgstr "Snímok na riadok"
+
+msgid "No cycle yet: fill in a row"
+msgstr "Zatiaľ nie je cyklus: vyplňte riadok"
+
+msgid "//Open Several Images ..."
+msgstr "//Otvoriť viac obrázkov ..."
+
+msgid "Open Several Images"
+msgstr "Otvoriť viac obrázkov"
+
+msgid "%i file(s) could not be opened"
+msgstr "Nepodarilo sa otvoriť %i súborov"
+
+msgid "Angle (degrees)"
+msgstr "Uhol (stupne)"
+
+msgid "Grid"
+msgstr "Mriežka"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "Priehľadné rohy (alfa kanál)"
+
+msgid "Horizontal angle"
+msgstr "Vodorovný uhol"
+
+msgid "Vertical angle"
+msgstr "Zvislý uhol"
+
+msgid "The image is too large for this skew."
+msgstr "Obrázok je na tento sklon príliš veľký."
+
+msgid "Keep proportions"
+msgstr "Zachovať proporcie"
+
+msgid "Fill with colour A"
+msgstr "Vyplniť farbou A"
+
+msgid "Tiles"
+msgstr "Dlaždice"
+
+msgid "Mirrored tiles"
+msgstr "Zrkadlené dlaždice"
+
+msgid "Transparent (alpha channel)"
+msgstr "Priehľadné (alfa kanál)"
+
+msgid "Proportion"
+msgstr "Pomer"
+
+msgid "//Rotate ..."
+msgstr "//Otočiť ..."
+
+msgid "Isometric"
+msgstr "Izometrický"
+
+msgid "Left side down"
+msgstr "Ľavá strana dole"
+
+msgid "Right side down"
+msgstr "Pravá strana dole"
+
+msgid "Top side right"
+msgstr "Horná strana doprava"
+
+msgid "Bottom side right"
+msgstr "Dolná strana doprava"
+
+msgid "Normalized scale"
+msgstr "Normalizovaná mierka"
+
+msgid "Mode and channels"
+msgstr "Režim a kanály"
+
+msgid "Transparency"
+msgstr "Priehľadnosť"
+
+msgid "Levels and brightness"
+msgstr "Úrovne a jas"
+
+msgid "Indexed, %d colours"
+msgstr "Indexovaný, %d farieb"
+
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "nepriehľadné %.1f%%, priehľadné %.1f%%, polopriehľadné %.1f%%"
+
+msgid "mean brightness"
+msgstr "priemerný jas"
+
+msgid "Dimensions"
+msgstr "Rozmery"
+
+msgid "//Black and White Threshold ..."
+msgstr "//Čiernobiely prah ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//Prefarbiť podľa mapy ..."
+
+msgid "Colour of new images"
+msgstr "Farba nových obrázkov"
+
+msgid "Position of the top-left corner"
+msgstr "Poloha ľavého horného rohu"
+
+msgid "X (centre)"
+msgstr "X (stred)"
+
+msgid "Y (centre)"
+msgstr "Y (stred)"
+
+msgid "Layer centre"
+msgstr "Stred vrstvy"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//Zobraziť tlačidlá kanálov (RGB/Alfa/Maska)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "Jemnosť okraja okrúhleho štetca: 0 = tvrdý okraj ako v pixel arte. Dostupné iba s okrúhlym štetcom"
+
+msgid "Brush softness"
+msgstr "Jemnosť štetca"
+
+msgid "Pattern size"
+msgstr "Veľkosť vzoru"
+
+msgid "Pattern starts with the stroke"
+msgstr "Vzor začína ťahom"
+
+msgid "Pattern offset"
+msgstr "Posun vzoru"
+
+msgid "Pattern generator..."
+msgstr "Generátor vzorov..."
+
+msgid "Pattern generator"
+msgstr "Generátor vzorov"
+
+msgid "Ordered dither (Bayer)"
+msgstr "Usporiadaný rozptyl (Bayer)"
+
+msgid "Halftone dots"
+msgstr "Polotónové bodky"
+
+msgid "Lines"
+msgstr "Čiary"
+
+msgid "Random noise"
+msgstr "Náhodný šum"
+
+msgid "2 pixels"
+msgstr "2 pixely"
+
+msgid "4 pixels"
+msgstr "4 pixely"
+
+msgid "8 pixels"
+msgstr "8 pixelov"
+
+msgid "Diagonal /"
+msgstr "Uhlopriečka /"
+
+msgid "Diagonal \\"
+msgstr "Uhlopriečka \\"
+
+msgid "Family"
+msgstr "Rodina"
+
+msgid "Density of colour A (%)"
+msgstr "Hustota farby A (%)"
+
+msgid "Structure size"
+msgstr "Veľkosť textúry"
+
+msgid "Line direction"
+msgstr "Smer čiar"
+
+msgid "Dispersion (%)"
+msgstr "Rozptyl (%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "Nepriehľadnosť farby A (%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "Nepriehľadnosť farby B (%)"
+
+msgid "Random opacity variation (%)"
+msgstr "Náhodná zmena nepriehľadnosti (%)"
+
+msgid "Random draw"
+msgstr "Náhodné semeno"
+
+msgid "Generate"
+msgstr "Generovať"
+
+msgid "Pattern offset X"
+msgstr "Posun X vzoru"
+
+msgid "Pattern offset Y"
+msgstr "Posun Y vzoru"
+
+msgid "Choose pattern A..."
+msgstr "Vybrať vzor A..."
+
+msgid "Choose pattern B..."
+msgstr "Vybrať vzor B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "Vzor A aktívny: kliknutím deaktivujete"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "Vzor A neaktívny: kliknutím aktivujete"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "Vzor B aktívny: kliknutím deaktivujete"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "Vzor B neaktívny: kliknutím aktivujete"
+
+msgid "No pattern (plain colours)"
+msgstr "Bez vzoru (jednofarebné)"
+
+msgid "Audio ..."
+msgstr "Zvuk ..."
+
+msgid "Audio track"
+msgstr "Zvuková stopa"
+
+msgid "No audio"
+msgstr "Bez zvuku"
+
+msgid "Open"
+msgstr "Otvoriť"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "Zvukové súbory (WAV, MP3, FLAC, OGG)"
+
+msgid "This audio file cannot be played"
+msgstr "Tento zvukový súbor sa nedá prehrať"
+
+msgid "Audio track for the preview: none"
+msgstr "Zvuková stopa náhľadu: žiadna"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "Zvuková stopa prehrávaná s náhľadom (WAV, MP3, FLAC alebo OGG); náhľad ju vždy spustí od prvej snímky"
+
+msgid "///Halftone Gradient ..."
+msgstr "///Polotónový prechod ..."
+
+msgid "Halftone Gradient"
+msgstr "Polotónový prechod"
+
+msgid "Light to dark, left to right"
+msgstr "Od svetlého po tmavý, zľava doprava"
+
+msgid "Light to dark, right to left"
+msgstr "Od svetlého po tmavý, sprava doľava"
+
+msgid "Light to dark, top to bottom"
+msgstr "Od svetlého po tmavý, zhora nadol"
+
+msgid "Light to dark, bottom to top"
+msgstr "Od svetlého po tmavý, zdola nahor"
+
+msgid "Light to dark, diagonal"
+msgstr "Od svetlého po tmavý, uhlopriečne"
+
+msgid "Dark in the centre"
+msgstr "Tmavý stred"
+
+msgid "Light in the centre"
+msgstr "Svetlý stred"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "Nezaškrtnuté: prechod sleduje ťah, ktorý maľujete. Stred obrázka sa používa iba pre náhľad."
+
+msgid "Save pattern"
+msgstr "Uložiť vzor"
+
+msgid "Delete pattern"
+msgstr "Odstrániť vzor"
+
+msgid "The pattern library is full."
+msgstr "Knižnica vzorov je plná."
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "V mriežke vzorov už nie je miesto: vzor sa uloží, ale nezobrazí."
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "Vzor A nie je jedným z vašich uložených vzorov."
+
+msgid "//Pattern Generator ..."
+msgstr "//Generátor vzorov ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//Generátor prechodov ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "Ctrl + kliknutie alebo Shift + kliknutie na miniatúry vyberie viac obrázkov; presúvajte ich ťahaním; kláves Delete ich odstráni (najprv sa opýta)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "Kliknutie: vybrať vzor. Na vytvorenie nového: Upraviť > Generátor vzorov (F2)"
+
+msgid "Presets"
+msgstr "Predvoľby"
+
+msgid "The list of presets is full."
+msgstr "Zoznam predvolieb je plný."
+
+msgid "Choose a preset first."
+msgstr "Najprv vyberte predvoľbu."
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "Nezaškrtnuté: vzor je pripevnený k obrázku, takže ťahy na seba nadväzujú. Zaškrtnuté: vzor začína odznova na začiatku každého ťahu. Vidno len pri maľovaní."
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "Prechod. Ľavé kliknutie: režim prechodu zap. / vyp. Pravé kliknutie: nastavenia prechodu"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "Farby, štetec a vzory. Dole (vzory): ľavé kliknutie = režim vzoru zap. / vyp., pravé kliknutie = generátor vzorov"
+
+msgid "Open image"
+msgstr "Otvoriť obrázok"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "Obrázok je už otvorený. Čo chcete urobiť s novým?"
+
+msgid "Add as layer"
+msgstr "Pridať ako vrstvu"
+
+msgid "Too many layers"
+msgstr "Príliš veľa vrstiev"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "Poloha zdrojovej vrstvy (skutočne sa presúva, aj vo vrstvách); Zrušiť ju vráti na pôvodné miesto."
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "Nepriehľadnosť nástroja: rovnaké nastavenie ako v paneli nástrojov."
+
+msgid "Replace"
+msgstr "Nahradiť"
+
+msgid "Checkerboard"
+msgstr "Šachovnica"
+
+msgid "Bricks"
+msgstr "Tehly"
+
+msgid "Diamonds and squares"
+msgstr "Kosoštvorce a štvorce"
+
+msgid "Zigzag"
+msgstr "Cik-cak"
+
+msgid "Direction"
+msgstr "Smer"
+
+msgid "Slope 1:2 /"
+msgstr "Sklon 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "Sklon 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "Sklon 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "Sklon 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "Vybrať vzor..."
+
+msgid "Replace the current image"
+msgstr "Nahradiť aktuálny obrázok"
+
+msgid "Replace (lose changes)"
+msgstr "Nahradiť (stratiť zmeny)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "Aktuálny obrázok NIE JE uložený: pri nahradení sa jeho zmeny stratia."
+
+msgid "The current image is already saved."
+msgstr "Aktuálny obrázok je už uložený."
+
+msgid "Gradient mode"
+msgstr "Režim prechodu"
+
+msgid "Pattern mode"
+msgstr "Režim vzoru"
+
+msgid "Colour mode"
+msgstr "Farebný režim"
+
+msgid "Blend"
+msgstr "Miešanie"
+
+msgid "Shadow"
+msgstr "Tieň"
+
+msgid "Black"
+msgstr "Čierna"
+
+msgid "Colour A"
+msgstr "Farba A"
+
+msgid "Colour B"
+msgstr "Farba B"
+
+msgid "White"
+msgstr "Biela"
+
+msgid "Blur"
+msgstr "Rozmazanie"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "Editor farieb: farba A je farba textu"
+
+msgid "Dark preview"
+msgstr "Tmavý náhľad"
+
+msgid "Outline"
+msgstr "Obrys"
+
+msgid "Offset X, Y"
+msgstr "Posun X, Y"
+
+msgid "Blur / Thickness"
+msgstr "Rozmazanie / Hrúbka"
+
+msgid "Stored"
+msgstr "Uložené"
+
+msgid "Bitmap size"
+msgstr "Veľkosť bitmapy"
+
+msgid "Insert Text"
+msgstr "Vložiť text"
+
+msgid "Pixmap size"
+msgstr "Veľkosť pixmapy"
+
+msgid "Bitmap geometry"
+msgstr "Geometria bitmapy"
+
+msgid "Text colour"
+msgstr "Farba textu"
+
+msgid "Click to choose a colour"
+msgstr "Kliknutím vyberte farbu"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - Hlavný vývojár a zodpovedná osoba za AndyPop od verzie 4.0."
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - AI asistent pre programovanie, v spolupráci s V. Copovim počas približne 800 až 1000 po sebe nasledujúcich iterácií."
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "Vrstva 0 (pozadie): jej veľkosť určuje veľkosť výslednej kompozície. Nedá sa odstrániť."
+
+msgid "Hide the font \"%s\""
+msgstr "Skryť písmo \"%s\""
+
+msgid "Show hidden fonts (%d)"
+msgstr "Zobraziť skryté písma (%d)"
+
+msgid "Arabic"
+msgstr "Arabčina"
+
+msgid "Layered file"
+msgstr "Súbor s vrstvami"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "Toto je súbor %s s vrstvami."
+
+msgid "Load Flattened Image"
+msgstr "Načítať zlúčený obrázok"
+
+msgid "Add its layers"
+msgstr "Pridať jeho vrstvy"
+
+msgid "Replace with flattened image"
+msgstr "Nahradiť zlúčeným obrázkom"
+
+msgid "Replace with its layers"
+msgstr "Nahradiť jeho vrstvami"
+
+msgid "Corner radius"
+msgstr "Polomer rohov"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "Polomer rohov obdĺžnikov v pixeloch: 0 = ostré rohy. Pre elipsy sa nepoužíva"
+
+msgid "Replace the current layer"
+msgstr "Nahradiť aktuálnu vrstvu"
+
+msgid "Replace the whole composition"
+msgstr "Nahradiť celú kompozíciu"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "Nahradiť celú kompozíciu zlúčeným obrázkom"
+
+msgid "Replace the whole composition with its layers"
+msgstr "Nahradiť celú kompozíciu jeho vrstvami"
+
+msgid "//Distort ..."
+msgstr "//Deformovať ..."
+
+msgid "Distort"
+msgstr "Deformovať"
+
+msgid "Perspective"
+msgstr "Perspektíva"
+
+msgid "Arc"
+msgstr "Oblúk"
+
+msgid "Supersampling"
+msgstr "Supersampling"
+
+msgid "Horizontal perspective (%)"
+msgstr "Horizontálna perspektíva (%)"
+
+msgid "Vertical perspective (%)"
+msgstr "Vertikálna perspektíva (%)"
+
+msgid "Arc angle (degrees)"
+msgstr "Uhol oblúka (stupne)"
+
+msgid "Arc direction"
+msgstr "Smer oblúka"
+
+msgid "The image is too large for this distortion."
+msgstr "Obrázok je príliš veľký pre túto deformáciu."
+
+msgid "PDF Resolution (dpi)"
+msgstr "Rozlíšenie PDF (dpi)"
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr "Kvalita JPEG v PDF (0=bezstratovo)"
+
+msgid "//Export to PDF ..."
+msgstr "//Exportovať do PDF ..."
+
+msgid "Export to PDF"
+msgstr "Exportovať do PDF"
+
+msgid "PDF type"
+msgstr "Typ PDF"
+
+msgid "Screen (RGB)"
+msgstr "Obrazovka (RGB)"
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr "PDF/X-4 (tlač, profily ICC)"
+
+msgid "PDF intent"
+msgstr "Zámer PDF"
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr "PDF/X-1a (tlač, CMYK)"
+
+msgid "%s - output intent: %s"
+msgstr "%s - výstupný zámer: %s"
+
+msgid "Intent"
+msgstr "Zámer"
+
+msgid "Resol. (dpi)"
+msgstr "Rozl. (dpi)"
+
+msgid "JPEG quality (0=lossless)"
+msgstr "Kvalita JPEG (0=bezstratovo)"
+
+msgid "Pages"
+msgstr "Stránky"
+
+msgid "Current image"
+msgstr "Aktuálny obrázok"
+
+msgid "One page per layer"
+msgstr "Jedna stránka na vrstvu"
+
+msgid "No visible layer to export."
+msgstr "Žiadna viditeľná vrstva na export."
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr "Animácia uložená  -  %s"
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""

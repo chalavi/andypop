@@ -1,0 +1,5369 @@
+# Arabic translation for AndyPop.
+# This file is distributed under the same license as the AndyPop package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: andypop 4.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-11-11 12:00+0000\n"
+"Last-Translator: Claude (AI) <noreply@anthropic.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+msgid "Animation Preview"
+msgstr "معاينة الرسوم المتحركة"
+
+msgid "Play"
+msgstr "تشغيل"
+
+msgid "Fix"
+msgstr "تثبيت"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "Unable to create output directory"
+msgstr "تعذّر إنشاء مجلد الإخراج"
+
+msgid "Creating Animation Frames"
+msgstr "إنشاء إطارات الرسوم المتحركة"
+
+msgid "Unable to save image"
+msgstr "تعذّر حفظ الصورة"
+
+msgid "Warning"
+msgstr "تحذير"
+
+msgid "Do you really want to clear all of the position and cycle data for all of the layers?"
+msgstr "هل تريد فعلاً مسح جميع بيانات الموضع والدورة لكل الطبقات؟"
+
+msgid "No"
+msgstr "لا"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "Set Key Frame"
+msgstr "تعيين إطار رئيسي"
+
+msgid "Configure Animation"
+msgstr "إعداد الرسوم المتحركة"
+
+msgid "Output Files"
+msgstr "ملفات الإخراج"
+
+msgid "Start frame"
+msgstr "إطار البداية"
+
+msgid "End frame"
+msgstr "إطار النهاية"
+
+msgid "Delay"
+msgstr "التأخير"
+
+msgid "Output path"
+msgstr "مسار الإخراج"
+
+msgid "Select Directory"
+msgstr "اختر مجلداً"
+
+msgid "File prefix"
+msgstr "بادئة الملف"
+
+msgid "File Format"
+msgstr "تنسيق الملف"
+
+msgid "Positions"
+msgstr "المواضع"
+
+msgid "Cycling"
+msgstr "التكرار الدوري"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Preview"
+msgstr "معاينة"
+
+msgid "Create Frames"
+msgstr "إنشاء الإطارات"
+
+msgid "You must have at least 2 layers to create an animation"
+msgstr "يلزم وجود طبقتين على الأقل لإنشاء رسوم متحركة"
+
+msgid "You must save your layers file before creating an animation"
+msgstr "يجب حفظ ملف الطبقات قبل إنشاء رسوم متحركة"
+
+msgid "The image is too large to transform."
+msgstr "الصورة كبيرة جداً للتحويل."
+
+msgid "Gradient"
+msgstr "تدرج"
+
+msgid "Palette"
+msgstr "لوحة الألوان"
+
+msgid "Clipboard"
+msgstr "الحافظة"
+
+msgid "Value"
+msgstr "القيمة"
+
+msgid "Red"
+msgstr "أحمر"
+
+msgid "Green"
+msgstr "أخضر"
+
+msgid "Blue"
+msgstr "أزرق"
+
+msgid "From "
+msgstr "من "
+
+msgid "To "
+msgstr "إلى "
+
+msgid "Map"
+msgstr "خريطة"
+
+msgid "MT"
+msgstr "MT"
+
+msgid "Sobel"
+msgstr "Sobel"
+
+msgid "Prewitt"
+msgstr "Prewitt"
+
+msgid "Kirsch"
+msgstr "Kirsch"
+
+msgid "Roberts"
+msgstr "Roberts"
+
+msgid "Laplace"
+msgstr "Laplace"
+
+msgid "Morphological"
+msgstr "مورفولوجي"
+
+msgid "Edge Detect"
+msgstr "كشف الحواف"
+
+msgid "Edge Sharpen"
+msgstr "زيادة حدّة الحواف"
+
+msgid "Edge Soften"
+msgstr "تنعيم الحواف"
+
+msgid "Different X/Y"
+msgstr "X/Y مختلفان"
+
+msgid "Gamma corrected"
+msgstr "مصحّح بتصحيح غاما"
+
+msgid "Gaussian Blur"
+msgstr "ضبابية غاوسية"
+
+msgid "Radius"
+msgstr "نصف القطر"
+
+msgid "Amount"
+msgstr "الكمية"
+
+msgid "Threshold "
+msgstr "العتبة "
+
+msgid "Unsharp Mask"
+msgstr "قناع عدم الحدّة"
+
+msgid "Outer radius"
+msgstr "نصف القطر الخارجي"
+
+msgid "Inner radius"
+msgstr "نصف القطر الداخلي"
+
+msgid "Normalize"
+msgstr "توحيد القيم"
+
+msgid "Difference of Gaussians"
+msgstr "فرق غاوسيين"
+
+msgid "Protect details"
+msgstr "حماية التفاصيل"
+
+msgid "Kuwahara-Nagao Blur"
+msgstr "ضبابية Kuwahara-Nagao"
+
+msgid "The image is too large for this rotation."
+msgstr "الصورة كبيرة جداً لهذا التدوير."
+
+msgid "Smooth"
+msgstr "ناعم"
+
+msgid "Free Rotate"
+msgstr "تدوير حر"
+
+msgid "Not enough memory to create clipboard"
+msgstr "لا توجد ذاكرة كافية لإنشاء الحافظة"
+
+msgid "You have not allocated enough memory in the Preferences window to undo this action."
+msgstr "لم تخصّص ذاكرة كافية في نافذة التفضيلات للتراجع عن هذا الإجراء."
+
+msgid "Invalid palette file"
+msgstr "ملف لوحة ألوان غير صالح"
+
+msgid "Invalid channel file."
+msgstr "ملف قناة غير صالح."
+
+msgid "Raw frames"
+msgstr "إطارات خام"
+
+msgid "Composited frames"
+msgstr "إطارات مركّبة"
+
+msgid "Composited frames with nonzero delay"
+msgstr "إطارات مركّبة ذات تأخير غير صفري"
+
+msgid "Load Frames"
+msgstr "تحميل الإطارات"
+
+msgid "Load into Layers"
+msgstr "تحميل في طبقات"
+
+msgid "Load First Frame"
+msgstr "تحميل الإطار الأول"
+
+msgid "Explode Frames"
+msgstr "تفكيك الإطارات"
+
+msgid "View Animation"
+msgstr "عرض الرسوم المتحركة"
+
+#, c-format
+msgid "This is an animated %s file."
+msgstr "هذا ملف %s متحرك."
+
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "هذا ملف %s متعدد الصفحات."
+
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "الملف كبير جداً، يجب أن يكون <= العرض=%i الارتفاع=%i"
+
+msgid "Unable to explode frames"
+msgstr "تعذّر تفكيك الإطارات"
+
+msgid "Unable to load file"
+msgstr "تعذّر تحميل الملف"
+
+msgid "The file import library had to terminate due to a problem with the file (possibly corrupt image data or a truncated file). I have managed to load some data as the header seemed fine, but I would suggest you save this image to a new file to ensure this does not happen again."
+msgstr "اضطرت مكتبة استيراد الملفات إلى التوقف بسبب مشكلة في الملف (ربما بيانات صورة تالفة أو ملف مقطوع). تمكّنت من تحميل بعض البيانات لأن الترويسة بدت سليمة، لكنني أقترح أن تحفظ هذه الصورة في ملف جديد لتفادي تكرار ذلك."
+
+msgid "The animation is too long to load all of it into layers."
+msgstr "الرسوم المتحركة طويلة جداً لتحميلها كاملة في طبقات."
+
+msgid "Could not explode all the frames in the animation."
+msgstr "تعذّر تفكيك جميع إطارات الرسوم المتحركة."
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "Width"
+msgstr "العرض"
+
+msgid "Height"
+msgstr "الارتفاع"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "OK"
+msgstr "موافق"
+
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "هذا ملف %s قابل للتحجيم."
+
+msgid "Cannot open file"
+msgstr "تعذّر فتح الملف"
+
+msgid "Unsupported file format"
+msgstr "تنسيق ملف غير مدعوم"
+
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "الملف: %s موجود بالفعل. هل تريد استبداله؟"
+
+msgid "File Found"
+msgstr "تم العثور على الملف"
+
+msgid "NO"
+msgstr "لا"
+
+msgid "YES"
+msgstr "نعم"
+
+msgid "Unable to export undo images"
+msgstr "تعذّر تصدير صور التراجع"
+
+msgid "Unable to export ASCII file"
+msgstr "تعذّر تصدير ملف ASCII"
+
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "تعذّر حفظ الملف: %s"
+
+msgid "Transparency index"
+msgstr "فهرس الشفافية"
+
+msgid "TIFF Compression"
+msgstr "ضغط TIFF"
+
+msgid "JPEG Save Quality (100=High)"
+msgstr "جودة حفظ JPEG (100=عالية)"
+
+msgid "ZIP Compression (0=None)"
+msgstr "ضغط ZIP (0=بلا)"
+
+msgid "PNG Compression (0=None)"
+msgstr "ضغط PNG (0=بلا)"
+
+msgid "LZMA2 Compression (0=None)"
+msgstr "ضغط LZMA2 (0=بلا)"
+
+msgid "ZSTD Compression Level"
+msgstr "مستوى ضغط ZSTD"
+
+msgid "TGA RLE Compression"
+msgstr "ضغط TGA RLE"
+
+msgid "LBM PackBits Compression"
+msgstr "ضغط LBM PackBits"
+
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "ضغط JPEG2000 (0=بلا فقد)"
+
+msgid "WebP Compression"
+msgstr "ضغط WebP"
+
+msgid "WebP Save Quality (100=High)"
+msgstr "جودة حفظ WebP (100=عالية)"
+
+msgid "V8 Save Quality (100=High)"
+msgstr "جودة حفظ V8 (100=عالية)"
+
+msgid "V8L Compression (0=None)"
+msgstr "ضغط V8L (0=بلا)"
+
+msgid "Hotspot at X ="
+msgstr "النقطة الساخنة عند X ="
+
+msgid "Y ="
+msgstr "Y ="
+
+msgid "Animation delay"
+msgstr "تأخير الرسوم المتحركة"
+
+msgid "Undoable"
+msgstr "قابل للتراجع"
+
+msgid "Apply colour profile"
+msgstr "تطبيق ملف تعريف الألوان"
+
+msgid "Load Image File"
+msgstr "تحميل ملف صورة"
+
+msgid "Save Image File"
+msgstr "حفظ ملف صورة"
+
+msgid "Load Palette File"
+msgstr "تحميل ملف لوحة ألوان"
+
+msgid "Save Palette File"
+msgstr "حفظ ملف لوحة ألوان"
+
+msgid "Export Undo Images"
+msgstr "تصدير صور التراجع"
+
+msgid "Export Undo Images (reversed)"
+msgstr "تصدير صور التراجع (بترتيب عكسي)"
+
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "يجب ألا يزيد عدد ألوان اللوحة على 16 لتصدير فن ASCII."
+
+msgid "Export ASCII Art"
+msgstr "تصدير فن ASCII"
+
+msgid "Save Layer Files"
+msgstr "حفظ ملفات الطبقات"
+
+msgid "Choose frames directory"
+msgstr "اختر مجلد الإطارات"
+
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "يجب حفظ إطار واحد على الأقل لإنشاء GIF متحرك."
+
+msgid "Export GIF animation"
+msgstr "تصدير رسوم GIF متحركة"
+
+msgid "Load Channel"
+msgstr "تحميل قناة"
+
+msgid "Save Channel"
+msgstr "حفظ قناة"
+
+msgid "Save Composite Image"
+msgstr "حفظ الصورة المركّبة"
+
+msgid "Create Channel"
+msgstr "إنشاء قناة"
+
+msgid "Channel Type"
+msgstr "نوع القناة"
+
+msgid "Initial Channel State"
+msgstr "الحالة الأولية للقناة"
+
+msgid "Inverted"
+msgstr "معكوسة"
+
+msgid "Cleared"
+msgstr "ممسوحة"
+
+msgid "Set"
+msgstr "معيّنة"
+
+msgid "Set colour A radius B"
+msgstr "تعيين نصف قطر اللون A إلى B"
+
+msgid "Set blend A to B"
+msgstr "تعيين المزج A إلى B"
+
+msgid "Image Red"
+msgstr "أحمر الصورة"
+
+msgid "Image Green"
+msgstr "أخضر الصورة"
+
+msgid "Image Blue"
+msgstr "أزرق الصورة"
+
+msgid "Alpha"
+msgstr "ألفا"
+
+msgid "Selection"
+msgstr "التحديد"
+
+msgid "Mask"
+msgstr "القناع"
+
+msgid "Delete Channels"
+msgstr "حذف القنوات"
+
+msgid "Threshold Channel"
+msgstr "عتبة القناة"
+
+msgid "Hue"
+msgstr "تدرّج اللون"
+
+msgid "Saturation"
+msgstr "التشبع"
+
+msgid "Hex"
+msgstr "سداسي عشري"
+
+msgid "Opacity"
+msgstr "العتامة"
+
+msgid "Creating Font Index"
+msgstr "إنشاء فهرس الخطوط"
+
+msgid "You must select at least one directory to search for fonts."
+msgstr "يجب اختيار مجلد واحد على الأقل للبحث عن الخطوط."
+
+msgid "Paste Text"
+msgstr "لصق نص"
+
+msgid "Text"
+msgstr "النص"
+
+msgid "Font"
+msgstr "الخط"
+
+msgid "Style"
+msgstr "النمط"
+
+msgid "Filename"
+msgstr "اسم الملف"
+
+msgid "Face"
+msgstr "الوجه"
+
+msgid "Antialias"
+msgstr "تنعيم الحواف"
+
+msgid "Invert"
+msgstr "عكس"
+
+msgid "Background colour ="
+msgstr "لون الخلفية ="
+
+msgid "DPI ="
+msgstr "DPI ="
+
+msgid "Oblique"
+msgstr "مائل"
+
+msgid "Angle of rotation ="
+msgstr "زاوية التدوير ="
+
+msgid "Align"
+msgstr "محاذاة"
+
+msgid "Spacing"
+msgstr "التباعد"
+
+msgid "Font Directories"
+msgstr "مجلدات الخطوط"
+
+msgid "Directory"
+msgstr "المجلد"
+
+msgid "New Directory"
+msgstr "مجلد جديد"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Create Index"
+msgstr "إنشاء الفهرس"
+
+msgid "Enter Text Here"
+msgstr "اكتب النص هنا"
+
+#, c-format
+msgid "Could not access directory %s"
+msgstr "تعذّر الوصول إلى المجلد %s"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+msgid "Create"
+msgstr "إنشاء"
+
+msgid "Enter the new filename"
+msgstr "أدخل اسم الملف الجديد"
+
+msgid "Create Directory"
+msgstr "إنشاء مجلد"
+
+msgid "Enter the name of the new directory"
+msgstr "أدخل اسم المجلد الجديد"
+
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "هل تريد فعلاً حذف \"%s\"؟"
+
+msgid "Unable to delete"
+msgstr "تعذّر الحذف"
+
+msgid "Unable to rename"
+msgstr "تعذّرت إعادة التسمية"
+
+msgid "Unable to create directory"
+msgstr "تعذّر إنشاء المجلد"
+
+msgid "Up"
+msgstr "أعلى"
+
+msgid "Home"
+msgstr "الرئيسي"
+
+msgid "Create New Directory"
+msgstr "إنشاء مجلد جديد"
+
+msgid "Show Hidden Files"
+msgstr "إظهار الملفات المخفية"
+
+msgid "Case Insensitive Sort"
+msgstr "ترتيب غير حساس لحالة الأحرف"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Type"
+msgstr "النوع"
+
+msgid "Modified"
+msgstr "آخر تعديل"
+
+msgid "General"
+msgstr "عام"
+
+msgid "Keyboard shortcuts"
+msgstr "اختصارات لوحة المفاتيح"
+
+msgid "Mouse shortcuts"
+msgstr "اختصارات الفأرة"
+
+msgid "Credits"
+msgstr "الشكر والتقدير"
+
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (مشتق من mtPaint 3.51) - حقوق النشر (C) 2004-2026 المؤلفون\n"
+
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "راجع قسم «الشكر والتقدير» للاطلاع على قائمة المؤلفين.\n"
+
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "AndyPop برنامج حر؛ يمكنك إعادة توزيعه و/أو تعديله وفق شروط رخصة جنو العمومية (GNU General Public License) كما نشرتها مؤسسة البرمجيات الحرة؛ إما الإصدار 3 من الرخصة أو (حسب اختيارك) أي إصدار لاحق.\n"
+
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "يُوزَّع AndyPop على أمل أن يكون مفيداً، لكن دون أي ضمان؛ حتى دون الضمان الضمني لقابلية التسويق أو الملاءمة لغرض معيّن. راجع رخصة جنو العمومية لمزيد من التفاصيل.\n"
+
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "AndyPop برنامج رسم يعتمد GTK3 صُمّم لإنشاء الأيقونات والأعمال الفنية المعتمدة على البكسل. يستطيع تحرير الصور ذات لوحة الألوان المفهرسة أو صور RGB بعمق 24 بت، ويوفّر أدوات رسم أساسية وأدوات معالجة اللوحة. ويتضمن أيضاً ميزات أخرى أقوى مثل القنوات والطبقات والرسوم المتحركة، إضافة إلى مؤثرات رسومية بلا اعتماديات خارجية وتكامل مع سير عمل «الطباعة» عبر تصدير CMYK. وبفضل بساطته يعمل جيداً على GNU/Linux وWindows والأجهزة الأقدم.\n"
+
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "يوجد توثيق كامل لميزات AndyPop في كتيّب. إن لم يكن لديك، يمكنك تنزيله من موقع AndyPop.\n"
+
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "إذا أعجبك AndyPop وتريد متابعة الإصدارات الجديدة أو تقديم ملاحظاتك، فقد تهمّك القوائم البريدية:\n"
+
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            إنشاء صورة جديدة"
+
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            فتح صورة"
+
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            حفظ الصورة"
+
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      حفظ ملف الطبقات"
+
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            إنهاء البرنامج\n"
+
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            تحديد الصورة كلها"
+
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            إلغاء التحديد وإلغاء مربع اللصق"
+
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 تحديد بالحبل (Lasso)\n"
+
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            نسخ التحديد إلى الحافظة"
+
+msgid "  Ctrl-X            Copy selection to clipboard, and then paint current pattern to selection area"
+msgstr "  Ctrl-X            نسخ التحديد إلى الحافظة ثم رسم النمط الحالي على منطقة التحديد"
+
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            لصق الحافظة في وسط العرض الحالي"
+
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            لصق الحافظة في الموضع الذي نُسخت منه"
+
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      لصق الحافظة في طبقة جديدة"
+
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      تثبيت اللصق على اللوحة"
+
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  تثبيت اللصق وتبديل اللوحة مع الحافظة\n"
+
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Arrow keys        وضع الرسم - تحريك مؤشر الفأرة"
+
+msgid "  Arrow keys        Selection Mode - Nudge selection box or paste box by one pixel"
+msgstr "  Arrow keys        وضع التحديد - دفع مربع التحديد أو مربع اللصق بمقدار بكسل واحد"
+
+msgid "  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x pixels - x is defined by the Preferences window"
+msgstr "  Shift+Arrow keys  دفع مؤشر الفأرة أو مربع التحديد أو مربع اللصق بمقدار x بكسل - تحدّد نافذة التفضيلات قيمة x"
+
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+Arrows       تحريك الطبقة أو تغيير حجم مربع التحديد"
+
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Arrows  تحريك الطبقة أو تغيير حجم مربع التحديد بمقدار x بكسل\n"
+
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      وضع الرسم - محاكاة النقر الأيسر"
+
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         وضع الرسم - محاكاة النقر الأيمن\n"
+
+msgid "  [ or ]            Change colour A to the next or previous palette item"
+msgstr "  [ or ]            تغيير اللون A إلى عنصر اللوحة التالي أو السابق"
+
+msgid "  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr "  Shift+[ or ]      تغيير اللون B إلى عنصر اللوحة التالي أو السابق\n"
+
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            اقتصاص الصورة على التحديد"
+
+msgid "  Insert            Transform colours - i.e. Brightness, Contrast, Saturation, Posterize, Gamma"
+msgstr "  Insert            تحويل الألوان - أي السطوع والتباين والتشبع وتقليل التدرجات وغاما"
+
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            تحويل الصورة إلى تدرجات الرمادي"
+
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G      تحويل الصورة إلى تدرجات الرمادي (بتصحيح غاما)"
+
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            عكس الصورة أفقياً (مرآة)"
+
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      قلب ألوان الصورة\n"
+
+msgid "  Ctrl-T            Draw a rectangle around the selection area with the current fill"
+msgstr "  Ctrl-T            رسم مستطيل حول منطقة التحديد بالتعبئة الحالية"
+
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      ملء منطقة التحديد بالتعبئة الحالية"
+
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            رسم قطع ناقص يمتد على منطقة التحديد"
+
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      رسم قطع ناقص ممتلئ يمتد على منطقة التحديد\n"
+
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            تحرير قيم RGB للونين A وB"
+
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            تحرير كل ألوان اللوحة\n"
+
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            التفضيلات"
+
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            معلومات\n"
+
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            التراجع عن آخر إجراء"
+
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            إعادة إجراء تم التراجع عنه\n"
+
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           أداة النص (GTK+)"
+
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 أداة النص (FreeType)\n"
+
+msgid "  V                 View Window"
+msgstr "  V                 نافذة العرض"
+
+msgid "  L                 Layers Window\n"
+msgstr "  L                 نافذة الطبقات\n"
+
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            تبديل وضع إخفاء الصورة"
+
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 تبديل وضع المحاذاة إلى شبكة البلاطات\n"
+
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 تبديل اللونين A وB"
+
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 اختيار لون\n"
+
+msgid "  A                 Draw open arrow head when using the line tool (size set by flow setting)"
+msgstr "  A                 رسم رأس سهم مفتوح عند استخدام أداة الخط (يُحدَّد الحجم بإعداد التدفق)"
+
+msgid "  S                 Draw closed arrow head when using the line tool (size set by flow setting)\n"
+msgstr "  S                 رسم رأس سهم مغلق عند استخدام أداة الخط (يُحدَّد الحجم بإعداد التدفق)\n"
+
+msgid "  D                 Line Tool"
+msgstr "  D                 أداة الخط"
+
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 أداة التعبئة بالفيض\n"
+
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               نافذة التحرير الرئيسية - تكبير"
+
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 نافذة التحرير الرئيسية - تصغير"
+
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         نافذة العرض - تكبير"
+
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           نافذة العرض - تصغير\n"
+
+msgid "  1                 10% zoom"
+msgstr "  1                 تكبير 10%"
+
+msgid "  2                 25% zoom"
+msgstr "  2                 تكبير 25%"
+
+msgid "  3                 50% zoom"
+msgstr "  3                 تكبير 50%"
+
+msgid "  4                 100% zoom"
+msgstr "  4                 تكبير 100%"
+
+msgid "  5                 400% zoom"
+msgstr "  5                 تكبير 400%"
+
+msgid "  6                 800% zoom"
+msgstr "  6                 تكبير 800%"
+
+msgid "  7                 1200% zoom"
+msgstr "  7                 تكبير 1200%"
+
+msgid "  8                 1600% zoom"
+msgstr "  8                 تكبير 1600%"
+
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 تكبير 2000%\n"
+
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         تحرير قناة الصورة"
+
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         تحرير قناة ألفا"
+
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         تحرير قناة التحديد"
+
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         تحرير قناة القناع\n"
+
+msgid "  F1                Help"
+msgstr "  F1                المساعدة"
+
+msgid "  F2                Choose Pattern"
+msgstr "  F2                اختيار نمط"
+
+msgid "  F3                Choose Brush"
+msgstr "  F3                اختيار فرشاة"
+
+msgid "  F4                Paint Tool"
+msgstr "  F4                أداة الرسم"
+
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                تبديل الشريط الرئيسي"
+
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                تبديل شريط الأدوات"
+
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                تبديل شريط الإعدادات"
+
+msgid "  F8                Toggle Palette"
+msgstr "  F8                تبديل لوحة الألوان"
+
+msgid "  F9                Selection Tool"
+msgstr "  F9                أداة التحديد"
+
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               تبديل منطقة الإرساء\n"
+
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   حفظ الحافظة الحالية في الملف 1-12"
+
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  تحميل الحافظة من الملف 1-12\n"
+
+msgid "  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad numbers)"
+msgstr "  Ctrl + 1, 2, ... , 0  ضبط العتامة على 10%، 20%، ... ، 100% (أرقام اللوحة الرئيسية أو لوحة الأرقام)"
+
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =     زيادة العتامة بمقدار 1"
+
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          إنقاص العتامة بمقدار 1\n"
+
+msgid "  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr "  Home              إظهار أو إخفاء قائمة/شريط أدوات/شريط حالة/لوحة ألوان النافذة الرئيسية"
+
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           تحجيم الصورة"
+
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         تغيير حجم لوحة الصورة"
+
+msgid "  End               Pan Window"
+msgstr "  End               نافذة التحريك"
+
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Left button          الرسم على اللوحة بالأداة الحالية"
+
+msgid "  Middle button        Selects the point which will be the centre of the image after the next zoom"
+msgstr "  Middle button        يحدد النقطة التي ستكون مركز الصورة بعد التكبير التالي"
+
+msgid "  Right button         Commit paste to canvas / Stop drawing current line / Cancel selection\n"
+msgstr "  Right button         تثبيت اللصق على اللوحة / إيقاف رسم الخط الحالي / إلغاء التحديد\n"
+
+msgid "  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in or out via the Preferences window\n"
+msgstr "  Scroll Wheel         في GTK+2/3 يمكن للمستخدم جعل عجلة التمرير تكبّر أو تصغّر عبر نافذة التفضيلات\n"
+
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Left button     اختيار اللون A من تحت مؤشر الفأرة"
+
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Left button     أداة الاستنساخ - اختيار المصدر"
+
+msgid "  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour in A (RGB images only)"
+msgstr "  Ctrl+Middle button   إنشاء اللونين A/B ونمط انطلاقاً من لون RGB في A (صور RGB فقط)"
+
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Right button    اختيار اللون B من تحت مؤشر الفأرة"
+
+msgid "  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest point"
+msgstr "  Ctrl+Right button    أداة المضلع - حذف آخر نقطة / حذف أقرب نقطة"
+
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Scroll Wheel    تمرير نافذة التحرير الرئيسية يساراً أو يميناً\n"
+
+msgid "  Ctrl+Double click    Set colour A or B to average colour under brush square or selection marquee (RGB only)\n"
+msgstr "  Ctrl+Double click    ضبط اللون A أو B على متوسط اللون تحت مربع الفرشاة أو إطار التحديد (RGB فقط)\n"
+
+msgid "  Shift+Right button   Selects the point which will be the centre of the image after the next zoom\n\n"
+msgstr "  Shift+Right button   يحدد النقطة التي ستكون مركز الصورة بعد التكبير التالي\n\n"
+
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "يمكنك تثبيت إحداثيات X/Y أثناء تحريك الفأرة:\n"
+
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                حصر حركة الفأرة في خط عمودي"
+
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           حصر حركة الفأرة في خط أفقي"
+
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "يتولى Dmitry Groshev صيانة mtPaint.\n"
+
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+msgid "The following people (in alphabetical order) have contributed directly to the project, and are therefore worthy of gracious thanks for their generosity and hard work:\n\n"
+msgstr "ساهم الأشخاص التالون (بالترتيب الأبجدي) مباشرة في المشروع، ويستحقون جزيل الشكر على كرمهم وعملهم الدؤوب:\n"
+
+msgid "Authors\n"
+msgstr "المؤلفون\n"
+
+msgid "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+msgstr "Dmitry Groshev - مطوّر مساهم في الإصدار 2.30. المطوّر الرئيسي والمسؤول عن الصيانة من الإصدار 3.00 إلى اليوم."
+
+msgid "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+msgstr "Mark Tyler - المؤلف الأصلي والمسؤول عن الصيانة حتى الإصدار 3.00، ومساهم عرضي بعد ذلك."
+
+msgid "Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n\n"
+msgstr "Xiaolin Wu - كتب طريقة Wu لتكميم الألوان - راجع wu.c لمزيد من المعلومات.\n\n"
+
+msgid "General Contributions (Feedback and Ideas for improvements unless otherwise stated)\n"
+msgstr "مساهمات عامة (ملاحظات وأفكار للتحسين ما لم يُذكر غير ذلك)\n"
+
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - إعادة تصميم الموقع، أبريل 2005"
+
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+msgid "Charlie Ledocq"
+msgstr "Charlie Ledocq"
+
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+msgid "Donald White"
+msgstr "Donald White"
+
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+msgid "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr "Eddie Kohler - أنشأ Gifsicle اللازم لإنشاء وعرض ملفات GIF المتحركة http://www.lcdf.org/gifsicle/"
+
+msgid "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+msgstr "Guadalinex Team (Junta de Andalucia) - صفحة الدليل man، وتسجيل Launchpad/Rosetta"
+
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+msgid "Pasi Kallinen"
+msgstr "Pasi Kallinen"
+
+msgid "Pavel Ruzicka"
+msgstr "Pavel Ruzicka"
+
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+msgid "Victor Copovi"
+msgstr "Victor Copovi"
+
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+msgid "William Kern\n\n"
+msgstr "William Kern\n\n"
+
+msgid "Translations\n"
+msgstr "الترجمات\n"
+
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "البرتغالية البرازيلية - Paulo Trevizan, Valter Nazianzeno"
+
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "التشيكية - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "الهولندية - Hans Strijards, Pjotr"
+
+msgid "French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+msgstr "الفرنسية - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "الغاليسية - Miguel Anxo Bouzada"
+
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "الألمانية - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+msgid "Hungarian - Ur Balazs"
+msgstr "المجرية - Ur Balazs"
+
+msgid "Italian - Angelo Gemmi"
+msgstr "الإيطالية - Angelo Gemmi"
+
+msgid "Japanese - Norihiro YONEDA"
+msgstr "اليابانية - Norihiro YONEDA"
+
+msgid "Kabyle - Yacine Bouklif"
+msgstr "القبائلية - Yacine Bouklif"
+
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "البولندية - Bartosz Kaszubowski, LucaS"
+
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "البرتغالية - Israel G. Lugo, Tiago Silva"
+
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "الروسية - Sergey Irupin, Dmitry Groshev"
+
+msgid "Simplified Chinese - Cecc"
+msgstr "الصينية المبسّطة - Cecc"
+
+msgid "Slovak - Jozef Riha"
+msgstr "السلوفاكية - Jozef Riha"
+
+msgid "Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr "الإسبانية - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "السويدية - Daniel Nylander, Daniel Eriksson"
+
+msgid "Tagalog - Anjelo delCarmen"
+msgstr "التاغالوغية - Anjelo delCarmen"
+
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "الصينية التقليدية (تايوان) - Wei-Lun Chao"
+
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "التركية - Muhammet Kara, Tutku Dalmaz"
+
+msgid "Information"
+msgstr "معلومات"
+
+msgid "Memory"
+msgstr "الذاكرة"
+
+msgid "Total memory for main + undo images"
+msgstr "إجمالي الذاكرة للصورة الرئيسية وصور التراجع"
+
+msgid "Undo / Redo / Max levels used"
+msgstr "مستويات التراجع / الإعادة / الحد الأقصى المستخدمة"
+
+msgid "Unused"
+msgstr "غير مستخدم"
+
+msgid "Unique RGB pixels"
+msgstr "بكسلات RGB الفريدة"
+
+msgid "Layers"
+msgstr "الطبقات"
+
+msgid "Total layer memory usage"
+msgstr "إجمالي ذاكرة الطبقات المستخدمة"
+
+msgid "Colour Histogram"
+msgstr "مخطط الألوان التكراري"
+
+msgid "Index"
+msgstr "الفهرس"
+
+msgid "Canvas pixels"
+msgstr "بكسلات اللوحة"
+
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "الحافظة = %i × %i"
+
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "الحافظة = %i × %i × RGB"
+
+msgid "Orphans"
+msgstr "اليتيمة"
+
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "مجموع فهارس الألوان - %i من %i مستخدمة"
+
+msgid "Could not find home directory. Using current directory as home directory."
+msgstr "تعذّر العثور على المجلد الرئيسي. سيُستخدم المجلد الحالي بدلاً منه."
+
+msgid "Background"
+msgstr "الخلفية"
+
+msgid "(Modified)"
+msgstr "(معدّل)"
+
+msgid "Untitled"
+msgstr "بلا عنوان"
+
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "هل تريد فعلاً حذف الطبقة %i (%s)؟"
+
+msgid "One or more of the layers contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "تحتوي طبقة واحدة أو أكثر على تغييرات لم تُحفظ. هل تريد فعلاً فقدان هذه التغييرات؟"
+
+msgid "Cancel Operation"
+msgstr "إلغاء العملية"
+
+msgid "Lose Changes"
+msgstr "فقدان التغييرات"
+
+#, c-format
+msgid "%d layers failed to load"
+msgstr "فشل تحميل %d طبقات"
+
+msgid "One or more of the image layers has not been saved.  You must save each image individually before saving the layers text file in order to load this composite image in the future."
+msgstr "لم تُحفظ صورة طبقة واحدة أو أكثر. يجب حفظ كل صورة على حدة قبل حفظ ملف نص الطبقات، حتى يمكن تحميل هذه الصورة المركّبة مستقبلاً."
+
+msgid "Do you really want to delete all of the layers?"
+msgstr "هل تريد فعلاً حذف جميع الطبقات؟"
+
+msgid "You cannot add any more layers."
+msgstr "لا يمكنك إضافة المزيد من الطبقات."
+
+msgid "New Layer"
+msgstr "طبقة جديدة"
+
+msgid "Raise"
+msgstr "رفع"
+
+msgid "Lower"
+msgstr "خفض"
+
+msgid "Duplicate Layer"
+msgstr "تكرار الطبقة"
+
+msgid "Centralise Layer"
+msgstr "توسيط الطبقة"
+
+msgid "Delete Layer"
+msgstr "حذف الطبقة"
+
+msgid "Close Layers Window"
+msgstr "إغلاق نافذة الطبقات"
+
+msgid "Layer Name"
+msgstr "اسم الطبقة"
+
+msgid "Position"
+msgstr "الموضع"
+
+msgid "Transparent Colour"
+msgstr "اللون الشفاف"
+
+msgid "Show all layers in main window"
+msgstr "إظهار كل الطبقات في النافذة الرئيسية"
+
+msgid "Image"
+msgstr "الصورة"
+
+msgid "RGB"
+msgstr "RGB"
+
+msgid "sRGB"
+msgstr "sRGB"
+
+msgid "There were no unused colours to remove!"
+msgstr "لا توجد ألوان غير مستخدمة لإزالتها!"
+
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "لا تحتوي اللوحة على لونين بقيمتي RGB متطابقتين"
+
+#, c-format
+msgid "The palette contains %i colours that have identical RGB values.  Do you really want to merge them into one index and realign the canvas?"
+msgstr "تحتوي اللوحة على %i ألوان بقيم RGB متطابقة. هل تريد فعلاً دمجها في فهرس واحد وإعادة محاذاة اللوحة؟"
+
+msgid "indexed"
+msgstr "مفهرسة"
+
+#, c-format
+msgid "You are trying to save an %s image to an %s file which is not possible.  I would suggest you save with a PNG extension."
+msgstr "تحاول حفظ صورة %s في ملف %s وهذا غير ممكن. أقترح أن تحفظها بامتداد PNG."
+
+#, c-format
+msgid "You are trying to save an %s file with a palette of more than %d colours.  Either use another format or reduce the palette to %d colours."
+msgstr "تحاول حفظ ملف %s بلوحة ألوان تضم أكثر من %d لوناً. استخدم تنسيقاً آخر أو قلّل اللوحة إلى %d لوناً."
+
+msgid "Unable to load clipboard"
+msgstr "تعذّر تحميل الحافظة"
+
+msgid "Unable to save clipboard"
+msgstr "تعذّر حفظ الحافظة"
+
+msgid "Zoom in"
+msgstr "تكبير"
+
+msgid "Zoom out"
+msgstr "تصغير"
+
+msgid "10% zoom"
+msgstr "تكبير 10%"
+
+msgid "25% zoom"
+msgstr "تكبير 25%"
+
+msgid "50% zoom"
+msgstr "تكبير 50%"
+
+msgid "100% zoom"
+msgstr "تكبير 100%"
+
+msgid "400% zoom"
+msgstr "تكبير 400%"
+
+msgid "600% zoom"
+msgstr "تكبير 600%"
+
+msgid "800% zoom"
+msgstr "تكبير 800%"
+
+msgid "1000% zoom"
+msgstr "تكبير 1000%"
+
+msgid "1200% zoom"
+msgstr "تكبير 1200%"
+
+msgid "1600% zoom"
+msgstr "تكبير 1600%"
+
+msgid "2000% zoom"
+msgstr "تكبير 2000%"
+
+msgid "4000% zoom"
+msgstr "تكبير 4000%"
+
+msgid "8000% zoom"
+msgstr "تكبير 8000%"
+
+msgid "10% opacity"
+msgstr "عتامة 10%"
+
+msgid "20% opacity"
+msgstr "عتامة 20%"
+
+msgid "30% opacity"
+msgstr "عتامة 30%"
+
+msgid "40% opacity"
+msgstr "عتامة 40%"
+
+msgid "50% opacity"
+msgstr "عتامة 50%"
+
+msgid "60% opacity"
+msgstr "عتامة 60%"
+
+msgid "70% opacity"
+msgstr "عتامة 70%"
+
+msgid "80% opacity"
+msgstr "عتامة 80%"
+
+msgid "90% opacity"
+msgstr "عتامة 90%"
+
+msgid "100% opacity"
+msgstr "عتامة 100%"
+
+msgid "Increase opacity"
+msgstr "زيادة العتامة"
+
+msgid "Decrease opacity"
+msgstr "إنقاص العتامة"
+
+msgid "Draw open arrow head"
+msgstr "رسم رأس سهم مفتوح"
+
+msgid "Draw closed arrow head"
+msgstr "رسم رأس سهم مغلق"
+
+msgid "Previous colour A"
+msgstr "اللون A السابق"
+
+msgid "Next colour A"
+msgstr "اللون A التالي"
+
+msgid "Previous colour B"
+msgstr "اللون B السابق"
+
+msgid "Next colour B"
+msgstr "اللون B التالي"
+
+msgid "Previous pattern"
+msgstr "النمط السابق"
+
+msgid "Next pattern"
+msgstr "النمط التالي"
+
+msgid "Larger brush"
+msgstr "فرشاة أكبر"
+
+msgid "Smaller brush"
+msgstr "فرشاة أصغر"
+
+msgid "View window - Zoom in"
+msgstr "نافذة العرض - تكبير"
+
+msgid "View window - Zoom out"
+msgstr "نافذة العرض - تصغير"
+
+msgid "This canvas/palette contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "تحتوي هذه اللوحة/لوحة الألوان على تغييرات لم تُحفظ. هل تريد فعلاً فقدان هذه التغييرات؟"
+
+msgid "Do you really want to quit?"
+msgstr "هل تريد فعلاً الإنهاء؟"
+
+msgid "Empty string or broken quoting"
+msgstr "سلسلة فارغة أو علامات اقتباس مكسورة"
+
+msgid "Script must begin with a command"
+msgstr "يجب أن يبدأ النص البرمجي بأمر"
+
+msgid "Script nesting limit exceeded"
+msgstr "تم تجاوز حد التداخل في النص البرمجي"
+
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' لا يطابق أي عنصر"
+
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' يطابق عنصراً لا يمكن التحكم به بالنصوص البرمجية"
+
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' يطابق عنصراً معطّلاً"
+
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "القيمة '%s' لا تناسب العنصر"
+
+msgid "Script"
+msgstr "نص برمجي"
+
+msgid "Action"
+msgstr "إجراء"
+
+msgid "Execute"
+msgstr "تنفيذ"
+
+msgid "Unable to load script"
+msgstr "تعذّر تحميل النص البرمجي"
+
+msgid "/_File"
+msgstr "/_ملف"
+
+msgid "//New"
+msgstr "//جديد"
+
+msgid "//Open ..."
+msgstr "//فتح ..."
+
+msgid "//Save"
+msgstr "//حفظ"
+
+msgid "//Save As ..."
+msgstr "//حفظ باسم ..."
+
+msgid "//Export Undo Images ..."
+msgstr "//تصدير صور التراجع ..."
+
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//تصدير صور التراجع (بترتيب عكسي) ..."
+
+msgid "//Export ASCII Art ..."
+msgstr "//تصدير فن ASCII ..."
+
+msgid "//Export Animated GIF ..."
+msgstr "//تصدير GIF متحرك ..."
+
+msgid "//Actions"
+msgstr "//إجراءات"
+
+msgid "///Configure"
+msgstr "///ضبط"
+
+msgid "//Quit"
+msgstr "//إنهاء"
+
+msgid "/_Edit"
+msgstr "/_تحرير"
+
+msgid "//Undo"
+msgstr "//تراجع"
+
+msgid "//Redo"
+msgstr "//إعادة"
+
+msgid "//Cut"
+msgstr "//قص"
+
+msgid "//Copy"
+msgstr "//نسخ"
+
+msgid "//Copy To Palette"
+msgstr "//نسخ إلى اللوحة"
+
+msgid "//Paste To Centre"
+msgstr "//لصق في الوسط"
+
+msgid "//Paste To New Layer"
+msgstr "//لصق في طبقة جديدة"
+
+msgid "//Paste"
+msgstr "//لصق"
+
+msgid "//Paste Text"
+msgstr "//لصق نص"
+
+msgid "//Paste Text (FreeType)"
+msgstr "//لصق نص (FreeType)"
+
+msgid "//Paste Palette"
+msgstr "//لصق لوحة الألوان"
+
+msgid "//Load Clipboard"
+msgstr "//تحميل الحافظة"
+
+msgid "//Save Clipboard"
+msgstr "//حفظ الحافظة"
+
+msgid "//Import Clipboard from System"
+msgstr "//استيراد الحافظة من النظام"
+
+msgid "//Export Clipboard to System"
+msgstr "//تصدير الحافظة إلى النظام"
+
+msgid "//Choose Pattern ..."
+msgstr "//اختيار نمط ..."
+
+msgid "//Choose Brush ..."
+msgstr "//اختيار فرشاة ..."
+
+msgid "//Choose Colour ..."
+msgstr "//اختيار لون ..."
+
+msgid "/_View"
+msgstr "/_عرض"
+
+msgid "//Show Main Toolbar"
+msgstr "//إظهار الشريط الرئيسي"
+
+msgid "//Show Tools Toolbar"
+msgstr "//إظهار شريط الأدوات"
+
+msgid "//Show Settings Toolbar"
+msgstr "//إظهار شريط الإعدادات"
+
+msgid "//Show Dock"
+msgstr "//إظهار منطقة الإرساء"
+
+msgid "//Show Palette"
+msgstr "//إظهار لوحة الألوان"
+
+msgid "//Show Status Bar"
+msgstr "//إظهار شريط الحالة"
+
+msgid "//Toggle Image View"
+msgstr "//تبديل عرض الصورة"
+
+msgid "//Centralize Image"
+msgstr "//توسيط الصورة"
+
+msgid "//Show Zoom Grid"
+msgstr "//إظهار شبكة التكبير"
+
+msgid "//Snap To Tile Grid"
+msgstr "//المحاذاة إلى شبكة البلاطات"
+
+msgid "//Configure Grid ..."
+msgstr "//ضبط الشبكة ..."
+
+msgid "//Tracing Image ..."
+msgstr "//صورة التتبع ..."
+
+msgid "//View Window"
+msgstr "//نافذة العرض"
+
+msgid "//Horizontal Split"
+msgstr "//تقسيم أفقي"
+
+msgid "//Focus View Window"
+msgstr "//التركيز على نافذة العرض"
+
+msgid "//Pan Window"
+msgstr "//نافذة التحريك"
+
+msgid "//Layers Window"
+msgstr "//نافذة الطبقات"
+
+msgid "/_Image"
+msgstr "/_صورة"
+
+msgid "//Convert To RGB"
+msgstr "//تحويل إلى RGB"
+
+msgid "//Convert To Indexed ..."
+msgstr "//تحويل إلى مفهرسة ..."
+
+msgid "//Scale Canvas ..."
+msgstr "//تحجيم اللوحة ..."
+
+msgid "//Resize Canvas ..."
+msgstr "//تغيير حجم اللوحة ..."
+
+msgid "//Crop"
+msgstr "//اقتصاص"
+
+msgid "//Flip Vertically"
+msgstr "//قلب عمودياً"
+
+msgid "//Flip Horizontally"
+msgstr "//قلب أفقياً"
+
+msgid "//Rotate Clockwise"
+msgstr "//تدوير مع عقارب الساعة"
+
+msgid "//Rotate Anti-Clockwise"
+msgstr "//تدوير عكس عقارب الساعة"
+
+msgid "//Free Rotate ..."
+msgstr "//تدوير حر ..."
+
+msgid "//Skew ..."
+msgstr "//إمالة ..."
+
+msgid "//Segment ..."
+msgstr "//تجزئة ..."
+
+msgid "//Script ..."
+msgstr "//نص برمجي ..."
+
+msgid "//Scripts"
+msgstr "//نصوص برمجية"
+
+msgid "//Information ..."
+msgstr "//معلومات ..."
+
+msgid "//Preferences ..."
+msgstr "//التفضيلات ..."
+
+msgid "/_Selection"
+msgstr "/_تحديد"
+
+msgid "//Select All"
+msgstr "//تحديد الكل"
+
+msgid "//Select None (Esc)"
+msgstr "//إلغاء التحديد (Esc)"
+
+msgid "//Lasso Selection"
+msgstr "//تحديد بالحبل"
+
+msgid "//Lasso Selection Cut"
+msgstr "//قص بالحبل"
+
+msgid "//Outline Selection"
+msgstr "//مخطط التحديد"
+
+msgid "//Fill Selection"
+msgstr "//ملء التحديد"
+
+msgid "//Outline Ellipse"
+msgstr "//مخطط القطع الناقص"
+
+msgid "//Fill Ellipse"
+msgstr "//ملء القطع الناقص"
+
+msgid "//Horizontal Ramp"
+msgstr "//تدرج أفقي"
+
+msgid "//Vertical Ramp"
+msgstr "//تدرج عمودي"
+
+msgid "//Alpha Blend A,B"
+msgstr "//مزج ألفا A,B"
+
+msgid "//Move Alpha to Mask"
+msgstr "//نقل ألفا إلى القناع"
+
+msgid "//Mask Colour A,B"
+msgstr "//قناع اللون A,B"
+
+msgid "//Unmask Colour A,B"
+msgstr "//إزالة قناع اللون A,B"
+
+msgid "//Mask All Colours"
+msgstr "//قناع كل الألوان"
+
+msgid "//Clear Mask"
+msgstr "//مسح القناع"
+
+msgid "/_Palette"
+msgstr "/_لوحة الألوان"
+
+msgid "//Load ..."
+msgstr "//تحميل ..."
+
+msgid "//Load Default"
+msgstr "//تحميل الافتراضية"
+
+msgid "//Mask All"
+msgstr "//قناع الكل"
+
+msgid "//Mask None"
+msgstr "//بلا قناع"
+
+msgid "//Swap A & B"
+msgstr "//تبديل A و B"
+
+msgid "//Edit Colour A & B ..."
+msgstr "//تحرير اللونين A و B ..."
+
+msgid "//Dither A"
+msgstr "//تنقيط A"
+
+msgid "//Palette Editor ..."
+msgstr "//محرر لوحة الألوان ..."
+
+msgid "//Set Palette Size ..."
+msgstr "//ضبط حجم لوحة الألوان ..."
+
+msgid "//Merge Duplicate Colours"
+msgstr "//دمج الألوان المكررة"
+
+msgid "//Remove Unused Colours"
+msgstr "//إزالة الألوان غير المستخدمة"
+
+msgid "//Create Quantized ..."
+msgstr "//إنشاء لوحة مكمّمة ..."
+
+msgid "//Sort Colours ..."
+msgstr "//ترتيب الألوان ..."
+
+msgid "//Palette Shifter ..."
+msgstr "//مبدّل لوحة الألوان ..."
+
+msgid "//Pick Gradient ..."
+msgstr "//اختيار تدرج ..."
+
+msgid "/Effe_cts"
+msgstr "/_التأثيرات"
+
+msgid "//Transform Colour ..."
+msgstr "//تحويل اللون ..."
+
+msgid "//Invert"
+msgstr "//عكس"
+
+msgid "//Greyscale"
+msgstr "//تدرجات الرمادي"
+
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//تدرجات الرمادي (بتصحيح غاما)"
+
+msgid "//Normalize"
+msgstr "//توحيد القيم"
+
+msgid "//Threshold ..."
+msgstr "//العتبة ..."
+
+msgid "//Map ..."
+msgstr "//خريطة ..."
+
+msgid "//Isometric Transformation"
+msgstr "//تحويل متساوي القياس"
+
+msgid "///Left Side Down"
+msgstr "///الجانب الأيسر للأسفل"
+
+msgid "///Right Side Down"
+msgstr "///الجانب الأيمن للأسفل"
+
+msgid "///Top Side Right"
+msgstr "///الجانب العلوي لليمين"
+
+msgid "///Bottom Side Right"
+msgstr "///الجانب السفلي لليمين"
+
+msgid "//Edge Detect ..."
+msgstr "//كشف الحواف ..."
+
+msgid "//Difference of Gaussians ..."
+msgstr "//فرق غاوسيين ..."
+
+msgid "//Sharpen ..."
+msgstr "//زيادة الحدّة ..."
+
+msgid "//Unsharp Mask ..."
+msgstr "//قناع عدم الحدّة ..."
+
+msgid "//Soften ..."
+msgstr "//تنعيم ..."
+
+msgid "//Gaussian Blur ..."
+msgstr "//ضبابية غاوسية ..."
+
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//ضبابية Kuwahara-Nagao ..."
+
+msgid "//Emboss"
+msgstr "//نقش بارز"
+
+msgid "//Dilate"
+msgstr "//تمدد"
+
+msgid "//Erode"
+msgstr "//تآكل"
+
+msgid "///Solid Noise ..."
+msgstr "///ضجيج صلب ..."
+
+msgid "///Bacteria ..."
+msgstr "///بكتيريا ..."
+
+msgid "/Cha_nnels"
+msgstr "/_القنوات"
+
+msgid "//New ..."
+msgstr "//جديد ..."
+
+msgid "//Delete ..."
+msgstr "//حذف ..."
+
+msgid "//Edit Image"
+msgstr "//تحرير الصورة"
+
+msgid "//Edit Alpha"
+msgstr "//تحرير ألفا"
+
+msgid "//Edit Selection"
+msgstr "//تحرير التحديد"
+
+msgid "//Edit Mask"
+msgstr "//تحرير القناع"
+
+msgid "//Hide Image"
+msgstr "//إخفاء الصورة"
+
+msgid "//Disable Alpha"
+msgstr "//تعطيل ألفا"
+
+msgid "//Disable Selection"
+msgstr "//تعطيل التحديد"
+
+msgid "//Disable Mask"
+msgstr "//تعطيل القناع"
+
+msgid "//Couple RGBA Operations"
+msgstr "//ربط عمليات RGBA"
+
+msgid "//Unassociate Alpha"
+msgstr "//إلغاء ارتباط ألفا"
+
+msgid "//View Alpha as an Overlay"
+msgstr "//عرض ألفا كطبقة علوية"
+
+msgid "//Configure Overlays ..."
+msgstr "//ضبط الطبقات العلوية ..."
+
+msgid "/_Layers"
+msgstr "/_الطبقات"
+
+msgid "//New Layer"
+msgstr "//طبقة جديدة"
+
+msgid "//Save Composite Image ..."
+msgstr "//حفظ الصورة المركّبة ..."
+
+msgid "//Composite to New Layer"
+msgstr "//تركيب في طبقة جديدة"
+
+msgid "//Remove All Layers"
+msgstr "//إزالة كل الطبقات"
+
+msgid "//Configure Animation ..."
+msgstr "//إعداد الرسوم المتحركة ..."
+
+msgid "//Preview Animation ..."
+msgstr "//معاينة الرسوم المتحركة ..."
+
+msgid "//Set Key Frame ..."
+msgstr "//تعيين إطار رئيسي ..."
+
+msgid "//Remove All Key Frames ..."
+msgstr "//إزالة كل الإطارات الرئيسية ..."
+
+msgid "/More..."
+msgstr "/المزيد..."
+
+msgid "/_Help"
+msgstr "/_مساعدة"
+
+msgid "//Documentation"
+msgstr "//التوثيق"
+
+msgid "//About"
+msgstr "//حول"
+
+msgid "//Keyboard Shortcuts ..."
+msgstr "//اختصارات لوحة المفاتيح ..."
+
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//إعادة ربط رموز المفاتيح"
+
+msgid "Quantize Pass 1"
+msgstr "التكميم - المرحلة 1"
+
+msgid "Quantize Pass 2"
+msgstr "التكميم - المرحلة 2"
+
+msgid "Converting to Indexed Palette"
+msgstr "التحويل إلى لوحة ألوان مفهرسة"
+
+msgid "Bacteria Effect"
+msgstr "تأثير البكتيريا"
+
+msgid "Rotating"
+msgstr "التدوير"
+
+msgid "Free Rotation"
+msgstr "التدوير الحر"
+
+msgid "Scaling Image"
+msgstr "تحجيم الصورة"
+
+msgid "Counting Unique RGB Pixels"
+msgstr "عدّ بكسلات RGB الفريدة"
+
+msgid "Applying Effect"
+msgstr "تطبيق التأثير"
+
+msgid "Kuwahara-Nagao Filter"
+msgstr "مرشح Kuwahara-Nagao"
+
+msgid "Skew"
+msgstr "إمالة"
+
+msgid "Segmentation Pass 1"
+msgstr "التجزئة - المرحلة 1"
+
+msgid "Segmentation Pass 2"
+msgstr "التجزئة - المرحلة 2"
+
+msgid "Solid Noise"
+msgstr "ضجيج صلب"
+
+msgid "Please Wait ..."
+msgstr "يرجى الانتظار ..."
+
+msgid "STOP"
+msgstr "إيقاف"
+
+msgid "Disabled"
+msgstr "معطّل"
+
+msgid "Screen"
+msgstr "الشاشة"
+
+msgid "Window"
+msgstr "النافذة"
+
+msgid "Input"
+msgstr "الإدخال"
+
+msgid "Device:"
+msgstr "الجهاز:"
+
+msgid "Mode:"
+msgstr "الوضع:"
+
+msgid "Axes"
+msgstr "المحاور"
+
+msgid "X:"
+msgstr "X:"
+
+msgid "Y:"
+msgstr "Y:"
+
+msgid "Pressure:"
+msgstr "الضغط:"
+
+msgid "X tilt:"
+msgstr "ميلان X:"
+
+msgid "Y tilt:"
+msgstr "ميلان Y:"
+
+msgid "Wheel:"
+msgstr "العجلة:"
+
+msgid "none"
+msgstr "بلا"
+
+msgid "24 bit RGB"
+msgstr "RGB 24 بت"
+
+msgid "Greyscale"
+msgstr "تدرجات الرمادي"
+
+msgid "Indexed Palette"
+msgstr "لوحة ألوان مفهرسة"
+
+msgid "From Clipboard"
+msgstr "من الحافظة"
+
+msgid "Grab Screenshot"
+msgstr "التقاط لقطة شاشة"
+
+msgid "New Image"
+msgstr "صورة جديدة"
+
+msgid "Colours"
+msgstr "الألوان"
+
+msgid "Pattern Chooser"
+msgstr "مُختار الأنماط"
+
+msgid "Set Palette Size"
+msgstr "ضبط حجم لوحة الألوان"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Luminance"
+msgstr "الإضاءة"
+
+msgid "Brightness"
+msgstr "السطوع"
+
+msgid "Distance to A"
+msgstr "المسافة إلى A"
+
+msgid "Projection to A->B"
+msgstr "الإسقاط على A->B"
+
+msgid "Frequency"
+msgstr "التردد"
+
+msgid "Sort Palette Colours"
+msgstr "ترتيب ألوان اللوحة"
+
+msgid "Start Index"
+msgstr "فهرس البداية"
+
+msgid "End Index"
+msgstr "فهرس النهاية"
+
+msgid "Reverse Order"
+msgstr "عكس الترتيب"
+
+msgid "Bitwise"
+msgstr "على مستوى البتات"
+
+msgid "Truncated"
+msgstr "مبتور"
+
+msgid "Rounded"
+msgstr "مقرَّب"
+
+msgid "Transform Colour"
+msgstr "تحويل اللون"
+
+msgid "Gamma"
+msgstr "غاما"
+
+msgid "Contrast"
+msgstr "التباين"
+
+msgid "Posterize"
+msgstr "تقليل التدرجات"
+
+msgid "Show Detail"
+msgstr "إظهار التفاصيل"
+
+msgid "Posterize type"
+msgstr "نوع تقليل التدرجات"
+
+msgid "Auto-Preview"
+msgstr "معاينة تلقائية"
+
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+msgid "New geometry is the same as now - nothing to do."
+msgstr "الهندسة الجديدة مطابقة للحالية - لا يوجد ما يُنفَّذ."
+
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "يتعذّر على نظام التشغيل تخصيص الذاكرة لهذه العملية."
+
+msgid "You have not allocated enough memory in the Preferences window for this operation."
+msgstr "لم تخصّص ذاكرة كافية في نافذة التفضيلات لهذه العملية."
+
+msgid "Mirror"
+msgstr "مرآة"
+
+msgid "Tile"
+msgstr "بلاط"
+
+msgid "Void"
+msgstr "فراغ"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Mirror tile"
+msgstr "بلاط مرآة"
+
+msgid "Nearest Neighbour"
+msgstr "أقرب جار"
+
+msgid "Bilinear / Area Mapping"
+msgstr "خطي ثنائي / تعيين المساحة"
+
+msgid "Bicubic"
+msgstr "مكعّب ثنائي"
+
+msgid "Bicubic edged"
+msgstr "مكعّب ثنائي بحواف"
+
+msgid "Bicubic better"
+msgstr "مكعّب ثنائي أفضل"
+
+msgid "Bicubic sharper"
+msgstr "مكعّب ثنائي أحدّ"
+
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+msgid "Scale Canvas"
+msgstr "تحجيم اللوحة"
+
+msgid "Resize Canvas"
+msgstr "تغيير حجم اللوحة"
+
+msgid "Original      "
+msgstr "الأصلي      "
+
+msgid "New"
+msgstr "الجديد"
+
+msgid "Width     "
+msgstr "العرض     "
+
+msgid "Height    "
+msgstr "الارتفاع    "
+
+msgid "Offset"
+msgstr "الإزاحة"
+
+msgid "Centre"
+msgstr "الوسط"
+
+msgid "Fix Aspect Ratio"
+msgstr "تثبيت نسبة العرض إلى الارتفاع"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Sharper image reduction"
+msgstr "تصغير أحدّ للصورة"
+
+msgid "Boundary extension"
+msgstr "امتداد الحدود"
+
+msgid "HSV"
+msgstr "HSV"
+
+msgid "Highlight"
+msgstr "إبراز"
+
+msgid "Limit"
+msgstr "الحد"
+
+msgid "Sphere"
+msgstr "كرة"
+
+msgid "Angle"
+msgstr "الزاوية"
+
+msgid "Cube"
+msgstr "مكعّب"
+
+msgid "Opaque"
+msgstr "معتم"
+
+msgid "Border"
+msgstr "إطار"
+
+msgid "Transparent"
+msgstr "شفاف"
+
+msgid "Tile "
+msgstr "بلاطة "
+
+msgid "Segment"
+msgstr "تجزئة"
+
+msgid "Scale"
+msgstr "تحجيم"
+
+msgid "From"
+msgstr "من"
+
+msgid "To"
+msgstr "إلى"
+
+msgid "Range"
+msgstr "النطاق"
+
+msgid "Inverse"
+msgstr "معكوس"
+
+msgid "Smart grid"
+msgstr "شبكة ذكية"
+
+msgid "Tile grid"
+msgstr "شبكة البلاطات"
+
+msgid "Minimum grid zoom"
+msgstr "أدنى تكبير للشبكة"
+
+msgid "Tile width"
+msgstr "عرض البلاطة"
+
+msgid "Tile height"
+msgstr "ارتفاع البلاطة"
+
+msgid "Palette Editor"
+msgstr "محرر لوحة الألوان"
+
+msgid "Configure Overlays"
+msgstr "ضبط الطبقات العلوية"
+
+msgid "Colour Editor"
+msgstr "محرر الألوان"
+
+msgid "Colour-Selective Mode"
+msgstr "وضع الانتقاء حسب اللون"
+
+msgid "Configure Grid"
+msgstr "ضبط الشبكة"
+
+msgid "Exact Conversion"
+msgstr "تحويل دقيق"
+
+msgid "Use Current Palette"
+msgstr "استخدام لوحة الألوان الحالية"
+
+msgid "PNN Quantize (slow, better quality)"
+msgstr "تكميم PNN (بطيء، جودة أفضل)"
+
+msgid "Wu Quantize (fast)"
+msgstr "تكميم Wu (سريع)"
+
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "تكميم Max-Min (الأفضل للوحات الصغيرة والتنقيط)"
+
+msgid "None"
+msgstr "بلا"
+
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+msgid "Stucki"
+msgstr "Stucki"
+
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (سريع)"
+
+msgid "Dithered (effect)"
+msgstr "منقّط (مؤثر)"
+
+msgid "Scattered (effect)"
+msgstr "مبعثر (مؤثر)"
+
+msgid "Gamut"
+msgstr "النطاق اللوني"
+
+msgid "Weakly"
+msgstr "ضعيف"
+
+msgid "Strongly"
+msgstr "قوي"
+
+msgid "Off"
+msgstr "إيقاف"
+
+msgid "Separate/Sum"
+msgstr "منفصل/مجموع"
+
+msgid "Separate/Split"
+msgstr "منفصل/مقسّم"
+
+msgid "Length/Sum"
+msgstr "الطول/مجموع"
+
+msgid "Length/Split"
+msgstr "الطول/مقسّم"
+
+msgid "Largest (Linf)"
+msgstr "الأكبر (Linf)"
+
+msgid "Sum (L1)"
+msgstr "المجموع (L1)"
+
+msgid "Euclidean (L2)"
+msgstr "إقليدي (L2)"
+
+msgid "Create Quantized"
+msgstr "إنشاء لوحة مكمّمة"
+
+msgid "Convert To Indexed"
+msgstr "تحويل إلى مفهرسة"
+
+msgid "Indexed Colours To Use"
+msgstr "الألوان المفهرسة المستخدمة"
+
+msgid "Truncate palette"
+msgstr "بتر لوحة الألوان"
+
+msgid "Diameter based weighting"
+msgstr "ترجيح حسب القطر"
+
+msgid "Dither"
+msgstr "تنقيط"
+
+msgid "Colour space"
+msgstr "الفضاء اللوني"
+
+msgid "Difference measure"
+msgstr "مقياس الفرق"
+
+msgid "Reduce colour bleed"
+msgstr "تقليل تسرّب الألوان"
+
+msgid "Serpentine scan"
+msgstr "مسح متعرّج"
+
+msgid "Error propagation, %"
+msgstr "انتشار الخطأ، %"
+
+msgid "Selective error propagation"
+msgstr "انتشار انتقائي للخطأ"
+
+msgid "Full error precision"
+msgstr "دقة كاملة للخطأ"
+
+msgid "Backward HSV"
+msgstr "HSV عكسي"
+
+msgid "Constant"
+msgstr "ثابت"
+
+msgid "Edit Gradient"
+msgstr "تحرير التدرج"
+
+msgid "Points:"
+msgstr "النقاط:"
+
+msgid "Linear"
+msgstr "خطي"
+
+msgid "Bilinear"
+msgstr "ثنائي الخط"
+
+msgid "Radial"
+msgstr "شعاعي"
+
+msgid "Square"
+msgstr "مربع"
+
+msgid "Angular"
+msgstr "زاوي"
+
+msgid "Conical"
+msgstr "مخروطي"
+
+msgid "Level "
+msgstr "المستوى "
+
+msgid "Repeat"
+msgstr "تكرار"
+
+msgid "A to B"
+msgstr "من A إلى B"
+
+msgid "A to B (RGB)"
+msgstr "من A إلى B (RGB)"
+
+msgid "A to B (sRGB)"
+msgstr "من A إلى B (sRGB)"
+
+msgid "A to B (HSV)"
+msgstr "من A إلى B (HSV)"
+
+msgid "A to B (backward HSV)"
+msgstr "من A إلى B (HSV عكسي)"
+
+msgid "A only"
+msgstr "A فقط"
+
+msgid "Custom"
+msgstr "مخصّص"
+
+msgid "Current to 0"
+msgstr "من الحالي إلى 0"
+
+msgid "Current only"
+msgstr "الحالي فقط"
+
+msgid "Configure Gradient"
+msgstr "ضبط التدرج"
+
+msgid "Channel"
+msgstr "القناة"
+
+msgid "Length"
+msgstr "الطول"
+
+msgid "Repeat length"
+msgstr "طول التكرار"
+
+msgid "Gradient type"
+msgstr "نوع التدرج"
+
+msgid "Extension type"
+msgstr "نوع الامتداد"
+
+msgid "Distance type"
+msgstr "نوع المسافة"
+
+msgid "Preview opacity"
+msgstr "عتامة المعاينة"
+
+msgid "Reverse"
+msgstr "عكس"
+
+msgid "Edit Custom"
+msgstr "تحرير المخصّص"
+
+msgid "Pick Gradient"
+msgstr "اختيار تدرج"
+
+msgid "Horizontal "
+msgstr "أفقي "
+
+msgid "At distance"
+msgstr "عند المسافة"
+
+msgid "Vertical"
+msgstr "عمودي"
+
+msgid "Unchanged"
+msgstr "دون تغيير"
+
+msgid "Tracing Image"
+msgstr "صورة التتبع"
+
+msgid "Source"
+msgstr "المصدر"
+
+msgid "Origin"
+msgstr "نقطة الأصل"
+
+msgid "Relative scale"
+msgstr "التحجيم النسبي"
+
+msgid "Display"
+msgstr "العرض"
+
+msgid "Segment Image"
+msgstr "تجزئة الصورة"
+
+msgid "Threshold"
+msgstr "العتبة"
+
+msgid "Level"
+msgstr "المستوى"
+
+msgid "Minimum size"
+msgstr "الحد الأدنى للحجم"
+
+msgid "Max"
+msgstr "الأقصى"
+
+msgid "Min"
+msgstr "الأدنى"
+
+msgid "Threshold Image"
+msgstr "عتبة الصورة"
+
+msgid "Seed"
+msgstr "البذرة"
+
+msgid "X span"
+msgstr "امتداد X"
+
+msgid "Y span"
+msgstr "امتداد Y"
+
+msgid "Octaves"
+msgstr "الأوكتافات"
+
+#, c-format
+msgid "Saving %s image"
+msgstr "جارٍ حفظ صورة %s"
+
+#, c-format
+msgid "Loading %s image"
+msgstr "جارٍ تحميل صورة %s"
+
+msgid "Layer"
+msgstr "الطبقة"
+
+msgid "Lossless"
+msgstr "بلا فقد"
+
+msgid "Default"
+msgstr "الافتراضي"
+
+msgid "Picture"
+msgstr "صورة"
+
+msgid "Photo"
+msgstr "صورة فوتوغرافية"
+
+msgid "Drawing"
+msgstr "رسم"
+
+msgid "Icon"
+msgstr "أيقونة"
+
+msgid "Applying colour profile"
+msgstr "تطبيق ملف تعريف الألوان"
+
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "تعذّر حفظ %d من أصل %d إطارات بتنسيق %s - حُفظت بتنسيق PNG بدلاً من ذلك"
+
+msgid "Explode frames"
+msgstr "تفكيك الإطارات"
+
+msgid "Default System Language"
+msgstr "لغة النظام الافتراضية"
+
+msgid "Chinese (Simplified)"
+msgstr "الصينية (المبسّطة)"
+
+msgid "Chinese (Taiwanese)"
+msgstr "الصينية (التايوانية)"
+
+msgid "Czech"
+msgstr "التشيكية"
+
+msgid "Dutch"
+msgstr "الهولندية"
+
+msgid "English (UK)"
+msgstr "الإنجليزية (المملكة المتحدة)"
+
+msgid "French"
+msgstr "الفرنسية"
+
+msgid "Galician"
+msgstr "الغاليسية"
+
+msgid "German"
+msgstr "الألمانية"
+
+msgid "Hungarian"
+msgstr "المجرية"
+
+msgid "Italian"
+msgstr "الإيطالية"
+
+msgid "Japanese"
+msgstr "اليابانية"
+
+msgid "Kabyle"
+msgstr "القبائلية"
+
+msgid "Polish"
+msgstr "البولندية"
+
+msgid "Portuguese"
+msgstr "البرتغالية"
+
+msgid "Portuguese (Brazilian)"
+msgstr "البرتغالية (البرازيلية)"
+
+msgid "Russian"
+msgstr "الروسية"
+
+msgid "Slovak"
+msgstr "السلوفاكية"
+
+msgid "Spanish"
+msgstr "الإسبانية"
+
+msgid "Swedish"
+msgstr "السويدية"
+
+msgid "Tagalog"
+msgstr "التاغالوغية"
+
+msgid "Turkish"
+msgstr "التركية"
+
+msgid "Current Device"
+msgstr "الجهاز الحالي"
+
+msgid "Pressure"
+msgstr "الضغط"
+
+msgid "Preferences"
+msgstr "التفضيلات"
+
+msgid "Max threads (0 to autodetect)"
+msgstr "أقصى عدد للخيوط (0 للكشف التلقائي)"
+
+msgid "Min kpixels per render thread"
+msgstr "أدنى كيلو بكسل لكل خيط عرض"
+
+msgid "Max memory used for undo (MB)"
+msgstr "أقصى ذاكرة مستخدمة للتراجع (ميغابايت)"
+
+msgid "Max undo levels"
+msgstr "أقصى مستويات التراجع"
+
+msgid "Communal layer undo space (%)"
+msgstr "مساحة التراجع المشتركة للطبقات (%)"
+
+msgid "Bayer master pattern"
+msgstr "نمط Bayer الرئيسي"
+
+msgid "Use gamma correction by default"
+msgstr "استخدام تصحيح غاما افتراضياً"
+
+msgid "Use gamma correction when painting"
+msgstr "استخدام تصحيح غاما عند الرسم"
+
+msgid "Separate patterns for A & B"
+msgstr "أنماط منفصلة لـ A و B"
+
+msgid "Optimize alpha chequers"
+msgstr "تحسين رقعة الشطرنج لألفا"
+
+msgid "Disable view window transparencies"
+msgstr "تعطيل شفافيات نافذة العرض"
+
+msgid "Enable overlays by layer"
+msgstr "تفعيل الطبقات العلوية لكل طبقة"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Select preferred language translation\n\nYou will need to restart mtPaint\nfor this to take full effect"
+msgstr "اختر لغة الترجمة المفضلة\n\nستحتاج إلى إعادة تشغيل mtPaint\nليكتمل تأثير ذلك"
+
+msgid "Interface"
+msgstr "الواجهة"
+
+msgid "Greyscale backdrop"
+msgstr "خلفية بتدرجات الرمادي"
+
+msgid "Selection nudge pixels"
+msgstr "بكسلات دفع التحديد"
+
+msgid "Max Pan Window Size"
+msgstr "أقصى حجم لنافذة التحريك"
+
+msgid "Display clipboard while pasting"
+msgstr "عرض الحافظة أثناء اللصق"
+
+msgid "Mouse cursor = Tool"
+msgstr "مؤشر الفأرة = الأداة"
+
+msgid "Confirm Exit"
+msgstr "تأكيد الخروج"
+
+msgid "Q key quits AndyPop"
+msgstr "مفتاح Q ينهي AndyPop"
+
+msgid "Arrow keys scroll canvas"
+msgstr "مفاتيح الأسهم تمرّر اللوحة"
+
+msgid "Changing tool commits paste"
+msgstr "تغيير الأداة يثبّت اللصق"
+
+msgid "Centre tool settings dialogs"
+msgstr "توسيط نوافذ إعدادات الأدوات"
+
+msgid "New image sets zoom to 100%"
+msgstr "الصورة الجديدة تضبط التكبير على 100%"
+
+msgid "Zoom on cursor position"
+msgstr "التكبير عند موضع المؤشر"
+
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "عجلة الفأرة = تكبير"
+
+msgid "Use menu icons"
+msgstr "استخدام أيقونات القوائم"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "XBM X hotspot"
+msgstr "النقطة الساخنة X لـ XBM"
+
+msgid "XBM Y hotspot"
+msgstr "النقطة الساخنة Y لـ XBM"
+
+msgid "Recently Used Files"
+msgstr "الملفات المستخدمة مؤخراً"
+
+msgid "Progress bar silence limit"
+msgstr "حد صمت شريط التقدم"
+
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "قراءة ملفات TGA بعمق 16 بت بصيغة 5:6:5 BGR"
+
+msgid "Write TGAs in bottom-up row order"
+msgstr "كتابة ملفات TGA بترتيب صفوف من الأسفل إلى الأعلى"
+
+msgid "Undoable image loading"
+msgstr "تحميل الصور قابل للتراجع"
+
+msgid "Compression (RGB)"
+msgstr "الضغط (RGB)"
+
+msgid "Compression (indexed)"
+msgstr "الضغط (مفهرسة)"
+
+msgid "Compression (monochrome)"
+msgstr "الضغط (أحادية اللون)"
+
+msgid "Enable predictor"
+msgstr "تفعيل المتنبّئ"
+
+msgid "Compression mode"
+msgstr "وضع الضغط"
+
+msgid "Channel for Mask Plane"
+msgstr "قناة لمستوى القناع"
+
+msgid "Ignore Transparent Colour"
+msgstr "تجاهل اللون الشفاف"
+
+msgid "PackBits Compression"
+msgstr "ضغط PackBits"
+
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "كتابة المفهرسة كخريطة بتات مستوية (PBM)"
+
+msgid "Paths"
+msgstr "المسارات"
+
+msgid "Clipboard Files"
+msgstr "ملفات الحافظة"
+
+msgid "Select Clipboard File"
+msgstr "اختيار ملف الحافظة"
+
+msgid "HTML Browser Program"
+msgstr "برنامج متصفح HTML"
+
+msgid "Select Browser Program"
+msgstr "اختيار برنامج المتصفح"
+
+msgid "Location of Handbook index"
+msgstr "موقع فهرس الكتيّب"
+
+msgid "Select Handbook Index File"
+msgstr "اختيار ملف فهرس الكتيّب"
+
+msgid "Default Palette"
+msgstr "لوحة الألوان الافتراضية"
+
+msgid "Select Default Palette"
+msgstr "اختيار لوحة الألوان الافتراضية"
+
+msgid "Default Patterns"
+msgstr "الأنماط الافتراضية"
+
+msgid "Select Default Patterns File"
+msgstr "اختيار ملف الأنماط الافتراضية"
+
+msgid "Default CSS"
+msgstr "CSS الافتراضي"
+
+msgid "Select Default CSS File"
+msgstr "اختيار ملف CSS الافتراضي"
+
+msgid "Default Theme"
+msgstr "السمة الافتراضية"
+
+msgid "Select Default Theme File"
+msgstr "اختيار ملف السمة الافتراضية"
+
+msgid "Status Bar"
+msgstr "شريط الحالة"
+
+msgid "Canvas Geometry"
+msgstr "هندسة اللوحة"
+
+msgid "Cursor X,Y"
+msgstr "المؤشر X,Y"
+
+msgid "Pixel [I] {RGB}"
+msgstr "البكسل [I] {RGB}"
+
+msgid "Selection Geometry"
+msgstr "هندسة التحديد"
+
+msgid "Undo / Redo"
+msgstr "تراجع / إعادة"
+
+msgid "Tablet"
+msgstr "اللوح الرقمي"
+
+msgid "Device Settings"
+msgstr "إعدادات الجهاز"
+
+msgid "Configure Device"
+msgstr "ضبط الجهاز"
+
+msgid "Tool Variable"
+msgstr "متغير الأداة"
+
+msgid "Flow"
+msgstr "التدفق"
+
+msgid "Test Area"
+msgstr "منطقة الاختبار"
+
+msgid "Factor"
+msgstr "العامل"
+
+msgid "This key is builtin"
+msgstr "هذا المفتاح مدمج"
+
+#, c-format
+msgid "This key is mapped to:\n\"%s\""
+msgstr "هذا المفتاح مرتبط بـ:\n\"%s\""
+
+msgid "Remap"
+msgstr "إعادة الربط"
+
+msgid "Keyboard Shortcuts"
+msgstr "اختصارات لوحة المفاتيح"
+
+msgid "Frames"
+msgstr "الإطارات"
+
+msgid "Palette Shifter"
+msgstr "مبدّل لوحة الألوان"
+
+msgid "Start"
+msgstr "بداية"
+
+msgid "Finish"
+msgstr "نهاية"
+
+msgid "Fix Palette"
+msgstr "تثبيت لوحة الألوان"
+
+msgid "Configure File Actions"
+msgstr "ضبط إجراءات الملفات"
+
+msgid "Command"
+msgstr "الأمر"
+
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "أُبلغ عن الخطأ %i عند محاولة تشغيل %s"
+
+msgid "I am unable to find the documentation.  Either you need to download the mtPaint Handbook from the web site and install it, or you need to set the correct location in the Preferences window."
+msgstr "تعذّر العثور على التوثيق. إمّا أن تنزّل كتيّب mtPaint من الموقع وتثبّته، أو أن تضبط الموقع الصحيح في نافذة التفضيلات."
+
+msgid "There was a problem running the HTML browser.  You need to set the correct program name in the Preferences window."
+msgstr "حدثت مشكلة في تشغيل متصفح HTML. يجب ضبط اسم البرنامج الصحيح في نافذة التفضيلات."
+
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "الخيط المساعد لا يستجيب. احفظ عملك وأنهِ البرنامج."
+
+msgid "RGB Cube"
+msgstr "مكعب RGB"
+
+msgid "By image channel"
+msgstr "حسب قناة الصورة"
+
+msgid "Progressive tolerance"
+msgstr "التسامح التدريجي"
+
+msgid "Fill settings"
+msgstr "إعدادات التعبئة"
+
+msgid "Respect opacity mode"
+msgstr "احترام وضع العتامة"
+
+msgid "Smudge settings"
+msgstr "إعدادات التمويه"
+
+msgid "Aligned"
+msgstr "محاذى"
+
+msgid "Clone settings"
+msgstr "إعدادات الاستنساخ"
+
+msgid "By selection channel"
+msgstr "حسب قناة التحديد"
+
+msgid "Lasso settings"
+msgstr "إعدادات الحبل"
+
+msgid "Brush spacing"
+msgstr "تباعد الفرشاة"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "Colour"
+msgstr "اللون"
+
+msgid "Saturate More"
+msgstr "زيادة التشبع"
+
+msgid "Multiply"
+msgstr "ضرب"
+
+msgid "Divide"
+msgstr "قسمة"
+
+msgid "Dodge"
+msgstr "تفتيح"
+
+msgid "Burn"
+msgstr "حرق"
+
+msgid "Hard Light"
+msgstr "ضوء قوي"
+
+msgid "Soft Light"
+msgstr "ضوء ناعم"
+
+msgid "Difference"
+msgstr "الفرق"
+
+msgid "Darken"
+msgstr "تغميق"
+
+msgid "Lighten"
+msgstr "تفتيح"
+
+msgid "Grain Extract"
+msgstr "استخراج الحبيبات"
+
+msgid "Grain Merge"
+msgstr "دمج الحبيبات"
+
+msgid "Blend mode"
+msgstr "وضع المزج"
+
+msgid "Continuous Mode"
+msgstr "الوضع المستمر"
+
+msgid "Opacity Mode"
+msgstr "وضع العتامة"
+
+msgid "Tint Mode"
+msgstr "وضع التلوين"
+
+msgid "Tint +-"
+msgstr "تلوين +-"
+
+msgid "Blend Mode"
+msgstr "وضع المزج"
+
+msgid "Disable All Masks"
+msgstr "تعطيل كل الأقنعة"
+
+msgid "Gradient Mode"
+msgstr "وضع التدرج"
+
+msgid "Settings Toolbar"
+msgstr "شريط الإعدادات"
+
+msgid "Cut"
+msgstr "قص"
+
+msgid "Copy"
+msgstr "نسخ"
+
+msgid "Paste"
+msgstr "لصق"
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Redo"
+msgstr "إعادة"
+
+msgid "Pan Window"
+msgstr "نافذة التحريك"
+
+msgid "More..."
+msgstr "المزيد..."
+
+msgid "Paint"
+msgstr "رسم"
+
+msgid "Shuffle"
+msgstr "خلط"
+
+msgid "Flood Fill"
+msgstr "تعبئة بالفيض"
+
+msgid "Straight Line"
+msgstr "خط مستقيم"
+
+msgid "Smudge"
+msgstr "تمويه"
+
+msgid "Clone"
+msgstr "استنساخ"
+
+msgid "Make Selection"
+msgstr "إنشاء تحديد"
+
+msgid "Polygon Selection"
+msgstr "تحديد مضلع"
+
+msgid "Place Gradient"
+msgstr "وضع تدرج"
+
+msgid "Lasso Selection"
+msgstr "تحديد بالحبل"
+
+msgid "Ellipse Outline"
+msgstr "مخطط القطع الناقص"
+
+msgid "Filled Ellipse"
+msgstr "قطع ناقص ممتلئ"
+
+msgid "Outline Selection"
+msgstr "مخطط التحديد"
+
+msgid "Fill Selection"
+msgstr "ملء التحديد"
+
+msgid "Flip Selection Vertically"
+msgstr "قلب التحديد عمودياً"
+
+msgid "Flip Selection Horizontally"
+msgstr "قلب التحديد أفقياً"
+
+msgid "Rotate Selection Clockwise"
+msgstr "تدوير التحديد مع عقارب الساعة"
+
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "تدوير التحديد عكس عقارب الساعة"
+
+msgid "Browse"
+msgstr "استعراض"
+
+msgid "New key ..."
+msgstr "مفتاح جديد ..."
+
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' لا يطابق أي عنصر واجهة"
+
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "القيمة '%s' لا تناسب عنصر الواجهة '%s'"
+
+msgid "About"
+msgstr "حول"
+
+msgid "No font selected"
+msgstr "لم يُحدَّد أي خط"
+
+msgid "Left"
+msgstr "يسار"
+
+msgid "Right"
+msgstr "يمين"
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "جودة حفظ AVIF (100=عالية)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "سرعة AVIF (0=بطيء/الأفضل)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "جودة حفظ JPEG XL (100=عالية)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "جهد JPEG XL (1=سريع، 9=الأفضل)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "ضبط تلقائي (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "حذف الطبقة/الطبقات"
+
+msgid "Composite to New Layer"
+msgstr "تركيب في طبقة جديدة"
+
+msgid "Save Composite Image ..."
+msgstr "حفظ الصورة المركّبة ..."
+
+msgid "Remove All Layers"
+msgstr "إزالة كل الطبقات"
+
+msgid "Please save the image to a file first"
+msgstr "يرجى حفظ الصورة في ملف أولاً"
+
+msgid "CMYK profile paths are not configured.\nSet them in Preferences, under the \"Paths\" tab."
+msgstr "لم تُضبط مسارات ملفات تعريف CMYK.\nاضبطها في التفضيلات، ضمن تبويب \"المسارات\"."
+
+#, c-format
+msgid "CMYK export failed: %s"
+msgstr "فشل تصدير CMYK: %s"
+
+msgid "unknown error"
+msgstr "خطأ غير معروف"
+
+#, c-format
+msgid "Exported to: %s"
+msgstr "تم التصدير إلى: %s"
+
+msgid "Success"
+msgstr "نجاح"
+
+msgid "//Export CMYK"
+msgstr "//تصدير CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///إدراكي ..."
+
+msgid "///Relative ..."
+msgstr "///نسبي ..."
+
+msgid "///Grayscale ..."
+msgstr "///تدرجات الرمادي ..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//إظهار شريط الأوضاع"
+
+msgid "//Show Effects Bar"
+msgstr "//إظهار شريط التأثيرات"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//إظهار أزرار القلب/التدوير"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//إظهار أزرار القنوات (RGB/ألفا)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//إظهار أزرار القنوات (التحديد/القناع)"
+
+msgid "//Show Settings && Layers"
+msgstr "//إظهار الإعدادات && الطبقات"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//ضبط تلقائي (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "الإعدادات && الطبقات"
+
+msgid "Show tile grid"
+msgstr "إظهار شبكة البلاطات"
+
+msgid "Max (L∞)"
+msgstr "الأقصى (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "إقليدي (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "التحديد فقط (تبقى الصورة RGB)"
+
+msgid "Gradient shape"
+msgstr "شكل التدرج"
+
+msgid "Gradient fill"
+msgstr "تعبئة بتدرج"
+
+msgid "Gradient length"
+msgstr "طول التدرج"
+
+msgid "Fixed position"
+msgstr "موضع ثابت"
+
+msgid "Gradient colours"
+msgstr "ألوان التدرج"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "منطقة التدرج المسطحة"
+
+msgid "Gradient band width"
+msgstr "عرض نطاق التدرج"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "طول التدرج (بالدرجات للأشكال الزاوية)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "عرض نطاق يتكرر، عندما تتكرر التعبئة أو تنعكس"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "طول اللون A الخالص قبل بدء التدرج"
+
+msgid "Opacity start"
+msgstr "بداية العتامة"
+
+msgid "Opacity end"
+msgstr "نهاية العتامة"
+
+msgid "Adapt"
+msgstr "تكييف"
+
+msgid "Latvian"
+msgstr "اللاتفية"
+
+msgid "Save Quality (100=High)"
+msgstr "جودة الحفظ (100=عالية)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "سرعة المرمّز (0=بطيء/الأفضل، 10=سريع)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "جهد المرمّز (1=سريع، 9=بطيء/الأفضل)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "تصدير CMYK: ملف ICC المصدر"
+
+msgid "Select Source ICC Profile"
+msgstr "اختيار ملف ICC المصدر"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "تصدير CMYK: ملف ICC لـ CMYK"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "اختيار ملف ICC الوجهة لـ CMYK"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "تصدير CMYK: ملف ICC لتدرجات الرمادي"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "اختيار ملف ICC الوجهة لتدرجات الرمادي"
+
+#, c-format
+msgid "View: %d%%"
+msgstr "العرض: %d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "قيمة القناة"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "وضع التدرج: تستخدم أدوات الرسم والتعبئة التدرج (نقر أيمن: الإعدادات)"
+
+msgid "Edit Image"
+msgstr "تحرير الصورة"
+
+msgid "Hide Image"
+msgstr "إخفاء الصورة"
+
+msgid "Edit Alpha"
+msgstr "تحرير ألفا"
+
+msgid "Disable Alpha"
+msgstr "تعطيل ألفا"
+
+msgid "Edit Selection"
+msgstr "تحرير التحديد"
+
+msgid "Disable Selection"
+msgstr "تعطيل التحديد"
+
+msgid "Edit Mask"
+msgstr "تحرير القناع"
+
+msgid "Disable Mask"
+msgstr "تعطيل القناع"
+
+msgid "Layer opacity"
+msgstr "عتامة الطبقة"
+
+msgid "Tool size"
+msgstr "حجم الأداة"
+
+msgid "Tool flow"
+msgstr "تدفق الأداة"
+
+msgid "Tool opacity"
+msgstr "عتامة الأداة"
+
+msgid "Alpha channel transparency"
+msgstr "شفافية قناة ألفا"
+
+msgid "Selection channel transparency"
+msgstr "شفافية قناة التحديد"
+
+msgid "Protection channel transparency"
+msgstr "شفافية قناة الحماية"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "أُنشئت الإطارات في سجل التراجع (غير معروضة على الشاشة). لحفظها كملفات صور، استخدم ملف -> تصدير صور التراجع ..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "ثبّت منطقة اللصق أو ألغِها أولاً"
+
+msgid "//Polygon from Channel"
+msgstr "//مضلع من قناة"
+
+msgid "///Selection"
+msgstr "///التحديد"
+
+msgid "///Alpha"
+msgstr "///ألفا"
+
+msgid "///Mask"
+msgstr "///القناع"
+
+#, c-format
+msgid "There is no %s channel"
+msgstr "لا توجد قناة %s"
+
+#, c-format
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "ليس في القناة %s مساحة كبيرة بما يكفي لإنشاء مضلع"
+
+#, c-format
+msgid "The %s channel is empty"
+msgstr "القناة %s فارغة"
+
+#, c-format
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "تم تحويل أكبر مساحة في القناة %s فقط: تم تجاهل المساحات الأخرى"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "تدرجات الرمادي (بتصحيح غاما)"
+
+msgid "Unsharp Mask ..."
+msgstr "قناع عدم الحدّة ..."
+
+msgid "Gaussian Blur ..."
+msgstr "ضبابية غاوسية ..."
+
+msgid "Dilate"
+msgstr "تمدد"
+
+msgid "Erode"
+msgstr "تآكل"
+
+msgid "//Save Current Image"
+msgstr "//حفظ الصورة الحالية"
+
+msgid "//Save Current Image As ..."
+msgstr "//حفظ الصورة الحالية باسم ..."
+
+msgid "//Save Current Composition"
+msgstr "//حفظ التركيب الحالي"
+
+msgid "//Save Current Composition As ..."
+msgstr "//حفظ التركيب الحالي باسم ..."
+
+msgid "Save Current Image"
+msgstr "حفظ الصورة الحالية"
+
+msgid "Save Composition"
+msgstr "حفظ التركيب"
+
+msgid "Square brush"
+msgstr "فرشاة مربعة"
+
+msgid "Round brush"
+msgstr "فرشاة دائرية"
+
+msgid "Spray brush"
+msgstr "فرشاة رش"
+
+msgid "Diagonal lines brush"
+msgstr "فرشاة خطوط قطرية"
+
+msgid "Arrow head size"
+msgstr "حجم رأس السهم"
+
+msgid "Tolerance"
+msgstr "التسامح"
+
+msgid "//Show Tile Grid"
+msgstr "//إظهار شبكة البلاطات"
+
+msgid "Backward diagonal lines brush"
+msgstr "فرشاة خطوط قطرية معكوسة"
+
+msgid "Horizontal lines brush"
+msgstr "فرشاة خطوط أفقية"
+
+msgid "Vertical lines brush"
+msgstr "فرشاة خطوط عمودية"
+
+msgid "Right-click for other directions"
+msgstr "انقر بزر الفأرة الأيمن لاتجاهات أخرى"
+
+msgid "Pattern A"
+msgstr "النمط A"
+
+msgid "Pattern B"
+msgstr "النمط B"
+
+msgid "//Animation Editor ..."
+msgstr "//محرر الرسوم المتحركة ..."
+
+msgid "Animation"
+msgstr "الرسوم المتحركة"
+
+#, c-format
+msgid "Frame %i / %i  -  %i ms"
+msgstr "الإطار %i / %i  -  %i م‌ث"
+
+#, c-format
+msgid "%i frames, %.2f s"
+msgstr "%i إطارات، %.2f ث"
+
+msgid "Delay (ms)"
+msgstr "التأخير (م‌ث)"
+
+msgid "Include background"
+msgstr "تضمين الخلفية"
+
+msgid "Loop"
+msgstr "تكرار"
+
+msgid "All delays (ms)"
+msgstr "كل التأخيرات (م‌ث)"
+
+msgid "Export animated WebP ..."
+msgstr "تصدير WebP متحرك ..."
+
+msgid "Export animated WebP"
+msgstr "تصدير WebP متحرك"
+
+msgid "Play / Pause"
+msgstr "تشغيل / إيقاف مؤقت"
+
+msgid "Previous frame"
+msgstr "الإطار السابق"
+
+msgid "Next frame"
+msgstr "الإطار التالي"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "يلزم وجود طبقتين على الأقل لإنشاء رسوم متحركة"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "هذا الإصدار لا يدعم WebP المتحرك (مكتبة libwebpmux مفقودة)"
+
+#, c-format
+msgid "Exporting frame %i / %i"
+msgstr "جارٍ تصدير الإطار %i / %i"
+
+msgid "Animation saved"
+msgstr "تم حفظ الرسوم المتحركة"
+
+msgid "Export ..."
+msgstr "تصدير ..."
+
+msgid "Export animation"
+msgstr "تصدير الرسوم المتحركة"
+
+msgid "Unable to save file"
+msgstr "تعذّر حفظ الملف"
+
+#, c-format
+msgid "Transition after frame %i:"
+msgstr "الانتقال بعد الإطار %i:"
+
+msgid "Cross-fade"
+msgstr "تلاشٍ متقاطع"
+
+msgid "Move"
+msgstr "حركة"
+
+msgid "Move + fade"
+msgstr "حركة + تلاشٍ"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "التلاشي: يتلاشى هذا الإطار بينما يظهر التالي تدريجياً. الحركة: ينتقل هذا الإطار إلى موضع الإطار التالي وعتامته"
+
+msgid "Number of in-between images"
+msgstr "عدد الصور البينية"
+
+msgid "images"
+msgstr "صور"
+
+msgid "Apply to all"
+msgstr "تطبيق على الكل"
+
+#, c-format
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "الإطار %i / %i (+%i/%i)  -  %i م‌ث"
+
+msgid "One layer per image"
+msgstr "طبقة لكل صورة"
+
+msgid "Layers stay"
+msgstr "تبقى الطبقات"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "طبقة لكل صورة: كل طبقة هي صورة واحدة من الرسوم المتحركة. تبقى الطبقات: تصل الطبقات واحدة تلو الأخرى، أو معاً، وتبقى في مكانها"
+
+#, c-format
+msgid "Image %i / %i  -  %i ms"
+msgstr "الصورة %i / %i  -  %i م‌ث"
+
+#, c-format
+msgid "Layer %i:"
+msgstr "الطبقة %i:"
+
+msgid "Starts at image"
+msgstr "تبدأ عند الصورة"
+
+msgid "Image where this layer starts to move"
+msgstr "الصورة التي تبدأ عندها هذه الطبقة بالحركة"
+
+msgid "No. of images"
+msgstr "عدد الصور"
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "عدد الصور التي تستغرقها الحركة؛ 0 = تظهر دفعة واحدة"
+
+msgid "Comes from"
+msgstr "تأتي من"
+
+msgid "From the left, outside the picture"
+msgstr "من اليسار، خارج الصورة"
+
+msgid "From the right, outside the picture"
+msgstr "من اليمين، خارج الصورة"
+
+msgid "From the top, outside the picture"
+msgstr "من الأعلى، خارج الصورة"
+
+msgid "From the bottom, outside the picture"
+msgstr "من الأسفل، خارج الصورة"
+
+msgid "Start position"
+msgstr "موضع البداية"
+
+msgid "Opacity %"
+msgstr "العتامة %"
+
+msgid "Opacity at the start"
+msgstr "العتامة عند البداية"
+
+msgid "No movement"
+msgstr "بلا حركة"
+
+msgid "Total images"
+msgstr "إجمالي الصور"
+
+msgid "Length of the animation"
+msgstr "مدة الرسوم المتحركة"
+
+msgid "Delay of each image (ms)"
+msgstr "تأخير كل صورة (م‌ث)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "العتامة عند البداية؛ إذا ساوت عتامة الطبقة نفسها فلا يوجد تلاشٍ"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "إزالة موضع البداية؛ يبقى إعداد العتامة"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "العتامة عند الوصول: عتامة الطبقة نفسها، وتظهر أيضاً في نافذة الطبقات"
+
+msgid "Arrival"
+msgstr "الوصول"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "مدة كل صورة بالميلي ثانية"
+
+msgid "Enters from"
+msgstr "تدخل من"
+
+msgid "Opacity at the start of the movement"
+msgstr "العتامة عند بداية الحركة"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "الموضع عند الوصول: موضع الطبقة نفسه، ويظهر أيضاً في نافذة الطبقات"
+
+msgid "Play this layer"
+msgstr "تشغيل هذه الطبقة"
+
+msgid "Play this frame"
+msgstr "تشغيل هذا الإطار"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "تشغيل حركة الطبقة المحددة فقط، على الصور المخصصة لها"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "تشغيل الإطار المحدد وانتقاله فقط، طوال مدته الخاصة"
+
+msgid "Selected layer only"
+msgstr "الطبقة المحددة فقط"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "للمعاينة فقط: إخفاء الطبقات الأخرى (يبقى خيار الخلفية ساري المفعول). لا تتأثر عمليات التصدير"
+
+#, c-format
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "الصورة %i / %i  -  %i م‌ث  -  المجموع %.2f ث"
+
+#, c-format
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "الإطار %i / %i (+%i/%i)  -  %i م‌ث  -  %i صور، %.2f ث"
+
+#, c-format
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "الإطار %i / %i  -  %i م‌ث  -  %i صور، %.2f ث"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "مفعّل: تشغيل حركة الطبقة المحددة فقط، على الصور المخصصة لها (تتكرر إذا كان «تكرار» محدداً). متوقف: إيقاف"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "مفعّل: تشغيل الإطار المحدد وانتقاله فقط، طوال مدته الخاصة (يتكرر إذا كان «تكرار» محدداً). متوقف: إيقاف"
+
+#, c-format
+msgid "Animation (%i x %i px)"
+msgstr "الرسوم المتحركة (%i × %i بكسل)"
+
+#, c-format
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "الطبقة %i  -  الصورة %i: X %i، Y %i، العتامة %i %%"
+
+#, c-format
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "الطبقة %i%s  -  الصورة %i: لم تصل بعد"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "بدء المحاكاة، الإطار البرتقالي هو الرسوم المتحركة"
+
+#, c-format
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i × %i بكسل"
+
+#, c-format
+msgid "Point %i"
+msgstr "النقطة %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "نقطة وسيطة: تمر الطبقة بها عند الصورة المحددة"
+
+msgid "Image where the layer is on this point"
+msgstr "الصورة التي تكون فيها الطبقة عند هذه النقطة"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "إزالة موضع البداية والنقاط الوسيطة، وتوسيط الطبقة على الطبقة 0، وإعادة العتامة والتكبير إلى 100"
+
+msgid "Quality"
+msgstr "الجودة"
+
+msgid "Colours (4 to 256)"
+msgstr "الألوان (من 4 إلى 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "الألوان (0 = الكل، وإلا من 4 إلى 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "صورة مثالية، وملف أثقل. بلا تحديد: ملف أصغر مع بعض الفقد"
+
+msgid "Fewer colours give a smaller file"
+msgstr "عدد ألوان أقل يعطي ملفاً أصغر"
+
+msgid "Dithering"
+msgstr "التنقيط"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "ينعّم التدرجات بنمط ثابت؛ ويصبح الملف أثقل قليلاً"
+
+msgid "Zoom %"
+msgstr "التكبير %"
+
+#, c-format
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "الطبقة %i  -  الصورة %i: X %i، Y %i، العتامة %i %%، التكبير %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "التكبير عند بداية الحركة، حول مركز الطبقة (100 = حجمها)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "التكبير عند الوصول، حول مركز الطبقة؛ وتحتفظ الطبقة بهذا الحجم بعد ذلك (100 = حجمها)"
+
+msgid "Start position (centre of the layer)"
+msgstr "موضع البداية (مركز الطبقة)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "الموضع عند الوصول (مركز الطبقة): هو موضع الطبقة نفسه، وتعرض نافذة الطبقات زاويتها العلوية اليسرى"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "للمعاينة فقط: إخفاء الطبقات الأخرى باستثناء الخلفية. لا تتأثر عمليات التصدير"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "الطبقة 0  -  خلفية الرسوم المتحركة: لا شيء لتحريكه هنا"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "الإطار 1 هو الطبقة 0، مرجع الرسوم المتحركة: لا شيء لضبطه هنا"
+
+#, c-format
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "الإطار %i  -  موضع طبقته وعتامتها وتكبيرها"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "الموضع (مركز الطبقة)؛ وتعرض نافذة الطبقات زاويتها العلوية اليسرى"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "عتامة الطبقة، وتظهر أيضاً في نافذة الطبقات"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "التكبير حول مركز الطبقة (100 = حجمها)"
+
+#, c-format
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "الصورة %i / %i  -  %i م‌ث (%.1f إطار/ث)  -  المجموع %.2f ث"
+
+#, c-format
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "الطبقة %i%s  -  الصورة %i: X %i، Y %i، العتامة %i %%، التكبير %i %%  -  %.1f إطار/ث"
+
+msgid "Colours (0 = all)"
+msgstr "الألوان (0 = الكل)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "خوارزمية لوحة الألوان. Wu: سريعة. PNN: بطيئة، جودة أفضل. Max-Min: الأفضل للوحات الصغيرة والتنقيط"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//محرر الرسوم المتحركة: تبقى الطبقات ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//محرر الرسوم المتحركة: طبقة لكل صورة ..."
+
+msgid "Play from the start"
+msgstr "التشغيل من البداية"
+
+msgid "Fixed background"
+msgstr "خلفية ثابتة"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "تبقى الطبقة 0 تحت كل صورة طوال الرسوم المتحركة. وتبدأ الرسوم المتحركة حينئذٍ بالطبقة 1"
+
+msgid "Centre the layer on layer 0"
+msgstr "توسيط الطبقة على الطبقة 0"
+
+msgid "Initial"
+msgstr "الأولي"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "إعادة الطبقة إلى ما كانت عليه عند فتح المحرر أول مرة"
+
+#, c-format
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "الإطار %i  -  صورة الانتقال %i / %i (قيم هذه الصورة)"
+
+#, c-format
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "الطبقة %i / %i (+%i/%i، %i %%)  -  الصورة %i / %i  -  %i م‌ث (%.1f إطار/ث)  -  المجموع %.2f ث"
+
+#, c-format
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "الطبقة %i / %i  -  الصورة %i / %i  -  %i م‌ث (%.1f إطار/ث)  -  المجموع %.2f ث"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "هل تريد إعادة كل طبقة إلى قيمها الابتدائية (في الوسط، عتامة 100، تكبير 100، بلا انتقال)؟"
+
+msgid "Reset all"
+msgstr "إعادة ضبط الكل"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "إعادة كل طبقة إلى قيمها الابتدائية: في الوسط، عتامة 100، تكبير 100، بلا انتقال"
+
+msgid "Give this delay to every frame"
+msgstr "إعطاء هذا التأخير لكل إطار"
+
+msgid "Transition"
+msgstr "الانتقال"
+
+#, c-format
+msgid "after frame %i:"
+msgstr "بعد الإطار %i:"
+
+msgid "Save animation"
+msgstr "حفظ الرسوم المتحركة"
+
+msgid "Higher quality gives a heavier file"
+msgstr "الجودة الأعلى تعطي ملفاً أثقل"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "الفيديو لا يتكرر من تلقاء نفسه: تُعاد الرسوم المتحركة بهذا العدد من المرات"
+
+msgid "White background"
+msgstr "خلفية بيضاء"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0: ألوان كاملة. وإلا لوحة واحدة مشتركة لكل الصور (مظهر رسومي؛ الملف ليس أخف)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "يمزج ألوان اللوحة لمحاكاة الألوان الأخرى، على حساب نمط مرئي وفيديو أثقل بنحو ثلاث مرات"
+
+msgid "Free"
+msgstr "حر"
+
+msgid "Google Ads GIF"
+msgstr "GIF لإعلانات Google"
+
+msgid "IAB 15 s max"
+msgstr "IAB بحد أقصى 15 ث"
+
+msgid "Smooth (25 fps)"
+msgstr "سلس (25 إطاراً/ث)"
+
+msgid "Format"
+msgstr "التنسيق"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "تأخير الرسوم المتحركة ومدتها لتنسيق إعلاني شائع. يبيّن سطر المعلومات متى تتجاوز الرسوم المتحركة ما يسمح به التنسيق"
+
+#, c-format
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  أكثر من %i ث المسموح بها في التنسيق"
+
+#, c-format
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "تم حفظ الرسوم المتحركة  -  %i كيلوبايت: أعلى من 150 كيلوبايت المطلوبة عادة للافتات الإعلانية"
+
+msgid "Play from the first image / Pause"
+msgstr "التشغيل من الصورة الأولى / إيقاف مؤقت"
+
+msgid "Ordered (stable)"
+msgstr "منتظم (مستقر)"
+
+msgid "Print effect (stable)"
+msgstr "تأثير الطباعة (مستقر)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg (قد يومض)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki (قد يومض)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "يحاكي التنقيط الألوان الناقصة بنقاط. النمط المنتظم وتأثير الطباعة يحافظان على نمط ثابت. أما Floyd-Steinberg وStucki وAtkinson وBurkes وSierra Lite فتنشر الخطأ: وحيث تتغير الصورة تتحرك النقاط وقد تومض الرسوم المتحركة. يجعل التنقيط الملفات أثقل، وقد يبلغ الفيديو ثلاثة أضعاف"
+
+msgid "//Show Animation Buttons"
+msgstr "//إظهار أزرار الرسوم المتحركة"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "محرر الرسوم المتحركة: طبقة لكل صورة"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "محرر الرسوم المتحركة: تبقى الطبقات"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "هل تريد إعادة كل طبقة إلى قيمها الابتدائية (بلا حركة، صورة لكل طبقة، في الوسط، عتامة 100، تكبير 100)؟"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "إعادة كل طبقة إلى قيمها الابتدائية: بلا حركة، صورة لكل طبقة، في الوسط، عتامة 100، تكبير 100. ويعود التنسيق إلى «حر»"
+
+msgid "ms"
+msgstr "م‌ث"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "المسار نفسه بالميلي ثانية (الصور × التأخير)؛ مقرّب إلى عدد صحيح من الصور"
+
+msgid "Image delay"
+msgstr "تأخير الصورة"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "تأخير كل صورة من هذا المسار بالميلي ثانية. وحيث تتداخل عدة مسارات يُستخدم أقصر تأخير"
+
+msgid "How the durations are calculated"
+msgstr "كيف تُحسب المدد"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "الرسوم المتحركة سلسلة من الصور. تبقى كل صورة على الشاشة مدة معينة هي تأخيرها. والمدة الإجمالية هي مجموع هذه التأخيرات."
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "كل طبقة هي صورة واحدة. تضبط تأخير كل صورة («كل التأخيرات» يعطي التأخير نفسه للجميع). المدة الإجمالية = عدد الطبقات × التأخير. مثال: 7 صور × 250 م‌ث = 1.75 ث."
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "تصل الطبقات وتتحرك على عدة صور. تضبط العدد الإجمالي للصور وتأخير كل صورة، ولكل طبقة صورة البداية وعدد صور مسارها. المدة الإجمالية = إجمالي الصور × التأخير. مثال: 120 صورة × 250 م‌ث = 30 ث."
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "يمكن أن يكون لكل طبقة تأخيرها الخاص. وحيث تتحرك عدة طبقات في الوقت نفسه تأخذ الصورة أقصر تأخير، لتبقى أسرع حركة سلسة. أما الصور التي لا تتحرك فيها أي طبقة فتحتفظ بالتأخير العام."
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "تغيير الإجمالي لا يضيف أو يزيل إلا هامشاً بعد آخر طبقة: لا تُحرَّك الطبقات، إلا إذا كان الإجمالي الجديد سيقتطع منها."
+
+msgid "Ad formats"
+msgstr "التنسيقات الإعلانية"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "التنسيق لا يضبط إلا قيماً. طبقة لكل صورة: يضبط التأخير، وعدد الصور هو عدد الطبقات. تبقى الطبقات: يضبط التأخير والإجمالي، وتتوزع الطبقات بالتناسب على هذه المدة. وتغيير إحدى هذه القيم بعد ذلك يعيد التنسيق إلى «حر»."
+
+msgid "//Animation Help ..."
+msgstr "//مساعدة الرسوم المتحركة ..."
+
+msgid "Help on the Animation window"
+msgstr "مساعدة نافذة الرسوم المتحركة"
+
+msgid "Ordered (Bayer)"
+msgstr "منتظم (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson (قد يومض)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes (قد يومض)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite (قد يومض)"
+
+msgid "All visible layers"
+msgstr "كل الطبقات المرئية"
+
+msgid "Selected layers"
+msgstr "الطبقات المحددة"
+
+msgid "//Undo Batch"
+msgstr "//التراجع عن الدفعة"
+
+msgid "//Redo Batch"
+msgstr "//إعادة الدفعة"
+
+msgid "Convert To RGB"
+msgstr "تحويل إلى RGB"
+
+msgid "Convert to RGB"
+msgstr "تحويل إلى RGB"
+
+msgid "Common palette"
+msgstr "لوحة ألوان مشتركة"
+
+msgid "Individual palette"
+msgstr "لوحة ألوان فردية"
+
+msgid "Palette of selected layers"
+msgstr "لوحة ألوان الطبقات المحددة"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "تم تخطي بعض الطبقات المرئية: العملية لا تنطبق على نوعها."
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "تعذّر بناء لوحة ألوان مشتركة: عدد الألوان كبير جداً للتحويل الدقيق."
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "يجب أن يكون مصدر وضع المزج «عادي» لملء كل الطبقات."
+
+msgid "Show the image of this row in the viewer"
+msgstr "إظهار صورة هذا الصف في العارض"
+
+msgid "Sound"
+msgstr "الصوت"
+
+msgid "Sound track"
+msgstr "المسار الصوتي"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "الصوت المضاف إلى الفيديو (mp3 وogg وwav وflac وm4a ...)؛ وافتراضياً المسار الصوتي للمونتاج إن وُجد"
+
+msgid "No sound"
+msgstr "بلا صوت"
+
+msgid "Offset (ms)"
+msgstr "الإزاحة (م‌ث)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "موجبة: يبدأ الصوت بعد الفيديو. سالبة: يُتخطى بداية الصوت"
+
+msgid "Fade-out (ms)"
+msgstr "التلاشي التدريجي (م‌ث)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "يتلاشى الصوت تدريجياً في نهاية الفيديو"
+
+msgid "Loop the sound"
+msgstr "تكرار الصوت"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "إذا كان الصوت أقصر من الفيديو فإنه يبدأ من جديد. وإلا يتبعه صمت؛ أما الصوت الأطول فيُقطع دائماً"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "يلزم ffmpeg وffprobe لفتح فيديو"
+
+msgid "Cannot read this video"
+msgstr "تعذّرت قراءة هذا الفيديو"
+
+msgid "Open a video"
+msgstr "فتح فيديو"
+
+#, c-format
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i × %i، %.2f صورة/ث، %.2f ث"
+
+msgid "Start (s)"
+msgstr "البداية (ث)"
+
+msgid "End (s)"
+msgstr "النهاية (ث)"
+
+msgid "Maximum width (0 = original)"
+msgstr "أقصى عرض (0 = الأصلي)"
+
+msgid "One image out of"
+msgstr "صورة واحدة من كل"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "أقصى عرض للصور. وإذا بُلغ حد الذاكرة يُخفَّض عدد الصور"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "الاحتفاظ بصورة واحدة من كل هذا العدد. ويحدد الحد الأدنى حد الطبقات والذاكرة"
+
+#, c-format
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "مقتطف: %.2f ث بمعدل %.2f صورة/ث = %i صورة. يُحتفظ بصورة واحدة من كل %i: %i طبقة، بتأخير %i م‌ث لكل طبقة"
+
+msgid "The end must be after the start"
+msgstr "يجب أن تكون النهاية بعد البداية"
+
+msgid "ffmpeg could not extract the images"
+msgstr "تعذّر على ffmpeg استخراج الصور"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "مع تحديد «الطبقة المحددة فقط»، اسحب الطبقة إلى هنا عندما تكون الصورة المعروضة صفاً من الجدول (البداية، النقاط، الوصول)"
+
+msgid "Show the others, faded"
+msgstr "إظهار الأخرى باهتة"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "يُظهر الطبقات الأخرى باهتة لمساعدتك في وضع الطبقة المحددة. ولا يمكن تحديدها أو تحريكها هنا"
+
+msgid "Proportional (sizes and positions)"
+msgstr "متناسب (الأحجام والمواضع)"
+
+msgid "Disappears after image"
+msgstr "تختفي بعد الصورة"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "آخر صورة تظهر فيها الطبقة، ثم تختفي دفعة واحدة؛ 0 = تبقى حتى النهاية. لا يمكن أن تسبق نهاية حركتها"
+
+#, c-format
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "الطبقة %i%s  -  الصورة %i: اختفت"
+
+msgid "Short 3 s (10 fps)"
+msgstr "قصير 3 ث (10 إطارات/ث)"
+
+msgid "Light (12 fps)"
+msgstr "خفيف (12 إطاراً/ث)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "عرض شرائح (ثانية واحدة لكل صورة)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "تصل كل طبقة ثم تبقى على الشاشة حتى نهاية الرسوم المتحركة. وعند ضبط «تختفي بعد الصورة» تظهر حتى تلك الصورة شاملةً ثم تختفي دفعة واحدة؛ ولا يمكن أن تختفي قبل نهاية حركتها. 0 تعني أنها تبقى حتى النهاية."
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "لكل طبقة تكبير عند بداية حركتها وتكبير عند الوصول (بالنسبة المئوية، حول مركز الطبقة)، ونقطتان وسيطتان اختياريتان. وتكبير «طبقة لكل صورة» وتكبير «تبقى الطبقات» مستقلان: يحتفظ كل وضع بقيمه الخاصة عند التبديل بينهما."
+
+msgid "Space starts or stops the playback."
+msgstr "مفتاح المسافة يبدأ التشغيل أو يوقفه."
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "يحفظ الزر + بجانب القائمة التأخير والمدة الحاليين (التأخير فقط في «طبقة لكل صورة») تحت اسم تختاره؛ ثم يظهر التنسيق في القائمة. ويحذف الزر - التنسيق الخاص المحدد."
+
+msgid "Heavy animations"
+msgstr "الرسوم المتحركة الثقيلة"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "بعد فك الترميز، تشغل كل صورة ما يساوي العرض × الارتفاع × 4 بايتات من الذاكرة في العارض الذي يشغّلها. وقد تكون الرسوم المتحركة الكبيرة (مثلاً 1500 × 833 بكسل على 125 صورة، أي نحو 600 ميغابايت) بطيئة التحميل أو توقف بعض العارضات. ويؤدي تصغير حجم الصورة (صورة > تحجيم اللوحة، مع تحديد «متناسب») إلى جعلها أخف بكثير."
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "حفظ التأخير والمدة الحاليين كتنسيق خاص بك، يُضاف إلى القائمة"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "حذف التنسيق الخاص المحدد (لا يمكن حذف التنسيقات المدمجة)"
+
+#, c-format
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "يمكنك الاحتفاظ بما يصل إلى %i تنسيقات خاصة: احذف أحدها أولاً"
+
+#, c-format
+msgid "%i images x %i ms"
+msgstr "%i صور × %i م‌ث"
+
+#, c-format
+msgid "%i ms per image"
+msgstr "%i م‌ث لكل صورة"
+
+msgid "Save as format"
+msgstr "حفظ كتنسيق"
+
+msgid "Name of the format"
+msgstr "اسم التنسيق"
+
+msgid "This name is already used by a built-in format"
+msgstr "هذا الاسم مستخدم بالفعل لتنسيق مدمج"
+
+#, c-format
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "هذه الرسوم المتحركة ثقيلة: %i صور بحجم %i × %i بكسل تشغل نحو %i ميغابايت بعد فك الترميز. ستكون بعض العارضات بطيئة أو تتوقف. تصغير حجم الصورة أولاً (صورة > تحجيم اللوحة، متناسب) يجعلها أخف بكثير. هل تريد التصدير رغم ذلك؟"
+
+msgid "Colour A: click to edit"
+msgstr "اللون A: انقر للتحرير"
+
+msgid "Colour B: click to edit"
+msgstr "اللون B: انقر للتحرير"
+
+msgid "Previous layer"
+msgstr "الطبقة السابقة"
+
+msgid "Next layer"
+msgstr "الطبقة التالية"
+
+msgid "Exporting the video ..."
+msgstr "جارٍ تصدير الفيديو ..."
+
+msgid "Finishing the video ..."
+msgstr "جارٍ إنهاء الفيديو ..."
+
+msgid "Export cancelled"
+msgstr "أُلغي التصدير"
+
+msgid "Colours and patterns common to all layers"
+msgstr "الألوان والأنماط المشتركة بين كل الطبقات"
+
+#, c-format
+msgid "Do you really want to delete these %i layers ?"
+msgstr "هل تريد فعلاً حذف هذه الطبقات الـ %i؟"
+
+msgid "Sepia"
+msgstr "سيبيا"
+
+msgid "Warm"
+msgstr "دافئ"
+
+msgid "Cold"
+msgstr "بارد"
+
+msgid "Teal and orange"
+msgstr "فيروزي وبرتقالي"
+
+msgid "Black and white (contrast)"
+msgstr "أبيض وأسود (تباين)"
+
+msgid "Faded"
+msgstr "باهت"
+
+msgid "Old film"
+msgstr "فيلم قديم"
+
+msgid "Pop colours"
+msgstr "ألوان زاهية"
+
+msgid "Look (LUT)"
+msgstr "مظهر (LUT)"
+
+msgid "Intensity"
+msgstr "الشدة"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "المظاهر (LUT): مجلد ملفات .cube"
+
+msgid "Select LUT Folder"
+msgstr "اختيار مجلد LUT"
+
+msgid "Golden hour"
+msgstr "الساعة الذهبية"
+
+msgid "Day for night"
+msgstr "نهار بمظهر الليل"
+
+msgid "Cross process"
+msgstr "معالجة متقاطعة"
+
+msgid "Bleach bypass"
+msgstr "تجاوز التبييض"
+
+msgid "Cyanotype"
+msgstr "سيانوتايب"
+
+msgid "Soft black and white"
+msgstr "أبيض وأسود ناعم"
+
+msgid "Idx"
+msgstr "فهرس"
+
+msgid "Indexed"
+msgstr "مفهرسة"
+
+#, c-format
+msgid "%s : %s, %i x %i"
+msgstr "%s : %s، %i × %i"
+
+msgid "Show Selected Layers"
+msgstr "إظهار الطبقات المحددة"
+
+msgid "Hide Selected Layers"
+msgstr "إخفاء الطبقات المحددة"
+
+msgid "Show Only Selected Layers"
+msgstr "إظهار الطبقات المحددة فقط"
+
+msgid "Select All Layers"
+msgstr "تحديد كل الطبقات"
+
+#, c-format
+msgid "%.1f GB"
+msgstr "%.1f غيغابايت"
+
+#, c-format
+msgid "%i MB"
+msgstr "%i ميغابايت"
+
+#, c-format
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "الذاكرة: نحو %s من %s (%i طبقة بحجم %i × %i بكسل)"
+
+msgid "Saving layers"
+msgstr "جارٍ حفظ الطبقات"
+
+#, c-format
+msgid "Saving layers: %i / %i"
+msgstr "جارٍ حفظ الطبقات: %i / %i"
+
+msgid "Writing the file"
+msgstr "جارٍ كتابة الملف"
+
+msgid "Opening layers"
+msgstr "جارٍ فتح الطبقات"
+
+#, c-format
+msgid "Opening layers: %i / %i"
+msgstr "جارٍ فتح الطبقات: %i / %i"
+
+msgid "Extracting images"
+msgstr "جارٍ استخراج الصور"
+
+#, c-format
+msgid "Extracting images: %i / %i"
+msgstr "جارٍ استخراج الصور: %i / %i"
+
+msgid "Rotation °"
+msgstr "التدوير °"
+
+#, c-format
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "الطبقة %i%s  -  الصورة %i: X %i، Y %i، العتامة %i %%، التكبير %i %%، التدوير %i °  -  %.1f إطار/ث"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "التدوير عند بداية الحركة، بالدرجات مع عقارب الساعة، حول مركز الطبقة (360 = دورة كاملة)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "التدوير عند الوصول، بالدرجات مع عقارب الساعة، حول مركز الطبقة؛ وتحتفظ الطبقة بهذه الزاوية بعد ذلك"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "إزالة موضع البداية والنقاط الوسيطة، وتوسيط الطبقة على الطبقة 0، وإعادة العتامة والتكبير إلى 100 والتدوير إلى 0"
+
+msgid "Curves"
+msgstr "المنحنيات"
+
+msgid "Save as LUT"
+msgstr "حفظ كـ LUT"
+
+msgid "Save as LUT ..."
+msgstr "حفظ كـ LUT ..."
+
+#, c-format
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "جارٍ حفظ الطبقات: %i / %i (%i دون تغيير)"
+
+msgid "Approximate settings"
+msgstr "إعدادات تقريبية"
+
+msgid "Affected channels"
+msgstr "القنوات المتأثرة"
+
+msgid "Channel off"
+msgstr "القناة متوقفة"
+
+msgid "Palette range"
+msgstr "نطاق لوحة الألوان"
+
+msgid "Levels"
+msgstr "المستويات"
+
+msgid "Output"
+msgstr "الإخراج"
+
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Pick the black point in the image"
+msgstr "اختيار النقطة السوداء في الصورة"
+
+msgid "Pick the white point in the image"
+msgstr "اختيار النقطة البيضاء في الصورة"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "إضافة نقطة منحنى من بكسل في الصورة"
+
+msgid "Print proof"
+msgstr "بروفة الطباعة"
+
+msgid "Relative"
+msgstr "نسبي"
+
+msgid "Perceptual"
+msgstr "إدراكي"
+
+msgid "Gamut warning"
+msgstr "تحذير النطاق اللوني"
+
+msgid "Grayscale"
+msgstr "تدرجات الرمادي"
+
+msgid "Paint colour"
+msgstr "لون الرسم"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "مصدر الطلاء. لون الرسم: اللون A (أو اللون B بالزر الأيمن)؛ ويدمجه الوضع مع الصورة. طبقة: بكسلات تلك الطبقة في المكان نفسه."
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "يمرّ لون الرسم (أو البكسلات المأخوذة من المصدر) عبر إعدادات الألوان قبل المزج. ومع المصدر «الصورة»، تعيد الفرشاة تعديل ألوان ما ترسم فوقه."
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "يحتفظ بهذه الإعدادات ويفعّل وضع المزج: يمكنك الآن الرسم وملء المستطيلات والأشكال الناقصة أو رسم الخطوط به."
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "يعرض الصورة كلها مرسومة باللون A بوضع المزج هذا، على الشاشة فقط: لا تُعدَّل الصورة. لا يظهر مع مصدر غير «عادي»، ولا مع «تحويل اللون»."
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "محاكاة على الشاشة فقط: تُظهر كيف ستبدو الصورة مطبوعة. ولا تُعدَّل الصورة نفسها."
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "يغيّر ألوان الصورة فعلاً عند النقر على «تطبيق»: تُدخل الألوان التي لا تستطيع الطابعة إعادة إنتاجها إلى نطاقها. استخدم بروفة الطباعة (تحذير النطاق اللوني) للتحقق من النتيجة."
+
+msgid "The grayscale ICC profile is not configured.\nSet it in Preferences, under the \"Paths\" tab."
+msgstr "لم يُضبط ملف ICC لتدرجات الرمادي.\nاضبطه في التفضيلات، ضمن تبويب \"المسارات\"."
+
+msgid "The ICC profiles cannot be used.\nCheck them in Preferences, under the \"Paths\" tab."
+msgstr "لا يمكن استخدام ملفات ICC.\nتحقق منها في التفضيلات، ضمن تبويب \"المسارات\"."
+
+msgid "Bring into gamut"
+msgstr "إدخال في النطاق اللوني"
+
+msgid "Soft portrait"
+msgstr "بورتريه ناعم"
+
+msgid "Vivid landscape"
+msgstr "منظر طبيعي نابض"
+
+msgid "Matte"
+msgstr "مطفأ"
+
+msgid "Forest"
+msgstr "غابة"
+
+msgid "Seventies"
+msgstr "السبعينيات"
+
+msgid "High key"
+msgstr "إضاءة عالية"
+
+msgid "Photo Effects"
+msgstr "المؤثرات الفوتوغرافية"
+
+msgid "Photo Effects ..."
+msgstr "المؤثرات الفوتوغرافية ..."
+
+msgid "Vignette"
+msgstr "تعتيم الزوايا"
+
+msgid "Softness"
+msgstr "النعومة"
+
+msgid "Roundness"
+msgstr "الاستدارة"
+
+msgid "Glow"
+msgstr "التوهج"
+
+msgid "Strength"
+msgstr "القوة"
+
+msgid "Mode"
+msgstr "الوضع"
+
+msgid "Artistic Effects"
+msgstr "المؤثرات الفنية"
+
+msgid "Pencil Sketch ..."
+msgstr "رسم بقلم الرصاص ..."
+
+msgid "Watercolour ..."
+msgstr "ألوان مائية ..."
+
+msgid "Halftone ..."
+msgstr "نصف تونية ..."
+
+msgid "Duotone ..."
+msgstr "ثنائي اللون ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "زيغ لوني ..."
+
+msgid "Pencil Sketch"
+msgstr "رسم بقلم الرصاص"
+
+msgid "Watercolour"
+msgstr "ألوان مائية"
+
+msgid "Halftone"
+msgstr "نصف تونية"
+
+msgid "Duotone"
+msgstr "ثنائي اللون"
+
+msgid "Chromatic Aberration"
+msgstr "زيغ لوني"
+
+msgid "Edges"
+msgstr "الحواف"
+
+msgid "Paper"
+msgstr "الورق"
+
+msgid "Balance"
+msgstr "التوازن"
+
+msgid "Clear centre"
+msgstr "مركز صافٍ"
+
+msgid "Black dots"
+msgstr "نقاط سوداء"
+
+msgid "Colour dots"
+msgstr "نقاط ملونة"
+
+msgid "Pixels"
+msgstr "بكسلات"
+
+msgid "Blue and gold"
+msgstr "أزرق وذهبي"
+
+msgid "Purple and yellow"
+msgstr "بنفسجي وأصفر"
+
+msgid "Red and cream"
+msgstr "أحمر وكريمي"
+
+msgid "Green and pink"
+msgstr "أخضر ووردي"
+
+msgid "Colours A and B"
+msgstr "اللونان A و B"
+
+msgid "Ink A, paper B"
+msgstr "حبر A، ورق B"
+
+msgid "Grey pencil"
+msgstr "قلم رمادي"
+
+msgid "Image colours"
+msgstr "ألوان الصورة"
+
+msgid "Outlines in A"
+msgstr "الخطوط الخارجية بـ A"
+
+msgid "Horizontal"
+msgstr "أفقي"
+
+msgid "Oil Painting ..."
+msgstr "رسم زيتي ..."
+
+msgid "Pointillism ..."
+msgstr "تنقيطية ..."
+
+msgid "Frosted Glass ..."
+msgstr "زجاج مصنفر ..."
+
+msgid "Comic ..."
+msgstr "كوميك ..."
+
+msgid "Oil Painting"
+msgstr "رسم زيتي"
+
+msgid "Pointillism"
+msgstr "تنقيطية"
+
+msgid "Frosted Glass"
+msgstr "زجاج مصنفر"
+
+msgid "Comic"
+msgstr "كوميك"
+
+msgid "Relief"
+msgstr "نقش"
+
+msgid "Coverage"
+msgstr "التغطية"
+
+msgid "Variation"
+msgstr "التباين"
+
+msgid "Grain"
+msgstr "الحبيبات"
+
+msgid "Outlines"
+msgstr "الخطوط الخارجية"
+
+msgid "Smoothing"
+msgstr "التنعيم"
+
+msgid "White paper"
+msgstr "ورق أبيض"
+
+msgid "Black paper"
+msgstr "ورق أسود"
+
+msgid "Cream paper"
+msgstr "ورق كريمي"
+
+msgid "//Artistic Effects"
+msgstr "//المؤثرات الفنية"
+
+msgid "///Pencil Sketch ..."
+msgstr "///رسم بقلم الرصاص ..."
+
+msgid "///Watercolour ..."
+msgstr "///ألوان مائية ..."
+
+msgid "///Halftone ..."
+msgstr "///نصف تونية ..."
+
+msgid "///Duotone ..."
+msgstr "///ثنائي اللون ..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///زيغ لوني ..."
+
+msgid "///Oil Painting ..."
+msgstr "///رسم زيتي ..."
+
+msgid "///Pointillism ..."
+msgstr "///تنقيطية ..."
+
+msgid "///Frosted Glass ..."
+msgstr "///زجاج مصنفر ..."
+
+msgid "///Comic ..."
+msgstr "///كوميك ..."
+
+msgid "///Poster ..."
+msgstr "///ملصق ..."
+
+msgid "Poster"
+msgstr "ملصق"
+
+msgid "Tones"
+msgstr "الدرجات"
+
+msgid "Red, cream and blue"
+msgstr "أحمر وكريمي وأزرق"
+
+msgid "Black, red and cream"
+msgstr "أسود وأحمر وكريمي"
+
+msgid "Pop yellow and violet"
+msgstr "أصفر زاهٍ وبنفسجي"
+
+msgid "Green and sand"
+msgstr "أخضر ورملي"
+
+msgid "Shades of blue"
+msgstr "درجات الأزرق"
+
+msgid "Black and white"
+msgstr "أبيض وأسود"
+
+msgid "///Photo Effects ..."
+msgstr "///المؤثرات الفوتوغرافية ..."
+
+msgid "The CMYK export uses the saved file, and this image has changes that have not been saved.\nSave the RGB image first?"
+msgstr "يستخدم تصدير CMYK الملف المحفوظ، وفي هذه الصورة تغييرات لم تُحفظ.\nهل تريد حفظ صورة RGB أولاً؟"
+
+msgid "Save and export"
+msgstr "حفظ وتصدير"
+
+#, c-format
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "حد الذاكرة: %i ميغابايت. يتكيّف العرض وعدد الصور مع بعضهما."
+
+msgid "Video import memory (MB)"
+msgstr "ذاكرة استيراد الفيديو (ميغابايت)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "للطبقات توقيتها الخاص في الرسوم المتحركة، وقد يوجد فيها الآن فراغ. استخدم زر إعادة الضبط في نافذة الرسوم المتحركة لإعادة الصور إلى التسلسل"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "وضع محرر الرسوم المتحركة في نافذة مستقلة"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "إرساء محرر الرسوم المتحركة في النافذة الرئيسية، بجانب الصورة"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "نقل الصورة/الصور المحددة مكاناً واحداً إلى الخلف. النقر مع Ctrl أو Shift على الصور المصغرة يحدد عدة صور"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "نقل الصورة/الصور المحددة مكاناً واحداً إلى الأمام"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "حذف الصورة/الصور المحددة، وهي طبقات: يُطلب التأكيد أولاً"
+
+msgid "Select Sound File"
+msgstr "اختيار ملف الصوت"
+
+msgid "Fade-in (ms)"
+msgstr "التلاشي الداخلي (م‌ث)"
+
+msgid "Fade-out"
+msgstr "التلاشي الخارجي"
+
+msgid "The sound fades in at the start of the video"
+msgstr "يظهر الصوت تدريجياً عند بداية الفيديو"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "المنحنى: الشد بالنسبة المئوية، 0 لخط مستقيم"
+
+msgid "Smooth outline"
+msgstr "مخطط ناعم"
+
+msgid "Tension (%)"
+msgstr "الشد (%)"
+
+msgid "Show the curve as outline"
+msgstr "إظهار المنحنى كمخطط"
+
+msgid "Curve"
+msgstr "المنحنى"
+
+msgid "//Show Painting Tools"
+msgstr "//إظهار أدوات الرسم"
+
+msgid "Send to the Animation editor"
+msgstr "إرسال إلى محرر الرسوم المتحركة"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "لا شيء للإرسال: اجعل بداية صف واحد على الأقل مختلفة عن نهايته."
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "الدورة أطول مما يقبله المحرر: تُقتطع عند 2000 صورة."
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "لا توجد مساحة كافية لصور الدورة (طبقات أو ذاكرة)."
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "الدورة طويلة جداً بالنسبة لحدود الطبقات والذاكرة: يُحتفظ بموضع واحد من عدة مواضع، وتدوم كل صورة مدة أطول."
+
+msgid "Number of images x duration"
+msgstr "عدد الصور × المدة"
+
+msgid "Total duration (ms)"
+msgstr "المدة الإجمالية (م‌ث)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "مدة الرسوم المتحركة كلها: يتبعها تأخير كل صورة. وتغيير إجمالي الصور يوزّع الطبقات على الطول الجديد ويحافظ على هذه المدة"
+
+msgid "Start index"
+msgstr "فهرس البداية"
+
+msgid "Finish index"
+msgstr "فهرس النهاية"
+
+msgid "Delay (frames)"
+msgstr "التأخير (إطارات)"
+
+#, c-format
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "الدورة الكاملة = %i إطاراً  -  عدد كبير جداً (الأقصى %i): يُحتفظ بواحد من كل %i"
+
+#, c-format
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "الدورة الكاملة = %i إطاراً  -  لا توجد مساحة متبقية في المحرر"
+
+msgid "//Show Selected Layers"
+msgstr "//إظهار الطبقات المحددة"
+
+msgid "//Hide Selected Layers"
+msgstr "//إخفاء الطبقات المحددة"
+
+msgid "//Show Only Selected Layers"
+msgstr "//إظهار الطبقات المحددة فقط"
+
+msgid "Clear rows"
+msgstr "مسح الصفوف"
+
+msgid "Set every row of the table back to zero"
+msgstr "إعادة كل صف في الجدول إلى الصفر"
+
+msgid "Keep this position"
+msgstr "الاحتفاظ بهذا الموضع"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "تصبح لوحة الألوان المعروضة عند موضع شريط التمرير هي لوحة ألوان الصورة (يمكن التراجع عن ذلك)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "تُنشأ طبقة واحدة لكل موضع من الدورة انطلاقاً من هذه الطبقة، ويفتح محرر الرسوم المتحركة عليها"
+
+#, c-format
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "الدورة الكاملة = %i إطاراً (تلتقي الصفوف من جديد: %s)"
+
+#, c-format
+msgid "Full cycle = %i frames"
+msgstr "الدورة الكاملة = %i إطاراً"
+
+msgid "Frames per row"
+msgstr "إطارات لكل صف"
+
+msgid "No cycle yet: fill in a row"
+msgstr "لا توجد دورة بعد: املأ صفاً"
+
+msgid "//Open Several Images ..."
+msgstr "//فتح عدة صور ..."
+
+msgid "Open Several Images"
+msgstr "فتح عدة صور"
+
+#, c-format
+msgid "%i file(s) could not be opened"
+msgstr "تعذّر فتح %i ملف(ات)"
+
+msgid "Angle (degrees)"
+msgstr "الزاوية (بالدرجات)"
+
+msgid "Grid"
+msgstr "الشبكة"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "زوايا شفافة (قناة ألفا)"
+
+msgid "Horizontal angle"
+msgstr "الزاوية الأفقية"
+
+msgid "Vertical angle"
+msgstr "الزاوية العمودية"
+
+msgid "The image is too large for this skew."
+msgstr "الصورة كبيرة جداً لهذه الإمالة."
+
+msgid "Keep proportions"
+msgstr "الحفاظ على النسب"
+
+msgid "Fill with colour A"
+msgstr "ملء باللون A"
+
+msgid "Tiles"
+msgstr "بلاطات"
+
+msgid "Mirrored tiles"
+msgstr "بلاطات معكوسة"
+
+msgid "Transparent (alpha channel)"
+msgstr "شفاف (قناة ألفا)"
+
+msgid "Proportion"
+msgstr "النسبة"
+
+msgid "//Rotate ..."
+msgstr "//تدوير ..."
+
+msgid "Isometric"
+msgstr "متساوي القياس"
+
+msgid "Left side down"
+msgstr "الجانب الأيسر للأسفل"
+
+msgid "Right side down"
+msgstr "الجانب الأيمن للأسفل"
+
+msgid "Top side right"
+msgstr "الجانب العلوي لليمين"
+
+msgid "Bottom side right"
+msgstr "الجانب السفلي لليمين"
+
+msgid "Normalized scale"
+msgstr "التحجيم المعياري"
+
+msgid "Mode and channels"
+msgstr "الوضع والقنوات"
+
+msgid "Transparency"
+msgstr "الشفافية"
+
+msgid "Levels and brightness"
+msgstr "المستويات والسطوع"
+
+#, c-format
+msgid "Indexed, %d colours"
+msgstr "مفهرسة، %d لوناً"
+
+#, c-format
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "معتم %.1f%%، شفاف %.1f%%، شبه شفاف %.1f%%"
+
+msgid "mean brightness"
+msgstr "متوسط السطوع"
+
+msgid "Dimensions"
+msgstr "الأبعاد"
+
+msgid "//Black and White Threshold ..."
+msgstr "//عتبة الأبيض والأسود ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//إعادة التلوين بالخريطة ..."
+
+msgid "Colour of new images"
+msgstr "لون الصور الجديدة"
+
+msgid "Position of the top-left corner"
+msgstr "موضع الزاوية العلوية اليسرى"
+
+msgid "X (centre)"
+msgstr "X (المركز)"
+
+msgid "Y (centre)"
+msgstr "Y (المركز)"
+
+msgid "Layer centre"
+msgstr "مركز الطبقة"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//إظهار أزرار القنوات (RGB/ألفا/القناع)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "نعومة حافة الفرشاة الدائرية: 0 = حافة حادة، كما في فن البكسل. متاحة مع الفرشاة الدائرية فقط"
+
+msgid "Brush softness"
+msgstr "نعومة الفرشاة"
+
+msgid "Pattern size"
+msgstr "حجم النمط"
+
+msgid "Pattern starts with the stroke"
+msgstr "يبدأ النمط مع الضربة"
+
+msgid "Pattern offset"
+msgstr "إزاحة النمط"
+
+msgid "Pattern generator..."
+msgstr "مولّد الأنماط..."
+
+msgid "Pattern generator"
+msgstr "مولّد الأنماط"
+
+msgid "Ordered dither (Bayer)"
+msgstr "تنقيط منتظم (Bayer)"
+
+msgid "Halftone dots"
+msgstr "نقاط نصف تونية"
+
+msgid "Lines"
+msgstr "خطوط"
+
+msgid "Random noise"
+msgstr "ضجيج عشوائي"
+
+msgid "2 pixels"
+msgstr "بكسلان"
+
+msgid "4 pixels"
+msgstr "4 بكسلات"
+
+msgid "8 pixels"
+msgstr "8 بكسلات"
+
+msgid "Diagonal /"
+msgstr "قطري /"
+
+msgid "Diagonal \\"
+msgstr "قطري \\"
+
+msgid "Family"
+msgstr "العائلة"
+
+msgid "Density of colour A (%)"
+msgstr "كثافة اللون A (%)"
+
+msgid "Structure size"
+msgstr "حجم البنية"
+
+msgid "Line direction"
+msgstr "اتجاه الخطوط"
+
+msgid "Dispersion (%)"
+msgstr "التشتت (%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "عتامة اللون A (%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "عتامة اللون B (%)"
+
+msgid "Random opacity variation (%)"
+msgstr "تباين عشوائي في العتامة (%)"
+
+msgid "Random draw"
+msgstr "رسم عشوائي"
+
+msgid "Generate"
+msgstr "توليد"
+
+msgid "Pattern offset X"
+msgstr "إزاحة النمط X"
+
+msgid "Pattern offset Y"
+msgstr "إزاحة النمط Y"
+
+msgid "Choose pattern A..."
+msgstr "اختيار النمط A..."
+
+msgid "Choose pattern B..."
+msgstr "اختيار النمط B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "النمط A مفعّل: انقر لإيقافه"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "النمط A معطّل: انقر لتفعيله"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "النمط B مفعّل: انقر لإيقافه"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "النمط B معطّل: انقر لتفعيله"
+
+msgid "No pattern (plain colours)"
+msgstr "بلا نمط (ألوان خالصة)"
+
+msgid "Audio ..."
+msgstr "الصوت ..."
+
+msgid "Audio track"
+msgstr "المسار الصوتي"
+
+msgid "No audio"
+msgstr "بلا صوت"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "ملفات صوتية (WAV وMP3 وFLAC وOGG)"
+
+msgid "This audio file cannot be played"
+msgstr "تعذّر تشغيل هذا الملف الصوتي"
+
+msgid "Audio track for the preview: none"
+msgstr "المسار الصوتي للمعاينة: لا شيء"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "المسار الصوتي الذي يُشغَّل مع المعاينة (WAV أو MP3 أو FLAC أو OGG)؛ وتبدأه المعاينة دائماً مع الصورة الأولى"
+
+msgid "///Halftone Gradient ..."
+msgstr "///تدرج نصف تونية ..."
+
+msgid "Halftone Gradient"
+msgstr "تدرج نصف تونية"
+
+msgid "Light to dark, left to right"
+msgstr "من الفاتح إلى الداكن، من اليسار إلى اليمين"
+
+msgid "Light to dark, right to left"
+msgstr "من الفاتح إلى الداكن، من اليمين إلى اليسار"
+
+msgid "Light to dark, top to bottom"
+msgstr "من الفاتح إلى الداكن، من الأعلى إلى الأسفل"
+
+msgid "Light to dark, bottom to top"
+msgstr "من الفاتح إلى الداكن، من الأسفل إلى الأعلى"
+
+msgid "Light to dark, diagonal"
+msgstr "من الفاتح إلى الداكن، قطرياً"
+
+msgid "Dark in the centre"
+msgstr "داكن في الوسط"
+
+msgid "Light in the centre"
+msgstr "فاتح في الوسط"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "بلا تحديد: يتبع التدرج الضربة التي ترسمها. ولا يُستخدم وسط الصورة إلا للمعاينة."
+
+msgid "Save pattern"
+msgstr "حفظ النمط"
+
+msgid "Delete pattern"
+msgstr "حذف النمط"
+
+msgid "The pattern library is full."
+msgstr "مكتبة الأنماط ممتلئة."
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "لا توجد مساحة إضافية في شبكة الأنماط: حُفظ النمط لكنه غير معروض."
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "النمط A ليس من أنماطك المحفوظة."
+
+msgid "//Pattern Generator ..."
+msgstr "//مولّد الأنماط ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//مولّد التدرجات ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "النقر مع Ctrl أو Shift على الصور المصغرة يحدد عدة صور؛ اسحبها لنقلها؛ ومفتاح Delete يحذفها (يُطلب التأكيد أولاً)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "انقر: لاختيار نمط. ولإنشاء نمط: تحرير > مولّد الأنماط (F2)"
+
+msgid "Presets"
+msgstr "إعدادات مسبقة"
+
+msgid "The list of presets is full."
+msgstr "قائمة الإعدادات المسبقة ممتلئة."
+
+msgid "Choose a preset first."
+msgstr "اختر إعداداً مسبقاً أولاً."
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "بلا تحديد: النمط مثبّت على الصورة، فتتصل الضربات ببعضها. محدد: يبدأ النمط من جديد عند بداية كل ضربة. لا يظهر إلا عند الرسم."
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "تدرج. نقر أيسر: تشغيل/إيقاف وضع التدرج. نقر أيمن: إعدادات التدرج"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "الألوان والفرشاة والنمط. في الأسفل (النمط): نقر أيسر = تشغيل/إيقاف وضع النمط، نقر أيمن = مولّد الأنماط"
+
+msgid "Open image"
+msgstr "فتح الصورة"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "توجد صورة مفتوحة بالفعل. ماذا تريد أن تفعل بالصورة الجديدة؟"
+
+msgid "Add as layer"
+msgstr "إضافة كطبقة"
+
+msgid "Too many layers"
+msgstr "طبقات كثيرة جداً"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "موضع الطبقة المصدر (تُنقل فعلاً، وفي الطبقات أيضاً)؛ ويعيدها «إلغاء» إلى مكانها."
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "عتامة الأداة: الإعداد نفسه الموجود في شريط الأدوات."
+
+msgid "Replace"
+msgstr "استبدال"
+
+msgid "Checkerboard"
+msgstr "رقعة شطرنج"
+
+msgid "Bricks"
+msgstr "طوب"
+
+msgid "Diamonds and squares"
+msgstr "معينات ومربعات"
+
+msgid "Zigzag"
+msgstr "متعرج"
+
+msgid "Direction"
+msgstr "الاتجاه"
+
+msgid "Slope 1:2 /"
+msgstr "ميل 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "ميل 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "ميل 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "ميل 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "اختيار النمط..."
+
+msgid "Replace the current image"
+msgstr "استبدال الصورة الحالية"
+
+msgid "Replace (lose changes)"
+msgstr "استبدال (فقدان التغييرات)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "الصورة الحالية غير محفوظة: استبدالها يفقدها تغييراتها."
+
+msgid "The current image is already saved."
+msgstr "الصورة الحالية محفوظة بالفعل."
+
+msgid "Gradient mode"
+msgstr "وضع التدرج"
+
+msgid "Pattern mode"
+msgstr "وضع النمط"
+
+msgid "Colour mode"
+msgstr "وضع اللون"
+
+msgid "Blend"
+msgstr "مزج"
+
+msgid "Shadow"
+msgstr "الظل"
+
+msgid "Black"
+msgstr "أسود"
+
+msgid "Colour A"
+msgstr "اللون A"
+
+msgid "Colour B"
+msgstr "اللون B"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "Blur"
+msgstr "ضبابية"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "محرر الألوان: اللون A هو لون النص"
+
+msgid "Dark preview"
+msgstr "معاينة داكنة"
+
+msgid "Outline"
+msgstr "مخطط خارجي"
+
+msgid "Offset X, Y"
+msgstr "الإزاحة X، Y"
+
+msgid "Blur / Thickness"
+msgstr "ضبابية / سُمك"
+
+msgid "Stored"
+msgstr "مخزَّن"
+
+msgid "Bitmap size"
+msgstr "حجم الصورة النقطية"
+
+msgid "Insert Text"
+msgstr "إدراج نص"
+
+msgid "Pixmap size"
+msgstr "حجم خريطة البكسل"
+
+msgid "Bitmap geometry"
+msgstr "هندسة الصورة النقطية"
+
+msgid "Text colour"
+msgstr "لون النص"
+
+msgid "Click to choose a colour"
+msgstr "انقر لاختيار لون"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - المطوّر الرئيسي والمسؤول عن صيانة AndyPop منذ الإصدار 4.0."
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - مساعد برمجة بالذكاء الاصطناعي، عمل مع V. Copovi على مدى نحو 800 إلى 1000 تكرار متتالٍ."
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "الطبقة 0 (الخلفية): حجمها يحدد حجم التركيب النهائي. ولا يمكن حذفها."
+
+#, c-format
+msgid "Hide the font \"%s\""
+msgstr "إخفاء الخط \"%s\""
+
+#, c-format
+msgid "Show hidden fonts (%d)"
+msgstr "إظهار الخطوط المخفية (%d)"
+
+
+msgid "Arabic"
+msgstr "العربية"
+
+msgid "Layered file"
+msgstr "ملف بطبقات"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "هذا ملف %s ذو طبقات."
+
+msgid "Load Flattened Image"
+msgstr "تحميل الصورة المسطّحة"
+
+msgid "Add its layers"
+msgstr "إضافة طبقاته"
+
+msgid "Replace with flattened image"
+msgstr "الاستبدال بالصورة المسطّحة"
+
+msgid "Replace with its layers"
+msgstr "الاستبدال بطبقاته"
+
+msgid "Corner radius"
+msgstr "نصف قطر الزوايا"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "نصف قطر زوايا المستطيلات بالبكسل: 0 = زوايا حادة. لا ينطبق على الأشكال البيضاوية"
+
+msgid "Replace the current layer"
+msgstr "استبدال الطبقة الحالية"
+
+msgid "Replace the whole composition"
+msgstr "استبدال التركيب بالكامل"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "استبدال التركيب بالكامل بالصورة المسطّحة"
+
+msgid "Replace the whole composition with its layers"
+msgstr "استبدال التركيب بالكامل بطبقاته"
+
+msgid "//Distort ..."
+msgstr "//تشويه ..."
+
+msgid "Distort"
+msgstr "تشويه"
+
+msgid "Perspective"
+msgstr "منظور"
+
+msgid "Arc"
+msgstr "قوس"
+
+msgid "Supersampling"
+msgstr "أخذ عينات فائق"
+
+msgid "Horizontal perspective (%)"
+msgstr "المنظور الأفقي (%)"
+
+msgid "Vertical perspective (%)"
+msgstr "المنظور العمودي (%)"
+
+msgid "Arc angle (degrees)"
+msgstr "زاوية القوس (بالدرجات)"
+
+msgid "Arc direction"
+msgstr "اتجاه القوس"
+
+msgid "The image is too large for this distortion."
+msgstr "الصورة كبيرة جدًا لهذا التشويه."
+
+msgid "PDF Resolution (dpi)"
+msgstr "دقة ملف PDF (نقطة في البوصة)"
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr "جودة JPEG في PDF (0=بدون فقد)"
+
+msgid "//Export to PDF ..."
+msgstr "//تصدير إلى PDF ..."
+
+msgid "Export to PDF"
+msgstr "تصدير إلى PDF"
+
+msgid "PDF type"
+msgstr "نوع PDF"
+
+msgid "Screen (RGB)"
+msgstr "الشاشة (RGB)"
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr "PDF/X-4 (طباعة، ملفات ICC)"
+
+msgid "PDF intent"
+msgstr "غرض PDF"
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr "PDF/X-1a (طباعة، CMYK)"
+
+msgid "%s - output intent: %s"
+msgstr "%s - غرض الإخراج: %s"
+
+msgid "Intent"
+msgstr "الغرض"
+
+msgid "Resol. (dpi)"
+msgstr "الدقة (dpi)"
+
+msgid "JPEG quality (0=lossless)"
+msgstr "جودة JPEG (0=بدون فقد)"
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "Current image"
+msgstr "الصورة الحالية"
+
+msgid "One page per layer"
+msgstr "صفحة لكل طبقة"
+
+msgid "No visible layer to export."
+msgstr "لا توجد طبقة مرئية للتصدير."
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr "تم حفظ الرسوم المتحركة  -  %s"
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""

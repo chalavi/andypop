@@ -1,0 +1,4406 @@
+# Swedish translation for mtpaint
+# Copyright (c) (c) 2005 Canonical Ltd, and Rosetta Contributors 2005
+# This file is distributed under the same license as the mtpaint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2005.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2009-02-13 14:54+0000\n"
+"Last-Translator: Daniel Nylander <yeager@ubuntu.com>\n"
+"Language-Team: Swedish <sv@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2009-02-14 18:20+0000\n"
+"X-Generator: Launchpad (build Unknown)\n"
+"X-Rosetta-Version: 0.1\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "Förhansvisning Animation"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "Spela upp"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "Rätta till"
+
+#: src/ani.c:655 src/ani.c:1005 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "Stäng"
+
+#: src/ani.c:709 src/ani.c:812 src/ani.c:1022 src/ani.c:1028 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3797 src/mainwindow.c:4045 src/otherwindow.c:931
+#: src/otherwindow.c:980 src/otherwindow.c:982 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "Fel"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "Kunde inte skapa utdatakatalogen"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "Skapar Animationsbildrutor"
+
+#: src/ani.c:812
+msgid "Unable to save image"
+msgstr "Kunde inte spara bild"
+
+#: src/ani.c:840 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:8794 src/prefs.c:464
+msgid "Warning"
+msgstr "Varning"
+
+#: src/ani.c:840
+msgid ""
+"Do you really want to clear all of the position and cycle data for all of "
+"the layers?"
+msgstr ""
+"Är du säker på att du vill rensa all positions och cykeldata för alla lager?"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "Nej"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "Ja"
+
+#: src/ani.c:954
+msgid "Set Key Frame"
+msgstr "Sätt Nyckelbildruta"
+
+#: src/ani.c:961
+msgid "Configure Animation"
+msgstr "Konfigurera animering"
+
+#: src/ani.c:964
+msgid "Output Files"
+msgstr "Utdatafiler"
+
+#: src/ani.c:967
+msgid "Start frame"
+msgstr "Startruta"
+
+#: src/ani.c:969
+msgid "End frame"
+msgstr "Slutruta"
+
+#: src/ani.c:971 src/shifter.c:267
+msgid "Delay"
+msgstr "Fördröjning"
+
+#: src/ani.c:973
+msgid "Output path"
+msgstr "Sökväg för utmatning"
+
+#: src/ani.c:973 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "Välj katalog"
+
+#: src/ani.c:976
+msgid "File prefix"
+msgstr "Filprefix"
+
+#: src/ani.c:978 src/canvas.c:2096
+msgid "File Format"
+msgstr "Filformat"
+
+#: src/ani.c:982
+msgid "Positions"
+msgstr "Positioner"
+
+#: src/ani.c:997
+msgid "Cycling"
+msgstr ""
+
+#: src/ani.c:1006
+msgid "Save"
+msgstr "Spara"
+
+#: src/ani.c:1007 src/font.c:1577 src/otherwindow.c:868 src/otherwindow.c:1615
+#: src/otherwindow.c:1728 src/otherwindow.c:2938 src/otherwindow.c:3071
+#: src/otherwindow.c:3170
+msgid "Preview"
+msgstr "Förhandsvisa"
+
+#: src/ani.c:1008 src/shifter.c:285
+msgid "Create Frames"
+msgstr "Skapa Bildrutor"
+
+#: src/ani.c:1022
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Du måste ha minst 2 lager för att skapa en animering"
+
+#: src/ani.c:1028
+msgid "You must save your layers file before creating an animation"
+msgstr "Du måste spara din lagerfil innan en animering skapas"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "Bilden är för stor för att transformera."
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1613
+#: src/otherwindow.c:2524 src/otherwindow.c:2583 src/otherwindow.c:3179
+msgid "Gradient"
+msgstr "Gradient"
+
+#: src/canvas.c:393 src/otherwindow.c:840 src/otherwindow.c:842
+#: src/otherwindow.c:2074 src/otherwindow.c:3180
+msgid "Palette"
+msgstr "Palett"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:847 src/otherwindow.c:2757
+#: src/otherwindow.c:3180 src/png.c:781 src/png.c:995
+msgid "Clipboard"
+msgstr "Urklipp"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "Värde"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:575 src/otherwindow.c:859
+#: src/otherwindow.c:3053 src/toolbar.c:318
+msgid "Red"
+msgstr "Röd"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:575 src/otherwindow.c:860
+#: src/otherwindow.c:3053 src/toolbar.c:319
+msgid "Green"
+msgstr "Grön"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:575 src/otherwindow.c:861
+#: src/otherwindow.c:3053 src/toolbar.c:320
+msgid "Blue"
+msgstr "Blå"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr ""
+
+#: src/canvas.c:403
+msgid "To "
+msgstr ""
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr "MT"
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr "Sobel"
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr "Prewitt"
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr "Kirsch"
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr "Roberts"
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr "Laplace"
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "Morfologiska"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "Kantdetektering"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "Gör Kanter Skarpare"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "Gör Kanter Mjukare"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "Olika X/Y"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1037 src/otherwindow.c:2685
+msgid "Gamma corrected"
+msgstr "Gamma korrigerad"
+
+#: src/canvas.c:530 src/memory.c:8219
+msgid "Gaussian Blur"
+msgstr "Gaussisk oskärpa"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "Radie"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "Mängd"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "Tröskelvärde "
+
+#: src/canvas.c:570 src/memory.c:8360
+msgid "Unsharp Mask"
+msgstr "Oskarp mask"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "Yttre radie"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "Innerradie"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "Normalisera"
+
+#: src/canvas.c:611 src/memory.c:8512
+msgid "Difference of Gaussians"
+msgstr "Gaussisk differens"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr ""
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Kuwahara-Nagao Oskärpa"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "Bilden är för stor för denna rotering."
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "Mjuk"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "Fri Rotering"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "Inte tillräckligt mycket minne för att skapa urklipp"
+
+#: src/canvas.c:1172
+msgid ""
+"You have not allocated enough memory in the Preferences window to undo this "
+"action."
+msgstr ""
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr ""
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "Ogiltig kanalfil."
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr ""
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr ""
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr ""
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr ""
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr ""
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr ""
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr ""
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "Visa animering"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Detta är en animerad %s-fil."
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr ""
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Filen är för stor, måste vara <= till bredd=%i höjd=%i"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr ""
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "Kunde inte läsa in filen"
+
+#: src/canvas.c:1465
+msgid ""
+"The file import library had to terminate due to a problem with the file "
+"(possibly corrupt image data or a truncated file). I have managed to load "
+"some data as the header seemed fine, but I would suggest you save this image "
+"to a new file to ensure this does not happen again."
+msgstr ""
+"Filimportsbiblioteket avslutades p.g.a. ett problem med fil (möjligen "
+"beroende på korrupt fildata eller avskärd fil). Jag har lyckats ladda en del "
+"data eftersom huvudet verkar korrekt, men jag skulle reckommendera att spara "
+"bilden till en ny fil för att försäkra att detta inte händer igen."
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr ""
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr ""
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2765
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "Storlek"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "Bredd"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "Höjd"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3990 src/otherwindow.c:255
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:867
+#: src/otherwindow.c:1058 src/otherwindow.c:1727 src/otherwindow.c:2101
+#: src/otherwindow.c:2336 src/otherwindow.c:2538 src/otherwindow.c:2691
+#: src/otherwindow.c:2776 src/otherwindow.c:2937 src/otherwindow.c:3070
+#: src/otherwindow.c:3169 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3992 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:591 src/otherwindow.c:871 src/otherwindow.c:1058
+#: src/otherwindow.c:1729 src/otherwindow.c:2101 src/otherwindow.c:2336
+#: src/otherwindow.c:2538 src/otherwindow.c:2691 src/otherwindow.c:2776
+#: src/otherwindow.c:3072 src/otherwindow.c:3171 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "OK"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr ""
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "Kan inte öppna filen"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "Filformatet stöds inte"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Filen %s finns redan. Vill du skriva över den?"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "Filen hittades"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "NEJ"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "JA"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "Kunde inte exportera ångra-historik"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "Kunde inte exportera ASCII-filen"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Kunde inte spara filen: %s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "Genomskinlighetsindex"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr ""
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "Kvalitet på JPEG-fil (100=Hög)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr ""
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "PNG-komprimering (0=ingen)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr ""
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr ""
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "TGA RLE-komprimering"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr ""
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "JPEG2000-komprimering (0=förlustfri)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr ""
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr ""
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr ""
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr ""
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "Klickpunkt på X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "Animationsfördröjning"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "Ångras"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr ""
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "Läs in bildfil"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "Spara bildfil"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "Läs in palettfil"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "Spara palettfil"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "Exportera Ångra-historik"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "Exportera Ångra-historik (omvänd)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr ""
+"Du måste ha 16 eller mindre palettfärger för att exportera ASCII-grafik."
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "Exportera ASCII-grafik"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "Spara lagerfiler"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "Välj katalog för bildrutor"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "Du måste spara minst en bildruta för att skapa en animerad GIF."
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "Exportera GIF-animering"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "Läs in kanal"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "Spara kanal"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "Spara sammansatt bild"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "Skapa kanal"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "Kanaltyp"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "Ursprunglig kanalinställning"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "Inverterad"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "Rensad"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "Ange"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "Sätt färg A radie B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "Sätt blandning A till B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "Bild Röd"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "Bild Grön"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "Bild Blå"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1679
+msgid "Alpha"
+msgstr "Alfa"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1683
+msgid "Selection"
+msgstr "Markering"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1687
+msgid "Mask"
+msgstr "Mask"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "Ta bort kanaler"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "Tröskel kanal"
+
+#: src/cpick.c:823 src/otherwindow.c:573 src/otherwindow.c:820
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "Nyans"
+
+#: src/cpick.c:827 src/otherwindow.c:573 src/otherwindow.c:818
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "Mättnad"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr "Hex"
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2530 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "Opacitet"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "Skapar typsnittsindex"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "Du måste välj minst en katalog att söka i efter typsnitt."
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "Klistra in text"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3578
+msgid "Text"
+msgstr "Text"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "Typsnitt"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "Stil"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "Filnamn"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "Typsnitt"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "Kantutjämning"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "Invertera"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "Bakgrundsfärg ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr ""
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "Oblik"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "Vinkel på rotering ="
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr ""
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr ""
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "Typsnittskataloger"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "Katalog"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "Ny katalog"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "Lägg till"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "Ta bort"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "Skapa index"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "Ange text här"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Kunde inte komma åt katalogen %s"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "Ta bort"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "Byt namn"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1666
+msgid "Create"
+msgstr "Skapa"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "Ange nytt filnamn"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "Skapa katalog"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "Ange namnet på nya katalogen"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Vill du verkligen ta bort \"%s\"?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "Kunde inte ta bort"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "Kunde inte byta namn"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "Kunde inte skapa katalogen"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "Uppåt"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "Hem"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "Skapa ny katalog"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "Visa dolda filer"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "Skiftlägesokänslig sortering"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "Namn"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "Typ"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "Ändrad"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "Allmänt"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "Tangentbordsgenvägar"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "Musgenvägar"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "Tack till"
+
+#: src/help.c:32
+msgid "mtPaint 3.51 - Copyright (C) 2004-2021 The Authors\n"
+msgstr "mtPaint 3.51 - Copyright © 2004-2021 Upphovsmännen\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Se \"Tack till\"-avsnittet för en lista över upphovsmännen.\n"
+
+#: src/help.c:34
+msgid ""
+"mtPaint is free software; you can redistribute it and/or modify it under the "
+"terms of the GNU General Public License as published by the Free Software "
+"Foundation; either version 3 of the License, or (at your option) any later "
+"version.\n"
+msgstr ""
+"mtPaint är fri programvara. Du kan distribuera det och/eller modifiera det "
+"under villkoren i GNU General Public License, publicerad av Free Software "
+"Foundation, antingen version 3 eller (om du så vill) någon senare version.\n"
+
+#: src/help.c:35
+msgid ""
+"mtPaint is distributed in the hope that it will be useful, but WITHOUT ANY "
+"WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS "
+"FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more "
+"details.\n"
+msgstr ""
+"mtPaint distribueras i hopp om att det ska vara användbart, men UTAN NÅGON "
+"SOM HELST GARANTI, även utan underförstådd garanti om SÄLJBARHET eller "
+"LÄMPLIGHET FÖR NÅGOT SPECIELLT ÄNDAMÅL. Se GNU General Public License för "
+"ytterligare information.\n"
+
+#: src/help.c:36
+msgid ""
+"mtPaint is a simple GTK+1/2/3 painting program designed for creating icons "
+"and pixel based artwork. It can edit indexed palette or 24 bit RGB images "
+"and offers basic painting and palette manipulation tools. It also has "
+"several other more powerful features such as channels, layers and animation. "
+"Due to its simplicity and lack of dependencies it runs well on GNU/Linux, "
+"Windows and older PC hardware.\n"
+msgstr ""
+"mtPaint är ett enkelt ritprogram som använder GTK+1/2/3 och är designat för "
+"att skapa ikoner och bildpunktsbaserad grafik. Det kan redigera indexerade "
+"paletter eller 24-bitars RGB-bilder och erbjuder grundläggande verktyg för "
+"att rita och ändra paletter. Det innehåller även flera andra kraftfullare "
+"funktioner som kanaler, lager och animering. På grund av dess enkelhet och "
+"avsaknad av beroenden så fungerar det bra på GNU/Linux, Windows och äldre PC-"
+"datorer.\n"
+
+#: src/help.c:37
+msgid ""
+"There is full documentation of mtPaint's features contained in a handbook.  "
+"If you don't already have this, you can download it from the mtPaint "
+"website.\n"
+msgstr ""
+"Det finns fullständig dokumentation över mtPaints funktioner i en handbok.  "
+"Om du inte redan har den så kan du hämta den från mtPaints webbplats.\n"
+
+#: src/help.c:38
+msgid ""
+"If you like mtPaint and you want to keep up to date with new releases, or "
+"you want to give some feedback, then the mailing lists may be of interest to "
+"you:\n"
+msgstr ""
+"Om du tycker om mtPaint och vill hålla dig uppdaterad med nya utgåvor, eller "
+"om du vill ge förslag på ändringar, så kan sändlistorna vara intressanta för "
+"dig:\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Skapa ny bild"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Öppna bild"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            Spara bild"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr ""
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Avsluta programmet\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            Markera hela bilden"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            Markera ingenting, avbryt inklistringsruta"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr ""
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Kopiera markering till urklipp"
+
+#: src/help.c:51
+msgid ""
+"  Ctrl-X            Copy selection to clipboard, and then paint current "
+"pattern to selection area"
+msgstr ""
+"  Ctrl-X            Kopiera markering till urklipp och rita sedan ut "
+"aktuellt mönster till markeringsytan"
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Klistra in urklipp till mitten av aktuell vy"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr ""
+"  Ctrl-K            Klistra in urklipp till platsen den kopierades från"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr ""
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Verkställ inklistring till rityta"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr ""
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Piltangenter      Ritläge - Flytta muspekaren"
+
+#: src/help.c:58
+msgid ""
+"  Arrow keys        Selection Mode - Nudge selection box or paste box by one "
+"pixel"
+msgstr ""
+"  Piltangenter      Markeringsläge - Flytta markeringsrutan eller "
+"inklistringsrutan med en bildpunkt"
+
+#: src/help.c:59
+msgid ""
+"  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x "
+"pixels - x is defined by the Preferences window"
+msgstr ""
+"  Shift+Piltangenter  Knuffa muspekaren, urvalsboxen eller inklistringsboxen "
+"med x pixlar - x är definierat i Inställningsfönstret"
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+Piltangenter   Flytta lager eller ändra storlek på urvalsboxen"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr ""
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr ""
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr ""
+
+#: src/help.c:64
+msgid ""
+"  [ or ]            Change colour A to the next or previous palette item"
+msgstr ""
+"  [ eller ]         Ändra färg A till nästa eller föregående färg i paletten"
+
+#: src/help.c:65
+msgid ""
+"  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr ""
+"  Shift+[ eller ]   Ändra färg A till nästa eller föregående färg i "
+"paletten\n"
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            Beskär bilden till markeringen"
+
+#: src/help.c:67
+msgid ""
+"  Insert            Transform colours - i.e. Brightness, Contrast, "
+"Saturation, Posterize, Gamma"
+msgstr ""
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Ändra bilden till gråskala"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G      Ändra bilden till gråskala (Tillrättad gamma)"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr ""
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr ""
+
+#: src/help.c:72
+msgid ""
+"  Ctrl-T            Draw a rectangle around the selection area with the "
+"current fill"
+msgstr ""
+"  Ctrl-T            Rita en rektangel runt det valda området med vald "
+"fyllning"
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      Fyll det valda området med vald fyllning"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr ""
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr ""
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr ""
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            Redigera alla palettfärger\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Inställningar"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Information\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            Ångra senaste åtgärd"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            Gör om en ångrad åtgärd\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr ""
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr ""
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V                 Visningsfönster"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Lagerfönster\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr ""
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr ""
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr ""
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr ""
+
+#: src/help.c:90
+msgid ""
+"  A                 Draw open arrow head when using the line tool (size set "
+"by flow setting)"
+msgstr ""
+"  A                 Rita öppet pilhuvud vid användande av linjeverktyget "
+"(storlek sätts av flödesinställning)"
+
+#: src/help.c:91
+msgid ""
+"  S                 Draw closed arrow head when using the line tool (size "
+"set by flow setting)\n"
+msgstr ""
+"  S                 Rita stängt pilhuvud vid användande av linjeverktyget "
+"(storlek sätts av flödesinställning)\n"
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr ""
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr ""
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Huvudredigeringsfönster - Zooma in"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Huvudredigeringsfönster - Zooma ut"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         Visningsfönster - Zooma in"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           Visningsfönster - Zooma ut\n"
+
+#: src/help.c:98
+#, c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 10% zoom"
+
+#: src/help.c:99
+#, c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 25% zoom"
+
+#: src/help.c:100
+#, c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 50% zoom"
+
+#: src/help.c:101
+#, c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 100% zoom"
+
+#: src/help.c:102
+#, c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 400% zoom"
+
+#: src/help.c:103
+#, c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 800% zoom"
+
+#: src/help.c:104
+#, c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 1200% zoom"
+
+#: src/help.c:105
+#, c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 1600% zoom"
+
+#: src/help.c:106
+#, c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 2000% zoom\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         Redigera bildkanal"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         Redigera alfakanal"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         Redigera markeringskanal"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         Redigera maskkanal\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1                Hjälp"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2                Välj mönster"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3                Välj pensel"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4                Ritverktyg"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                Växla huvudverktygsrad"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                Växla Verktygsrad"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                Växla Inställningsrad"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                Växla palett"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9                Markeringsverktyg"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Växla Dockningsområde\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Spara aktuellt urklipp till fil 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Läs in urklipp från fil 1-12\n"
+
+#: src/help.c:123
+msgid ""
+"  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad "
+"numbers)"
+msgstr ""
+"  Ctrl + 1, 2, ... , 0  Ställ in opacitet till 10%, 20%, ... , 100% (huvud- "
+"eller numeriska tangenter)"
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + eller =  Öka opacitet med 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Minska opacitet med 1\n"
+
+#: src/help.c:126
+msgid ""
+"  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr ""
+"  Home              Visa eller dölj huvudfönsrets meny/verktygsrad/statusrad/"
+"palett"
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           Skala bild"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Ändra storlek på bildens rityta"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               Panorera Fönster"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Vänster knapp        Rita till kanvas med valt verktyg"
+
+#: src/help.c:133
+msgid ""
+"  Middle button        Selects the point which will be the centre of the "
+"image after the next zoom"
+msgstr ""
+"  Mittknappen          Väljer punkten som kommer att bli bildens center "
+"efter nästa zoom"
+
+#: src/help.c:134
+msgid ""
+"  Right button         Commit paste to canvas / Stop drawing current line / "
+"Cancel selection\n"
+msgstr ""
+"  Höger knapp          Utför inklistring till kanvas / Sluta rita linje / "
+"Avbryt val\n"
+
+#: src/help.c:135
+msgid ""
+"  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in "
+"or out via the Preferences window\n"
+msgstr ""
+"  Skrollhjulet         I GITK+2 kan användaren välja att låta scrollhjulet "
+"zooma in och ut i Inställningsfönstret\n"
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Vänster knapp   Välj färg A från där muspekaren är"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr ""
+
+#: src/help.c:138
+msgid ""
+"  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour "
+"in A (RGB images only)"
+msgstr ""
+"  Ctrl+Mittenknappen   Skapa färg A/B och mönster baserat på RGB-färg i A "
+"(Endast för RGB-bilder)"
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Höger knapp     Välj färg B från där muspekaren är"
+
+#: src/help.c:140
+msgid ""
+"  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest "
+"point"
+msgstr ""
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Skrollhjul      Skorlla huvudfönstret höger eller vänster\n"
+
+#: src/help.c:142
+msgid ""
+"  Ctrl+Double click    Set colour A or B to average colour under brush "
+"square or selection marquee (RGB only)\n"
+msgstr ""
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the "
+"image after the next zoom\n"
+"\n"
+msgstr ""
+"  Shift+Höger knapp    Väljer den punkt som kommer att vara center av bilden "
+"efter nästa zoom\n"
+"\n"
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Du kan låsa fast X/Y kordinaterna medans du flyttar musen:\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Begränsa musrörelser till vertikal linje"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Begränsa musrörelser till horisontel linje"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint underhålls av Dmitry Groshev.\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to "
+"the project, and are therefore worthy of gracious thanks for their "
+"generosity and hard work:\n"
+"\n"
+msgstr ""
+"Följande personer (i alfabetisk ordning) har bidragit direkt till projektet "
+"och är därför värda ett stort tack för deras generösitet och hårda arbete:\n"
+"\n"
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "Upphovsmän\n"
+
+#: src/help.c:154
+msgid ""
+"Dmitry Groshev - Contributing developer for version 2.30. Lead developer and "
+"maintainer from version 3.00 to the present."
+msgstr ""
+"Dmitry Groshev - Bidragande utvecklare för version 2.30. Huvudutvecklare och "
+"ansvarig från version 3.00 till nuvarande."
+
+#: src/help.c:155
+msgid ""
+"Mark Tyler - Original author and maintainer up to version 3.00, occasional "
+"contributor thereafter."
+msgstr ""
+"Mark Tyler - Ursprunglig upphovsman och ansvarig upp till version 3.00, "
+"stundtals bidragsgivare efter det."
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more "
+"information.\n"
+"\n"
+msgstr ""
+"Xiaolin Wu - Skrev Wu-kvantiseringsmetoden - se wu.c för mer information.\n"
+"\n"
+
+#: src/help.c:157
+msgid ""
+"General Contributions (Feedback and Ideas for improvements unless otherwise "
+"stated)\n"
+msgstr ""
+"Allmänna bidrag (återkoppling och idéer för förbättringar om inte annat har "
+"angivits)\n"
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - Designade om webbplatsen i april 2005"
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr ""
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr ""
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+#: src/help.c:166
+msgid ""
+"Eddie Kohler - Created Gifsicle which is needed for the creation and viewing "
+"of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr ""
+"Eddie Kohler - Skapade Gifsicle som behövs för att skapa och visa animerade "
+"GIF-filer, http://www.lcdf.org/gifsicle/"
+
+#: src/help.c:167
+msgid ""
+"Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta "
+"registration"
+msgstr ""
+"Guadalinex Team (Junta de Andalucia) - manualsida, Launchpad/Rosetta-"
+"registrering"
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr ""
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr "Pavel Ruzicka"
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr ""
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+"William Kern\n"
+"\n"
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "Översättningar\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Brasilisk portugisiska - Paulo Trevizan, Valter Nazianzeno"
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "Tjeckiska - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Nederländska - Hans Strijards, Pjotr"
+
+#: src/help.c:181
+msgid ""
+"French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+msgstr ""
+"Franska - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Galiciska - Miguel Anxo Bouzada"
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Tyyska - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr ""
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr "Italienska - Angelo Gemmi"
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Japanska - Norihiro YONEDA"
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr ""
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Polska - Bartosz Kaszubowski, LucaS"
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Portugisiska - Israel G. Lugo, Tiago Silva"
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Ryska - Sergey Irupin, Dmitry Groshev"
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr "Förenklad kinesiska - Cecc"
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr "Slovakiska - Jozef Riha"
+
+#: src/help.c:193
+msgid ""
+"Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel "
+"Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+"Spanska - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel "
+"Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "Svenska - Daniel Nylander, Daniel Eriksson"
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr ""
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Taiwanesisk kinesiska - Wei-Lun Chao"
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Turkiska - Muhammet Kara, Tutku Dalmaz"
+
+#: src/info.c:258
+msgid "Information"
+msgstr "Information"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "Minne"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "Totalt minne för huvud + ångra-bilder"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "Ångra / Återskapa / Max nivåer använda"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "Oanvänt"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "Unika RGB pixlar"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "Lager"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "Totalt använt minne för lager"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "Färghistogram"
+
+#: src/info.c:289 src/otherwindow.c:1614
+msgid "Index"
+msgstr "Index"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr ""
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Urklipp = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Urklipp = %i x %i x RGB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr ""
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Färgindexnummer totalbeloppen - %i av %i används"
+
+#: src/inifile.c:966
+msgid ""
+"Could not find home directory. Using current directory as home directory."
+msgstr ""
+"Kunde inte hitta hemkatalogen. Använder aktuell katalog som hemkatalog."
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "Bakgrund"
+
+#: src/layer.c:122 src/mainwindow.c:5931
+msgid "(Modified)"
+msgstr "(Ändrad)"
+
+#: src/layer.c:123 src/mainwindow.c:5932
+msgid "Untitled"
+msgstr "Namnlös"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Vill du verkligen ta bort lagret %i (%s) ?"
+
+#: src/layer.c:380
+msgid ""
+"One or more of the layers contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+"Ett eller flera av lagren innehåller ändringar som inte har sparats. Vill du "
+"verkligen förlora dessa ändringar?"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "Avbryt åtgärd"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "Förlora ändringar"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d lager gick inte att läsa in"
+
+#: src/layer.c:826
+msgid ""
+"One or more of the image layers has not been saved.  You must save each "
+"image individually before saving the layers text file in order to load this "
+"composite image in the future."
+msgstr ""
+"Ett eller flera av bildlagren har inte sparats. Du måste spara varje bild "
+"individuellt innan du sparar lagrens textfil för att kunna läsa in denna "
+"kompositbild i framtiden."
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "Vill du verkligen ta bort alla lagren?"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "Du kan inte lägga till fler lager."
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "Nytt lager"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "Höj"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "Sänk"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "Duplicera lager"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "Centrera lager"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "Ta bort lager"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "Stäng lagerfönster"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "Lagernamn"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "Position"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "Transparent färg"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "Visa alla lager i huvudfönstret"
+
+#: src/mainwindow.c:67 src/otherwindow.c:844 src/otherwindow.c:2756
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "Bild"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1613
+#: src/otherwindow.c:2302
+msgid "RGB"
+msgstr "RGB"
+
+#: src/mainwindow.c:69 src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "sRGB"
+msgstr ""
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "Det fanns inga oanvända färger att ta bort!"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Paletten innehåller inte två färger som har identiska RGB-värden"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid ""
+"The palette contains %i colours that have identical RGB values.  Do you "
+"really want to merge them into one index and realign the canvas?"
+msgstr ""
+"Paletten innehåller %i färger som har identiska RGB-värden. Vill du "
+"verkligen sammanfoga dem till ett index och justera om ritytan?"
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "indexerad"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid ""
+"You are trying to save an %s image to an %s file which is not possible.  I "
+"would suggest you save with a PNG extension."
+msgstr ""
+"Du försöker att spara en %s-bild till en %s-fil, vilket inte är möjligt. Jag "
+"föreslår att du sparar med en PNG-ändelse."
+
+#: src/mainwindow.c:500
+#, c-format
+msgid ""
+"You are trying to save an %s file with a palette of more than %d colours.  "
+"Either use another format or reduce the palette to %d colours."
+msgstr ""
+"Du försöker att spara en %s-fil med en palett med fler än %d färger. Använd "
+"antingen ett annat format eller minska paletten till %d färger."
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "Kunde inte läsa in urklipp"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "Kunde inte spara urklipp"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr ""
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr ""
+
+#: src/mainwindow.c:779
+#, c-format
+msgid "10% zoom"
+msgstr ""
+
+#: src/mainwindow.c:781
+#, c-format
+msgid "25% zoom"
+msgstr ""
+
+#: src/mainwindow.c:783
+#, c-format
+msgid "50% zoom"
+msgstr ""
+
+#: src/mainwindow.c:785
+#, c-format
+msgid "100% zoom"
+msgstr ""
+
+#: src/mainwindow.c:787
+#, c-format
+msgid "400% zoom"
+msgstr ""
+
+#: src/mainwindow.c:789
+#, c-format
+msgid "600% zoom"
+msgstr ""
+
+#: src/mainwindow.c:791
+#, c-format
+msgid "800% zoom"
+msgstr ""
+
+#: src/mainwindow.c:793
+#, c-format
+msgid "1000% zoom"
+msgstr ""
+
+#: src/mainwindow.c:795
+#, c-format
+msgid "1200% zoom"
+msgstr ""
+
+#: src/mainwindow.c:797
+#, c-format
+msgid "1600% zoom"
+msgstr ""
+
+#: src/mainwindow.c:799
+#, c-format
+msgid "2000% zoom"
+msgstr ""
+
+#: src/mainwindow.c:801
+#, c-format
+msgid "4000% zoom"
+msgstr ""
+
+#: src/mainwindow.c:803
+#, c-format
+msgid "8000% zoom"
+msgstr ""
+
+#: src/mainwindow.c:805
+#, c-format
+msgid "10% opacity"
+msgstr ""
+
+#: src/mainwindow.c:807
+#, c-format
+msgid "20% opacity"
+msgstr ""
+
+#: src/mainwindow.c:809
+#, c-format
+msgid "30% opacity"
+msgstr ""
+
+#: src/mainwindow.c:811
+#, c-format
+msgid "40% opacity"
+msgstr ""
+
+#: src/mainwindow.c:813
+#, c-format
+msgid "50% opacity"
+msgstr ""
+
+#: src/mainwindow.c:815
+#, c-format
+msgid "60% opacity"
+msgstr ""
+
+#: src/mainwindow.c:817
+#, c-format
+msgid "70% opacity"
+msgstr ""
+
+#: src/mainwindow.c:819
+#, c-format
+msgid "80% opacity"
+msgstr ""
+
+#: src/mainwindow.c:821
+#, c-format
+msgid "90% opacity"
+msgstr ""
+
+#: src/mainwindow.c:823
+#, c-format
+msgid "100% opacity"
+msgstr ""
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr ""
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr ""
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr ""
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr ""
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr ""
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr ""
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr ""
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr ""
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr ""
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr ""
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr ""
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr ""
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr ""
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr ""
+
+#: src/mainwindow.c:1027
+msgid ""
+"This canvas/palette contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+"Denna rityta/palett innehåller ändringar som inte har sparats. Vill du "
+"verkligen förlora dessa ändringar?"
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "Vill du verkligen avsluta?"
+
+#: src/mainwindow.c:3754
+msgid "Empty string or broken quoting"
+msgstr ""
+
+#: src/mainwindow.c:3755
+msgid "Script must begin with a command"
+msgstr ""
+
+#: src/mainwindow.c:3756
+msgid "Script nesting limit exceeded"
+msgstr ""
+
+#: src/mainwindow.c:3765
+#, c-format
+msgid "'%s' does not match any item"
+msgstr ""
+
+#: src/mainwindow.c:3767
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr ""
+
+#: src/mainwindow.c:3769
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr ""
+
+#: src/mainwindow.c:3788
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr ""
+
+#: src/mainwindow.c:3969
+msgid "Script"
+msgstr ""
+
+#: src/mainwindow.c:3982 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "Åtgärd"
+
+#: src/mainwindow.c:3991 src/spawn.c:666
+msgid "Execute"
+msgstr "Kör"
+
+#: src/mainwindow.c:4045
+msgid "Unable to load script"
+msgstr ""
+
+#: src/mainwindow.c:5182
+msgid "/_File"
+msgstr "/_Arkiv"
+
+#: src/mainwindow.c:5184
+msgid "//New"
+msgstr "//Ny"
+
+#: src/mainwindow.c:5186
+msgid "//Open ..."
+msgstr "//Öppna ..."
+
+#: src/mainwindow.c:5188 src/mainwindow.c:5669
+msgid "//Save"
+msgstr "//Spara"
+
+#: src/mainwindow.c:5190 src/mainwindow.c:5549 src/mainwindow.c:5627
+#: src/mainwindow.c:5671
+msgid "//Save As ..."
+msgstr "//Spara som ..."
+
+#: src/mainwindow.c:5192
+msgid "//Export Undo Images ..."
+msgstr "//Exportera Ångra-historik ..."
+
+#: src/mainwindow.c:5194
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Exportera Ångra-historik (omvänd) ..."
+
+#: src/mainwindow.c:5196
+msgid "//Export ASCII Art ..."
+msgstr "//Exportera ASCII-grafik ..."
+
+#: src/mainwindow.c:5198
+msgid "//Export Animated GIF ..."
+msgstr "//Exportera animerad GIF ..."
+
+#: src/mainwindow.c:5201
+msgid "//Actions"
+msgstr "//Åtgärder"
+
+#: src/mainwindow.c:5235 src/mainwindow.c:5488
+msgid "///Configure"
+msgstr "///Konfigurera"
+
+#: src/mainwindow.c:5290
+msgid "//Quit"
+msgstr "//Avsluta"
+
+#: src/mainwindow.c:5293
+msgid "/_Edit"
+msgstr "/_Redigera"
+
+#: src/mainwindow.c:5295
+msgid "//Undo"
+msgstr "//Ångra"
+
+#: src/mainwindow.c:5297
+msgid "//Redo"
+msgstr "//Gör om"
+
+#: src/mainwindow.c:5300
+msgid "//Cut"
+msgstr "//Klipp ut"
+
+#: src/mainwindow.c:5302
+msgid "//Copy"
+msgstr "//Kopiera"
+
+#: src/mainwindow.c:5304
+msgid "//Copy To Palette"
+msgstr "//Kopiera till palett"
+
+#: src/mainwindow.c:5306
+msgid "//Paste To Centre"
+msgstr "//Klistra in i mitten"
+
+#: src/mainwindow.c:5308
+msgid "//Paste To New Layer"
+msgstr "//Klistra in i nytt lager"
+
+#: src/mainwindow.c:5310
+msgid "//Paste"
+msgstr "//Klistra in"
+
+#: src/mainwindow.c:5312
+msgid "//Paste Text"
+msgstr "//Klistra in text"
+
+#: src/mainwindow.c:5318
+msgid "//Paste Text (FreeType)"
+msgstr "//Klistra in text (FreeType)"
+
+#: src/mainwindow.c:5321
+msgid "//Paste Palette"
+msgstr "//Klistra in palett"
+
+#: src/mainwindow.c:5323
+msgid "//Load Clipboard"
+msgstr "//Läs in urklipp"
+
+#: src/mainwindow.c:5350
+msgid "//Save Clipboard"
+msgstr "//Spara urklipp"
+
+#: src/mainwindow.c:5377
+msgid "//Import Clipboard from System"
+msgstr "//Importera urklipp från systemet"
+
+#: src/mainwindow.c:5378
+msgid "//Export Clipboard to System"
+msgstr "//Exportera urklipp till systemet"
+
+#: src/mainwindow.c:5381
+msgid "//Choose Pattern ..."
+msgstr "//Välj mönster ..."
+
+#: src/mainwindow.c:5383
+msgid "//Choose Brush ..."
+msgstr "//Välj pensel ..."
+
+#: src/mainwindow.c:5385
+msgid "//Choose Colour ..."
+msgstr ""
+
+#: src/mainwindow.c:5392
+msgid "/_View"
+msgstr "/_Visa"
+
+#: src/mainwindow.c:5394
+msgid "//Show Main Toolbar"
+msgstr "//Visa huvudverktygsrad"
+
+#: src/mainwindow.c:5396
+msgid "//Show Tools Toolbar"
+msgstr "//Visa verktygsrad"
+
+#: src/mainwindow.c:5399
+msgid "//Show Settings Toolbar"
+msgstr "//Visa inställningsrad"
+
+#: src/mainwindow.c:5402
+msgid "//Show Dock"
+msgstr "//Visa docka"
+
+#: src/mainwindow.c:5404
+msgid "//Show Palette"
+msgstr "//Visa palett"
+
+#: src/mainwindow.c:5406
+msgid "//Show Status Bar"
+msgstr "//Visa statusrad"
+
+#: src/mainwindow.c:5409
+msgid "//Toggle Image View"
+msgstr "//Växla bildvy"
+
+#: src/mainwindow.c:5413
+msgid "//Centralize Image"
+msgstr "//Centrera bild"
+
+#: src/mainwindow.c:5414
+msgid "//Show Zoom Grid"
+msgstr ""
+
+#: src/mainwindow.c:5415
+msgid "//Snap To Tile Grid"
+msgstr ""
+
+#: src/mainwindow.c:5417
+msgid "//Configure Grid ..."
+msgstr "//Konfigurera rutnät ..."
+
+#: src/mainwindow.c:5418
+msgid "//Tracing Image ..."
+msgstr ""
+
+#: src/mainwindow.c:5421
+msgid "//View Window"
+msgstr "//Visningsfönster"
+
+#: src/mainwindow.c:5423
+msgid "//Horizontal Split"
+msgstr ""
+
+#: src/mainwindow.c:5425
+msgid "//Focus View Window"
+msgstr "//Fokusera visningsfönster"
+
+#: src/mainwindow.c:5427
+msgid "//Pan Window"
+msgstr ""
+
+#: src/mainwindow.c:5430
+msgid "//Layers Window"
+msgstr "//Lagerfönster"
+
+#: src/mainwindow.c:5433
+msgid "/_Image"
+msgstr "/_Bild"
+
+#: src/mainwindow.c:5436
+msgid "//Convert To RGB"
+msgstr "//Konvertera till RGB"
+
+#: src/mainwindow.c:5438
+msgid "//Convert To Indexed ..."
+msgstr "//Konvertera till indexerad ..."
+
+#: src/mainwindow.c:5441
+msgid "//Scale Canvas ..."
+msgstr ""
+
+#: src/mainwindow.c:5443
+msgid "//Resize Canvas ..."
+msgstr ""
+
+#: src/mainwindow.c:5445
+msgid "//Crop"
+msgstr "//Beskär"
+
+#: src/mainwindow.c:5448 src/mainwindow.c:5517
+msgid "//Flip Vertically"
+msgstr "//Vänd vertikalt"
+
+#: src/mainwindow.c:5449 src/mainwindow.c:5519
+msgid "//Flip Horizontally"
+msgstr "//Vänd horisontellt"
+
+#: src/mainwindow.c:5452 src/mainwindow.c:5521
+msgid "//Rotate Clockwise"
+msgstr "//Rotera medsols"
+
+#: src/mainwindow.c:5453 src/mainwindow.c:5523
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Rotera motsols"
+
+#: src/mainwindow.c:5454
+msgid "//Free Rotate ..."
+msgstr "//Fri rotering ..."
+
+#: src/mainwindow.c:5455
+msgid "//Skew ..."
+msgstr ""
+
+#: src/mainwindow.c:5458
+msgid "//Segment ..."
+msgstr ""
+
+#: src/mainwindow.c:5462
+msgid "//Script ..."
+msgstr ""
+
+#: src/mainwindow.c:5464
+msgid "//Scripts"
+msgstr ""
+
+#: src/mainwindow.c:5491
+msgid "//Information ..."
+msgstr ""
+
+#: src/mainwindow.c:5494
+msgid "//Preferences ..."
+msgstr "//Inställningar ..."
+
+#: src/mainwindow.c:5497
+msgid "/_Selection"
+msgstr "/_Markering"
+
+#: src/mainwindow.c:5499
+msgid "//Select All"
+msgstr "//Markera allt"
+
+#: src/mainwindow.c:5501
+msgid "//Select None (Esc)"
+msgstr "//Markera ingenting (Esc)"
+
+#: src/mainwindow.c:5503
+msgid "//Lasso Selection"
+msgstr "//Markera med lasso"
+
+#: src/mainwindow.c:5505
+msgid "//Lasso Selection Cut"
+msgstr ""
+
+#: src/mainwindow.c:5508
+msgid "//Outline Selection"
+msgstr "//Konturmarkering"
+
+#: src/mainwindow.c:5510
+msgid "//Fill Selection"
+msgstr ""
+
+#: src/mainwindow.c:5512
+msgid "//Outline Ellipse"
+msgstr ""
+
+#: src/mainwindow.c:5514
+msgid "//Fill Ellipse"
+msgstr ""
+
+#: src/mainwindow.c:5526
+msgid "//Horizontal Ramp"
+msgstr ""
+
+#: src/mainwindow.c:5528
+msgid "//Vertical Ramp"
+msgstr ""
+
+#: src/mainwindow.c:5531
+msgid "//Alpha Blend A,B"
+msgstr ""
+
+#: src/mainwindow.c:5533
+msgid "//Move Alpha to Mask"
+msgstr "//Flytta alfa till mask"
+
+#: src/mainwindow.c:5535
+msgid "//Mask Colour A,B"
+msgstr ""
+
+#: src/mainwindow.c:5537
+msgid "//Unmask Colour A,B"
+msgstr ""
+
+#: src/mainwindow.c:5539
+msgid "//Mask All Colours"
+msgstr "//Maskera alla färger"
+
+#: src/mainwindow.c:5541
+msgid "//Clear Mask"
+msgstr "//Töm mask"
+
+#: src/mainwindow.c:5544
+msgid "/_Palette"
+msgstr "/_Palett"
+
+#: src/mainwindow.c:5548 src/mainwindow.c:5626
+msgid "//Load ..."
+msgstr "//Läs in ..."
+
+#: src/mainwindow.c:5550
+msgid "//Load Default"
+msgstr "//Läs in standard"
+
+#: src/mainwindow.c:5552
+msgid "//Mask All"
+msgstr "//Maskera alla"
+
+#: src/mainwindow.c:5553
+msgid "//Mask None"
+msgstr "//Maskera inget"
+
+#: src/mainwindow.c:5555
+msgid "//Swap A & B"
+msgstr "//Växla A & B"
+
+#: src/mainwindow.c:5557
+msgid "//Edit Colour A & B ..."
+msgstr "//Redigera färg A & B ..."
+
+#: src/mainwindow.c:5559
+msgid "//Dither A"
+msgstr ""
+
+#: src/mainwindow.c:5561
+msgid "//Palette Editor ..."
+msgstr "//Palettredigerare ..."
+
+#: src/mainwindow.c:5563
+msgid "//Set Palette Size ..."
+msgstr "//Ställ in palettstorlek ..."
+
+#: src/mainwindow.c:5564
+msgid "//Merge Duplicate Colours"
+msgstr "//Slå samman dubbletta färger"
+
+#: src/mainwindow.c:5566
+msgid "//Remove Unused Colours"
+msgstr "//Ta bort oanvända färger"
+
+#: src/mainwindow.c:5569
+msgid "//Create Quantized ..."
+msgstr "//Skapa kvantiserad ..."
+
+#: src/mainwindow.c:5572
+msgid "//Sort Colours ..."
+msgstr "//Sortera färger ..."
+
+#: src/mainwindow.c:5573
+msgid "//Palette Shifter ..."
+msgstr "//Palettväxlare ..."
+
+#: src/mainwindow.c:5574
+msgid "//Pick Gradient ..."
+msgstr ""
+
+#: src/mainwindow.c:5576
+msgid "/Effe_cts"
+msgstr "/Effe_kter"
+
+#: src/mainwindow.c:5578
+msgid "//Transform Colour ..."
+msgstr "//Transformera färg ..."
+
+#: src/mainwindow.c:5580
+msgid "//Invert"
+msgstr "//Invertera"
+
+#: src/mainwindow.c:5582
+msgid "//Greyscale"
+msgstr "//Gråskala"
+
+#: src/mainwindow.c:5584
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Gråskala (Gamma-korrigerad)"
+
+#: src/mainwindow.c:5586
+msgid "//Normalize"
+msgstr ""
+
+#: src/mainwindow.c:5587 src/mainwindow.c:5658
+msgid "//Threshold ..."
+msgstr "//Tröskelvärde ..."
+
+#: src/mainwindow.c:5588
+msgid "//Map ..."
+msgstr ""
+
+#: src/mainwindow.c:5590
+msgid "//Isometric Transformation"
+msgstr "//Isometrisk transformering"
+
+#: src/mainwindow.c:5592
+msgid "///Left Side Down"
+msgstr "///Vänster sida ner"
+
+#: src/mainwindow.c:5593
+msgid "///Right Side Down"
+msgstr "///Höger sida ner"
+
+#: src/mainwindow.c:5594
+msgid "///Top Side Right"
+msgstr "///Övre sidan åt höger"
+
+#: src/mainwindow.c:5595
+msgid "///Bottom Side Right"
+msgstr "///Nedre sidan åt höger"
+
+#: src/mainwindow.c:5598
+msgid "//Edge Detect ..."
+msgstr ""
+
+#: src/mainwindow.c:5600
+msgid "//Difference of Gaussians ..."
+msgstr ""
+
+#: src/mainwindow.c:5602
+msgid "//Sharpen ..."
+msgstr "//Gör skarp ..."
+
+#: src/mainwindow.c:5604
+msgid "//Unsharp Mask ..."
+msgstr ""
+
+#: src/mainwindow.c:5606
+msgid "//Soften ..."
+msgstr ""
+
+#: src/mainwindow.c:5608
+msgid "//Gaussian Blur ..."
+msgstr "//Gaussisk oskärpa ..."
+
+#: src/mainwindow.c:5610
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Kuwahara-Nagao-oskärpa ..."
+
+#: src/mainwindow.c:5612
+msgid "//Emboss"
+msgstr ""
+
+#: src/mainwindow.c:5614
+msgid "//Dilate"
+msgstr ""
+
+#: src/mainwindow.c:5616
+msgid "//Erode"
+msgstr ""
+
+#: src/mainwindow.c:5619
+msgid "//Solid Noise ..."
+msgstr ""
+
+#: src/mainwindow.c:5620
+msgid "//Bacteria ..."
+msgstr ""
+
+#: src/mainwindow.c:5623
+msgid "/Cha_nnels"
+msgstr "/Ka_naler"
+
+#: src/mainwindow.c:5625
+msgid "//New ..."
+msgstr "//Ny ..."
+
+#: src/mainwindow.c:5628
+msgid "//Delete ..."
+msgstr "//Ta bort ..."
+
+#: src/mainwindow.c:5632
+msgid "//Edit Image"
+msgstr "//Redigera bild"
+
+#: src/mainwindow.c:5635
+msgid "//Edit Alpha"
+msgstr "//Redigera alfa"
+
+#: src/mainwindow.c:5638
+msgid "//Edit Selection"
+msgstr "//Redigera markering"
+
+#: src/mainwindow.c:5641
+msgid "//Edit Mask"
+msgstr "//Redigera mask"
+
+#: src/mainwindow.c:5645
+msgid "//Hide Image"
+msgstr "//Dölj bild"
+
+#: src/mainwindow.c:5648
+msgid "//Disable Alpha"
+msgstr "//Inaktivera alfa"
+
+#: src/mainwindow.c:5651
+msgid "//Disable Selection"
+msgstr "//Inaktivera markering"
+
+#: src/mainwindow.c:5654
+msgid "//Disable Mask"
+msgstr "//Inaktivera mask"
+
+#: src/mainwindow.c:5657
+msgid "//Couple RGBA Operations"
+msgstr ""
+
+#: src/mainwindow.c:5659
+msgid "//Unassociate Alpha"
+msgstr ""
+
+#: src/mainwindow.c:5663
+msgid "//View Alpha as an Overlay"
+msgstr ""
+
+#: src/mainwindow.c:5664
+msgid "//Configure Overlays ..."
+msgstr ""
+
+#: src/mainwindow.c:5666
+msgid "/_Layers"
+msgstr "/_Lager"
+
+#: src/mainwindow.c:5668
+msgid "//New Layer"
+msgstr "//Nytt lager"
+
+#: src/mainwindow.c:5672
+msgid "//Save Composite Image ..."
+msgstr ""
+
+#: src/mainwindow.c:5673
+msgid "//Composite to New Layer"
+msgstr ""
+
+#: src/mainwindow.c:5674
+msgid "//Remove All Layers"
+msgstr "//Ta bort alla lager"
+
+#: src/mainwindow.c:5676
+msgid "//Configure Animation ..."
+msgstr "//Konfigurera animering ..."
+
+#: src/mainwindow.c:5677
+msgid "//Preview Animation ..."
+msgstr "//Förhandsvisa animering ..."
+
+#: src/mainwindow.c:5678
+msgid "//Set Key Frame ..."
+msgstr ""
+
+#: src/mainwindow.c:5679
+msgid "//Remove All Key Frames ..."
+msgstr ""
+
+#: src/mainwindow.c:5681
+msgid "/More..."
+msgstr "/Mer..."
+
+#: src/mainwindow.c:5683
+msgid "/_Help"
+msgstr "/_Hjälp"
+
+#: src/mainwindow.c:5684
+msgid "//Documentation"
+msgstr "//Dokumentation"
+
+#: src/mainwindow.c:5686
+msgid "//About"
+msgstr "//Om"
+
+#: src/mainwindow.c:5689
+msgid "//Keyboard Shortcuts ..."
+msgstr ""
+
+#: src/mainwindow.c:5690
+msgid "//Rebind Shortcut Keycodes"
+msgstr ""
+
+#: src/memory.c:2800
+msgid "Quantize Pass 1"
+msgstr ""
+
+#: src/memory.c:2854
+msgid "Quantize Pass 2"
+msgstr ""
+
+#: src/memory.c:3073 src/memory.c:3458
+msgid "Converting to Indexed Palette"
+msgstr "Konverterar till indexerad palett"
+
+#: src/memory.c:5135 src/otherwindow.c:540
+msgid "Bacteria Effect"
+msgstr "Bakterie-effekt"
+
+#: src/memory.c:5170
+msgid "Rotating"
+msgstr "Roterar"
+
+#: src/memory.c:5511
+msgid "Free Rotation"
+msgstr "Fri rotering"
+
+#: src/memory.c:6096
+msgid "Scaling Image"
+msgstr "Skalar bild"
+
+#: src/memory.c:7560
+msgid "Counting Unique RGB Pixels"
+msgstr "Räknar unika RGB-bildpunkter"
+
+#: src/memory.c:7608
+msgid "Applying Effect"
+msgstr "Tillämpar effekt"
+
+#: src/memory.c:8792
+msgid "Kuwahara-Nagao Filter"
+msgstr "Kuwahara-Nagao-filter"
+
+#: src/memory.c:10456 src/otherwindow.c:2665
+msgid "Skew"
+msgstr "Gör sned"
+
+#: src/memory.c:10630
+msgid "Segmentation Pass 1"
+msgstr ""
+
+#: src/memory.c:10757
+msgid "Segmentation Pass 2"
+msgstr ""
+
+#: src/memory.c:11019 src/otherwindow.c:3156
+msgid "Solid Noise"
+msgstr ""
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "Vänta ..."
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "STOP"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr ""
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "Skärm"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr ""
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr ""
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr ""
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr ""
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr ""
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr ""
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr ""
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr ""
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr ""
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr ""
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr ""
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr ""
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "24-bitars RGB"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3179
+msgid "Greyscale"
+msgstr "Gråskala"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "Indexerad palett"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "Från urklipp"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "Fånga skärmbild"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "Ny bild"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3164
+msgid "Colours"
+msgstr "Färger"
+
+#: src/otherwindow.c:409
+msgid "Pattern Chooser"
+msgstr "Mönsterväljare"
+
+#: src/otherwindow.c:497
+msgid "Set Palette Size"
+msgstr "Ange palettstorlek"
+
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:870
+#: src/otherwindow.c:2538 src/otherwindow.c:2776 src/otherwindow.c:2939
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "Verkställ"
+
+#: src/otherwindow.c:573
+msgid "Luminance"
+msgstr "Luminans"
+
+#: src/otherwindow.c:573 src/otherwindow.c:814
+msgid "Brightness"
+msgstr "Ljusstyrka"
+
+#: src/otherwindow.c:574
+msgid "Distance to A"
+msgstr "Avstånd till A"
+
+#: src/otherwindow.c:575
+msgid "Projection to A->B"
+msgstr "Projektion till A->B"
+
+#: src/otherwindow.c:576
+msgid "Frequency"
+msgstr "Frekvens"
+
+#: src/otherwindow.c:580
+msgid "Sort Palette Colours"
+msgstr "Sortera palettfärger"
+
+#: src/otherwindow.c:582
+msgid "Start Index"
+msgstr "Indexbörjan"
+
+#: src/otherwindow.c:583
+msgid "End Index"
+msgstr "Indexslut"
+
+#: src/otherwindow.c:589
+msgid "Reverse Order"
+msgstr "Omvänd ordning"
+
+#: src/otherwindow.c:805
+msgid "Bitwise"
+msgstr ""
+
+#: src/otherwindow.c:805
+msgid "Truncated"
+msgstr ""
+
+#: src/otherwindow.c:805
+msgid "Rounded"
+msgstr ""
+
+#: src/otherwindow.c:809 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "Transformera färg"
+
+#: src/otherwindow.c:812
+msgid "Gamma"
+msgstr "Gamma"
+
+#: src/otherwindow.c:816
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: src/otherwindow.c:822 src/otherwindow.c:1674
+msgid "Posterize"
+msgstr "Posterisera"
+
+#: src/otherwindow.c:831
+msgid "Show Detail"
+msgstr "Visa detalj"
+
+#: src/otherwindow.c:836
+msgid "Posterize type"
+msgstr ""
+
+#: src/otherwindow.c:857
+msgid "Auto-Preview"
+msgstr "Auto-förhandsvisning"
+
+#: src/otherwindow.c:869
+msgid "Reset"
+msgstr "Återställ"
+
+#: src/otherwindow.c:931
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Ny geometri är samma som nu - ingenting att göra."
+
+#: src/otherwindow.c:980
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Operativsystemet kan inte allokera minne för denna åtgärd."
+
+#: src/otherwindow.c:982
+msgid ""
+"You have not allocated enough memory in the Preferences window for this "
+"operation."
+msgstr ""
+"Du har inte allokerat tillräckligt mycket minne i inställningsfönstret för "
+"denna åtgärd."
+
+#: src/otherwindow.c:993 src/otherwindow.c:2495
+msgid "Mirror"
+msgstr "Spegla"
+
+#: src/otherwindow.c:993 src/otherwindow.c:994
+msgid "Tile"
+msgstr "Ruta"
+
+#: src/otherwindow.c:993
+msgid "Void"
+msgstr ""
+
+#: src/otherwindow.c:994 src/shifter.c:283
+msgid "Clear"
+msgstr "Töm"
+
+#: src/otherwindow.c:994
+msgid "Mirror tile"
+msgstr "Spegla Ruta"
+
+#: src/otherwindow.c:996
+msgid "Nearest Neighbour"
+msgstr "Närmsta granne"
+
+#: src/otherwindow.c:997
+msgid "Bilinear / Area Mapping"
+msgstr "Bilinjär / Områdesmappning"
+
+#: src/otherwindow.c:998
+msgid "Bicubic"
+msgstr "Bikubisk"
+
+#: src/otherwindow.c:999
+msgid "Bicubic edged"
+msgstr "Bikubisk kantad"
+
+#: src/otherwindow.c:1000
+msgid "Bicubic better"
+msgstr "Bättre Bikubisk"
+
+#: src/otherwindow.c:1001
+msgid "Bicubic sharper"
+msgstr "Skarpare Bikubisk"
+
+#: src/otherwindow.c:1002
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+#: src/otherwindow.c:1008
+msgid "Scale Canvas"
+msgstr "Skala rityta"
+
+#: src/otherwindow.c:1009
+msgid "Resize Canvas"
+msgstr "Ändra storlek på rityta"
+
+#: src/otherwindow.c:1012
+msgid "Original      "
+msgstr ""
+
+#: src/otherwindow.c:1013
+msgid "New"
+msgstr "Ny"
+
+#: src/otherwindow.c:1014
+msgid "Width     "
+msgstr "Bredd     "
+
+#: src/otherwindow.c:1018
+msgid "Height    "
+msgstr "Höjd    "
+
+#: src/otherwindow.c:1023 src/otherwindow.c:2514 src/otherwindow.c:2672
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr ""
+
+#: src/otherwindow.c:1026 src/otherwindow.c:1615 src/viewer.c:1209
+msgid "Centre"
+msgstr "Center"
+
+#: src/otherwindow.c:1033 src/otherwindow.c:1052
+msgid "Fix Aspect Ratio"
+msgstr "Fixa Bildformat"
+
+#: src/otherwindow.c:1039 src/otherwindow.c:2070 src/toolbar.c:312
+msgid "Settings"
+msgstr "Inställningar"
+
+#: src/otherwindow.c:1046
+msgid "Sharper image reduction"
+msgstr "Skarpare bildreduktion"
+
+#: src/otherwindow.c:1047
+msgid "Boundary extension"
+msgstr ""
+
+#: src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "HSV"
+msgstr "NMI"
+
+#: src/otherwindow.c:1614
+msgid "Highlight"
+msgstr ""
+
+#: src/otherwindow.c:1615
+msgid "Limit"
+msgstr "Gräns"
+
+#: src/otherwindow.c:1616
+msgid "Sphere"
+msgstr "Sfär"
+
+#: src/otherwindow.c:1616 src/otherwindow.c:2670
+msgid "Angle"
+msgstr "Vinkel"
+
+#: src/otherwindow.c:1616
+msgid "Cube"
+msgstr "Kub"
+
+#: src/otherwindow.c:1617
+msgid "Opaque"
+msgstr "Opak"
+
+#: src/otherwindow.c:1617
+msgid "Border"
+msgstr "Ram"
+
+#: src/otherwindow.c:1618
+msgid "Transparent"
+msgstr "Genomskinlig"
+
+#: src/otherwindow.c:1618
+msgid "Tile "
+msgstr "Ruta "
+
+#: src/otherwindow.c:1618
+msgid "Segment"
+msgstr ""
+
+#: src/otherwindow.c:1656
+msgid "Scale"
+msgstr "Skala"
+
+#: src/otherwindow.c:1657 src/otherwindow.c:3059
+msgid "From"
+msgstr "Från"
+
+#: src/otherwindow.c:1659 src/otherwindow.c:3061
+msgid "To"
+msgstr "Till"
+
+#: src/otherwindow.c:1699
+msgid "Range"
+msgstr "Intervall"
+
+#: src/otherwindow.c:1702
+msgid "Inverse"
+msgstr "Invertera"
+
+#: src/otherwindow.c:1710
+msgid "Smart grid"
+msgstr "Smart rutnät"
+
+#: src/otherwindow.c:1712
+msgid "Tile grid"
+msgstr "Rutnät"
+
+#: src/otherwindow.c:1714
+msgid "Minimum grid zoom"
+msgstr "Minimal rutnätszoom"
+
+#: src/otherwindow.c:1717
+msgid "Tile width"
+msgstr "Bredd på ruta"
+
+#: src/otherwindow.c:1720
+msgid "Tile height"
+msgstr "Höjd på ruta"
+
+#: src/otherwindow.c:1744
+msgid "Palette Editor"
+msgstr "Palettredigerare"
+
+#: src/otherwindow.c:1763
+msgid "Configure Overlays"
+msgstr "Konfigurera Överdrag"
+
+#: src/otherwindow.c:1782
+msgid "Colour Editor"
+msgstr "Färgredigerare"
+
+#: src/otherwindow.c:1818 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "Färg-Selektivt Läge"
+
+#: src/otherwindow.c:1843
+msgid "Configure Grid"
+msgstr "Konfigurera rutnät"
+
+#: src/otherwindow.c:2045
+msgid "Exact Conversion"
+msgstr "Exakt konvertering"
+
+#: src/otherwindow.c:2045
+msgid "Use Current Palette"
+msgstr "Använd aktuell palett"
+
+#: src/otherwindow.c:2046
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN-kvantisering (långsam, bättre kvalitet)"
+
+#: src/otherwindow.c:2047
+msgid "Wu Quantize (fast)"
+msgstr "Wu-kvantisering (snabb)"
+
+#: src/otherwindow.c:2048
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Max-Min-kvantisering (bäst för mindre paletter och dithering)"
+
+#: src/otherwindow.c:2049 src/otherwindow.c:2495 src/otherwindow.c:2756
+#: src/png.c:2794 src/prefs.c:377
+msgid "None"
+msgstr "Ingen"
+
+#: src/otherwindow.c:2049
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+#: src/otherwindow.c:2049
+msgid "Stucki"
+msgstr "Stucki"
+
+#: src/otherwindow.c:2052
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (snabb)"
+
+#: src/otherwindow.c:2052
+msgid "Dithered (effect)"
+msgstr "Dithered (effekt)"
+
+#: src/otherwindow.c:2053
+msgid "Scattered (effect)"
+msgstr "Skingra (effekt)"
+
+#: src/otherwindow.c:2054
+msgid "Gamut"
+msgstr "Gamut"
+
+#: src/otherwindow.c:2054
+msgid "Weakly"
+msgstr "Svagt"
+
+#: src/otherwindow.c:2054
+msgid "Strongly"
+msgstr "Starkt"
+
+#: src/otherwindow.c:2055
+msgid "Off"
+msgstr "Av"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Sum"
+msgstr "Separera/Summa"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Split"
+msgstr "Separera/Dela"
+
+#: src/otherwindow.c:2056
+msgid "Length/Sum"
+msgstr "Längd/Summa"
+
+#: src/otherwindow.c:2056
+msgid "Length/Split"
+msgstr "Längd/Dela"
+
+#: src/otherwindow.c:2057
+msgid "Largest (Linf)"
+msgstr "Största (Linf)"
+
+#: src/otherwindow.c:2057
+msgid "Sum (L1)"
+msgstr "Summa (L1)"
+
+#: src/otherwindow.c:2057
+msgid "Euclidean (L2)"
+msgstr "Euklidisk (L2)"
+
+#: src/otherwindow.c:2061
+msgid "Create Quantized"
+msgstr ""
+
+#: src/otherwindow.c:2062
+msgid "Convert To Indexed"
+msgstr "Konvertera till indexerad"
+
+#: src/otherwindow.c:2065
+msgid "Indexed Colours To Use"
+msgstr "Indexerade färger att använda"
+
+#: src/otherwindow.c:2078
+msgid "Truncate palette"
+msgstr "Skär av pallett"
+
+#: src/otherwindow.c:2079
+msgid "Diameter based weighting"
+msgstr "Diameterbaserad viktning"
+
+#: src/otherwindow.c:2084
+msgid "Dither"
+msgstr "Dither"
+
+#: src/otherwindow.c:2087 src/otherwindow.c:2584 src/otherwindow.c:2928
+msgid "Colour space"
+msgstr "Färgrymd"
+
+#: src/otherwindow.c:2088 src/otherwindow.c:2929
+msgid "Difference measure"
+msgstr ""
+
+#: src/otherwindow.c:2089
+msgid "Reduce colour bleed"
+msgstr "Reducera blödning av färg"
+
+#: src/otherwindow.c:2090
+msgid "Serpentine scan"
+msgstr ""
+
+#: src/otherwindow.c:2092
+msgid "Error propagation, %"
+msgstr "Felaktig spridning, %"
+
+#: src/otherwindow.c:2093
+msgid "Selective error propagation"
+msgstr "Selektiv felaktig spridning"
+
+#: src/otherwindow.c:2097
+msgid "Full error precision"
+msgstr "Full felprecision"
+
+#: src/otherwindow.c:2302
+msgid "Backward HSV"
+msgstr ""
+
+#: src/otherwindow.c:2303 src/otherwindow.c:2326
+msgid "Constant"
+msgstr "Konstant"
+
+#: src/otherwindow.c:2307
+msgid "Edit Gradient"
+msgstr "Redigera gradient"
+
+#: src/otherwindow.c:2329
+msgid "Points:"
+msgstr "Punkter:"
+
+#: src/otherwindow.c:2493
+msgid "Linear"
+msgstr "Linjär"
+
+#: src/otherwindow.c:2493 src/otherwindow.c:2703
+msgid "Bilinear"
+msgstr "Bilinjär"
+
+#: src/otherwindow.c:2493
+msgid "Radial"
+msgstr "Radiell"
+
+#: src/otherwindow.c:2494
+msgid "Square"
+msgstr "Fyrkantig"
+
+#: src/otherwindow.c:2494
+msgid "Angular"
+msgstr "Vinkelformad"
+
+#: src/otherwindow.c:2494
+msgid "Conical"
+msgstr "Konisk"
+
+#: src/otherwindow.c:2495
+msgid "Level "
+msgstr ""
+
+#: src/otherwindow.c:2495
+msgid "Repeat"
+msgstr "Upprepa"
+
+#: src/otherwindow.c:2496
+msgid "A to B"
+msgstr "A till B"
+
+#: src/otherwindow.c:2496
+msgid "A to B (RGB)"
+msgstr "A till B (RGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (sRGB)"
+msgstr ""
+
+#: src/otherwindow.c:2497
+msgid "A to B (HSV)"
+msgstr "A till B (NMI)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (backward HSV)"
+msgstr "A till B (omvänd NMI)"
+
+#: src/otherwindow.c:2498
+msgid "A only"
+msgstr "Endast A"
+
+#: src/otherwindow.c:2498 src/otherwindow.c:2500
+msgid "Custom"
+msgstr "Anpassad"
+
+#: src/otherwindow.c:2499
+msgid "Current to 0"
+msgstr "Aktuell till 0"
+
+#: src/otherwindow.c:2499
+msgid "Current only"
+msgstr "Endast aktuell"
+
+#: src/otherwindow.c:2504
+msgid "Configure Gradient"
+msgstr "Konfigurera gradient"
+
+#: src/otherwindow.c:2507 src/png.c:1001
+msgid "Channel"
+msgstr "Kanal"
+
+#: src/otherwindow.c:2512
+msgid "Length"
+msgstr "Längd"
+
+#: src/otherwindow.c:2513
+msgid "Repeat length"
+msgstr "Repetera längd"
+
+#: src/otherwindow.c:2515
+msgid "Gradient type"
+msgstr "Gradienttyp"
+
+#: src/otherwindow.c:2516
+msgid "Extension type"
+msgstr ""
+
+#: src/otherwindow.c:2517
+msgid "Distance type"
+msgstr ""
+
+#: src/otherwindow.c:2518
+msgid "Preview opacity"
+msgstr "Förhandsvisa opacitet"
+
+#: src/otherwindow.c:2527 src/otherwindow.c:2533 src/toolbar.c:309
+msgid "Reverse"
+msgstr "Omvänd"
+
+#: src/otherwindow.c:2528 src/otherwindow.c:2534
+msgid "Edit Custom"
+msgstr "Redigera anpassad"
+
+#: src/otherwindow.c:2592
+msgid "Pick Gradient"
+msgstr ""
+
+#: src/otherwindow.c:2668
+msgid "Horizontal "
+msgstr "Horisontell "
+
+#: src/otherwindow.c:2674
+msgid "At distance"
+msgstr "Vid avstånd"
+
+#: src/otherwindow.c:2675
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: src/otherwindow.c:2756
+msgid "Unchanged"
+msgstr "Oförändrad"
+
+#: src/otherwindow.c:2761
+msgid "Tracing Image"
+msgstr "Skissa Bild"
+
+#: src/otherwindow.c:2763 src/toolbar.c:315
+msgid "Source"
+msgstr "Källa"
+
+#: src/otherwindow.c:2768
+msgid "Origin"
+msgstr "Ursprung"
+
+#: src/otherwindow.c:2771
+msgid "Relative scale"
+msgstr "Relativ skala"
+
+#: src/otherwindow.c:2774
+msgid "Display"
+msgstr "Bildskärm"
+
+#: src/otherwindow.c:2926
+msgid "Segment Image"
+msgstr ""
+
+#: src/otherwindow.c:2931 src/toolbar.c:304
+msgid "Threshold"
+msgstr ""
+
+#: src/otherwindow.c:2933
+msgid "Level"
+msgstr "Nivå"
+
+#: src/otherwindow.c:2934
+msgid "Minimum size"
+msgstr ""
+
+#: src/otherwindow.c:3053
+msgid "Max"
+msgstr ""
+
+#: src/otherwindow.c:3053
+msgid "Min"
+msgstr ""
+
+#: src/otherwindow.c:3057
+msgid "Threshold Image"
+msgstr ""
+
+#: src/otherwindow.c:3158
+msgid "Seed"
+msgstr ""
+
+#: src/otherwindow.c:3160
+msgid "X span"
+msgstr ""
+
+#: src/otherwindow.c:3161
+msgid "Y span"
+msgstr ""
+
+#: src/otherwindow.c:3162
+msgid "Octaves"
+msgstr ""
+
+#: src/png.c:620
+#, c-format
+msgid "Saving %s image"
+msgstr "Sparar %s-bild"
+
+#: src/png.c:620
+#, c-format
+msgid "Loading %s image"
+msgstr "Läser in %s-bild"
+
+#: src/png.c:998
+msgid "Layer"
+msgstr "Lager"
+
+#: src/png.c:3577
+msgid "Lossless"
+msgstr ""
+
+#: src/png.c:3577
+msgid "Default"
+msgstr ""
+
+#: src/png.c:3577
+msgid "Picture"
+msgstr ""
+
+#: src/png.c:3577
+msgid "Photo"
+msgstr ""
+
+#: src/png.c:3578
+msgid "Drawing"
+msgstr ""
+
+#: src/png.c:3578
+msgid "Icon"
+msgstr ""
+
+#: src/png.c:8370
+msgid "Applying colour profile"
+msgstr ""
+
+#: src/png.c:8792
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr ""
+"%d ut av %d bildrutor kunde inte sparas som %s - sparades som PNG istället"
+
+#: src/png.c:8809
+msgid "Explode frames"
+msgstr ""
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "Standardspråk i systemet"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "Kinesiska (förenklad)"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "Kinesiska (Taiwan)"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "Tjeckiska"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "Nederländska"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "Engelska (UK)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "Franska"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "Galiciska"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "Tyska"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr ""
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "Italienska"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "Japanska"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr ""
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "Polska"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "Portugisiska"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "Portugisiska (brasiliansk)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "Ryska"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "Slovakiska"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "Spanska"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "Svenska"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr ""
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "Turkiska"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "Aktuell enhet"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "Tryck"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "Inställningar"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr ""
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr ""
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "Max mängd minne för ångra (MB)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "Max ångra-nivåer"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr ""
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr ""
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "Använd gammakorrigering som standard"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr ""
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr ""
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr ""
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "Stäng av visningsfönstrets genomskinlighet"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr ""
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "Språk"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Välj föredragen språköversättning\n"
+"\n"
+"Du kommer att behöver starta om\n"
+"mtPaint för att aktivera nytt språk"
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "Gränssnitt"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "Gråskala bakgrund"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "Knuffa pixlar i urval"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "Max storlek för panoreringsfönstret"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "Visa urklipp vid inklistring"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "Muspekare = Verktyg"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "Bekräfta avslut"
+
+#: src/prefs.c:207
+msgid "Q key quits mtPaint"
+msgstr "Q knappen avslutar mtPaint"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr ""
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "Byta verktyg verkställer inklistring"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "Centrera verktygsinställningsrutan"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "Ny bild sätter zoom till 100%"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr ""
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Musens Skrollhjul = Zoom"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "Använd menyikoner"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "Filer"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr ""
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr ""
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "Tidigare använda filer"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr ""
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Läs 16-bits TGA:er som 5:6:5 BGR"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "Skriv TGA:er rad för rad nedifrån och upp"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr ""
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr ""
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr ""
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr ""
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr ""
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr ""
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr ""
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr ""
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr ""
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr ""
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "Sökvägar"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "Urklippsfiler"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "Välj urklippsfil"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "HTML Läsarprogram"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "Välj webbläsarprogram"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "Plats för Handbokens index"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "Välj Hanbokens indexfil"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "Standardpalett"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "Välj standardpalett"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "Standardmönster"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "Välj standardmönsterfil"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr ""
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr ""
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr ""
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr ""
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "Statusrad"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "Geometri för ram"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "Pekare X,Y"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr ""
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "Geometri för urval"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "Ångra / Gör om"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "Ritbord"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "Enhetsinställningar"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "Konfigurera enhet"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "Verktygsvariabel"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "Flöde"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "Testområde"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "Faktor"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr ""
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr ""
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "Bildrutor"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "Palettväxlare"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "Start"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "Slut"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "Rätta till palett"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "Konfigurera filåtgärder"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "Kommando"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Fel %i rapporterat vid försök att köra %s"
+
+#: src/spawn.c:979
+msgid ""
+"I am unable to find the documentation.  Either you need to download the "
+"mtPaint Handbook from the web site and install it, or you need to set the "
+"correct location in the Preferences window."
+msgstr ""
+"Jag kunde inte hitta dokumentationen. Antingen så behöver du ladda ner "
+"mtPaint Handboken från hemsidan och installera den, eller så behöver du "
+"sätta den korrekta platsen i Inställningsfönstret."
+
+#: src/spawn.c:1018
+msgid ""
+"There was a problem running the HTML browser.  You need to set the correct "
+"program name in the Preferences window."
+msgstr ""
+"Det uppstod ett problem med att köra HTML-läsaren. Du behöver sätta korrekt "
+"programnamn i Inställningsfönstret."
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr ""
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "RGB Kub"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "Av bildkanal"
+
+#: src/toolbar.c:149
+msgid "Gradient-driven"
+msgstr ""
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "Inställningar för fylla"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr ""
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "Inställningar för smeta"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr ""
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr ""
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr ""
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr ""
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr ""
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr ""
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "Färg"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr ""
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "Multiplicera"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "Dividera"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "Undvik"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "Bränn"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "Hårt ljus"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "Mjukt ljus"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "Skillnad"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "Mörkare"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "Ljusare"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "Grynextrahering"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "Kornsammanfogning"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "Intoningsläge"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "Kontinuerligt Läge"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "Opacitetsläge"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "Toningsläge"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "Tona +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "Blandningsläge"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "Inaktivera alla masker"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "Gradientläge"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "Inställningsverktygsrad"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "Klipp ut"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "Kopiera"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "Klistra in"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "Ångra"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "Gör om"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "Panorera Fönster"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr ""
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "Måla"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "Blanda"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr ""
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "Rak linje"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "Smeta"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "Klona"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "Gör Urval"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "Polygonurval"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "Placera gradient"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "Lasso-markering"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "Oval Kontur"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "Fylld Oval"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "Konturmarkering"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "Fyll Urval"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "Vänd markering vertikalt"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "Vänd markering horisontellt"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "Rotera markering medsols"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Rotera markering motsols"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "Bläddra"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr ""
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr ""
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr ""
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "Om"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr ""
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr ""
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr ""
+
+#~ msgid "Create GIF frames"
+#~ msgstr "Skapa gifbildrutor"
+
+#~ msgid ""
+#~ "You are trying to save an XPM file with more than 4096 colours.  Either "
+#~ "use another format or posterize the image to 4 bits, or otherwise reduce "
+#~ "the number of colours."
+#~ msgstr ""
+#~ "Du försöker att spara en XPM-fil med fler än 4096 färger. Använd antingen "
+#~ "ett annat format eller posterisera bilden till 4 bitar, annars minska "
+#~ "antalet färger."
+
+#~ msgid "Store Values"
+#~ msgstr "Lagra värden"
+
+#~ msgid "File: %s invalid - palette not updated"
+#~ msgstr "Fil: %s ogiltig - paletten inte uppdaterad"
+
+#~ msgid "Distance to A+B"
+#~ msgstr "Avstånd till A+B"
+
+#~ msgid "Edit Frames"
+#~ msgstr "Redigera Bildrutor"

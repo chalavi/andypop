@@ -1,0 +1,4598 @@
+# translation of sk.po to Slovak
+# Slovak translations for mtpaint package.
+# Copyright (C) 2005 THE mtpaint'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the mtpaint package.
+#
+# Jozef Riha <jose1711@gmail.com>, 2007, 2021.
+msgid ""
+msgstr ""
+"Project-Id-Version: sk\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-02-06 22:09+0200\n"
+"PO-Revision-Date: 2021-01-24 21:36+0100\n"
+"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
+"Language-Team: Slovak <sk@li.org>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 2.4.1\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "Náhľad animácie"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "Prehrať"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "Zafixovať"
+
+#: src/ani.c:655 src/ani.c:1003 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "Zavrieť"
+
+#: src/ani.c:709 src/ani.c:810 src/ani.c:1020 src/ani.c:1026 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3786 src/mainwindow.c:4034 src/otherwindow.c:927
+#: src/otherwindow.c:976 src/otherwindow.c:978 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "Chyba"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "Nepodarilo sa vytvoriť výstupný adresár"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "Vytváram snímky animácie"
+
+#: src/ani.c:810
+msgid "Unable to save image"
+msgstr "Nepodarilo sa uložiť obrázok"
+
+#: src/ani.c:838 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:9091 src/prefs.c:464
+msgid "Warning"
+msgstr "Varovanie"
+
+#: src/ani.c:838
+msgid ""
+"Do you really want to clear all of the position and cycle data for all of "
+"the layers?"
+msgstr ""
+"Naozaj chcete vyčistiť všetky údaje o pozíciach a cykloch pre všetky vrstvy?"
+
+#: src/ani.c:839 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "Nie"
+
+#: src/ani.c:839 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "Áno"
+
+#: src/ani.c:952
+msgid "Set Key Frame"
+msgstr "Nastaviť kľúčovú snímku"
+
+#: src/ani.c:959
+msgid "Configure Animation"
+msgstr "Nastaviť animáciu"
+
+#: src/ani.c:962
+msgid "Output Files"
+msgstr "Výstupné súbory"
+
+#: src/ani.c:965
+msgid "Start frame"
+msgstr "Prvá snímka"
+
+#: src/ani.c:967
+msgid "End frame"
+msgstr "Posledná snímka"
+
+#: src/ani.c:969 src/shifter.c:267
+msgid "Delay"
+msgstr "Oneskorenie"
+
+#: src/ani.c:971
+msgid "Output path"
+msgstr "Výstupná cesta"
+
+#: src/ani.c:971 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "Vyberte adresár"
+
+#: src/ani.c:974
+msgid "File prefix"
+msgstr "Predpona súboru"
+
+#: src/ani.c:976 src/canvas.c:2096
+msgid "File Format"
+msgstr "Typ súboru"
+
+#: src/ani.c:980
+msgid "Positions"
+msgstr "Pozície"
+
+#: src/ani.c:995
+msgid "Cycling"
+msgstr "Cyklus"
+
+#: src/ani.c:1004
+msgid "Save"
+msgstr "Uložiť"
+
+#: src/ani.c:1005 src/font.c:1577 src/otherwindow.c:864 src/otherwindow.c:1602
+#: src/otherwindow.c:1715 src/otherwindow.c:2921 src/otherwindow.c:3054
+#: src/otherwindow.c:3153
+msgid "Preview"
+msgstr "Náhľad"
+
+#: src/ani.c:1006 src/shifter.c:285
+msgid "Create Frames"
+msgstr "Vytvoriť snímky"
+
+#: src/ani.c:1020
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Na vytvorenie animácie potrebujete aspoň 2 vrstvy"
+
+#: src/ani.c:1026
+msgid "You must save your layers file before creating an animation"
+msgstr "Pred vytvorením animácie musíte najprv uložiť súbor vrstiev"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "Obrázok je pre transformáciu príliš veľký."
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1600
+#: src/otherwindow.c:2507 src/otherwindow.c:2566 src/otherwindow.c:3162
+msgid "Gradient"
+msgstr "Prechod"
+
+#: src/canvas.c:393 src/otherwindow.c:836 src/otherwindow.c:838
+#: src/otherwindow.c:2057 src/otherwindow.c:3163
+msgid "Palette"
+msgstr "Paleta"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:843 src/otherwindow.c:2740
+#: src/otherwindow.c:3163 src/png.c:778 src/png.c:992
+msgid "Clipboard"
+msgstr "Schránka"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "Jas"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:571 src/otherwindow.c:855
+#: src/otherwindow.c:3036 src/toolbar.c:318
+msgid "Red"
+msgstr "Červená"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:571 src/otherwindow.c:856
+#: src/otherwindow.c:3036 src/toolbar.c:319
+msgid "Green"
+msgstr "Zelená"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:571 src/otherwindow.c:857
+#: src/otherwindow.c:3036 src/toolbar.c:320
+msgid "Blue"
+msgstr "Modrá"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr "Od "
+
+#: src/canvas.c:403
+msgid "To "
+msgstr "Do "
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr "Mapa"
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr "MT"
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr "Sobel"
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr "Prewitt"
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr "Kirsch"
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr "Roberts"
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr "Laplace"
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "Morfologické"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "Detekcia hrán"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "Zaostrenie hrán"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "Zjemnenie hrán"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "Rozdielne X/Y"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1033 src/otherwindow.c:2668
+msgid "Gamma corrected"
+msgstr "S Gamma korekciou"
+
+#: src/canvas.c:530 src/memory.c:8256
+msgid "Gaussian Blur"
+msgstr "Gaussove rozmazanie"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "Polomer"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "Množstvo"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "Prah "
+
+#: src/canvas.c:570 src/memory.c:8397
+msgid "Unsharp Mask"
+msgstr "Zaostrovacia maska"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "Vonkajší polomer"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "Vnútorný polomer"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "Normalizovať"
+
+#: src/canvas.c:611 src/memory.c:8549
+msgid "Difference of Gaussians"
+msgstr "Gaussov rozdiel"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr "Chrániť podrobnosti"
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Rozostrenie Kuwahara-Nagao"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "Obrázok je príliš veľký pre túto rotáciu."
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "Vyhladiť"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "Ľubovoľná rotácia"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "Nedostatok pamäte na vytvorenie schránky"
+
+#: src/canvas.c:1172
+msgid ""
+"You have not allocated enough memory in the Preferences window to undo this "
+"action."
+msgstr ""
+"V nastaveniach ste nepridelili dostatok pamäte na vrátenie tejto operácie."
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr "Neplatný súbor palety"
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "Neplatný súbor kanálov."
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr "Nespracované snímky"
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr "Zložené snímky"
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr "Zložené snímky s nenulovým oneskorením"
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr "Načítať snímky"
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr "Načítať do vrstiev"
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr "Načítať prvú snímku"
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr "Rozbaliť snímky"
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "Zobraziť animáciu"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Toto je animovaný súbor %s."
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Toto je viacstranový súbor %s."
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Súbor je príliš veľký, musí byť <= šírka=%i výška=%i"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr "Nie je možné rozbaliť snímky"
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "Nie je možné načítať súbor"
+
+#: src/canvas.c:1465
+msgid ""
+"The file import library had to terminate due to a problem with the file "
+"(possibly corrupt image data or a truncated file). I have managed to load "
+"some data as the header seemed fine, but I would suggest you save this image "
+"to a new file to ensure this does not happen again."
+msgstr ""
+"Knižnica pre import súborov skončila z dôvodu problémov so súborom (možno "
+"poškodené obrazové dáta alebo skrátený súbor). Podarilo sa načítať nejaké "
+"údaje, pretože hlavička vyzerá byť v poriadku, ale doporučujem uložiť tento "
+"obrázok do nového súboru, aby sa situácia neopakovala."
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr ""
+"Animácia je príliš dlhá na to, aby ju bolo celú možné nahrať do vrstiev."
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr "Nepodarilo sa rozbaliť všetky snímky v animácii."
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2748
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "Veľkosť"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "Šírka"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "Výška"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3979 src/otherwindow.c:255
+#: src/otherwindow.c:513 src/otherwindow.c:587 src/otherwindow.c:863
+#: src/otherwindow.c:1054 src/otherwindow.c:1714 src/otherwindow.c:2084
+#: src/otherwindow.c:2319 src/otherwindow.c:2521 src/otherwindow.c:2674
+#: src/otherwindow.c:2759 src/otherwindow.c:2920 src/otherwindow.c:3053
+#: src/otherwindow.c:3152 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3981 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:587 src/otherwindow.c:867 src/otherwindow.c:1054
+#: src/otherwindow.c:1716 src/otherwindow.c:2084 src/otherwindow.c:2319
+#: src/otherwindow.c:2521 src/otherwindow.c:2674 src/otherwindow.c:2759
+#: src/otherwindow.c:3055 src/otherwindow.c:3154 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "OK"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Toto je škálovateľný súbor %s."
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "Nie je možné otvoriť súbor"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "Nepodporovaný typ súboru"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Súbor: %s už existuje. Chcete ho prepísať?"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "Súbor nájdený"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "NIE"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "ÁNO"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "Nepodarilo sa exportovať obrázky histórie"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "Nepodarilo sa exportovať do ASCII súboru"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Nepodarilo sa uložiť súbor: %s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "Index priehľadnosti"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr "Kompresia TIFF"
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "Kvalita ukladania JPEGu (100=Vysoká)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr "Kompresia SIP (0=Žiadna)"
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "Kompresia PNG (0=Žiadna)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr "Kompresia LZMA2 (0=Žiadna)"
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr "Úroveň kompresie ZSTD"
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "Kompresia TGA RLE"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr "Kompresia LBM PackBits"
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "Kompresia JPEG2000 (0=Bezstratová)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr "Kompresia WebP"
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr "Kvalita ukladania WebP (100=Vysoká)"
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr "Kvalita ukladania V8 (100=Vysoká)"
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr "Kompresia V8L (0=Žiadna)"
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "Aktívny bod na X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "Oneskorenie animácie"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "Vrátiteľné"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr "Použiť farebný profil"
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "Načítať súbor s obrázkom"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "Uložiť súbor s obrázkom"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "Načítať súbor s paletou"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "Uložiť súbor s paletou"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "Exportovať obrázky histórie"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "Exportovať obrázky histórie (reverzne)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr ""
+"Ak chcete exportovať ASCII kresbu, vaša paleta môže obsahovať nanajvýš 16 "
+"farieb."
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "Exportovať ako ASCII kresbu"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "Uložiť súbor vrstiev"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "Vyberte adresár snímkov"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "Aby ste vytvorili animovaný GIF, musíte uložiť aspoň jednu snímku."
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "Exportovať GIF animáciu"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "Načítať kanál"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "Uložiť kanál"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "Uložiť kompozitný obrázok"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "Vytvoriť kanál"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "Typ kanála"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "Počiatočný stav kanála"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "Invertovaný"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "Vynulovaný"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "Nastavený"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "Nastavená farba A polomer B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "Nastavené miešanie A do B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "Červená obrázka"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "Zelená obrázka"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "Modrá obrázka"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1666
+msgid "Alpha"
+msgstr "Alfa"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1670
+msgid "Selection"
+msgstr "Výber"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1674
+msgid "Mask"
+msgstr "Maska"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "Vymazať kanály"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "Prah kanála"
+
+#: src/cpick.c:823 src/otherwindow.c:569 src/otherwindow.c:816
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "Odtieň"
+
+#: src/cpick.c:827 src/otherwindow.c:569 src/otherwindow.c:814
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "Saturácia"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr "Hex"
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2513 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "Nepriehľadnosť"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "Vytvára sa zoznam s písmami"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "Musíte vybrať aspoň jeden adresár, v ktorom sa budú hľadať písma."
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "Prilepiť text"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3897
+msgid "Text"
+msgstr "Text"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "Písmo"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "Štýl"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "Názov súboru"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "Rez"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "Vyhladenie"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "Invertovať"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "Farba pozadia ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr "DPI ="
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "Šikmé"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "Uhol rotácie ="
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr "Zarovnať"
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr "Rozostupy"
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "Adresáre s písmom"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "Adresár"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "Nový adresár"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "Pridať"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "Vytvoriť zoznam"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "Sem zadajte text"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Prístup do adresára %s nie je možný"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "Odstrániť"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "Premenovať"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1653
+msgid "Create"
+msgstr "Vytvoriť"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "Zadajte nový názov súboru"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "Vytvoriť adresár"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "Zadajte nový názov adresára"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Naozaj chcete odstrániť \"%s\" ?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "Nepodarilo sa odstrániť"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "Nepodarilo sa premenovať"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "Nepodarilo sa vytvoriť adresár"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "Hore"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "Domovský adresár"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "Vytvoriť nový adresár"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "Zobraziť skryté súbory"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "Triedenie bez rozlišovania veľkosti písmen"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "Názov"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "Typ"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "Zmenené"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "Všeobecné"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "Klávesové skratky"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "Skratky myši"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "Poďakovanie"
+
+#: src/help.c:32
+msgid "mtPaint 3.51 - Copyright (C) 2004-2021 The Authors\n"
+msgstr "mtPaint 3.51 - Copyright (C) 2004-2021 Autori\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Zoznam autorov nájdete v záložke Poďakovanie.\n"
+
+#: src/help.c:34
+msgid ""
+"mtPaint is free software; you can redistribute it and/or modify it under the "
+"terms of the GNU General Public License as published by the Free Software "
+"Foundation; either version 3 of the License, or (at your option) any later "
+"version.\n"
+msgstr ""
+"mtPaint je slobodný software; môžete ho šíriť a/alebo modifikovať v súlade s "
+"GNU General Public Licenciou tak, ako bola publikovaná Free Software "
+"Foundation: buď verziou 3 alebo (podľa vášho uváženia) akoukoľvek ďalšou "
+"verziou.\n"
+
+#: src/help.c:35
+msgid ""
+"mtPaint is distributed in the hope that it will be useful, but WITHOUT ANY "
+"WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS "
+"FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more "
+"details.\n"
+msgstr ""
+"mtPaint je distribuovaný v nádeji, že bude používaný, ale BEZ AKEJKOĽVEK "
+"ZÁRUKY; a taktiež bez samozrejmej záruky PREDAJNOSTI alebo SCHOPNOSTI PLNIŤ "
+"ŠPECIÁLNE ÚČELY. Pre ďalšie podrobnosti si prečítajte GNU General Public "
+"Licenciu.\n"
+
+#: src/help.c:36
+msgid ""
+"mtPaint is a simple GTK+1/2/3 painting program designed for creating icons "
+"and pixel based artwork. It can edit indexed palette or 24 bit RGB images "
+"and offers basic painting and palette manipulation tools. It also has "
+"several other more powerful features such as channels, layers and animation. "
+"Due to its simplicity and lack of dependencies it runs well on GNU/Linux, "
+"Windows and older PC hardware.\n"
+msgstr ""
+"mtPaint je jednoduchý GTK+1/2/3 kresliaci program navrhnutý na vytváranie "
+"ikon a kresieb tvorených pixelmi. Dokáže upravovať obrázky s indexovanou "
+"alebo 24 bitovou RGB paletou a ponúknuť základné kresliace a manipulačné "
+"nástroje. Má tiež mnoho ďalších mocných nástrojov ako kanály, vrstvy a "
+"animácie. Vzhľadom ku svojej jednoduchosti a bez závislostí beží dobre na "
+"GNU/Linuxe, Windows a staršom PC hardvéri.\n"
+
+#: src/help.c:37
+msgid ""
+"There is full documentation of mtPaint's features contained in a handbook.  "
+"If you don't already have this, you can download it from the mtPaint "
+"website.\n"
+msgstr ""
+"Kompletná dokumentácia funkcií mtPaintu je k dispozícii v príručke. Ak ju "
+"ešte nemáte, môžete si ju stiahnuť z webových stránok mtPaintu.\n"
+
+#: src/help.c:38
+msgid ""
+"If you like mtPaint and you want to keep up to date with new releases, or "
+"you want to give some feedback, then the mailing lists may be of interest to "
+"you:\n"
+msgstr ""
+"Ak sa vám mtPaint páči a chcete mať vždy najnovšiu verziu alebo chcete dať "
+"vedieť svoj názor, môže byť pre vás zaujímava táto mailová konferencia:\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Vytvoriť nový obrázok"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Otvoriť obrázok"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            Uložiť obrázok"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      Uložiť súbor vrstiev"
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Ukončiť program\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            Vybrať celý obrázok"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            Zrušiť výber, zrušiť oblasť"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Výber lasom\n"
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Skopírovať výber do schránky"
+
+#: src/help.c:51
+msgid ""
+"  Ctrl-X            Copy selection to clipboard, and then paint current "
+"pattern to selection area"
+msgstr ""
+"  Ctrl-X            Skopírovať výber do schránky a potom vyplniť oblasť "
+"výberu aktuálnym vzorom"
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Vložiť obsah schránky do stredu obrázka"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr ""
+"  Ctrl-K            Vložiť obsah schránky na miesto, odkiaľ bola kopírovaná"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Vložiť obsah schránky do novej vrstvy"
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Potvrdiť vloženie na plátno"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  Potvrdiť vloženie a vymeniť plátno do schránky\n"
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Klávesy šipiek       Režim kreslenia - Presunúť kurzor myši"
+
+#: src/help.c:58
+msgid ""
+"  Arrow keys        Selection Mode - Nudge selection box or paste box by one "
+"pixel"
+msgstr ""
+"  Klávesy šipiek       Režim výberu - Posun oblasti výberu alebo vkladania o "
+"jeden pixel"
+
+#: src/help.c:59
+msgid ""
+"  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x "
+"pixels - x is defined by the Preferences window"
+msgstr ""
+"  Shift+šípky  Posunúť kurzor myši, oblasti výberu alebo vkladanie o x "
+"pixelov - x je definované v okne s nastaveniami"
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+šípky       Presunúť vrstvu alebo zmeniť veľkosť oblasti výberu"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr ""
+"  Ctrl+Shift+Arrows  Presunúť vrstvu alebo zmeniť veľkosť oblasti výberu o x "
+"pixelov\n"
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr ""
+"  Enter/Return      Režim kreslenia - Napodobniť kliknutie ľavým tlačidlom"
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr ""
+"  Backspace         Režim kreslenia - Napodobniť kliknutie pravým tlačidlom\n"
+
+#: src/help.c:64
+msgid ""
+"  [ or ]            Change colour A to the next or previous palette item"
+msgstr ""
+"  [ or ]            Zmeniť farbu A na ďalšiu alebo predchádzajúcu položku "
+"palety"
+
+#: src/help.c:65
+msgid ""
+"  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr ""
+"  Shift+[ or ]      Zmeniť farbu B na ďalšiu alebo predchádzajúcu položku "
+"palety\n"
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            Orezať obrázok podľa výberu"
+
+#: src/help.c:67
+msgid ""
+"  Insert            Transform colours - i.e. Brightness, Contrast, "
+"Saturation, Posterize, Gamma"
+msgstr ""
+"  Insert            Transformovať farby - t. j. jas, kontrast, saturáciu, "
+"bitov na farbu, Gammu"
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Previesť do šedej škály"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G       Prevést do šedej škály (S Gamma korekciou)"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            Zrkadliť obrázok"
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      Invertovať obrázok\n"
+
+#: src/help.c:72
+msgid ""
+"  Ctrl-T            Draw a rectangle around the selection area with the "
+"current fill"
+msgstr ""
+"  Ctrl-T            Nakresliť obdĺžnik okolo oblasti výberu aktuálnou výplňou"
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T            Vyplniť oblasť výberu aktuálnou výplňou"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            Nakresliť elipsu vnútri oblasti výberu"
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      Nakresliť vyplnenú elipsu vnútri oblasti výberu\n"
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            Upraviť RGB hodnoty pre farby A a B"
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            Upraviť všetky farby palety\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Nastavenia"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Informácie\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            Vrátiť poslednú akciu"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            Znovu vykonať vrátenú akciu\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Nástroj textu (GTK+)"
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Nástroj textu (FreeType)\n"
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V                 Okno zobrazenia"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Okno vrstiev\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            Prepnúť režim skrytia obrázka"
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 Prepnúť režim prichytávania na mriežku\n"
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Prehodiť farby A a B"
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Vybrať farbu\n"
+
+#: src/help.c:90
+msgid ""
+"  A                 Draw open arrow head when using the line tool (size set "
+"by flow setting)"
+msgstr ""
+"  A                 Pri použití nástroja čiary kresliť otvorenú šípku "
+"(veľkosť určená nastavením toku)"
+
+#: src/help.c:91
+msgid ""
+"  S                 Draw closed arrow head when using the line tool (size "
+"set by flow setting)\n"
+msgstr ""
+"  S                 Pri použití nástroja čiary kresliť uzatvorenú šípku "
+"(veľkosť určená nastavením toku)\n"
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr "  D                 Nástroj čiary"
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Nástroj pre vyplnenie farbou\n"
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Hlavné editačné okno - Priblížiť"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Hlavné editačné okno - Oddialiť"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         Okno zobrazenia - Priblížiť"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           Okno zobrazenía - Oddialiť\n"
+
+#: src/help.c:98
+#, c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 10% priblíženie"
+
+#: src/help.c:99
+#, c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 25% priblíženie"
+
+#: src/help.c:100
+#, c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 50% priblíženie"
+
+#: src/help.c:101
+#, c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 100% priblíženie"
+
+#: src/help.c:102
+#, c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 400% priblíženie"
+
+#: src/help.c:103
+#, c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 800% priblíženie"
+
+#: src/help.c:104
+#, c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 1200% priblíženie"
+
+#: src/help.c:105
+#, c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 1600% priblíženie"
+
+#: src/help.c:106
+#, c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 2000% priblíženie\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         Upraviť kanál obrázka"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         Upraviť alfakanál"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         Upraviť kanál výberu"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         Upraviť kanál masky\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1                 Pomocník"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2                 Vybrať vzor"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3                 Vybrať štetec"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4                 Nástroj maľovania"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                 Hlavná lišta"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                 Nástrojová lišta"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                 Lišta nastavení"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                 Paleta"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9                 Nástroj výberu"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Zapnúť/vypnúť oblasť ukotvenia\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Uloží aktuálnu schránku do súboru 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Načíta súbor 1-12 do schránky\n"
+
+#: src/help.c:123
+msgid ""
+"  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad "
+"numbers)"
+msgstr ""
+"  Ctrl + 1, 2, ... , 0  Nastaví nepriesvitnosť na 10%, 20%, ... , 100% "
+"(hlavná aj numerická klávesnica)"
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =     Zvýši nepriesvitnosť o 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Zníži nepriesvitnosť o 1\n"
+
+#: src/help.c:126
+msgid ""
+"  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr ""
+"  Home              Zobrazí alebo skryje hlavnú ponuku, panely, nástroje a "
+"paletu"
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           Zmena mierky obrázka"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Zmena veľkosti plátna"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               Prehľadové okno"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Ľavé tlačidlo          Maľuje na plátno pomocou vybraného nástroja"
+
+#: src/help.c:133
+msgid ""
+"  Middle button        Selects the point which will be the centre of the "
+"image after the next zoom"
+msgstr ""
+"  Stredné tlačidlo        Nastaví bod, ktorý bude stredom obrázku pri ďalšej "
+"zmene zoomu"
+
+#: src/help.c:134
+msgid ""
+"  Right button         Commit paste to canvas / Stop drawing current line / "
+"Cancel selection\n"
+msgstr ""
+"  Pravé tlačidlo         Potvrdí vloženie na plátno / Preruší kreslenie "
+"čiary / Zruší výber oblasti\n"
+
+#: src/help.c:135
+msgid ""
+"  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in "
+"or out via the Preferences window\n"
+msgstr ""
+"  Koliesko myši        V GTK+2/3 môže používateľ použiť koliesko na zmenu "
+"priblíženia nastavením v okne volieb\n"
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Ľavé tlačidlo     Výber farby A spod kurzora myši"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Ľavé tlačidlo   Nástroj pečiatky - Výber zdroja"
+
+#: src/help.c:138
+msgid ""
+"  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour "
+"in A (RGB images only)"
+msgstr ""
+"  Ctrl+Stredné tlačidlo Vytvorenie farby A/B a vzoru založenéno na RGB farbe "
+"v A (iba RGB obrázky)"
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Pravé tlačidlo    Výber farby B spod kurzora myši"
+
+#: src/help.c:140
+msgid ""
+"  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest "
+"point"
+msgstr ""
+"  Ctrl+Pravé tlačidlo  Nástroj polygónu - Odstráni posledný bod/Odstráni "
+"najbližší bod"
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr ""
+"  Ctrl+koliesko          Posúva hlavné editačné okno doľava alebo doprava\n"
+
+#: src/help.c:142
+msgid ""
+"  Ctrl+Double click    Set colour A or B to average colour under brush "
+"square or selection marquee (RGB only)\n"
+msgstr ""
+"  Ctrl+Dvojklik        Nastaví farbu A alebo B na priemer farby pod štvorcom "
+"štetca alebo v označenej oblasti (iba RGB)\n"
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the "
+"image after the next zoom\n"
+"\n"
+msgstr ""
+"  Shift+Pravé tlačidlo   Nastaví bod, ktorý bude stredom obrázku pri ďalšej "
+"zmene priblíženie\n"
+"\n"
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Pri posúvaní myši môžete zablokovať osi X/Y takto:\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Obmedzí posuny myší na vertikálnu os"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Obmedzí posuny myší na horizontálnu os"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint aktuálne spravuje Dmitry Groshev.\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to "
+"the project, and are therefore worthy of gracious thanks for their "
+"generosity and hard work:\n"
+"\n"
+msgstr ""
+"Nasledujúci ľudia (v abecednom poradí) sa priamo podieľajú na projekte a "
+"preto im patrí veľká vďaka za ich veľkorysosť a ťažkú prácu:\n"
+"\n"
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "Autori\n"
+
+#: src/help.c:154
+msgid ""
+"Dmitry Groshev - Contributing developer for version 2.30. Lead developer and "
+"maintainer from version 3.00 to the present."
+msgstr ""
+"Dmitry Groshev - Prispievajúci vývojár pre verziu 2.30. Vedúci vývojár a "
+"správca od verze 3.00 do dneška."
+
+#: src/help.c:155
+msgid ""
+"Mark Tyler - Original author and maintainer up to version 3.00, occasional "
+"contributor thereafter."
+msgstr ""
+"Mark Tyler - Pôvodný autor a správca do verzie 3.00 a od toho času občasný "
+"prispievateľ."
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more "
+"information.\n"
+"\n"
+msgstr ""
+"Xiaolin Wu - Napísal Wu quantovaciu metódu - viac informácií v súbore wu.c\n"
+"\n"
+
+#: src/help.c:157
+msgid ""
+"General Contributions (Feedback and Ideas for improvements unless otherwise "
+"stated)\n"
+msgstr ""
+"Základní prispievatelia (Spätná väzba a nápady na vylepšenie, ak nie je "
+"uvedené inak)\n"
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - Redesign stránok - apríl 2005"
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr "Charlie Ledocq"
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr "Donald White"
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+#: src/help.c:166
+msgid ""
+"Eddie Kohler - Created Gifsicle which is needed for the creation and viewing "
+"of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr ""
+"Eddie Kohler - Vytvoril Gifsicle, který je potrebný na vytvorenie a "
+"zobrazenie animovaných GIFov http://www.lcdf.org/gifsicle/"
+
+#: src/help.c:167
+msgid ""
+"Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta "
+"registration"
+msgstr ""
+"Guadalinex Team (Junta de Andalucia) - manuálová stránka, Launchpad/Rosetta "
+"registrácia"
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr "Pasi Kallinen"
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr "Pavel Ruzicka"
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr "Victor Copovi"
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+"William Kern\n"
+"\n"
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "Preklady\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Brazílska Portugalčina - Paulo Trevizan, Valter Nazianzeno"
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "Čeština - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Holandčina - Hans Strijards, Pjotr"
+
+#: src/help.c:181
+msgid ""
+"French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+msgstr ""
+"Francúzština - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Galícijčina - Miguel Anxo Bouzada"
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Nemčina - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr "Maďarčina - Urs Balazs"
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr "Taliančina - Angelo Gemmi"
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Japončina - Norihiro YONEDA"
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr "Kabyle - Yacine Bouklif"
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Poľština - Bartosz Kaszubowski, LucaS"
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Portugalčina - Israel G. Lugo, Tiago Silva"
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Ruština - Sergey Irupin, Dmitry Groshev"
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr "Zjednodušená čínština - Cecc"
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr "Slovenčina - Jozef Riha"
+
+#: src/help.c:193
+msgid ""
+"Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel "
+"Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+"Španielčina - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, "
+"Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "Švédčina - Daniel Nylander, Daniel Eriksson"
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr "Tagalog - Anjelo delCarmen"
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Taiwanská čínština - Wei-Lun Chao"
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Turečtina - Muhammet Kara, Tutku Dalmaz"
+
+#: src/info.c:258
+msgid "Information"
+msgstr "Informácie"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "Pamäť"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "Celková pamäť pre hlavné obrázky a históriu"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "Späť / Znovu / Max počet úrovní"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "Nepoužité"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "Unikátnych RGB pixelov"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "Vrstvy"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "Spotreba pamäte všetkých vrstiev"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "Histogram farieb"
+
+#: src/info.c:289 src/otherwindow.c:1601
+msgid "Index"
+msgstr "Index"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr "Pixelov na plátne"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Schránka = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Schránka = %i x %i x RGB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr "Sirôt"
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Farebný index celkom - použité %i z %i"
+
+#: src/inifile.c:966
+msgid ""
+"Could not find home directory. Using current directory as home directory."
+msgstr ""
+"Nepodarilo sa nájsť domovský adresár. Použijem aktuálny adresár ako domovský."
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "Pozadie"
+
+#: src/layer.c:122 src/mainwindow.c:5920
+msgid "(Modified)"
+msgstr "(Zmenené)"
+
+#: src/layer.c:123 src/mainwindow.c:5921
+msgid "Untitled"
+msgstr "Bez názvu"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Skutočne chcete odstrániť vrstvu %i (%s)?"
+
+#: src/layer.c:380
+msgid ""
+"One or more of the layers contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+"Jedna alebo viacero vrstiev obsahuje zmeny, ktoré neboli uložené. Skutočne "
+"ich chcete stratiť?"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "Zrušiť akciu"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "Zahodiť zmeny"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d vrstiev sa nepodarilo načítať"
+
+#: src/layer.c:826
+msgid ""
+"One or more of the image layers has not been saved.  You must save each "
+"image individually before saving the layers text file in order to load this "
+"composite image in the future."
+msgstr ""
+"Jedna alebo viacero vrstiev nebolo uložených. Musíte uložiť každý obrázok "
+"samostatne predtým, než uložíte textový súbor s vrstvami, aby ste mohli v "
+"budúcnosti otvoriť tento zložený obrázok."
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "Skutočne chcete odstrániť všetky vrstvy?"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "Nemôžete už pridať žiadne ďalšie vrstvy."
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "Nová vrstva"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "Vyššie"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "Nižšie"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "Duplikovať vrstvu"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "Vycentrovať vrstvu"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "Odstrániť vrstvu"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "Zavrieť okno vrstiev"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "Názov vrstvy"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "Pozícia"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "Priehľadná farba"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "Zobraziť všetky vrstvy v hlavnom okne"
+
+#: src/mainwindow.c:67 src/otherwindow.c:840 src/otherwindow.c:2739
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "Obrázok"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1600
+#: src/otherwindow.c:2285
+msgid "RGB"
+msgstr "RGB"
+
+#: src/mainwindow.c:69 src/otherwindow.c:1600 src/otherwindow.c:2285
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "Nie sú žiadne nepoužité farby na odstránenie!"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Paleta neobsahuje žiadne farby s identickými RGB hodnotami"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid ""
+"The palette contains %i colours that have identical RGB values.  Do you "
+"really want to merge them into one index and realign the canvas?"
+msgstr ""
+"Paleta obsahuje %i farieb s rovnakými RGB hodnotami. Skutočne ich chcete "
+"zlúčiť do jednej a upraviť plátno?"
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "indexované"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid ""
+"You are trying to save an %s image to an %s file which is not possible.  I "
+"would suggest you save with a PNG extension."
+msgstr ""
+"Pokúšate sa uložiť %s obrázok do súboru %s, čo nie je možné.  Navrhujem vám "
+"uložiť ho s príponou PNG."
+
+#: src/mainwindow.c:500
+#, c-format
+msgid ""
+"You are trying to save an %s file with a palette of more than %d colours.  "
+"Either use another format or reduce the palette to %d colours."
+msgstr ""
+"Pokúšate sa uložiť %s obrázok s paletou obsahujúcou viac ako %d farieb.  Buď "
+"použite inýformát alebo znížte počet farieb v palete na %d farieb."
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "Nie je možné načítať schránku"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "Nie je možné uložiť schránku"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr "Priblížiť"
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr "Oddialiť"
+
+#: src/mainwindow.c:779
+#, c-format
+msgid "10% zoom"
+msgstr "10% priblíženie"
+
+#: src/mainwindow.c:781
+#, c-format
+msgid "25% zoom"
+msgstr "25% priblíženie"
+
+#: src/mainwindow.c:783
+#, c-format
+msgid "50% zoom"
+msgstr "50% priblíženie"
+
+#: src/mainwindow.c:785
+#, c-format
+msgid "100% zoom"
+msgstr "100% priblíženie"
+
+#: src/mainwindow.c:787
+#, c-format
+msgid "400% zoom"
+msgstr "400% priblíženie"
+
+#: src/mainwindow.c:789
+#, c-format
+msgid "600% zoom"
+msgstr "600% priblíženie"
+
+#: src/mainwindow.c:791
+#, c-format
+msgid "800% zoom"
+msgstr "800% priblíženie"
+
+#: src/mainwindow.c:793
+#, c-format
+msgid "1000% zoom"
+msgstr "1000% priblíženie"
+
+#: src/mainwindow.c:795
+#, c-format
+msgid "1200% zoom"
+msgstr "1200% priblíženie"
+
+#: src/mainwindow.c:797
+#, c-format
+msgid "1600% zoom"
+msgstr "1600% priblíženie"
+
+#: src/mainwindow.c:799
+#, c-format
+msgid "2000% zoom"
+msgstr "2000% priblíženie"
+
+#: src/mainwindow.c:801
+#, c-format
+msgid "4000% zoom"
+msgstr "4000% priblíženie"
+
+#: src/mainwindow.c:803
+#, c-format
+msgid "8000% zoom"
+msgstr "8000% priblíženie"
+
+#: src/mainwindow.c:805
+#, c-format
+msgid "10% opacity"
+msgstr "10% nepriehľadnosť"
+
+#: src/mainwindow.c:807
+#, c-format
+msgid "20% opacity"
+msgstr "20% nepriehľadnosť"
+
+#: src/mainwindow.c:809
+#, c-format
+msgid "30% opacity"
+msgstr "30% nepriehľadnosť"
+
+#: src/mainwindow.c:811
+#, c-format
+msgid "40% opacity"
+msgstr "40% nepriehľadnosť"
+
+#: src/mainwindow.c:813
+#, c-format
+msgid "50% opacity"
+msgstr "50% nepriehľadnosť"
+
+#: src/mainwindow.c:815
+#, c-format
+msgid "60% opacity"
+msgstr "60% nepriehľadnosť"
+
+#: src/mainwindow.c:817
+#, c-format
+msgid "70% opacity"
+msgstr "70% nepriehľadnosť"
+
+#: src/mainwindow.c:819
+#, c-format
+msgid "80% opacity"
+msgstr "80% nepriehľadnosť"
+
+#: src/mainwindow.c:821
+#, c-format
+msgid "90% opacity"
+msgstr "90% nepriehľadnosť"
+
+#: src/mainwindow.c:823
+#, c-format
+msgid "100% opacity"
+msgstr "100% nepriehľadnosť"
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr "Zvýšiť nepriehľadnosť"
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr "Znížiť nepriehľadnosť"
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr "Nakresliť otvorenú šípku"
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr "Nakresliť uzatvorenú šípku"
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr "Predchádzajúca farba A"
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr "Nasledujúca farba A"
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr "Predchádzajúca farba B"
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr "Nasledujúca farba B"
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr "Predchádzajúci vzor"
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr "Nasledujúci vzor"
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr "Väčší štetec"
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr "Menší štetec"
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr "Okno zobrazenia - Priblížiť"
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr "Okno zobrazenia - Oddialiť"
+
+#: src/mainwindow.c:1027
+msgid ""
+"This canvas/palette contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr "Plátno/paleta obsahuje neuložené zmeny. Skutočne o ne chcete prísť?"
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "Skutočne chcete skončiť?"
+
+#: src/mainwindow.c:3743
+msgid "Empty string or broken quoting"
+msgstr "Prázdny reťazec alebo chýbajúce párové úvodzovky"
+
+#: src/mainwindow.c:3744
+msgid "Script must begin with a command"
+msgstr "Skript musí začínať príkazom"
+
+#: src/mainwindow.c:3745
+msgid "Script nesting limit exceeded"
+msgstr "Skript prekročil limit vnorení"
+
+#: src/mainwindow.c:3754
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' nezodpovedá žiadnej položke"
+
+#: src/mainwindow.c:3756
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' zodpovedá neskriptovateľnej položke"
+
+#: src/mainwindow.c:3758
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' zodpovedá vypnutej položke"
+
+#: src/mainwindow.c:3777
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "Hodnota '%s' nie je vhodná pre túto položku"
+
+#: src/mainwindow.c:3958
+msgid "Script"
+msgstr "Skript"
+
+#: src/mainwindow.c:3971 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "Akcia"
+
+#: src/mainwindow.c:3980 src/spawn.c:666
+msgid "Execute"
+msgstr "Spustiť"
+
+#: src/mainwindow.c:4034
+msgid "Unable to load script"
+msgstr "Nepodarilo sa načítať skript"
+
+#: src/mainwindow.c:5171
+msgid "/_File"
+msgstr "/_Súbor"
+
+#: src/mainwindow.c:5173
+msgid "//New"
+msgstr "//Nový"
+
+#: src/mainwindow.c:5175
+msgid "//Open ..."
+msgstr "//Otvoriť..."
+
+#: src/mainwindow.c:5177 src/mainwindow.c:5658
+msgid "//Save"
+msgstr "//Uložiť"
+
+#: src/mainwindow.c:5179 src/mainwindow.c:5538 src/mainwindow.c:5616
+#: src/mainwindow.c:5660
+msgid "//Save As ..."
+msgstr "//Uložiť ako..."
+
+#: src/mainwindow.c:5181
+msgid "//Export Undo Images ..."
+msgstr "//Exportovať obrázky histórie..."
+
+#: src/mainwindow.c:5183
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Exportovať obrázky histórie (v opačnom poradí)..."
+
+#: src/mainwindow.c:5185
+msgid "//Export ASCII Art ..."
+msgstr "//Exportovať ako ASCII kresbu..."
+
+#: src/mainwindow.c:5187
+msgid "//Export Animated GIF ..."
+msgstr "//Exportovať ako animovaný GIF..."
+
+#: src/mainwindow.c:5190
+msgid "//Actions"
+msgstr "//Akcie"
+
+#: src/mainwindow.c:5224 src/mainwindow.c:5477
+msgid "///Configure"
+msgstr "///Nastaviť"
+
+#: src/mainwindow.c:5279
+msgid "//Quit"
+msgstr "//Ukončiť"
+
+#: src/mainwindow.c:5282
+msgid "/_Edit"
+msgstr "/_Upraviť"
+
+#: src/mainwindow.c:5284
+msgid "//Undo"
+msgstr "//Späť"
+
+#: src/mainwindow.c:5286
+msgid "//Redo"
+msgstr "//Dopredu"
+
+#: src/mainwindow.c:5289
+msgid "//Cut"
+msgstr "//Vystrihnúť"
+
+#: src/mainwindow.c:5291
+msgid "//Copy"
+msgstr "//Kopírovať"
+
+#: src/mainwindow.c:5293
+msgid "//Copy To Palette"
+msgstr "//Kopírovať do palety"
+
+#: src/mainwindow.c:5295
+msgid "//Paste To Centre"
+msgstr "//Prilepiť do stredu"
+
+#: src/mainwindow.c:5297
+msgid "//Paste To New Layer"
+msgstr "//Prilepiť ako novú vrstvu"
+
+#: src/mainwindow.c:5299
+msgid "//Paste"
+msgstr "//Prilepiť"
+
+#: src/mainwindow.c:5301
+msgid "//Paste Text"
+msgstr "//Prilepiť text"
+
+#: src/mainwindow.c:5307
+msgid "//Paste Text (FreeType)"
+msgstr "//Prilepiť text (FreeType)"
+
+#: src/mainwindow.c:5310
+msgid "//Paste Palette"
+msgstr "//Prilepiť paletu"
+
+#: src/mainwindow.c:5312
+msgid "//Load Clipboard"
+msgstr "//Načítať schránku"
+
+#: src/mainwindow.c:5339
+msgid "//Save Clipboard"
+msgstr "//Uložiť schránku"
+
+#: src/mainwindow.c:5366
+msgid "//Import Clipboard from System"
+msgstr "//Importovať schránku zo systému"
+
+#: src/mainwindow.c:5367
+msgid "//Export Clipboard to System"
+msgstr "//Exportovať schránku do systému"
+
+#: src/mainwindow.c:5370
+msgid "//Choose Pattern ..."
+msgstr "//Vybrať vzor..."
+
+#: src/mainwindow.c:5372
+msgid "//Choose Brush ..."
+msgstr "//Vybrať štetec..."
+
+#: src/mainwindow.c:5374
+msgid "//Choose Colour ..."
+msgstr "//Vybrať farbu..."
+
+#: src/mainwindow.c:5381
+msgid "/_View"
+msgstr "/_Zobraziť"
+
+#: src/mainwindow.c:5383
+msgid "//Show Main Toolbar"
+msgstr "//Zobraziť hlavnú lištu"
+
+#: src/mainwindow.c:5385
+msgid "//Show Tools Toolbar"
+msgstr "//Zobraziť nástrojovú lištu"
+
+#: src/mainwindow.c:5388
+msgid "//Show Settings Toolbar"
+msgstr "//Zobraziť lištu nastavení"
+
+#: src/mainwindow.c:5391
+msgid "//Show Dock"
+msgstr "//Zobraziť oblasť ukotvenia"
+
+#: src/mainwindow.c:5393
+msgid "//Show Palette"
+msgstr "//Zobraziť paletu"
+
+#: src/mainwindow.c:5395
+msgid "//Show Status Bar"
+msgstr "//Zobraziť stavovú lištu"
+
+#: src/mainwindow.c:5398
+msgid "//Toggle Image View"
+msgstr "//Prepnúť zobrazenie obrázka"
+
+#: src/mainwindow.c:5402
+msgid "//Centralize Image"
+msgstr "//Vycentrovať obrázok"
+
+#: src/mainwindow.c:5403
+msgid "//Show Zoom Grid"
+msgstr "//Raster pri zväčšení"
+
+#: src/mainwindow.c:5404
+msgid "//Snap To Tile Grid"
+msgstr "//Prichytávať k mriežke dlaždíc"
+
+#: src/mainwindow.c:5406
+msgid "//Configure Grid ..."
+msgstr "//Nastaviť mriežku..."
+
+#: src/mainwindow.c:5407
+msgid "//Tracing Image ..."
+msgstr "//Obkresliť obrázok..."
+
+#: src/mainwindow.c:5410
+msgid "//View Window"
+msgstr "//Okno zobrazenia"
+
+#: src/mainwindow.c:5412
+msgid "//Horizontal Split"
+msgstr "//Vodorovné delenie"
+
+#: src/mainwindow.c:5414
+msgid "//Focus View Window"
+msgstr "//Okno priblíženia"
+
+#: src/mainwindow.c:5416
+msgid "//Pan Window"
+msgstr "//Prehľadové okno"
+
+#: src/mainwindow.c:5419
+msgid "//Layers Window"
+msgstr "//Okno vrstiev"
+
+#: src/mainwindow.c:5422
+msgid "/_Image"
+msgstr "/_Obrázok"
+
+#: src/mainwindow.c:5425
+msgid "//Convert To RGB"
+msgstr "//Previesť na RGB"
+
+#: src/mainwindow.c:5427
+msgid "//Convert To Indexed ..."
+msgstr "//Previesť na indexovaný..."
+
+#: src/mainwindow.c:5430
+msgid "//Scale Canvas ..."
+msgstr "//Zmeniť mierku plátna..."
+
+#: src/mainwindow.c:5432
+msgid "//Resize Canvas ..."
+msgstr "//Zmeniť veľkosť plátna..."
+
+#: src/mainwindow.c:5434
+msgid "//Crop"
+msgstr "//Orezať"
+
+#: src/mainwindow.c:5437 src/mainwindow.c:5506
+msgid "//Flip Vertically"
+msgstr "//Otočiť zvisle"
+
+#: src/mainwindow.c:5438 src/mainwindow.c:5508
+msgid "//Flip Horizontally"
+msgstr "//Otočiť vodorovne"
+
+#: src/mainwindow.c:5441 src/mainwindow.c:5510
+msgid "//Rotate Clockwise"
+msgstr "//Otočiť v smere ručičiek"
+
+#: src/mainwindow.c:5442 src/mainwindow.c:5512
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Otočiť proti smeru ručičiek"
+
+#: src/mainwindow.c:5443
+msgid "//Free Rotate ..."
+msgstr "//Otočiť ľubovoľne..."
+
+#: src/mainwindow.c:5444
+msgid "//Skew ..."
+msgstr "//Nakloniť..."
+
+#: src/mainwindow.c:5447
+msgid "//Segment ..."
+msgstr "//Rozdeliť na časti..."
+
+#: src/mainwindow.c:5451
+msgid "//Script ..."
+msgstr "//Skript..."
+
+#: src/mainwindow.c:5453
+msgid "//Scripts"
+msgstr "//Skripty"
+
+#: src/mainwindow.c:5480
+msgid "//Information ..."
+msgstr "//Informácie..."
+
+#: src/mainwindow.c:5483
+msgid "//Preferences ..."
+msgstr "//Nastavenia..."
+
+#: src/mainwindow.c:5486
+msgid "/_Selection"
+msgstr "/_Výber"
+
+#: src/mainwindow.c:5488
+msgid "//Select All"
+msgstr "//Vybrať všetko"
+
+#: src/mainwindow.c:5490
+msgid "//Select None (Esc)"
+msgstr "//Zrušiť výber (Esc)"
+
+#: src/mainwindow.c:5492
+msgid "//Lasso Selection"
+msgstr "//Výber lasom"
+
+#: src/mainwindow.c:5494
+msgid "//Lasso Selection Cut"
+msgstr "//Vystrihnúť lasom"
+
+#: src/mainwindow.c:5497
+msgid "//Outline Selection"
+msgstr "//Orámovať výber"
+
+#: src/mainwindow.c:5499
+msgid "//Fill Selection"
+msgstr "//Vyplniť výber"
+
+#: src/mainwindow.c:5501
+msgid "//Outline Ellipse"
+msgstr "//Orámovať elipsu"
+
+#: src/mainwindow.c:5503
+msgid "//Fill Ellipse"
+msgstr "//Vyplniť elipsu"
+
+#: src/mainwindow.c:5515
+msgid "//Horizontal Ramp"
+msgstr "//Vodorovná rampa"
+
+#: src/mainwindow.c:5517
+msgid "//Vertical Ramp"
+msgstr "//Zvislá rampa"
+
+#: src/mainwindow.c:5520
+msgid "//Alpha Blend A,B"
+msgstr "//Alfa prechod medzi A,B"
+
+#: src/mainwindow.c:5522
+msgid "//Move Alpha to Mask"
+msgstr "//Presun Alfa do masky"
+
+#: src/mainwindow.c:5524
+msgid "//Mask Colour A,B"
+msgstr "//Maskovať farby A,B"
+
+#: src/mainwindow.c:5526
+msgid "//Unmask Colour A,B"
+msgstr "//Odmaskovať farby A,B"
+
+#: src/mainwindow.c:5528
+msgid "//Mask All Colours"
+msgstr "//Maskovať všetky farby"
+
+#: src/mainwindow.c:5530
+msgid "//Clear Mask"
+msgstr "//Zrušiť masku"
+
+#: src/mainwindow.c:5533
+msgid "/_Palette"
+msgstr "/_Paleta"
+
+#: src/mainwindow.c:5537 src/mainwindow.c:5615
+msgid "//Load ..."
+msgstr "//Načítať..."
+
+#: src/mainwindow.c:5539
+msgid "//Load Default"
+msgstr "//Načítať predvolenú"
+
+#: src/mainwindow.c:5541
+msgid "//Mask All"
+msgstr "//Maskovať všetky farby"
+
+#: src/mainwindow.c:5542
+msgid "//Mask None"
+msgstr "//Nemaskovať žiadnu farbu"
+
+#: src/mainwindow.c:5544
+msgid "//Swap A & B"
+msgstr "//Prehodiť A a B"
+
+#: src/mainwindow.c:5546
+msgid "//Edit Colour A & B ..."
+msgstr "//Upraviť farby A a B..."
+
+#: src/mainwindow.c:5548
+msgid "//Dither A"
+msgstr "//Raster A"
+
+#: src/mainwindow.c:5550
+msgid "//Palette Editor ..."
+msgstr "//Editor farieb..."
+
+#: src/mainwindow.c:5552
+msgid "//Set Palette Size ..."
+msgstr "//Nastaviť počet farieb..."
+
+#: src/mainwindow.c:5553
+msgid "//Merge Duplicate Colours"
+msgstr "//Zlúčiť duplicitné farby"
+
+#: src/mainwindow.c:5555
+msgid "//Remove Unused Colours"
+msgstr "//Odstrániť nepoužité farby"
+
+#: src/mainwindow.c:5558
+msgid "//Create Quantized ..."
+msgstr "//Vytvoriť kvantované..."
+
+#: src/mainwindow.c:5561
+msgid "//Sort Colours ..."
+msgstr "//Usporiadať farby..."
+
+#: src/mainwindow.c:5562
+msgid "//Palette Shifter ..."
+msgstr "//Posunovač palety ..."
+
+#: src/mainwindow.c:5563
+msgid "//Pick Gradient ..."
+msgstr "//Vybrať prechod..."
+
+#: src/mainwindow.c:5565
+msgid "/Effe_cts"
+msgstr "/_Efekty"
+
+#: src/mainwindow.c:5567
+msgid "//Transform Colour ..."
+msgstr "//Transformovať farby..."
+
+#: src/mainwindow.c:5569
+msgid "//Invert"
+msgstr "//Invertovať"
+
+#: src/mainwindow.c:5571
+msgid "//Greyscale"
+msgstr "//Šedá škála"
+
+#: src/mainwindow.c:5573
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Šedá škála (s Gamma korekciou)"
+
+#: src/mainwindow.c:5575
+msgid "//Normalize"
+msgstr "//Normalizovať"
+
+#: src/mainwindow.c:5576 src/mainwindow.c:5647
+msgid "//Threshold ..."
+msgstr "//Prah..."
+
+#: src/mainwindow.c:5577
+msgid "//Map ..."
+msgstr "//Mapa..."
+
+#: src/mainwindow.c:5579
+msgid "//Isometric Transformation"
+msgstr "//Izometrická transformácia"
+
+#: src/mainwindow.c:5581
+msgid "///Left Side Down"
+msgstr "///Ľavá strana dole"
+
+#: src/mainwindow.c:5582
+msgid "///Right Side Down"
+msgstr "///Pravá strana dole"
+
+#: src/mainwindow.c:5583
+msgid "///Top Side Right"
+msgstr "///Horná strana vpravo"
+
+#: src/mainwindow.c:5584
+msgid "///Bottom Side Right"
+msgstr "///Spodná strana vpravo"
+
+#: src/mainwindow.c:5587
+msgid "//Edge Detect ..."
+msgstr "//Detekcia hrán..."
+
+#: src/mainwindow.c:5589
+msgid "//Difference of Gaussians ..."
+msgstr "//Gaussov rozdiel..."
+
+#: src/mainwindow.c:5591
+msgid "//Sharpen ..."
+msgstr "//Zaostriť..."
+
+#: src/mainwindow.c:5593
+msgid "//Unsharp Mask ..."
+msgstr "//Zaostrovacia maska..."
+
+#: src/mainwindow.c:5595
+msgid "//Soften ..."
+msgstr "//Zjemniť..."
+
+#: src/mainwindow.c:5597
+msgid "//Gaussian Blur ..."
+msgstr "//Gaussove rozmazanie..."
+
+#: src/mainwindow.c:5599
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Rozmazanie Kuwahara-Nagao"
+
+#: src/mainwindow.c:5601
+msgid "//Emboss"
+msgstr "//Reliéfy"
+
+#: src/mainwindow.c:5603
+msgid "//Dilate"
+msgstr "//Deliatovať"
+
+#: src/mainwindow.c:5605
+msgid "//Erode"
+msgstr "//Erodovať"
+
+#: src/mainwindow.c:5608
+msgid "//Solid Noise ..."
+msgstr "//Pevný šum..."
+
+#: src/mainwindow.c:5609
+msgid "//Bacteria ..."
+msgstr "//Baktérie..."
+
+#: src/mainwindow.c:5612
+msgid "/Cha_nnels"
+msgstr "/Ka_nály"
+
+#: src/mainwindow.c:5614
+msgid "//New ..."
+msgstr "//Nový..."
+
+#: src/mainwindow.c:5617
+msgid "//Delete ..."
+msgstr "//Odstrániť..."
+
+#: src/mainwindow.c:5621
+msgid "//Edit Image"
+msgstr "//Upraviť obrázok"
+
+#: src/mainwindow.c:5624
+msgid "//Edit Alpha"
+msgstr "//Upraviť alfakanál"
+
+#: src/mainwindow.c:5627
+msgid "//Edit Selection"
+msgstr "//Upraviť výber"
+
+#: src/mainwindow.c:5630
+msgid "//Edit Mask"
+msgstr "//Upraviť masku"
+
+#: src/mainwindow.c:5634
+msgid "//Hide Image"
+msgstr "//Skryť obrázok"
+
+#: src/mainwindow.c:5637
+msgid "//Disable Alpha"
+msgstr "//Vypnúť alfakanál"
+
+#: src/mainwindow.c:5640
+msgid "//Disable Selection"
+msgstr "//Vypnúť výber"
+
+#: src/mainwindow.c:5643
+msgid "//Disable Mask"
+msgstr "//Vypnúť masku"
+
+#: src/mainwindow.c:5646
+msgid "//Couple RGBA Operations"
+msgstr "//Párovať RGBA operácie"
+
+#: src/mainwindow.c:5648
+msgid "//Unassociate Alpha"
+msgstr "//Nespojitá Alfa"
+
+#: src/mainwindow.c:5652
+msgid "//View Alpha as an Overlay"
+msgstr "//Zobraziť alfakanál ako prekrytie"
+
+#: src/mainwindow.c:5653
+msgid "//Configure Overlays ..."
+msgstr "//Konfigurovať prekrytia..."
+
+#: src/mainwindow.c:5655
+msgid "/_Layers"
+msgstr "/_Vrstvy"
+
+#: src/mainwindow.c:5657
+msgid "//New Layer"
+msgstr "//Nová vrstva"
+
+#: src/mainwindow.c:5661
+msgid "//Save Composite Image ..."
+msgstr "//Uložiť kompozitný obrázok..."
+
+#: src/mainwindow.c:5662
+msgid "//Composite to New Layer"
+msgstr "//Spojiť do novej vrstvy"
+
+#: src/mainwindow.c:5663
+msgid "//Remove All Layers"
+msgstr "//Odstrániť všetky vrstvy"
+
+#: src/mainwindow.c:5665
+msgid "//Configure Animation ..."
+msgstr "//Nastaviť animáciu..."
+
+#: src/mainwindow.c:5666
+msgid "//Preview Animation ..."
+msgstr "//Náhľad animácie..."
+
+#: src/mainwindow.c:5667
+msgid "//Set Key Frame ..."
+msgstr "//Nastaviť kľúčovú snímku..."
+
+#: src/mainwindow.c:5668
+msgid "//Remove All Key Frames ..."
+msgstr "//Odstrániť všetky kľúčové snímky..."
+
+#: src/mainwindow.c:5670
+msgid "/More..."
+msgstr "/Viac..."
+
+#: src/mainwindow.c:5672
+msgid "/_Help"
+msgstr "/Po_mocník"
+
+#: src/mainwindow.c:5673
+msgid "//Documentation"
+msgstr "//Dokumentácia"
+
+#: src/mainwindow.c:5675
+msgid "//About"
+msgstr "//O programe"
+
+#: src/mainwindow.c:5678
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Klávesové skratky..."
+
+#: src/mainwindow.c:5679
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//Previazať klávesové skratky"
+
+#: src/memory.c:2821
+msgid "Quantize Pass 1"
+msgstr "Prechod kvantizácie 1"
+
+#: src/memory.c:2875
+msgid "Quantize Pass 2"
+msgstr "Prechod kvantizácie 2"
+
+#: src/memory.c:3094 src/memory.c:3479
+msgid "Converting to Indexed Palette"
+msgstr "Prevádza sa na indexovanú paletu"
+
+#: src/memory.c:5161 src/otherwindow.c:536
+msgid "Bacteria Effect"
+msgstr "Efekt baktérie"
+
+#: src/memory.c:5196
+msgid "Rotating"
+msgstr "Otáča sa"
+
+#: src/memory.c:5537
+msgid "Free Rotation"
+msgstr "Voľné otáčanie"
+
+#: src/memory.c:6122
+msgid "Scaling Image"
+msgstr "Mení sa mierku obrázka"
+
+#: src/memory.c:7645
+msgid "Applying Effect"
+msgstr "Aplikuje sa efekt"
+
+#: src/memory.c:8829
+msgid "Kuwahara-Nagao Filter"
+msgstr "Filter Kuwahara-Nagao"
+
+#: src/memory.c:10493 src/otherwindow.c:2648
+msgid "Skew"
+msgstr "Nakloniť"
+
+#: src/memory.c:10667
+msgid "Segmentation Pass 1"
+msgstr "Prechod rozdelenia na časti 1"
+
+#: src/memory.c:10794
+msgid "Segmentation Pass 2"
+msgstr "Prechod rozdelenia na časti 2"
+
+#: src/memory.c:11056 src/otherwindow.c:3139
+msgid "Solid Noise"
+msgstr "Pevný šum"
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "Prosím čakajte..."
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "ZASTAVIŤ"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr "Vypnuté"
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "Obraz"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr "Okno"
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr "Vstup"
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr "Zariadenie:"
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr "Režim:"
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr "Osi"
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr "X:"
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr "Y:"
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr "Tlak:"
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr "Naklonenie X:"
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr "Naklonenie Y:"
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr "Koliesko:"
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr "žiadne"
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "24bitové RGB"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3162
+msgid "Greyscale"
+msgstr "Šedá škála"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "Indexovaná paleta"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "Zo schránky"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "Urobiť snímku obrazovky"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "Nový obrázok"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3147
+msgid "Colours"
+msgstr "Farieb"
+
+#: src/otherwindow.c:405
+msgid "Pattern Chooser"
+msgstr "Výber vzoru"
+
+#: src/otherwindow.c:493
+msgid "Set Palette Size"
+msgstr "Nastaviť počet farieb"
+
+#: src/otherwindow.c:513 src/otherwindow.c:587 src/otherwindow.c:866
+#: src/otherwindow.c:2521 src/otherwindow.c:2759 src/otherwindow.c:2922
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "Použiť"
+
+#: src/otherwindow.c:569
+msgid "Luminance"
+msgstr "Jas"
+
+#: src/otherwindow.c:569 src/otherwindow.c:810
+msgid "Brightness"
+msgstr "Jas"
+
+#: src/otherwindow.c:570
+msgid "Distance to A"
+msgstr "Vzdialenosť k A"
+
+#: src/otherwindow.c:571
+msgid "Projection to A->B"
+msgstr "Projekcia do A->B"
+
+#: src/otherwindow.c:572
+msgid "Frequency"
+msgstr "Frekvencia"
+
+#: src/otherwindow.c:576
+msgid "Sort Palette Colours"
+msgstr "Zoradiť farby v palete"
+
+#: src/otherwindow.c:578
+msgid "Start Index"
+msgstr "Od indexu"
+
+#: src/otherwindow.c:579
+msgid "End Index"
+msgstr "Do indexu"
+
+#: src/otherwindow.c:585
+msgid "Reverse Order"
+msgstr "Opačné radenie"
+
+#: src/otherwindow.c:801
+msgid "Bitwise"
+msgstr "Bitový"
+
+#: src/otherwindow.c:801
+msgid "Truncated"
+msgstr "Skrátený"
+
+#: src/otherwindow.c:801
+msgid "Rounded"
+msgstr "Zaokrúhlený"
+
+#: src/otherwindow.c:805 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "Transformovať farby"
+
+#: src/otherwindow.c:808
+msgid "Gamma"
+msgstr "Gamma"
+
+#: src/otherwindow.c:812
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: src/otherwindow.c:818 src/otherwindow.c:1661
+msgid "Posterize"
+msgstr "Posterizovať"
+
+#: src/otherwindow.c:827
+msgid "Show Detail"
+msgstr "Zobraziť podrobnosti"
+
+#: src/otherwindow.c:832
+msgid "Posterize type"
+msgstr "Typ posterizácie"
+
+#: src/otherwindow.c:853
+msgid "Auto-Preview"
+msgstr "Automatický náhľad"
+
+#: src/otherwindow.c:865
+msgid "Reset"
+msgstr "Obnoviť"
+
+#: src/otherwindow.c:927
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Nové rozmery sú rovnaké ako pôvodné - nie je čo robiť."
+
+#: src/otherwindow.c:976
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Operačný systém nemôže alokovať pamäť pre túto operáciu."
+
+#: src/otherwindow.c:978
+msgid ""
+"You have not allocated enough memory in the Preferences window for this "
+"operation."
+msgstr "Pre túto operáciu ste nealokovali dostatok pamäte v okne Voľby."
+
+#: src/otherwindow.c:989 src/otherwindow.c:2478
+msgid "Mirror"
+msgstr "Zrkadlovo"
+
+#: src/otherwindow.c:989 src/otherwindow.c:990
+msgid "Tile"
+msgstr "Dlaždice"
+
+#: src/otherwindow.c:989
+msgid "Void"
+msgstr "Prázdne"
+
+#: src/otherwindow.c:990 src/shifter.c:283
+msgid "Clear"
+msgstr "Vyčistiť"
+
+#: src/otherwindow.c:990
+msgid "Mirror tile"
+msgstr "Zrkadlové dlaždice"
+
+#: src/otherwindow.c:992
+msgid "Nearest Neighbour"
+msgstr "Najbližší sused"
+
+#: src/otherwindow.c:993
+msgid "Bilinear / Area Mapping"
+msgstr "Bilineárne / Mapovanie oblasti"
+
+#: src/otherwindow.c:994
+msgid "Bicubic"
+msgstr "Bikubické"
+
+#: src/otherwindow.c:995
+msgid "Bicubic edged"
+msgstr "Bikubické s hranami"
+
+#: src/otherwindow.c:996
+msgid "Bicubic better"
+msgstr "Lepšie bikubické"
+
+#: src/otherwindow.c:997
+msgid "Bicubic sharper"
+msgstr "Bikubické ostrejšie"
+
+#: src/otherwindow.c:998
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+#: src/otherwindow.c:1004
+msgid "Scale Canvas"
+msgstr "Zmeniť mierku obrázka"
+
+#: src/otherwindow.c:1005
+msgid "Resize Canvas"
+msgstr "Zmena veľkosti plátna"
+
+#: src/otherwindow.c:1008
+msgid "Original      "
+msgstr "Originál      "
+
+#: src/otherwindow.c:1009
+msgid "New"
+msgstr "Nový"
+
+#: src/otherwindow.c:1010
+msgid "Width     "
+msgstr "Šírka     "
+
+#: src/otherwindow.c:1014
+msgid "Height    "
+msgstr "Výška    "
+
+#: src/otherwindow.c:1019 src/otherwindow.c:2497 src/otherwindow.c:2655
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr "Posun"
+
+#: src/otherwindow.c:1022 src/otherwindow.c:1602 src/viewer.c:1209
+msgid "Centre"
+msgstr "Vycentrovať"
+
+#: src/otherwindow.c:1029 src/otherwindow.c:1048
+msgid "Fix Aspect Ratio"
+msgstr "Dodržať pomer strán"
+
+#: src/otherwindow.c:1035 src/otherwindow.c:2053 src/toolbar.c:312
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: src/otherwindow.c:1042
+msgid "Sharper image reduction"
+msgstr "Čisté zmenšenie obrázka"
+
+#: src/otherwindow.c:1043
+msgid "Boundary extension"
+msgstr "Rozšírenie hraníc"
+
+#: src/otherwindow.c:1600 src/otherwindow.c:2285
+msgid "HSV"
+msgstr "HSV"
+
+#: src/otherwindow.c:1601
+msgid "Highlight"
+msgstr "Zvýraznenie"
+
+#: src/otherwindow.c:1602
+msgid "Limit"
+msgstr "Limit"
+
+#: src/otherwindow.c:1603
+msgid "Sphere"
+msgstr "Guľa"
+
+#: src/otherwindow.c:1603 src/otherwindow.c:2653
+msgid "Angle"
+msgstr "Uhol"
+
+#: src/otherwindow.c:1603
+msgid "Cube"
+msgstr "Kocka"
+
+#: src/otherwindow.c:1604
+msgid "Opaque"
+msgstr "Nepriehľadné"
+
+#: src/otherwindow.c:1604
+msgid "Border"
+msgstr "Okraj"
+
+#: src/otherwindow.c:1605
+msgid "Transparent"
+msgstr "Priehľadné"
+
+#: src/otherwindow.c:1605
+msgid "Tile "
+msgstr "Dlaždica "
+
+#: src/otherwindow.c:1605
+msgid "Segment"
+msgstr "Segment"
+
+#: src/otherwindow.c:1643
+msgid "Scale"
+msgstr "Mierka"
+
+#: src/otherwindow.c:1644 src/otherwindow.c:3042
+msgid "From"
+msgstr "Od"
+
+#: src/otherwindow.c:1646 src/otherwindow.c:3044
+msgid "To"
+msgstr "Do"
+
+#: src/otherwindow.c:1686
+msgid "Range"
+msgstr "Rozsah"
+
+#: src/otherwindow.c:1689
+msgid "Inverse"
+msgstr "Inverzia"
+
+#: src/otherwindow.c:1697
+msgid "Smart grid"
+msgstr "Inteligentná mriežka"
+
+#: src/otherwindow.c:1699
+msgid "Tile grid"
+msgstr "Mriežka dlaždice"
+
+#: src/otherwindow.c:1701
+msgid "Minimum grid zoom"
+msgstr "Raster pri priblížení aspoň"
+
+#: src/otherwindow.c:1704
+msgid "Tile width"
+msgstr "Šírka dlaždice"
+
+#: src/otherwindow.c:1707
+msgid "Tile height"
+msgstr "Výška dlaždice"
+
+#: src/otherwindow.c:1731
+msgid "Palette Editor"
+msgstr "Editor farieb"
+
+#: src/otherwindow.c:1744
+msgid "Configure Overlays"
+msgstr "Nastaviť prekrytia"
+
+#: src/otherwindow.c:1763
+msgid "Colour Editor"
+msgstr "Editor farieb"
+
+#: src/otherwindow.c:1799 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "Režim výberu farby"
+
+#: src/otherwindow.c:1824
+msgid "Configure Grid"
+msgstr "Nastaviť mriežku"
+
+#: src/otherwindow.c:2028
+msgid "Exact Conversion"
+msgstr "Presná konverzia"
+
+#: src/otherwindow.c:2028
+msgid "Use Current Palette"
+msgstr "Použiť aktuálnu paletu"
+
+#: src/otherwindow.c:2029
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN kvantizácia (pomalšia, lepšia kvalita)"
+
+#: src/otherwindow.c:2030
+msgid "Wu Quantize (fast)"
+msgstr "Wu kvantizácia (rýchla)"
+
+#: src/otherwindow.c:2031
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr ""
+"Max-Min kvantizácia (najlepšia pre palety s malým množstvom farieb a "
+"dithering)"
+
+#: src/otherwindow.c:2032 src/otherwindow.c:2478 src/otherwindow.c:2739
+#: src/png.c:3136 src/prefs.c:377
+msgid "None"
+msgstr "Žiadny"
+
+#: src/otherwindow.c:2032
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+#: src/otherwindow.c:2032
+msgid "Stucki"
+msgstr "Stucki"
+
+#: src/otherwindow.c:2035
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (rýchly)"
+
+#: src/otherwindow.c:2035
+msgid "Dithered (effect)"
+msgstr "Rozmazaný (efekt)"
+
+#: src/otherwindow.c:2036
+msgid "Scattered (effect)"
+msgstr "Rozptýlený (efekt)"
+
+#: src/otherwindow.c:2037
+msgid "Gamut"
+msgstr "Gamut"
+
+#: src/otherwindow.c:2037
+msgid "Weakly"
+msgstr "Slabo"
+
+#: src/otherwindow.c:2037
+msgid "Strongly"
+msgstr "Silno"
+
+#: src/otherwindow.c:2038
+msgid "Off"
+msgstr "Vypnuté"
+
+#: src/otherwindow.c:2038
+msgid "Separate/Sum"
+msgstr "Separovať/Sčítať"
+
+#: src/otherwindow.c:2038
+msgid "Separate/Split"
+msgstr "Separovať/Rozdeliť"
+
+#: src/otherwindow.c:2039
+msgid "Length/Sum"
+msgstr "Dĺžka/Sčítať"
+
+#: src/otherwindow.c:2039
+msgid "Length/Split"
+msgstr "Dĺžka/Rozdeliť"
+
+#: src/otherwindow.c:2040
+msgid "Largest (Linf)"
+msgstr "Najväčší (Linf)"
+
+#: src/otherwindow.c:2040
+msgid "Sum (L1)"
+msgstr "Suma (L1)"
+
+#: src/otherwindow.c:2040
+msgid "Euclidean (L2)"
+msgstr "Euklidovský (L2)"
+
+#: src/otherwindow.c:2044
+msgid "Create Quantized"
+msgstr "Vytvoriť kvantované"
+
+#: src/otherwindow.c:2045
+msgid "Convert To Indexed"
+msgstr "Prevod na indexovaný"
+
+#: src/otherwindow.c:2048
+msgid "Indexed Colours To Use"
+msgstr "Počet indexovaných farieb"
+
+#: src/otherwindow.c:2061
+msgid "Truncate palette"
+msgstr "Skrátiť paletu"
+
+#: src/otherwindow.c:2062
+msgid "Diameter based weighting"
+msgstr "Váha založená na priemere"
+
+#: src/otherwindow.c:2067
+msgid "Dither"
+msgstr "Rozochvieť"
+
+#: src/otherwindow.c:2070 src/otherwindow.c:2567 src/otherwindow.c:2911
+msgid "Colour space"
+msgstr "Farebný priestor"
+
+#: src/otherwindow.c:2071 src/otherwindow.c:2912
+msgid "Difference measure"
+msgstr "Rozdiel merania"
+
+#: src/otherwindow.c:2072
+msgid "Reduce colour bleed"
+msgstr "Redukovať plytvanie farbami"
+
+#: src/otherwindow.c:2073
+msgid "Serpentine scan"
+msgstr "Serpentínový sken"
+
+#: src/otherwindow.c:2075
+msgid "Error propagation, %"
+msgstr "Chyba propagácie, %"
+
+#: src/otherwindow.c:2076
+msgid "Selective error propagation"
+msgstr "Selektívna chyba propagácie"
+
+#: src/otherwindow.c:2080
+msgid "Full error precision"
+msgstr "Plná chybová presnosť"
+
+#: src/otherwindow.c:2285
+msgid "Backward HSV"
+msgstr "Spätný HSV"
+
+#: src/otherwindow.c:2286 src/otherwindow.c:2309
+msgid "Constant"
+msgstr "Konštantný"
+
+#: src/otherwindow.c:2290
+msgid "Edit Gradient"
+msgstr "Upraviť prechod"
+
+#: src/otherwindow.c:2312
+msgid "Points:"
+msgstr "Bodov:"
+
+#: src/otherwindow.c:2476
+msgid "Linear"
+msgstr "Lineárny"
+
+#: src/otherwindow.c:2476 src/otherwindow.c:2686
+msgid "Bilinear"
+msgstr "Bilineárny"
+
+#: src/otherwindow.c:2476
+msgid "Radial"
+msgstr "Radiálny"
+
+#: src/otherwindow.c:2477
+msgid "Square"
+msgstr "Štvorcový"
+
+#: src/otherwindow.c:2477
+msgid "Angular"
+msgstr "Uhlový"
+
+#: src/otherwindow.c:2477
+msgid "Conical"
+msgstr "Kuželový"
+
+#: src/otherwindow.c:2478
+msgid "Level "
+msgstr "Úroveň "
+
+#: src/otherwindow.c:2478
+msgid "Repeat"
+msgstr "Opakovať"
+
+#: src/otherwindow.c:2479
+msgid "A to B"
+msgstr "A do B"
+
+#: src/otherwindow.c:2479
+msgid "A to B (RGB)"
+msgstr "A do B (RGB)"
+
+#: src/otherwindow.c:2480
+msgid "A to B (sRGB)"
+msgstr "A do B (sRGB)"
+
+#: src/otherwindow.c:2480
+msgid "A to B (HSV)"
+msgstr "A do B (HSV)"
+
+#: src/otherwindow.c:2480
+msgid "A to B (backward HSV)"
+msgstr "A do B (spätne HSV)"
+
+#: src/otherwindow.c:2481
+msgid "A only"
+msgstr "Iba A"
+
+#: src/otherwindow.c:2481 src/otherwindow.c:2483
+msgid "Custom"
+msgstr "Vlastný"
+
+#: src/otherwindow.c:2482
+msgid "Current to 0"
+msgstr "Aktuálny do 0"
+
+#: src/otherwindow.c:2482
+msgid "Current only"
+msgstr "Iba aktuálny"
+
+#: src/otherwindow.c:2487
+msgid "Configure Gradient"
+msgstr "Nastavenie prechodu"
+
+#: src/otherwindow.c:2490 src/png.c:998
+msgid "Channel"
+msgstr "Kanál"
+
+#: src/otherwindow.c:2495
+msgid "Length"
+msgstr "Dĺžka"
+
+#: src/otherwindow.c:2496
+msgid "Repeat length"
+msgstr "Dĺžka opakovania"
+
+#: src/otherwindow.c:2498
+msgid "Gradient type"
+msgstr "Typ prechodu"
+
+#: src/otherwindow.c:2499
+msgid "Extension type"
+msgstr "Typ rozšírenia"
+
+#: src/otherwindow.c:2500
+msgid "Distance type"
+msgstr "Typ vzdialenosti"
+
+#: src/otherwindow.c:2501
+msgid "Preview opacity"
+msgstr "Nepriehľadnosť náhľadu"
+
+#: src/otherwindow.c:2510 src/otherwindow.c:2516 src/toolbar.c:309
+msgid "Reverse"
+msgstr "Obrátene"
+
+#: src/otherwindow.c:2511 src/otherwindow.c:2517
+msgid "Edit Custom"
+msgstr "Upraviť vlastný"
+
+#: src/otherwindow.c:2575
+msgid "Pick Gradient"
+msgstr "Vybrať prechod"
+
+#: src/otherwindow.c:2651
+msgid "Horizontal "
+msgstr "Vodorovný"
+
+#: src/otherwindow.c:2657
+msgid "At distance"
+msgstr "Vo vzdialenosti"
+
+#: src/otherwindow.c:2658
+msgid "Vertical"
+msgstr "Zvislý"
+
+#: src/otherwindow.c:2739
+msgid "Unchanged"
+msgstr "Nezmenený"
+
+#: src/otherwindow.c:2744
+msgid "Tracing Image"
+msgstr "Obkreslenie obrázka"
+
+#: src/otherwindow.c:2746 src/toolbar.c:315
+msgid "Source"
+msgstr "Zdroj"
+
+#: src/otherwindow.c:2751
+msgid "Origin"
+msgstr "Pôvod"
+
+#: src/otherwindow.c:2754
+msgid "Relative scale"
+msgstr "Relatívna mierka"
+
+#: src/otherwindow.c:2757
+msgid "Display"
+msgstr "Zobraziť"
+
+#: src/otherwindow.c:2909
+msgid "Segment Image"
+msgstr "Rozdeliť obrázok na časti"
+
+#: src/otherwindow.c:2914 src/toolbar.c:304
+msgid "Threshold"
+msgstr "Prah"
+
+#: src/otherwindow.c:2916
+msgid "Level"
+msgstr "Úroveň"
+
+#: src/otherwindow.c:2917
+msgid "Minimum size"
+msgstr "Najmenšia veľkosť"
+
+#: src/otherwindow.c:3036
+msgid "Max"
+msgstr "Max"
+
+#: src/otherwindow.c:3036
+msgid "Min"
+msgstr "Min"
+
+#: src/otherwindow.c:3040
+msgid "Threshold Image"
+msgstr "Prah obrázka"
+
+#: src/otherwindow.c:3141
+msgid "Seed"
+msgstr "Náhodná báza"
+
+#: src/otherwindow.c:3143
+msgid "X span"
+msgstr "X rozpätie"
+
+#: src/otherwindow.c:3144
+msgid "Y span"
+msgstr "Y rozpätie"
+
+#: src/otherwindow.c:3145
+msgid "Octaves"
+msgstr "Oktávy"
+
+#: src/png.c:617
+#, c-format
+msgid "Saving %s image"
+msgstr "Ukladá sa obrázok %s"
+
+#: src/png.c:617
+#, c-format
+msgid "Loading %s image"
+msgstr "Načítava sa obrázok %s"
+
+#: src/png.c:995
+msgid "Layer"
+msgstr "Vrstva"
+
+#: src/png.c:3896
+msgid "Lossless"
+msgstr "Bezstratový"
+
+#: src/png.c:3896
+msgid "Default"
+msgstr "Predvolený"
+
+#: src/png.c:3896
+msgid "Picture"
+msgstr "Obrázok"
+
+#: src/png.c:3896
+msgid "Photo"
+msgstr "Fotografia"
+
+#: src/png.c:3897
+msgid "Drawing"
+msgstr "Kresba"
+
+#: src/png.c:3897
+msgid "Icon"
+msgstr "Ikona"
+
+#: src/png.c:8671
+msgid "Applying colour profile"
+msgstr "Aplikuje sa farebný profil"
+
+#: src/png.c:9089
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr ""
+"%d z %d snímok sa nepodarilo uložiť ako %s - miesto toho boli uložené ako PNG"
+
+#: src/png.c:9106
+msgid "Explode frames"
+msgstr "Rozbaliť snímky"
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "Predvolený jazyk systému"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "Čínsky (Zjednodušená)"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "Čínsky (Taiwan)"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "Česky"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "Holandsky"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "Anglicky (UK)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "Francúzsky"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "Galícijsky"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "Nemecky"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr "Maďarsky"
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "Taliansky"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "Japonsky"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr "Kabyle"
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "Poľsky"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "Portugalsky"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "Portugalsky (Brazília)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "Rusky"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "Slovensky"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "Španielsky"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "Švédsky"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr "Tagalogsky"
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "Turecky"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "Aktuálne zariadenie"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "Tlak"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "Voľby"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr "Najviac vlákien (0 pre autodetekciu)"
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr "Najmenej kpixelov na vlákno vykresľovania"
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "Najväčšie množstvo pamäte použitá pre históriu (MB)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "Najväčší počet krokov späť"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr "Vrátiteľný priestor spoločný pre všetky vrstvy (%)"
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr "Hlavná Bayerova šablóna"
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "Použiť gamma korekciu ako predvolenú"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr "Pri kreslení používať korekciu Gamma"
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr "Samostatné vzory pre A a B"
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr "Optimalizovať šachovnicu alfakanálu"
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "Vypnúť priehľadnosť v okne zobrazenia"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr "Povoliť prekrytie podľa vrstvy"
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "Jazyk"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Vyberte váš obľúbený jazyk\n"
+"\n"
+"Aby se prejavili všetky zmeny,\n"
+"je potrebné mtPaint reštartovať."
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "Rozhranie"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "Odtieň šedého pozadia"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "Posun pixelov výberu"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "Veľkosť prehľadového okna"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "Zobrazovať schránku pri vkladaní"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "Kurzor myši = Nástroj"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "Potvrdiť ukončenie"
+
+#: src/prefs.c:207
+msgid "Q key quits mtPaint"
+msgstr "Kláves Q ukončí mtPaint"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr "Kurzorové šípky posúvajú plátno"
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "Zmena nástroja potvrdí prilepenie"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "Vystrediť dialógy nastavenia nástrojov"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "Nový obrázok nastaví priblíženie na 100%"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr "Priblížiť pri pozícii kurzora"
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Koliesko myši = Priblíženie"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "Použiť ikony ponuky"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "Súbory"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr "XBM X aktívny bod"
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr "XBM Y aktívny bod"
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "Naposledy použité súbory"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr "Tichý limit ukazateľa priebehu"
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Načítať 16bitové obrázky TGA ako 5:6:5 BGR"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "Zapísať obrázky TGA zospodu nahor"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr "Vrátiteľné načítanie obrázka"
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr "Kompresia (RGB)"
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr "Kompresia (indexovaný)"
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr "Kompresia (monochromatický)"
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr "Povoliť prediktor"
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr "Režim kompresie"
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr "Kanál pre plochu masky"
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr "Ignorovať priesvitnú farbu"
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr "Kompresia PackBits"
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Zapísať indexovanú ako planárnu bitmapu (PBM)"
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "Cesty"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "Súbory schránky"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "Výber súboru schránky"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "HTML Prehliadač"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "Vyberte webový prehliadač"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "Umiestnenie indexu príručky"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "Vyberte index súboru príručky"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "Predvolená palenta"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "Vyberte predvolenú paletu"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "Predvolené vzory"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "Vyberte súbor s predvolenými vzormi"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr "Predvolené CSS štýly"
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr "Vyberte súbor s predvolenými CSS štýlmi"
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr "Predvolený motív"
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr "Vyberte súbor s predvoleným motívom"
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "Stavová lišta"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "Geometria plátna"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "Kurzor X,Y"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr "Pixel [I] {RGB}"
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "Geometria výberu"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "Späť / Vpred"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "Nastavenia zariadenia"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "Konfigurácia zariadenia"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "Variabilita nástroja"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "Tok"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "Testovacia plocha"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "Koeficient"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr "Tento kláves je vstavaný"
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+"Tento kláves je namapovaný na:\n"
+"\"%s\""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr "Premapovať"
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr "Klávesové skratky"
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "Snímkov"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "Posunovač palety"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "Štart"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "Koniec"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "Upraviť paletu"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "Nastaviť operácie so súbormi"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "Príkaz"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Nastala chyba %i pri pokuse o spustenie %s"
+
+#: src/spawn.c:979
+msgid ""
+"I am unable to find the documentation.  Either you need to download the "
+"mtPaint Handbook from the web site and install it, or you need to set the "
+"correct location in the Preferences window."
+msgstr ""
+"Nie je možné nájsť dokumentáciu. Buď potrebujete stiahnuť príručku mtPaintu "
+"z webu a nainštalovať ju alebo musíte nastaviť správnu cestu v okne s "
+"nastaveniami."
+
+#: src/spawn.c:1018
+msgid ""
+"There was a problem running the HTML browser.  You need to set the correct "
+"program name in the Preferences window."
+msgstr ""
+"Objavil sa problém so spustením HTML prehliadača. Musíte nastaviť správny "
+"názov programu v okne s nastaveniami."
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "Vlákno pomocníka neodpovedá. Uložte prácu a ukončite program."
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "RGB kocka"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "Kanálom obrázku"
+
+#: src/toolbar.c:149
+msgid "Gradient-driven"
+msgstr "Prechodom"
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "Nastavenie výplne"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr "Rešpektovať režim nepriehľadnosti"
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "Nastavenie rozmazania"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr "Zarovnané"
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr "Nastavenie pečiatky"
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr "Podľa kanálu výberu"
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr "Nastavenia lasa"
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr "Odstupy štetca"
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr "Normálne"
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "Farba"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr "Viac sýtosti"
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "Násobenie"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "Delenie"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "Zosvetliť"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "Stmaviť"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "Ostré svetlo"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "Mierne svetlo"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "Rozdiely"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "Len stmavenie"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "Len zosvetlenie"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "Extrakcia zrnitosti"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "Zlúčenie zrnitosti"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "Režim miešania"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "Súvislý režim"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "Režim nepriesvitnosti"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "Režim kolorovania"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "Kolorovanie +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "Režim miešania"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "Vypnúť všetky masky"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "Režim prechodu"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "Lišta nastavení"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "Vystrihnúť"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "Kopírovať"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "Prilepiť"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "Späť"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "Vpred"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "Prehľadové okno"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr "Viac..."
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "Maľovanie"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "Poprehadzovanie"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr "Vyplnenie"
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "Rovná čiara"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "Rozmazať"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "Klonovať"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "Označiť výber"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "Výber polygónom"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "Vložiť prechod"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "Výber lasom"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "Prázdna elipsa"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "Vyplnená elipsa"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "Orámovať výber"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "Vyplniť výber"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "Otočiť výber vertikálne"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "Otočiť výber horizontálne"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "Otočiť výber v smere ručičiek"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Otočiť výber proti smeru ručičiek"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "Prehliadať"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr "Nový kláves..."
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' nezodpovedá žiadnemu ovládaciemu prvku"
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "Hodnota '%s' sa nehodí k ovládaciemu prvku '%s'"
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "O programe"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr "Nevybrali ste žiadne písmo"
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr "Doľava"
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr "Doprava"
+
+#~ msgid "Counting Unique RGB Pixels"
+#~ msgstr "Počítajú sa unikátne RGB pixely"
+
+#~ msgid "Create GIF frames"
+#~ msgstr "Vytvoriť snímky GIF"
+
+#~ msgid "File: %s invalid - palette not updated"
+#~ msgstr "Súbor: %s je neplatný - paleta nebola aktualizovaná"
+
+#~ msgid "Distance to A+B"
+#~ msgstr "Vzdialenosť k A+B"
+
+#~ msgid "Edit Frames"
+#~ msgstr "Upraviť snímky"
+
+#~ msgid "  C                 Command Line Window"
+#~ msgstr "  C                 Okno príkazového riadka"
+
+#~ msgid "The palette does not contain enough colours to do a merge"
+#~ msgstr "Paleta neobsahuje dostatok farieb pre uskutočnenie zlúčenia"
+
+#~ msgid "There are too many identical palette items to be reduced."
+#~ msgstr "Príliš mnoho identických položiek palety k redukcii."
+
+#~ msgid "/View/Command Line Window"
+#~ msgstr "/Zobraziť/Okno príkazového riadku"
+
+#~ msgid "Grid colour RGB"
+#~ msgstr "RGB farba rastra"
+
+#~ msgid "Zoom"
+#~ msgstr "Zoom"
+
+#~ msgid "%i Files on Command Line"
+#~ msgstr "%i súborov na príkazovom riadku"
+
+#~ msgid "Not enough memory to rotate image"
+#~ msgstr "Nedostatok pamäte pre rotáciu obrázku"
+
+#~ msgid "Not enough memory to rotate clipboard"
+#~ msgstr "Nedostatok pamäte pre rotáciu schránky"
+
+#~ msgid "File is too big, must be <= to width=%i height=%i : %s"
+#~ msgstr "Súbor je príliš veľký, musí byť <= šírka=%i výška=%i : %s"
+
+#~ msgid ""
+#~ "Dennis Lee - Wrote the two quantizing methods DL1 & 3 - see quantizer.c "
+#~ "for more information."
+#~ msgstr ""
+#~ "Dennis Lee - napísal dve kvantovacie metódy DL1 & 3 - Pre viac informácii "
+#~ "sa pozrite do quantizer.c"
+
+#~ msgid "Magnus Hjorth - Wrote inifile.c/h, from mhWaveEdit 1.3.0."
+#~ msgstr "Magnus Hjorth - Napísal inifile.c/h, v programe mhWaveEdit 1.3.0."
+
+#~ msgid "Could not open %s: %s"
+#~ msgstr "Nepodarilo sa otvoriť %s: %s"
+
+#~ msgid "Error closing %s: %s"
+#~ msgstr "Chyba pri zatváraní %s: %s"
+
+#~ msgid "Could not write to %s: %s"
+#~ msgstr "Nepodarilo sa zapísať do %s: %s"
+
+#~ msgid "patterns_user.c could not be opened in current directory"
+#~ msgstr "patterns_user.c sa nepodarilo otvoriť v aktuálnom adresári"
+
+#~ msgid "Done"
+#~ msgstr "Hotovo"
+
+#~ msgid "patterns_user.c created in current directory"
+#~ msgstr "patterns_user.c vytvorené v aktuálnom adresári"
+
+#~ msgid "Current image is not 94x94x3 so I cannot create patterns_user.c"
+#~ msgstr ""
+#~ "Aktuálny obrázok nie je 94x94x3, takže nie je možné vytvoriť "
+#~ "patterns_user.c"
+
+#~ msgid ""
+#~ "You are trying to save an RGB image to an XPM file which is not "
+#~ "possible.  I would suggest you save with a PNG extension."
+#~ msgstr ""
+#~ "Pokúšate sa uložiť RGB obrázok do XPM súboru, čo nie je možné. "
+#~ "Doporučujem uložiť s príponou PNG."
+
+#~ msgid ""
+#~ "You are trying to save an RGB image to a GIF file which is not possible.  "
+#~ "I would suggest you save with a PNG extension."
+#~ msgstr ""
+#~ "Pokúšate sa uložiť RGB obrázok do GIF souboru, čo nie je možné. "
+#~ "Doporučujem uložiť s príponou PNG."
+
+#~ msgid ""
+#~ "You are trying to save an XBM file with a palette of more than 2 "
+#~ "colours.  Either use another format or reduce the palette to 2 colours."
+#~ msgstr ""
+#~ "Pokúšate sa uložiť XBM súbor s paletou s viac než 2 farbami. Použite iný "
+#~ "formát alebo znížte počet farieb v palete na 2."
+
+#~ msgid ""
+#~ "You are trying to save an indexed canvas to a JPEG file which is not "
+#~ "possible.  I would suggest you save with a PNG extension."
+#~ msgstr ""
+#~ "Pokúšate sa uložiť indexované plátno do JPEG súboru, čo nie je možné. "
+#~ "Doporučujem uložiť s príponou PNG."
+
+#~ msgid ""
+#~ "You are trying to save an LSS16 file with a palette of more than 16 "
+#~ "colours.  Either use another format or reduce the palette to 16 colours."
+#~ msgstr ""
+#~ "Pokúšate sa uložiť LSS16 súbor s paletou s viac než 16 farbami. Použite "
+#~ "iný formát alebo znížte počet farieb v palete na 16."
+
+#~ msgid "/Edit/Create Patterns"
+#~ msgstr "/Upraviť/Vytvoriť vzory"
+
+#~ msgid "/Palette/Create Quantized (DL1)"
+#~ msgstr "/Paleta/Vytvoriť kvantované (DL1)"
+
+#~ msgid "/Palette/Create Quantized (DL3)"
+#~ msgstr "/Paleta/Vytvoriť kvantované (DL3)"
+
+#~ msgid "/Palette/Create Quantized (Wu)"
+#~ msgstr "/Paleta/Vytvoriť kvantované (Wu)"
+
+#~ msgid "/File/%i"
+#~ msgstr "/Súbor/%i"
+
+#~ msgid "Lanczos3"
+#~ msgstr "Lanczos3"
+
+#~ msgid "DL1 Quantize (fastest)"
+#~ msgstr "DL1 Kvantovanie (najrýchlejšie)"
+
+#~ msgid "DL3 Quantize (very slow, better quality)"
+#~ msgstr "DL3 Kvantovanie (veľmi pomalé, lepšia kvalita)"
+
+#~ msgid "Wu Quantize (best method for small palettes)"
+#~ msgstr "Wu Kvantovanie (najlepšia metóda pre malé palety)"
+
+#~ msgid "Loading PNG image"
+#~ msgstr "Načítam PNG obrázok"
+
+#~ msgid "Loading clipboard image"
+#~ msgstr "Načítam obrázok zo schránky"
+
+#~ msgid "Saving PNG image"
+#~ msgstr "Ukladám PNG obrázok"
+
+#~ msgid "Saving Clipboard image"
+#~ msgstr "Ukladám obrázok zo schránky"
+
+#~ msgid "Saving Layer image"
+#~ msgstr "Uloženie obrázku vrstvy"
+
+#~ msgid "Saving Channel image"
+#~ msgstr "Ukladám kanálový obrázok"
+
+#~ msgid "Loading GIF image"
+#~ msgstr "Načítam GIF obrázok"
+
+#~ msgid "Saving GIF image"
+#~ msgstr "Ukladám GIF obrázok"
+
+#~ msgid "Loading JPEG image"
+#~ msgstr "Načítam JPEG obrázok"
+
+#~ msgid "Saving JPEG image"
+#~ msgstr "Ukladám JPEG obrázok"
+
+#~ msgid "Loading TIFF image"
+#~ msgstr "Načítam TIFF obrázok"
+
+#~ msgid "Saving TIFF image"
+#~ msgstr "Ukladám TIFF obrázok"
+
+#~ msgid "Loading BMP image"
+#~ msgstr "Načítam BMP obrázok"
+
+#~ msgid "Saving BMP image"
+#~ msgstr "Ukladám BMP obrázok"
+
+#~ msgid "Loading XPM image"
+#~ msgstr "Načítam XPM obrázok"
+
+#~ msgid "Saving XPM image"
+#~ msgstr "Ukladám XPM obrázok"
+
+#~ msgid "Loading XBM image"
+#~ msgstr "Načítam XBM obrázok"
+
+#~ msgid "Saving XBM image"
+#~ msgstr "Ukladám XBM obrázok"
+
+#~ msgid "Loading LSS16 image"
+#~ msgstr "Načítam LSS16 obrázok"
+
+#~ msgid "Saving LSS16 image"
+#~ msgstr "Ukladám LSS16 obrázok"
+
+#~ msgid "Saving UNDO images"
+#~ msgstr "Ukladám obrázky histórie"
+
+#~ msgid "JPEG Save Quality (100=High)   "
+#~ msgstr "JPEG Kvalita ukladania (100=Najlepšia)   "

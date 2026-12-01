@@ -1,0 +1,5797 @@
+# AndyPop translation template (derived from mtPaint).
+# Copyright (C) 2004-2026 the authors
+# This file is distributed under the same license as the AndyPop package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: andypop 4.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-11 18:00+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Animation Preview"
+msgstr ""
+
+msgid "Play"
+msgstr ""
+
+msgid "Fix"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Unable to create output directory"
+msgstr ""
+
+msgid "Creating Animation Frames"
+msgstr ""
+
+msgid "Unable to save image"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Do you really want to clear all of the position and cycle data for all of the layers?"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "Set Key Frame"
+msgstr ""
+
+msgid "Configure Animation"
+msgstr ""
+
+msgid "Output Files"
+msgstr ""
+
+msgid "Start frame"
+msgstr ""
+
+msgid "End frame"
+msgstr ""
+
+msgid "Delay"
+msgstr ""
+
+msgid "Output path"
+msgstr ""
+
+msgid "Select Directory"
+msgstr ""
+
+msgid "File prefix"
+msgstr ""
+
+msgid "File Format"
+msgstr ""
+
+msgid "Positions"
+msgstr ""
+
+msgid "Cycling"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Create Frames"
+msgstr ""
+
+msgid "You must have at least 2 layers to create an animation"
+msgstr ""
+
+msgid "You must save your layers file before creating an animation"
+msgstr ""
+
+msgid "The image is too large to transform."
+msgstr ""
+
+msgid "Gradient"
+msgstr ""
+
+msgid "Palette"
+msgstr ""
+
+msgid "Clipboard"
+msgstr ""
+
+msgid "Value"
+msgstr ""
+
+msgid "Red"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "From "
+msgstr ""
+
+msgid "To "
+msgstr ""
+
+msgid "Map"
+msgstr ""
+
+msgid "MT"
+msgstr ""
+
+msgid "Sobel"
+msgstr ""
+
+msgid "Prewitt"
+msgstr ""
+
+msgid "Kirsch"
+msgstr ""
+
+msgid "Roberts"
+msgstr ""
+
+msgid "Laplace"
+msgstr ""
+
+msgid "Morphological"
+msgstr ""
+
+msgid "Edge Detect"
+msgstr ""
+
+msgid "Edge Sharpen"
+msgstr ""
+
+msgid "Edge Soften"
+msgstr ""
+
+msgid "Different X/Y"
+msgstr ""
+
+msgid "Gamma corrected"
+msgstr ""
+
+msgid "Gaussian Blur"
+msgstr ""
+
+msgid "Radius"
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "Threshold "
+msgstr ""
+
+msgid "Unsharp Mask"
+msgstr ""
+
+msgid "Outer radius"
+msgstr ""
+
+msgid "Inner radius"
+msgstr ""
+
+msgid "Normalize"
+msgstr ""
+
+msgid "Difference of Gaussians"
+msgstr ""
+
+msgid "Protect details"
+msgstr ""
+
+msgid "Kuwahara-Nagao Blur"
+msgstr ""
+
+msgid "The image is too large for this rotation."
+msgstr ""
+
+msgid "Smooth"
+msgstr ""
+
+msgid "Free Rotate"
+msgstr ""
+
+msgid "Not enough memory to create clipboard"
+msgstr ""
+
+msgid "You have not allocated enough memory in the Preferences window to undo this action."
+msgstr ""
+
+msgid "Invalid palette file"
+msgstr ""
+
+msgid "Invalid channel file."
+msgstr ""
+
+msgid "Raw frames"
+msgstr ""
+
+msgid "Composited frames"
+msgstr ""
+
+msgid "Composited frames with nonzero delay"
+msgstr ""
+
+msgid "Load Frames"
+msgstr ""
+
+msgid "Load into Layers"
+msgstr ""
+
+msgid "Load First Frame"
+msgstr ""
+
+msgid "Explode Frames"
+msgstr ""
+
+msgid "View Animation"
+msgstr ""
+
+#, c-format
+msgid "This is an animated %s file."
+msgstr ""
+
+#, c-format
+msgid "This is a multipage %s file."
+msgstr ""
+
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr ""
+
+msgid "Unable to explode frames"
+msgstr ""
+
+msgid "Unable to load file"
+msgstr ""
+
+msgid "The file import library had to terminate due to a problem with the file (possibly corrupt image data or a truncated file). I have managed to load some data as the header seemed fine, but I would suggest you save this image to a new file to ensure this does not happen again."
+msgstr ""
+
+msgid "The animation is too long to load all of it into layers."
+msgstr ""
+
+msgid "Could not explode all the frames in the animation."
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Width"
+msgstr ""
+
+msgid "Height"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+#, c-format
+msgid "This is a scalable %s file."
+msgstr ""
+
+msgid "Cannot open file"
+msgstr ""
+
+msgid "Unsupported file format"
+msgstr ""
+
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr ""
+
+msgid "File Found"
+msgstr ""
+
+msgid "NO"
+msgstr ""
+
+msgid "YES"
+msgstr ""
+
+msgid "Unable to export undo images"
+msgstr ""
+
+msgid "Unable to export ASCII file"
+msgstr ""
+
+#, c-format
+msgid "Unable to save file: %s"
+msgstr ""
+
+msgid "Transparency index"
+msgstr ""
+
+msgid "TIFF Compression"
+msgstr ""
+
+msgid "JPEG Save Quality (100=High)"
+msgstr ""
+
+msgid "ZIP Compression (0=None)"
+msgstr ""
+
+msgid "PNG Compression (0=None)"
+msgstr ""
+
+msgid "LZMA2 Compression (0=None)"
+msgstr ""
+
+msgid "ZSTD Compression Level"
+msgstr ""
+
+msgid "TGA RLE Compression"
+msgstr ""
+
+msgid "LBM PackBits Compression"
+msgstr ""
+
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr ""
+
+msgid "WebP Compression"
+msgstr ""
+
+msgid "WebP Save Quality (100=High)"
+msgstr ""
+
+msgid "V8 Save Quality (100=High)"
+msgstr ""
+
+msgid "V8L Compression (0=None)"
+msgstr ""
+
+msgid "Hotspot at X ="
+msgstr ""
+
+msgid "Y ="
+msgstr ""
+
+msgid "Animation delay"
+msgstr ""
+
+msgid "Undoable"
+msgstr ""
+
+msgid "Apply colour profile"
+msgstr ""
+
+msgid "Load Image File"
+msgstr ""
+
+msgid "Save Image File"
+msgstr ""
+
+msgid "Load Palette File"
+msgstr ""
+
+msgid "Save Palette File"
+msgstr ""
+
+msgid "Export Undo Images"
+msgstr ""
+
+msgid "Export Undo Images (reversed)"
+msgstr ""
+
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr ""
+
+msgid "Export ASCII Art"
+msgstr ""
+
+msgid "Save Layer Files"
+msgstr ""
+
+msgid "Choose frames directory"
+msgstr ""
+
+msgid "You must save at least one frame to create an animated GIF."
+msgstr ""
+
+msgid "Export GIF animation"
+msgstr ""
+
+msgid "Load Channel"
+msgstr ""
+
+msgid "Save Channel"
+msgstr ""
+
+msgid "Save Composite Image"
+msgstr ""
+
+msgid "Create Channel"
+msgstr ""
+
+msgid "Channel Type"
+msgstr ""
+
+msgid "Initial Channel State"
+msgstr ""
+
+msgid "Inverted"
+msgstr ""
+
+msgid "Cleared"
+msgstr ""
+
+msgid "Set"
+msgstr ""
+
+msgid "Set colour A radius B"
+msgstr ""
+
+msgid "Set blend A to B"
+msgstr ""
+
+msgid "Image Red"
+msgstr ""
+
+msgid "Image Green"
+msgstr ""
+
+msgid "Image Blue"
+msgstr ""
+
+msgid "Alpha"
+msgstr ""
+
+msgid "Selection"
+msgstr ""
+
+msgid "Mask"
+msgstr ""
+
+msgid "Delete Channels"
+msgstr ""
+
+msgid "Threshold Channel"
+msgstr ""
+
+msgid "Hue"
+msgstr ""
+
+msgid "Saturation"
+msgstr ""
+
+msgid "Hex"
+msgstr ""
+
+msgid "Opacity"
+msgstr ""
+
+msgid "Creating Font Index"
+msgstr ""
+
+msgid "You must select at least one directory to search for fonts."
+msgstr ""
+
+msgid "Paste Text"
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Font"
+msgstr ""
+
+msgid "Style"
+msgstr ""
+
+msgid "Filename"
+msgstr ""
+
+msgid "Face"
+msgstr ""
+
+msgid "Antialias"
+msgstr ""
+
+msgid "Invert"
+msgstr ""
+
+msgid "Background colour ="
+msgstr ""
+
+msgid "DPI ="
+msgstr ""
+
+msgid "Oblique"
+msgstr ""
+
+msgid "Angle of rotation ="
+msgstr ""
+
+msgid "Align"
+msgstr ""
+
+msgid "Spacing"
+msgstr ""
+
+msgid "Font Directories"
+msgstr ""
+
+msgid "Directory"
+msgstr ""
+
+msgid "New Directory"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Create Index"
+msgstr ""
+
+msgid "Enter Text Here"
+msgstr ""
+
+#, c-format
+msgid "Could not access directory %s"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Rename"
+msgstr ""
+
+msgid "Create"
+msgstr ""
+
+msgid "Enter the new filename"
+msgstr ""
+
+msgid "Create Directory"
+msgstr ""
+
+msgid "Enter the name of the new directory"
+msgstr ""
+
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr ""
+
+msgid "Unable to delete"
+msgstr ""
+
+msgid "Unable to rename"
+msgstr ""
+
+msgid "Unable to create directory"
+msgstr ""
+
+msgid "Up"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Create New Directory"
+msgstr ""
+
+msgid "Show Hidden Files"
+msgstr ""
+
+msgid "Case Insensitive Sort"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Modified"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Keyboard shortcuts"
+msgstr ""
+
+msgid "Mouse shortcuts"
+msgstr ""
+
+msgid "Credits"
+msgstr ""
+
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr ""
+
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr ""
+
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr ""
+
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr ""
+
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr ""
+
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr ""
+
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr ""
+
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr ""
+
+msgid "  Ctrl-N            Create new image"
+msgstr ""
+
+msgid "  Ctrl-O            Open Image"
+msgstr ""
+
+msgid "  Ctrl-S            Save Image"
+msgstr ""
+
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr ""
+
+msgid "  Ctrl-Q            Quit program\n"
+msgstr ""
+
+msgid "  Ctrl-A            Select whole image"
+msgstr ""
+
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr ""
+
+msgid "  J                 Cut out plain background\n"
+msgstr ""
+
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr ""
+
+msgid "  Ctrl-X            Copy selection to clipboard, and then paint current pattern to selection area"
+msgstr ""
+
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr ""
+
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr ""
+
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr ""
+
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr ""
+
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr ""
+
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr ""
+
+msgid "  Arrow keys        Selection Mode - Nudge selection box or paste box by one pixel"
+msgstr ""
+
+msgid "  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x pixels - x is defined by the Preferences window"
+msgstr ""
+
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr ""
+
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr ""
+
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr ""
+
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr ""
+
+msgid "  [ or ]            Change colour A to the next or previous palette item"
+msgstr ""
+
+msgid "  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr ""
+
+msgid "  Delete            Crop image to selection"
+msgstr ""
+
+msgid "  Insert            Transform colours - i.e. Brightness, Contrast, Saturation, Posterize, Gamma"
+msgstr ""
+
+msgid "  Ctrl-G            Greyscale the image"
+msgstr ""
+
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr ""
+
+msgid "  Ctrl+M            Mirror the image"
+msgstr ""
+
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr ""
+
+msgid "  Ctrl-T            Draw a rectangle around the selection area with the current fill"
+msgstr ""
+
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr ""
+
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr ""
+
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr ""
+
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr ""
+
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr ""
+
+msgid "  Ctrl-P            Preferences"
+msgstr ""
+
+msgid "  Ctrl-I            Information\n"
+msgstr ""
+
+msgid "  Ctrl-Z            Undo last action"
+msgstr ""
+
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr ""
+
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr ""
+
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr ""
+
+msgid "  V                 View Window"
+msgstr ""
+
+msgid "  L                 Layers Window\n"
+msgstr ""
+
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr ""
+
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr ""
+
+msgid "  X                 Swap Colours A & B"
+msgstr ""
+
+msgid "  E                 Choose Colour\n"
+msgstr ""
+
+msgid "  A                 Draw open arrow head when using the line tool (size set by flow setting)"
+msgstr ""
+
+msgid "  S                 Draw closed arrow head when using the line tool (size set by flow setting)\n"
+msgstr ""
+
+msgid "  D                 Line Tool"
+msgstr ""
+
+msgid "  F                 Flood Fill Tool\n"
+msgstr ""
+
+msgid "  +,=               Main edit window - Zoom in"
+msgstr ""
+
+msgid "  -                 Main edit window - Zoom out"
+msgstr ""
+
+msgid "  Shift +,=         View window - Zoom in"
+msgstr ""
+
+msgid "  Shift -           View window - Zoom out\n"
+msgstr ""
+
+msgid "  1                 10% zoom"
+msgstr ""
+
+msgid "  2                 25% zoom"
+msgstr ""
+
+msgid "  3                 50% zoom"
+msgstr ""
+
+msgid "  4                 100% zoom"
+msgstr ""
+
+msgid "  5                 400% zoom"
+msgstr ""
+
+msgid "  6                 800% zoom"
+msgstr ""
+
+msgid "  7                 1200% zoom"
+msgstr ""
+
+msgid "  8                 1600% zoom"
+msgstr ""
+
+msgid "  9                 2000% zoom\n"
+msgstr ""
+
+msgid "  Shift + 1         Edit image channel"
+msgstr ""
+
+msgid "  Shift + 2         Edit alpha channel"
+msgstr ""
+
+msgid "  Shift + 3         Edit selection channel"
+msgstr ""
+
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr ""
+
+msgid "  F1                Help"
+msgstr ""
+
+msgid "  F2                Choose Pattern"
+msgstr ""
+
+msgid "  F3                Choose Brush"
+msgstr ""
+
+msgid "  F4                Paint Tool"
+msgstr ""
+
+msgid "  F5                Toggle Main Toolbar"
+msgstr ""
+
+msgid "  F6                Toggle Tools Toolbar"
+msgstr ""
+
+msgid "  F7                Toggle Settings Toolbar"
+msgstr ""
+
+msgid "  F8                Toggle Palette"
+msgstr ""
+
+msgid "  F9                Selection Tool"
+msgstr ""
+
+msgid "  F12               Toggle Dock Area\n"
+msgstr ""
+
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr ""
+
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr ""
+
+msgid "  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad numbers)"
+msgstr ""
+
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr ""
+
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr ""
+
+msgid "  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr ""
+
+msgid "  Page Up           Scale Image"
+msgstr ""
+
+msgid "  Page Down         Resize Image canvas"
+msgstr ""
+
+msgid "  End               Pan Window"
+msgstr ""
+
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr ""
+
+msgid "  Middle button        Selects the point which will be the centre of the image after the next zoom"
+msgstr ""
+
+msgid "  Right button         Commit paste to canvas / Stop drawing current line / Cancel selection\n"
+msgstr ""
+
+msgid "  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in or out via the Preferences window\n"
+msgstr ""
+
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr ""
+
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr ""
+
+msgid "  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour in A (RGB images only)"
+msgstr ""
+
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr ""
+
+msgid "  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest point"
+msgstr ""
+
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr ""
+
+msgid "  Ctrl+Double click    Set colour A or B to average colour under brush square or selection marquee (RGB only)\n"
+msgstr ""
+
+msgid "  Shift+Right button   Selects the point which will be the centre of the image after the next zoom\n\n"
+msgstr ""
+
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr ""
+
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr ""
+
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr ""
+
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr ""
+
+msgid "wjaguar@users.sourceforge.net"
+msgstr ""
+
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr ""
+
+msgid "The following people (in alphabetical order) have contributed directly to the project, and are therefore worthy of gracious thanks for their generosity and hard work:\n\n"
+msgstr ""
+
+msgid "Authors\n"
+msgstr ""
+
+msgid "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+msgstr ""
+
+msgid "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+msgstr ""
+
+msgid "Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n\n"
+msgstr ""
+
+msgid "General Contributions (Feedback and Ideas for improvements unless otherwise stated)\n"
+msgstr ""
+
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr ""
+
+msgid "Alan Horkan"
+msgstr ""
+
+msgid "Alexandre Prokoudine"
+msgstr ""
+
+msgid "Antonio Andrea Bianco"
+msgstr ""
+
+msgid "Charlie Ledocq"
+msgstr ""
+
+msgid "Dennis Lee"
+msgstr ""
+
+msgid "Donald White"
+msgstr ""
+
+msgid "Ed Jason"
+msgstr ""
+
+msgid "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr ""
+
+msgid "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+msgstr ""
+
+msgid "Lou Afonso"
+msgstr ""
+
+msgid "Magnus Hjorth"
+msgstr ""
+
+msgid "Martin Zelaia"
+msgstr ""
+
+msgid "Pasi Kallinen"
+msgstr ""
+
+msgid "Pavel Ruzicka"
+msgstr ""
+
+msgid "Puppy Linux (Barry Kauler)"
+msgstr ""
+
+msgid "Victor Copovi"
+msgstr ""
+
+msgid "Vlastimil Krejcir"
+msgstr ""
+
+msgid "William Kern\n\n"
+msgstr ""
+
+msgid "Translations\n"
+msgstr ""
+
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr ""
+
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr ""
+
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr ""
+
+msgid "French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+msgstr ""
+
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr ""
+
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr ""
+
+msgid "Hungarian - Ur Balazs"
+msgstr ""
+
+msgid "Italian - Angelo Gemmi"
+msgstr ""
+
+msgid "Japanese - Norihiro YONEDA"
+msgstr ""
+
+msgid "Kabyle - Yacine Bouklif"
+msgstr ""
+
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr ""
+
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr ""
+
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr ""
+
+msgid "Simplified Chinese - Cecc"
+msgstr ""
+
+msgid "Slovak - Jozef Riha"
+msgstr ""
+
+msgid "Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr ""
+
+msgid "Tagalog - Anjelo delCarmen"
+msgstr ""
+
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr ""
+
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Memory"
+msgstr ""
+
+msgid "Total memory for main + undo images"
+msgstr ""
+
+msgid "Undo / Redo / Max levels used"
+msgstr ""
+
+msgid "Unused"
+msgstr ""
+
+msgid "Unique RGB pixels"
+msgstr ""
+
+msgid "Layers"
+msgstr ""
+
+msgid "Total layer memory usage"
+msgstr ""
+
+msgid "Colour Histogram"
+msgstr ""
+
+msgid "Index"
+msgstr ""
+
+msgid "Canvas pixels"
+msgstr ""
+
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr ""
+
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr ""
+
+msgid "Orphans"
+msgstr ""
+
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr ""
+
+msgid "Could not find home directory. Using current directory as home directory."
+msgstr ""
+
+msgid "Background"
+msgstr ""
+
+msgid "(Modified)"
+msgstr ""
+
+msgid "Untitled"
+msgstr ""
+
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr ""
+
+msgid "One or more of the layers contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr ""
+
+msgid "Cancel Operation"
+msgstr ""
+
+msgid "Lose Changes"
+msgstr ""
+
+#, c-format
+msgid "%d layers failed to load"
+msgstr ""
+
+msgid "One or more of the image layers has not been saved.  You must save each image individually before saving the layers text file in order to load this composite image in the future."
+msgstr ""
+
+msgid "Do you really want to delete all of the layers?"
+msgstr ""
+
+msgid "You cannot add any more layers."
+msgstr ""
+
+msgid "New Layer"
+msgstr ""
+
+msgid "Raise"
+msgstr ""
+
+msgid "Lower"
+msgstr ""
+
+msgid "Duplicate Layer"
+msgstr ""
+
+msgid "Centralise Layer"
+msgstr ""
+
+msgid "Delete Layer"
+msgstr ""
+
+msgid "Close Layers Window"
+msgstr ""
+
+msgid "Layer Name"
+msgstr ""
+
+msgid "Position"
+msgstr ""
+
+msgid "Transparent Colour"
+msgstr ""
+
+msgid "Show all layers in main window"
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "RGB"
+msgstr ""
+
+msgid "sRGB"
+msgstr ""
+
+msgid "There were no unused colours to remove!"
+msgstr ""
+
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr ""
+
+#, c-format
+msgid "The palette contains %i colours that have identical RGB values.  Do you really want to merge them into one index and realign the canvas?"
+msgstr ""
+
+msgid "indexed"
+msgstr ""
+
+#, c-format
+msgid "You are trying to save an %s image to an %s file which is not possible.  I would suggest you save with a PNG extension."
+msgstr ""
+
+#, c-format
+msgid "You are trying to save an %s file with a palette of more than %d colours.  Either use another format or reduce the palette to %d colours."
+msgstr ""
+
+msgid "Unable to load clipboard"
+msgstr ""
+
+msgid "Unable to save clipboard"
+msgstr ""
+
+msgid "Zoom in"
+msgstr ""
+
+msgid "Zoom out"
+msgstr ""
+
+msgid "10% zoom"
+msgstr ""
+
+msgid "25% zoom"
+msgstr ""
+
+msgid "50% zoom"
+msgstr ""
+
+msgid "100% zoom"
+msgstr ""
+
+msgid "400% zoom"
+msgstr ""
+
+msgid "600% zoom"
+msgstr ""
+
+msgid "800% zoom"
+msgstr ""
+
+msgid "1000% zoom"
+msgstr ""
+
+msgid "1200% zoom"
+msgstr ""
+
+msgid "1600% zoom"
+msgstr ""
+
+msgid "2000% zoom"
+msgstr ""
+
+msgid "4000% zoom"
+msgstr ""
+
+msgid "8000% zoom"
+msgstr ""
+
+msgid "10% opacity"
+msgstr ""
+
+msgid "20% opacity"
+msgstr ""
+
+msgid "30% opacity"
+msgstr ""
+
+msgid "40% opacity"
+msgstr ""
+
+msgid "50% opacity"
+msgstr ""
+
+msgid "60% opacity"
+msgstr ""
+
+msgid "70% opacity"
+msgstr ""
+
+msgid "80% opacity"
+msgstr ""
+
+msgid "90% opacity"
+msgstr ""
+
+msgid "100% opacity"
+msgstr ""
+
+msgid "Increase opacity"
+msgstr ""
+
+msgid "Decrease opacity"
+msgstr ""
+
+msgid "Draw open arrow head"
+msgstr ""
+
+msgid "Draw closed arrow head"
+msgstr ""
+
+msgid "Previous colour A"
+msgstr ""
+
+msgid "Next colour A"
+msgstr ""
+
+msgid "Previous colour B"
+msgstr ""
+
+msgid "Next colour B"
+msgstr ""
+
+msgid "Previous pattern"
+msgstr ""
+
+msgid "Next pattern"
+msgstr ""
+
+msgid "Larger brush"
+msgstr ""
+
+msgid "Smaller brush"
+msgstr ""
+
+msgid "View window - Zoom in"
+msgstr ""
+
+msgid "View window - Zoom out"
+msgstr ""
+
+msgid "This canvas/palette contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr ""
+
+msgid "Do you really want to quit?"
+msgstr ""
+
+msgid "Empty string or broken quoting"
+msgstr ""
+
+msgid "Script must begin with a command"
+msgstr ""
+
+msgid "Script nesting limit exceeded"
+msgstr ""
+
+#, c-format
+msgid "'%s' does not match any item"
+msgstr ""
+
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr ""
+
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr ""
+
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr ""
+
+msgid "Script"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Execute"
+msgstr ""
+
+msgid "Unable to load script"
+msgstr ""
+
+msgid "/_File"
+msgstr ""
+
+msgid "//New"
+msgstr ""
+
+msgid "//Open ..."
+msgstr ""
+
+msgid "//Save"
+msgstr ""
+
+msgid "//Save As ..."
+msgstr ""
+
+msgid "//Export Undo Images ..."
+msgstr ""
+
+msgid "//Export Undo Images (reversed) ..."
+msgstr ""
+
+msgid "//Export ASCII Art ..."
+msgstr ""
+
+msgid "//Export Animated GIF ..."
+msgstr ""
+
+msgid "//Actions"
+msgstr ""
+
+msgid "///Configure"
+msgstr ""
+
+msgid "//Quit"
+msgstr ""
+
+msgid "/_Edit"
+msgstr ""
+
+msgid "//Undo"
+msgstr ""
+
+msgid "//Redo"
+msgstr ""
+
+msgid "//Cut"
+msgstr ""
+
+msgid "//Copy"
+msgstr ""
+
+msgid "//Copy To Palette"
+msgstr ""
+
+msgid "//Paste To Centre"
+msgstr ""
+
+msgid "//Paste To New Layer"
+msgstr ""
+
+msgid "//Paste"
+msgstr ""
+
+msgid "//Paste Text"
+msgstr ""
+
+msgid "//Paste Text (FreeType)"
+msgstr ""
+
+msgid "//Paste Palette"
+msgstr ""
+
+msgid "//Load Clipboard"
+msgstr ""
+
+msgid "//Save Clipboard"
+msgstr ""
+
+msgid "//Import Clipboard from System"
+msgstr ""
+
+msgid "//Export Clipboard to System"
+msgstr ""
+
+msgid "//Choose Pattern ..."
+msgstr ""
+
+msgid "//Choose Brush ..."
+msgstr ""
+
+msgid "//Choose Colour ..."
+msgstr ""
+
+msgid "/_View"
+msgstr ""
+
+msgid "//Show Main Toolbar"
+msgstr ""
+
+msgid "//Show Tools Toolbar"
+msgstr ""
+
+msgid "//Show Settings Toolbar"
+msgstr ""
+
+msgid "//Show Dock"
+msgstr ""
+
+msgid "//Show Palette"
+msgstr ""
+
+msgid "//Show Status Bar"
+msgstr ""
+
+msgid "//Toggle Image View"
+msgstr ""
+
+msgid "//Centralize Image"
+msgstr ""
+
+msgid "//Show Zoom Grid"
+msgstr ""
+
+msgid "//Snap To Tile Grid"
+msgstr ""
+
+msgid "//Configure Grid ..."
+msgstr ""
+
+msgid "//Tracing Image ..."
+msgstr ""
+
+msgid "//View Window"
+msgstr ""
+
+msgid "//Horizontal Split"
+msgstr ""
+
+msgid "//Focus View Window"
+msgstr ""
+
+msgid "//Pan Window"
+msgstr ""
+
+msgid "//Layers Window"
+msgstr ""
+
+msgid "/_Image"
+msgstr ""
+
+msgid "//Convert To RGB"
+msgstr ""
+
+msgid "//Convert To Indexed ..."
+msgstr ""
+
+msgid "//Scale Canvas ..."
+msgstr ""
+
+msgid "//Resize Canvas ..."
+msgstr ""
+
+msgid "//Crop"
+msgstr ""
+
+msgid "//Flip Vertically"
+msgstr ""
+
+msgid "//Flip Horizontally"
+msgstr ""
+
+msgid "//Rotate Clockwise"
+msgstr ""
+
+msgid "//Rotate Anti-Clockwise"
+msgstr ""
+
+msgid "//Free Rotate ..."
+msgstr ""
+
+msgid "//Skew ..."
+msgstr ""
+
+msgid "//Segment ..."
+msgstr ""
+
+msgid "//Script ..."
+msgstr ""
+
+msgid "//Scripts"
+msgstr ""
+
+msgid "//Information ..."
+msgstr ""
+
+msgid "//Preferences ..."
+msgstr ""
+
+msgid "/_Selection"
+msgstr ""
+
+msgid "//Select All"
+msgstr ""
+
+msgid "//Select None (Esc)"
+msgstr ""
+
+msgid "//Cut Out Plain Background"
+msgstr ""
+
+msgid "//Cut Out Plain Background and Cut"
+msgstr ""
+
+msgid "//Cut Out Plain Background Settings ..."
+msgstr ""
+
+msgid "//Outline Selection"
+msgstr ""
+
+msgid "//Fill Selection"
+msgstr ""
+
+msgid "//Outline Ellipse"
+msgstr ""
+
+msgid "//Fill Ellipse"
+msgstr ""
+
+msgid "//Horizontal Ramp"
+msgstr ""
+
+msgid "//Vertical Ramp"
+msgstr ""
+
+msgid "//Alpha Blend A,B"
+msgstr ""
+
+msgid "//Move Alpha to Mask"
+msgstr ""
+
+msgid "//Mask Colour A,B"
+msgstr ""
+
+msgid "//Unmask Colour A,B"
+msgstr ""
+
+msgid "//Mask All Colours"
+msgstr ""
+
+msgid "//Clear Mask"
+msgstr ""
+
+msgid "/_Palette"
+msgstr ""
+
+msgid "//Load ..."
+msgstr ""
+
+msgid "//Load Default"
+msgstr ""
+
+msgid "//Mask All"
+msgstr ""
+
+msgid "//Mask None"
+msgstr ""
+
+msgid "//Swap A & B"
+msgstr ""
+
+msgid "//Edit Colour A & B ..."
+msgstr ""
+
+msgid "//Dither A"
+msgstr ""
+
+msgid "//Palette Editor ..."
+msgstr ""
+
+msgid "//Set Palette Size ..."
+msgstr ""
+
+msgid "//Merge Duplicate Colours"
+msgstr ""
+
+msgid "//Remove Unused Colours"
+msgstr ""
+
+msgid "//Create Quantized ..."
+msgstr ""
+
+msgid "//Sort Colours ..."
+msgstr ""
+
+msgid "//Palette Shifter ..."
+msgstr ""
+
+msgid "//Gradient from Palette ..."
+msgstr ""
+
+msgid "/Effe_cts"
+msgstr ""
+
+msgid "//Transform Colour ..."
+msgstr ""
+
+msgid "//Invert"
+msgstr ""
+
+msgid "//Greyscale"
+msgstr ""
+
+msgid "//Greyscale (Gamma corrected)"
+msgstr ""
+
+msgid "//Normalize"
+msgstr ""
+
+msgid "//Threshold ..."
+msgstr ""
+
+msgid "//Map ..."
+msgstr ""
+
+msgid "//Isometric Transformation"
+msgstr ""
+
+msgid "///Left Side Down"
+msgstr ""
+
+msgid "///Right Side Down"
+msgstr ""
+
+msgid "///Top Side Right"
+msgstr ""
+
+msgid "///Bottom Side Right"
+msgstr ""
+
+msgid "//Edge Detect ..."
+msgstr ""
+
+msgid "//Difference of Gaussians ..."
+msgstr ""
+
+msgid "//Sharpen ..."
+msgstr ""
+
+msgid "//Unsharp Mask ..."
+msgstr ""
+
+msgid "//Soften ..."
+msgstr ""
+
+msgid "//Gaussian Blur ..."
+msgstr ""
+
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr ""
+
+msgid "//Emboss"
+msgstr ""
+
+msgid "//Dilate"
+msgstr ""
+
+msgid "//Erode"
+msgstr ""
+
+msgid "///Solid Noise ..."
+msgstr ""
+
+msgid "///Bacteria ..."
+msgstr ""
+
+msgid "/Cha_nnels"
+msgstr ""
+
+msgid "//New ..."
+msgstr ""
+
+msgid "//Delete ..."
+msgstr ""
+
+msgid "//Edit Image"
+msgstr ""
+
+msgid "//Edit Alpha"
+msgstr ""
+
+msgid "//Edit Selection"
+msgstr ""
+
+msgid "//Edit Mask"
+msgstr ""
+
+msgid "//Hide Image"
+msgstr ""
+
+msgid "//Disable Alpha"
+msgstr ""
+
+msgid "//Disable Selection"
+msgstr ""
+
+msgid "//Disable Mask"
+msgstr ""
+
+msgid "//Couple RGBA Operations"
+msgstr ""
+
+msgid "//Unassociate Alpha"
+msgstr ""
+
+msgid "//View Alpha as an Overlay"
+msgstr ""
+
+msgid "//Configure Overlays ..."
+msgstr ""
+
+msgid "/_Layers"
+msgstr ""
+
+msgid "//New Layer"
+msgstr ""
+
+msgid "//Save Composite Image ..."
+msgstr ""
+
+msgid "//Composite to New Layer"
+msgstr ""
+
+msgid "//Remove All Layers"
+msgstr ""
+
+msgid "//Configure Animation ..."
+msgstr ""
+
+msgid "//Preview Animation ..."
+msgstr ""
+
+msgid "//Set Key Frame ..."
+msgstr ""
+
+msgid "//Remove All Key Frames ..."
+msgstr ""
+
+msgid "/More..."
+msgstr ""
+
+msgid "/_Help"
+msgstr ""
+
+msgid "//Documentation"
+msgstr ""
+
+msgid "//About"
+msgstr ""
+
+msgid "//Keyboard Shortcuts ..."
+msgstr ""
+
+msgid "//Rebind Shortcut Keycodes"
+msgstr ""
+
+msgid "Quantize Pass 1"
+msgstr ""
+
+msgid "Quantize Pass 2"
+msgstr ""
+
+msgid "Converting to Indexed Palette"
+msgstr ""
+
+msgid "Bacteria Effect"
+msgstr ""
+
+msgid "Rotating"
+msgstr ""
+
+msgid "Free Rotation"
+msgstr ""
+
+msgid "Scaling Image"
+msgstr ""
+
+msgid "Counting Unique RGB Pixels"
+msgstr ""
+
+msgid "Applying Effect"
+msgstr ""
+
+msgid "Kuwahara-Nagao Filter"
+msgstr ""
+
+msgid "Skew"
+msgstr ""
+
+msgid "Segmentation Pass 1"
+msgstr ""
+
+msgid "Segmentation Pass 2"
+msgstr ""
+
+msgid "Solid Noise"
+msgstr ""
+
+msgid "Please Wait ..."
+msgstr ""
+
+msgid "STOP"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Screen"
+msgstr ""
+
+msgid "Window"
+msgstr ""
+
+msgid "Input"
+msgstr ""
+
+msgid "Device:"
+msgstr ""
+
+msgid "Mode:"
+msgstr ""
+
+msgid "Axes"
+msgstr ""
+
+msgid "X:"
+msgstr ""
+
+msgid "Y:"
+msgstr ""
+
+msgid "Pressure:"
+msgstr ""
+
+msgid "X tilt:"
+msgstr ""
+
+msgid "Y tilt:"
+msgstr ""
+
+msgid "Wheel:"
+msgstr ""
+
+msgid "none"
+msgstr ""
+
+msgid "24 bit RGB"
+msgstr ""
+
+msgid "Greyscale"
+msgstr ""
+
+msgid "Indexed Palette"
+msgstr ""
+
+msgid "From Clipboard"
+msgstr ""
+
+msgid "Grab Screenshot"
+msgstr ""
+
+msgid "New Image"
+msgstr ""
+
+msgid "Colours"
+msgstr ""
+
+msgid "Pattern Chooser"
+msgstr ""
+
+msgid "Set Palette Size"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Luminance"
+msgstr ""
+
+msgid "Brightness"
+msgstr ""
+
+msgid "Distance to A"
+msgstr ""
+
+msgid "Projection to A->B"
+msgstr ""
+
+msgid "Frequency"
+msgstr ""
+
+msgid "Sort Palette Colours"
+msgstr ""
+
+msgid "Start Index"
+msgstr ""
+
+msgid "End Index"
+msgstr ""
+
+msgid "Reverse Order"
+msgstr ""
+
+msgid "Bitwise"
+msgstr ""
+
+msgid "Truncated"
+msgstr ""
+
+msgid "Rounded"
+msgstr ""
+
+msgid "Transform Colour"
+msgstr ""
+
+msgid "Gamma"
+msgstr ""
+
+msgid "Contrast"
+msgstr ""
+
+msgid "Posterize"
+msgstr ""
+
+msgid "Show Detail"
+msgstr ""
+
+msgid "Posterize type"
+msgstr ""
+
+msgid "Auto-Preview"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "New geometry is the same as now - nothing to do."
+msgstr ""
+
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr ""
+
+msgid "You have not allocated enough memory in the Preferences window for this operation."
+msgstr ""
+
+msgid "Mirror"
+msgstr ""
+
+msgid "Tile"
+msgstr ""
+
+msgid "Void"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Mirror tile"
+msgstr ""
+
+msgid "Nearest Neighbour"
+msgstr ""
+
+msgid "Bilinear / Area Mapping"
+msgstr ""
+
+msgid "Bicubic"
+msgstr ""
+
+msgid "Bicubic edged"
+msgstr ""
+
+msgid "Bicubic better"
+msgstr ""
+
+msgid "Bicubic sharper"
+msgstr ""
+
+msgid "Blackman-Harris"
+msgstr ""
+
+msgid "Scale Canvas"
+msgstr ""
+
+msgid "Resize Canvas"
+msgstr ""
+
+msgid "Original      "
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "Width     "
+msgstr ""
+
+msgid "Height    "
+msgstr ""
+
+msgid "Offset"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "Fix Aspect Ratio"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Sharper image reduction"
+msgstr ""
+
+msgid "Boundary extension"
+msgstr ""
+
+msgid "HSV"
+msgstr ""
+
+msgid "Highlight"
+msgstr ""
+
+msgid "Limit"
+msgstr ""
+
+msgid "Sphere"
+msgstr ""
+
+msgid "Angle"
+msgstr ""
+
+msgid "Cube"
+msgstr ""
+
+msgid "Opaque"
+msgstr ""
+
+msgid "Border"
+msgstr ""
+
+msgid "Transparent"
+msgstr ""
+
+msgid "Tile "
+msgstr ""
+
+msgid "Segment"
+msgstr ""
+
+msgid "Scale"
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "To"
+msgstr ""
+
+msgid "Range"
+msgstr ""
+
+msgid "Inverse"
+msgstr ""
+
+msgid "Smart grid"
+msgstr ""
+
+msgid "Tile grid"
+msgstr ""
+
+msgid "Minimum grid zoom"
+msgstr ""
+
+msgid "Tile width"
+msgstr ""
+
+msgid "Tile height"
+msgstr ""
+
+msgid "Palette Editor"
+msgstr ""
+
+msgid "Configure Overlays"
+msgstr ""
+
+msgid "Colour Editor"
+msgstr ""
+
+msgid "Colour-Selective Mode"
+msgstr ""
+
+msgid "Configure Grid"
+msgstr ""
+
+msgid "Exact Conversion"
+msgstr ""
+
+msgid "Use Current Palette"
+msgstr ""
+
+msgid "PNN Quantize (slow, better quality)"
+msgstr ""
+
+msgid "Wu Quantize (fast)"
+msgstr ""
+
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Floyd-Steinberg"
+msgstr ""
+
+msgid "Stucki"
+msgstr ""
+
+msgid "Floyd-Steinberg (quick)"
+msgstr ""
+
+msgid "Dithered (effect)"
+msgstr ""
+
+msgid "Scattered (effect)"
+msgstr ""
+
+msgid "Gamut"
+msgstr ""
+
+msgid "Weakly"
+msgstr ""
+
+msgid "Strongly"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Separate/Sum"
+msgstr ""
+
+msgid "Separate/Split"
+msgstr ""
+
+msgid "Length/Sum"
+msgstr ""
+
+msgid "Length/Split"
+msgstr ""
+
+msgid "Largest (Linf)"
+msgstr ""
+
+msgid "Sum (L1)"
+msgstr ""
+
+msgid "Euclidean (L2)"
+msgstr ""
+
+msgid "Create Quantized"
+msgstr ""
+
+msgid "Convert To Indexed"
+msgstr ""
+
+msgid "Indexed Colours To Use"
+msgstr ""
+
+msgid "Truncate palette"
+msgstr ""
+
+msgid "Diameter based weighting"
+msgstr ""
+
+msgid "Dither"
+msgstr ""
+
+msgid "Colour space"
+msgstr ""
+
+msgid "Difference measure"
+msgstr ""
+
+msgid "Reduce colour bleed"
+msgstr ""
+
+msgid "Serpentine scan"
+msgstr ""
+
+msgid "Error propagation, %"
+msgstr ""
+
+msgid "Selective error propagation"
+msgstr ""
+
+msgid "Full error precision"
+msgstr ""
+
+msgid "Backward HSV"
+msgstr ""
+
+msgid "Constant"
+msgstr ""
+
+msgid "Edit Gradient"
+msgstr ""
+
+msgid "Points:"
+msgstr ""
+
+msgid "Linear"
+msgstr ""
+
+msgid "Bilinear"
+msgstr ""
+
+msgid "Radial"
+msgstr ""
+
+msgid "Square"
+msgstr ""
+
+msgid "Angular"
+msgstr ""
+
+msgid "Conical"
+msgstr ""
+
+msgid "Level "
+msgstr ""
+
+msgid "Repeat"
+msgstr ""
+
+msgid "A to B"
+msgstr ""
+
+msgid "A to B (RGB)"
+msgstr ""
+
+msgid "A to B (sRGB)"
+msgstr ""
+
+msgid "A to B (HSV)"
+msgstr ""
+
+msgid "A to B (backward HSV)"
+msgstr ""
+
+msgid "A only"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Current to 0"
+msgstr ""
+
+msgid "Current only"
+msgstr ""
+
+msgid "Configure Gradient"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid "Length"
+msgstr ""
+
+msgid "Repeat length"
+msgstr ""
+
+msgid "Gradient type"
+msgstr ""
+
+msgid "Extension type"
+msgstr ""
+
+msgid "Distance type"
+msgstr ""
+
+msgid "Preview opacity"
+msgstr ""
+
+msgid "Reverse"
+msgstr ""
+
+msgid "Edit Custom"
+msgstr ""
+
+msgid "Gradient from Palette"
+msgstr ""
+
+msgid "Horizontal "
+msgstr ""
+
+msgid "At distance"
+msgstr ""
+
+msgid "Vertical"
+msgstr ""
+
+msgid "Unchanged"
+msgstr ""
+
+msgid "Tracing Image"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Origin"
+msgstr ""
+
+msgid "Relative scale"
+msgstr ""
+
+msgid "Display"
+msgstr ""
+
+msgid "Segment Image"
+msgstr ""
+
+msgid "Threshold"
+msgstr ""
+
+msgid "Level"
+msgstr ""
+
+msgid "Minimum size"
+msgstr ""
+
+msgid "Max"
+msgstr ""
+
+msgid "Min"
+msgstr ""
+
+msgid "Threshold Image"
+msgstr ""
+
+msgid "Seed"
+msgstr ""
+
+msgid "X span"
+msgstr ""
+
+msgid "Y span"
+msgstr ""
+
+msgid "Octaves"
+msgstr ""
+
+#, c-format
+msgid "Saving %s image"
+msgstr ""
+
+#, c-format
+msgid "Loading %s image"
+msgstr ""
+
+msgid "Layer"
+msgstr ""
+
+msgid "Lossless"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Photo"
+msgstr ""
+
+msgid "Drawing"
+msgstr ""
+
+msgid "Icon"
+msgstr ""
+
+msgid "Applying colour profile"
+msgstr ""
+
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr ""
+
+msgid "Explode frames"
+msgstr ""
+
+msgid "Default System Language"
+msgstr ""
+
+msgid "Chinese (Simplified)"
+msgstr ""
+
+msgid "Chinese (Taiwanese)"
+msgstr ""
+
+msgid "Czech"
+msgstr ""
+
+msgid "Dutch"
+msgstr ""
+
+msgid "English (UK)"
+msgstr ""
+
+msgid "French"
+msgstr ""
+
+msgid "Galician"
+msgstr ""
+
+msgid "German"
+msgstr ""
+
+msgid "Hungarian"
+msgstr ""
+
+msgid "Italian"
+msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Kabyle"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
+msgid "Portuguese"
+msgstr ""
+
+msgid "Portuguese (Brazilian)"
+msgstr ""
+
+msgid "Russian"
+msgstr ""
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Spanish"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
+
+msgid "Tagalog"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Current Device"
+msgstr ""
+
+msgid "Pressure"
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Max threads (0 to autodetect)"
+msgstr ""
+
+msgid "Min kpixels per render thread"
+msgstr ""
+
+msgid "Max memory used for undo (MB)"
+msgstr ""
+
+msgid "Max undo levels"
+msgstr ""
+
+msgid "Communal layer undo space (%)"
+msgstr ""
+
+msgid "Bayer master pattern"
+msgstr ""
+
+msgid "Use gamma correction by default"
+msgstr ""
+
+msgid "Use gamma correction when painting"
+msgstr ""
+
+msgid "Separate patterns for A & B"
+msgstr ""
+
+msgid "Optimize alpha chequers"
+msgstr ""
+
+msgid "Disable view window transparencies"
+msgstr ""
+
+msgid "Enable overlays by layer"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Select preferred language translation\n\nYou will need to restart mtPaint\nfor this to take full effect"
+msgstr ""
+
+msgid "Interface"
+msgstr ""
+
+msgid "Greyscale backdrop"
+msgstr ""
+
+msgid "Selection nudge pixels"
+msgstr ""
+
+msgid "Width of new images (pixels)"
+msgstr ""
+
+msgid "Height of new images (pixels)"
+msgstr ""
+
+msgid "Processing layers"
+msgstr ""
+
+msgid "Layer %d / %d"
+msgstr ""
+
+msgid "There is only one layer."
+msgstr ""
+
+msgid "Copy Palette to Another Layer ..."
+msgstr ""
+
+msgid "Palette to Another Layer"
+msgstr ""
+
+msgid "Give the palette of the current layer to:"
+msgstr ""
+
+msgid "Max Pan Window Size"
+msgstr ""
+
+msgid "Display clipboard while pasting"
+msgstr ""
+
+msgid "Mouse cursor = Tool"
+msgstr ""
+
+msgid "Confirm Exit"
+msgstr ""
+
+msgid "Q key quits AndyPop"
+msgstr ""
+
+msgid "Arrow keys scroll canvas"
+msgstr ""
+
+msgid "Changing tool commits paste"
+msgstr ""
+
+msgid "Centre tool settings dialogs"
+msgstr ""
+
+msgid "New image sets zoom to 100%"
+msgstr ""
+
+msgid "Zoom on cursor position"
+msgstr ""
+
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr ""
+
+msgid "Use menu icons"
+msgstr ""
+
+msgid "Files"
+msgstr ""
+
+msgid "XBM X hotspot"
+msgstr ""
+
+msgid "XBM Y hotspot"
+msgstr ""
+
+msgid "Recently Used Files"
+msgstr ""
+
+msgid "Progress bar silence limit"
+msgstr ""
+
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr ""
+
+msgid "Write TGAs in bottom-up row order"
+msgstr ""
+
+msgid "Undoable image loading"
+msgstr ""
+
+msgid "Compression (RGB)"
+msgstr ""
+
+msgid "Compression (indexed)"
+msgstr ""
+
+msgid "Compression (monochrome)"
+msgstr ""
+
+msgid "Enable predictor"
+msgstr ""
+
+msgid "Compression mode"
+msgstr ""
+
+msgid "Channel for Mask Plane"
+msgstr ""
+
+msgid "Ignore Transparent Colour"
+msgstr ""
+
+msgid "PackBits Compression"
+msgstr ""
+
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr ""
+
+msgid "Paths"
+msgstr ""
+
+msgid "Clipboard Files"
+msgstr ""
+
+msgid "Select Clipboard File"
+msgstr ""
+
+msgid "HTML Browser Program"
+msgstr ""
+
+msgid "Select Browser Program"
+msgstr ""
+
+msgid "Location of Handbook index"
+msgstr ""
+
+msgid "Select Handbook Index File"
+msgstr ""
+
+msgid "Default Palette"
+msgstr ""
+
+msgid "Select Default Palette"
+msgstr ""
+
+msgid "Default Patterns"
+msgstr ""
+
+msgid "Select Default Patterns File"
+msgstr ""
+
+msgid "Default CSS"
+msgstr ""
+
+msgid "Select Default CSS File"
+msgstr ""
+
+msgid "Default Theme"
+msgstr ""
+
+msgid "Select Default Theme File"
+msgstr ""
+
+msgid "Status Bar"
+msgstr ""
+
+msgid "Canvas Geometry"
+msgstr ""
+
+msgid "Cursor X,Y"
+msgstr ""
+
+msgid "Pixel [I] {RGB}"
+msgstr ""
+
+msgid "Selection Geometry"
+msgstr ""
+
+msgid "Undo / Redo"
+msgstr ""
+
+msgid "Tablet"
+msgstr ""
+
+msgid "Device Settings"
+msgstr ""
+
+msgid "Configure Device"
+msgstr ""
+
+msgid "Tool Variable"
+msgstr ""
+
+msgid "Flow"
+msgstr ""
+
+msgid "Test Area"
+msgstr ""
+
+msgid "Factor"
+msgstr ""
+
+msgid "This key is builtin"
+msgstr ""
+
+#, c-format
+msgid "This key is mapped to:\n\"%s\""
+msgstr ""
+
+msgid "Remap"
+msgstr ""
+
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+msgid "Frames"
+msgstr ""
+
+msgid "Palette Shifter"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Finish"
+msgstr ""
+
+msgid "Fix Palette"
+msgstr ""
+
+msgid "Configure File Actions"
+msgstr ""
+
+msgid "Command"
+msgstr ""
+
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr ""
+
+msgid "I am unable to find the documentation.  Either you need to download the mtPaint Handbook from the web site and install it, or you need to set the correct location in the Preferences window."
+msgstr ""
+
+msgid "There was a problem running the HTML browser.  You need to set the correct program name in the Preferences window."
+msgstr ""
+
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr ""
+
+msgid "RGB Cube"
+msgstr ""
+
+msgid "By image channel"
+msgstr ""
+
+msgid "Progressive tolerance"
+msgstr ""
+
+msgid "Fill settings"
+msgstr ""
+
+msgid "Respect opacity mode"
+msgstr ""
+
+msgid "Smudge settings"
+msgstr ""
+
+msgid "Aligned"
+msgstr ""
+
+msgid "Clone settings"
+msgstr ""
+
+msgid "By selection channel"
+msgstr ""
+
+msgid "Cut Out Plain Background settings"
+msgstr ""
+
+msgid "Brush spacing"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Colour"
+msgstr ""
+
+msgid "Saturate More"
+msgstr ""
+
+msgid "Multiply"
+msgstr ""
+
+msgid "Divide"
+msgstr ""
+
+msgid "Dodge"
+msgstr ""
+
+msgid "Burn"
+msgstr ""
+
+msgid "Hard Light"
+msgstr ""
+
+msgid "Soft Light"
+msgstr ""
+
+msgid "Difference"
+msgstr ""
+
+msgid "Darken"
+msgstr ""
+
+msgid "Lighten"
+msgstr ""
+
+msgid "Grain Extract"
+msgstr ""
+
+msgid "Grain Merge"
+msgstr ""
+
+msgid "Blend mode"
+msgstr ""
+
+msgid "Continuous Mode"
+msgstr ""
+
+msgid "Opacity Mode"
+msgstr ""
+
+msgid "Tint Mode"
+msgstr ""
+
+msgid "Tint +-"
+msgstr ""
+
+msgid "Blend Mode"
+msgstr ""
+
+msgid "Disable All Masks"
+msgstr ""
+
+msgid "Gradient Mode"
+msgstr ""
+
+msgid "Settings Toolbar"
+msgstr ""
+
+msgid "Cut"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Paste"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+msgid "Redo"
+msgstr ""
+
+msgid "Pan Window"
+msgstr ""
+
+msgid "More..."
+msgstr ""
+
+msgid "Paint"
+msgstr ""
+
+msgid "Shuffle"
+msgstr ""
+
+msgid "Flood Fill"
+msgstr ""
+
+msgid "Straight Line"
+msgstr ""
+
+msgid "Smudge"
+msgstr ""
+
+msgid "Clone"
+msgstr ""
+
+msgid "Make Selection"
+msgstr ""
+
+msgid "Polygon Selection"
+msgstr ""
+
+msgid "Place Gradient"
+msgstr ""
+
+msgid "Cut Out Plain Background: makes transparent the colour of the selection corner"
+msgstr ""
+
+msgid "Ellipse Outline"
+msgstr ""
+
+msgid "Filled Ellipse"
+msgstr ""
+
+msgid "Outline Selection"
+msgstr ""
+
+msgid "Fill Selection"
+msgstr ""
+
+msgid "Flip Selection Vertically"
+msgstr ""
+
+msgid "Flip Selection Horizontally"
+msgstr ""
+
+msgid "Rotate Selection Clockwise"
+msgstr ""
+
+msgid "Rotate Selection Anti-Clockwise"
+msgstr ""
+
+msgid "Browse"
+msgstr ""
+
+msgid "New key ..."
+msgstr ""
+
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr ""
+
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "No font selected"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "AVIF Save Quality (100=High)"
+msgstr ""
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr ""
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr ""
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr ""
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr ""
+
+msgid "Delete Layer(s)"
+msgstr ""
+
+msgid "Composite to New Layer"
+msgstr ""
+
+msgid "Save Composite Image ..."
+msgstr ""
+
+msgid "Remove All Layers"
+msgstr ""
+
+msgid "Please save the image to a file first"
+msgstr ""
+
+msgid "CMYK profile paths are not configured.\nSet them in Preferences, under the \"Paths\" tab."
+msgstr ""
+
+#, c-format
+msgid "CMYK export failed: %s"
+msgstr ""
+
+msgid "unknown error"
+msgstr ""
+
+#, c-format
+msgid "Exported to: %s"
+msgstr ""
+
+msgid "Success"
+msgstr ""
+
+msgid "//Export CMYK"
+msgstr ""
+
+msgid "///Perceptual ..."
+msgstr ""
+
+msgid "///Relative ..."
+msgstr ""
+
+msgid "///Grayscale ..."
+msgstr ""
+
+msgid "//Show Modes Toolbar"
+msgstr ""
+
+msgid "//Show Effects Bar"
+msgstr ""
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr ""
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr ""
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr ""
+
+msgid "//Show Settings && Layers"
+msgstr ""
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr ""
+
+msgid "Settings && Layers"
+msgstr ""
+
+msgid "Show tile grid"
+msgstr ""
+
+msgid "Max (L∞)"
+msgstr ""
+
+msgid "Eucl. (L2)"
+msgstr ""
+
+msgid "Selection only (image stays RGB)"
+msgstr ""
+
+msgid "Gradient shape"
+msgstr ""
+
+msgid "Gradient fill"
+msgstr ""
+
+msgid "Gradient length"
+msgstr ""
+
+msgid "Fixed position"
+msgstr ""
+
+msgid "Gradient colours"
+msgstr ""
+
+msgid "X"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "Gradient flat zone"
+msgstr ""
+
+msgid "Gradient band width"
+msgstr ""
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr ""
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr ""
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr ""
+
+msgid "Opacity start"
+msgstr ""
+
+msgid "Opacity end"
+msgstr ""
+
+msgid "Adapt"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
+msgid "Save Quality (100=High)"
+msgstr ""
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr ""
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr ""
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr ""
+
+msgid "Select Source ICC Profile"
+msgstr ""
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr ""
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr ""
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr ""
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr ""
+
+#, c-format
+msgid "View: %d%%"
+msgstr ""
+
+msgid "- - - - -"
+msgstr ""
+
+msgid "Channel Value"
+msgstr ""
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr ""
+
+msgid "Edit Image"
+msgstr ""
+
+msgid "Hide Image"
+msgstr ""
+
+msgid "Edit Alpha"
+msgstr ""
+
+msgid "Disable Alpha"
+msgstr ""
+
+msgid "Edit Selection"
+msgstr ""
+
+msgid "Disable Selection"
+msgstr ""
+
+msgid "Edit Mask"
+msgstr ""
+
+msgid "Disable Mask"
+msgstr ""
+
+msgid "Layer opacity"
+msgstr ""
+
+msgid "Tool size"
+msgstr ""
+
+msgid "Tool flow"
+msgstr ""
+
+msgid "Tool opacity"
+msgstr ""
+
+msgid "Alpha channel transparency"
+msgstr ""
+
+msgid "Selection channel transparency"
+msgstr ""
+
+msgid "Protection channel transparency"
+msgstr ""
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr ""
+
+msgid "Place or cancel the pasted area first"
+msgstr ""
+
+msgid "//Polygon from Channel"
+msgstr ""
+
+msgid "///Selection"
+msgstr ""
+
+msgid "///Alpha"
+msgstr ""
+
+msgid "///Mask"
+msgstr ""
+
+#, c-format
+msgid "There is no %s channel"
+msgstr ""
+
+#, c-format
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr ""
+
+#, c-format
+msgid "The %s channel is empty"
+msgstr ""
+
+#, c-format
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr ""
+
+msgid "Greyscale (Gamma corrected)"
+msgstr ""
+
+msgid "Unsharp Mask ..."
+msgstr ""
+
+msgid "Gaussian Blur ..."
+msgstr ""
+
+msgid "Dilate"
+msgstr ""
+
+msgid "Erode"
+msgstr ""
+
+msgid "//Save Current Image"
+msgstr ""
+
+msgid "//Save Current Image As ..."
+msgstr ""
+
+msgid "//Save Current Composition"
+msgstr ""
+
+msgid "//Save Current Composition As ..."
+msgstr ""
+
+msgid "Save Current Image"
+msgstr ""
+
+msgid "Save Composition"
+msgstr ""
+
+msgid "Square brush"
+msgstr ""
+
+msgid "Round brush"
+msgstr ""
+
+msgid "Spray brush"
+msgstr ""
+
+msgid "Diagonal lines brush"
+msgstr ""
+
+msgid "Arrow head size"
+msgstr ""
+
+msgid "Tolerance"
+msgstr ""
+
+msgid "//Show Tile Grid"
+msgstr ""
+
+msgid "Backward diagonal lines brush"
+msgstr ""
+
+msgid "Horizontal lines brush"
+msgstr ""
+
+msgid "Vertical lines brush"
+msgstr ""
+
+msgid "Right-click for other directions"
+msgstr ""
+
+msgid "Pattern A"
+msgstr ""
+
+msgid "Pattern B"
+msgstr ""
+
+msgid "//Animation Editor ..."
+msgstr ""
+
+msgid "Animation"
+msgstr ""
+
+#, c-format
+msgid "Frame %i / %i  -  %i ms"
+msgstr ""
+
+#, c-format
+msgid "%i frames, %.2f s"
+msgstr ""
+
+msgid "Delay (ms)"
+msgstr ""
+
+msgid "Include background"
+msgstr ""
+
+msgid "Loop"
+msgstr ""
+
+msgid "All delays (ms)"
+msgstr ""
+
+msgid "Export animated WebP ..."
+msgstr ""
+
+msgid "Export animated WebP"
+msgstr ""
+
+msgid "Play / Pause"
+msgstr ""
+
+msgid "Previous frame"
+msgstr ""
+
+msgid "Next frame"
+msgstr ""
+
+msgid "You need at least 2 layers to build an animation"
+msgstr ""
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr ""
+
+#, c-format
+msgid "Exporting frame %i / %i"
+msgstr ""
+
+msgid "Animation saved"
+msgstr ""
+
+msgid "Export ..."
+msgstr ""
+
+msgid "Export animation"
+msgstr ""
+
+msgid "Unable to save file"
+msgstr ""
+
+#, c-format
+msgid "Transition after frame %i:"
+msgstr ""
+
+msgid "Cross-fade"
+msgstr ""
+
+msgid "Move"
+msgstr ""
+
+msgid "Move + fade"
+msgstr ""
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr ""
+
+msgid "Number of in-between images"
+msgstr ""
+
+msgid "images"
+msgstr ""
+
+msgid "Apply to all"
+msgstr ""
+
+#, c-format
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr ""
+
+msgid "One layer per image"
+msgstr ""
+
+msgid "Layers stay"
+msgstr ""
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr ""
+
+#, c-format
+msgid "Image %i / %i  -  %i ms"
+msgstr ""
+
+#, c-format
+msgid "Layer %i:"
+msgstr ""
+
+msgid "Starts at image"
+msgstr ""
+
+msgid "Image where this layer starts to move"
+msgstr ""
+
+msgid "No. of images"
+msgstr ""
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr ""
+
+msgid "Comes from"
+msgstr ""
+
+msgid "From the left, outside the picture"
+msgstr ""
+
+msgid "From the right, outside the picture"
+msgstr ""
+
+msgid "From the top, outside the picture"
+msgstr ""
+
+msgid "From the bottom, outside the picture"
+msgstr ""
+
+msgid "Start position"
+msgstr ""
+
+msgid "Opacity %"
+msgstr ""
+
+msgid "Opacity at the start"
+msgstr ""
+
+msgid "No movement"
+msgstr ""
+
+msgid "Total images"
+msgstr ""
+
+msgid "Length of the animation"
+msgstr ""
+
+msgid "Delay of each image (ms)"
+msgstr ""
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr ""
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr ""
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr ""
+
+msgid "Arrival"
+msgstr ""
+
+msgid "Duration of every image, in milliseconds"
+msgstr ""
+
+msgid "Enters from"
+msgstr ""
+
+msgid "Opacity at the start of the movement"
+msgstr ""
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr ""
+
+msgid "Play this layer"
+msgstr ""
+
+msgid "Play this frame"
+msgstr ""
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr ""
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr ""
+
+msgid "Selected layer only"
+msgstr ""
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr ""
+
+#, c-format
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr ""
+
+#, c-format
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr ""
+
+#, c-format
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr ""
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr ""
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr ""
+
+#, c-format
+msgid "Animation (%i x %i px)"
+msgstr ""
+
+#, c-format
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr ""
+
+#, c-format
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr ""
+
+msgid "start simulation, the orange frame is the animation"
+msgstr ""
+
+#, c-format
+msgid "%s  -  %i x %i px"
+msgstr ""
+
+#, c-format
+msgid "Point %i"
+msgstr ""
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr ""
+
+msgid "Image where the layer is on this point"
+msgstr ""
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr ""
+
+msgid "Quality"
+msgstr ""
+
+msgid "Colours (4 to 256)"
+msgstr ""
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr ""
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr ""
+
+msgid "Fewer colours give a smaller file"
+msgstr ""
+
+msgid "Dithering"
+msgstr ""
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr ""
+
+msgid "Zoom %"
+msgstr ""
+
+#, c-format
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr ""
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr ""
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr ""
+
+msgid "Start position (centre of the layer)"
+msgstr ""
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr ""
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr ""
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr ""
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr ""
+
+#, c-format
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr ""
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr ""
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr ""
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr ""
+
+#, c-format
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr ""
+
+#, c-format
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr ""
+
+msgid "Colours (0 = all)"
+msgstr ""
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr ""
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr ""
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr ""
+
+msgid "Play from the start"
+msgstr ""
+
+msgid "Fixed background"
+msgstr ""
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr ""
+
+msgid "Centre the layer on layer 0"
+msgstr ""
+
+msgid "Initial"
+msgstr ""
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr ""
+
+#, c-format
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr ""
+
+#, c-format
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr ""
+
+#, c-format
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr ""
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr ""
+
+msgid "Reset all"
+msgstr ""
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr ""
+
+msgid "Give this delay to every frame"
+msgstr ""
+
+msgid "Transition"
+msgstr ""
+
+#, c-format
+msgid "after frame %i:"
+msgstr ""
+
+msgid "Save animation"
+msgstr ""
+
+msgid "Higher quality gives a heavier file"
+msgstr ""
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr ""
+
+msgid "White background"
+msgstr ""
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr ""
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr ""
+
+msgid "Free"
+msgstr ""
+
+msgid "Google Ads GIF"
+msgstr ""
+
+msgid "IAB 15 s max"
+msgstr ""
+
+msgid "Smooth (25 fps)"
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr ""
+
+#, c-format
+msgid "%s  -  more than the %i s of the format"
+msgstr ""
+
+#, c-format
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr ""
+
+msgid "Play from the first image / Pause"
+msgstr ""
+
+msgid "Ordered (stable)"
+msgstr ""
+
+msgid "Print effect (stable)"
+msgstr ""
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr ""
+
+msgid "Stucki (may shimmer)"
+msgstr ""
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr ""
+
+msgid "//Show Animation Buttons"
+msgstr ""
+
+msgid "Animation Editor: One Layer per Image"
+msgstr ""
+
+msgid "Animation Editor: Layers Stay"
+msgstr ""
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr ""
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr ""
+
+msgid "ms"
+msgstr ""
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr ""
+
+msgid "Image delay"
+msgstr ""
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr ""
+
+msgid "How the durations are calculated"
+msgstr ""
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr ""
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr ""
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr ""
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr ""
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr ""
+
+msgid "Ad formats"
+msgstr ""
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr ""
+
+msgid "//Animation Help ..."
+msgstr ""
+
+msgid "Help on the Animation window"
+msgstr ""
+
+msgid "Ordered (Bayer)"
+msgstr ""
+
+msgid "Atkinson"
+msgstr ""
+
+msgid "Burkes"
+msgstr ""
+
+msgid "Sierra Lite"
+msgstr ""
+
+msgid "Atkinson (may shimmer)"
+msgstr ""
+
+msgid "Burkes (may shimmer)"
+msgstr ""
+
+msgid "Sierra Lite (may shimmer)"
+msgstr ""
+
+msgid "All visible layers"
+msgstr ""
+
+msgid "Selected layers"
+msgstr ""
+
+msgid "//Undo Batch"
+msgstr ""
+
+msgid "//Redo Batch"
+msgstr ""
+
+msgid "Convert To RGB"
+msgstr ""
+
+msgid "Convert to RGB"
+msgstr ""
+
+msgid "Common palette"
+msgstr ""
+
+msgid "Individual palette"
+msgstr ""
+
+msgid "Palette of selected layers"
+msgstr ""
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr ""
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr ""
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr ""
+
+msgid "Show the image of this row in the viewer"
+msgstr ""
+
+msgid "Sound"
+msgstr ""
+
+msgid "Sound track"
+msgstr ""
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr ""
+
+msgid "No sound"
+msgstr ""
+
+msgid "Offset (ms)"
+msgstr ""
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr ""
+
+msgid "Fade-out (ms)"
+msgstr ""
+
+msgid "The sound fades out at the end of the video"
+msgstr ""
+
+msgid "Loop the sound"
+msgstr ""
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr ""
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr ""
+
+msgid "Cannot read this video"
+msgstr ""
+
+msgid "Open a video"
+msgstr ""
+
+#, c-format
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr ""
+
+msgid "Start (s)"
+msgstr ""
+
+msgid "End (s)"
+msgstr ""
+
+msgid "Maximum width (0 = original)"
+msgstr ""
+
+msgid "One image out of"
+msgstr ""
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr ""
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr ""
+
+#, c-format
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr ""
+
+msgid "The end must be after the start"
+msgstr ""
+
+msgid "ffmpeg could not extract the images"
+msgstr ""
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr ""
+
+msgid "Show the others, faded"
+msgstr ""
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr ""
+
+msgid "Proportional (sizes and positions)"
+msgstr ""
+
+msgid "Disappears after image"
+msgstr ""
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr ""
+
+#, c-format
+msgid "Layer %i%s  -  image %i: gone"
+msgstr ""
+
+msgid "Short 3 s (10 fps)"
+msgstr ""
+
+msgid "Light (12 fps)"
+msgstr ""
+
+msgid "Slideshow (1 s per image)"
+msgstr ""
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr ""
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr ""
+
+msgid "Space starts or stops the playback."
+msgstr ""
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr ""
+
+msgid "Heavy animations"
+msgstr ""
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr ""
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr ""
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr ""
+
+#, c-format
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr ""
+
+#, c-format
+msgid "%i images x %i ms"
+msgstr ""
+
+#, c-format
+msgid "%i ms per image"
+msgstr ""
+
+msgid "Save as format"
+msgstr ""
+
+msgid "Name of the format"
+msgstr ""
+
+msgid "This name is already used by a built-in format"
+msgstr ""
+
+#, c-format
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr ""
+
+msgid "Colour A: click to edit"
+msgstr ""
+
+msgid "Colour B: click to edit"
+msgstr ""
+
+msgid "Previous layer"
+msgstr ""
+
+msgid "Next layer"
+msgstr ""
+
+msgid "Exporting the video ..."
+msgstr ""
+
+msgid "Finishing the video ..."
+msgstr ""
+
+msgid "Export cancelled"
+msgstr ""
+
+msgid "Colours and patterns common to all layers"
+msgstr ""
+
+#, c-format
+msgid "Do you really want to delete these %i layers ?"
+msgstr ""
+
+msgid "Sepia"
+msgstr ""
+
+msgid "Warm"
+msgstr ""
+
+msgid "Cold"
+msgstr ""
+
+msgid "Teal and orange"
+msgstr ""
+
+msgid "Black and white (contrast)"
+msgstr ""
+
+msgid "Faded"
+msgstr ""
+
+msgid "Old film"
+msgstr ""
+
+msgid "Pop colours"
+msgstr ""
+
+msgid "Look (LUT)"
+msgstr ""
+
+msgid "Intensity"
+msgstr ""
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr ""
+
+msgid "Select LUT Folder"
+msgstr ""
+
+msgid "Golden hour"
+msgstr ""
+
+msgid "Day for night"
+msgstr ""
+
+msgid "Cross process"
+msgstr ""
+
+msgid "Bleach bypass"
+msgstr ""
+
+msgid "Cyanotype"
+msgstr ""
+
+msgid "Soft black and white"
+msgstr ""
+
+msgid "Idx"
+msgstr ""
+
+msgid "Indexed"
+msgstr ""
+
+#, c-format
+msgid "%s : %s, %i x %i"
+msgstr ""
+
+msgid "Show Selected Layers"
+msgstr ""
+
+msgid "Hide Selected Layers"
+msgstr ""
+
+msgid "Show Only Selected Layers"
+msgstr ""
+
+msgid "Select All Layers"
+msgstr ""
+
+#, c-format
+msgid "%.1f GB"
+msgstr ""
+
+#, c-format
+msgid "%i MB"
+msgstr ""
+
+#, c-format
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr ""
+
+msgid "Saving layers"
+msgstr ""
+
+#, c-format
+msgid "Saving layers: %i / %i"
+msgstr ""
+
+msgid "Writing the file"
+msgstr ""
+
+msgid "Opening layers"
+msgstr ""
+
+#, c-format
+msgid "Opening layers: %i / %i"
+msgstr ""
+
+msgid "Extracting images"
+msgstr ""
+
+#, c-format
+msgid "Extracting images: %i / %i"
+msgstr ""
+
+msgid "Rotation °"
+msgstr ""
+
+#, c-format
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr ""
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr ""
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr ""
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr ""
+
+msgid "Curves"
+msgstr ""
+
+msgid "Save as LUT"
+msgstr ""
+
+msgid "Save as LUT ..."
+msgstr ""
+
+#, c-format
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr ""
+
+msgid "Approximate settings"
+msgstr ""
+
+msgid "Affected channels"
+msgstr ""
+
+msgid "Channel off"
+msgstr ""
+
+msgid "Palette range"
+msgstr ""
+
+msgid "Levels"
+msgstr ""
+
+msgid "Output"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Pick the black point in the image"
+msgstr ""
+
+msgid "Pick the white point in the image"
+msgstr ""
+
+msgid "Add a curve point from a pixel of the image"
+msgstr ""
+
+msgid "Print proof"
+msgstr ""
+
+msgid "Relative"
+msgstr ""
+
+msgid "Perceptual"
+msgstr ""
+
+msgid "Gamut warning"
+msgstr ""
+
+msgid "Grayscale"
+msgstr ""
+
+msgid "Paint colour"
+msgstr ""
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr ""
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr ""
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr ""
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr ""
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr ""
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr ""
+
+msgid "The grayscale ICC profile is not configured.\nSet it in Preferences, under the \"Paths\" tab."
+msgstr ""
+
+msgid "The ICC profiles cannot be used.\nCheck them in Preferences, under the \"Paths\" tab."
+msgstr ""
+
+msgid "Bring into gamut"
+msgstr ""
+
+msgid "Soft portrait"
+msgstr ""
+
+msgid "Vivid landscape"
+msgstr ""
+
+msgid "Matte"
+msgstr ""
+
+msgid "Forest"
+msgstr ""
+
+msgid "Seventies"
+msgstr ""
+
+msgid "High key"
+msgstr ""
+
+msgid "Photo Effects"
+msgstr ""
+
+msgid "Photo Effects ..."
+msgstr ""
+
+msgid "Vignette"
+msgstr ""
+
+msgid "Softness"
+msgstr ""
+
+msgid "Roundness"
+msgstr ""
+
+msgid "Glow"
+msgstr ""
+
+msgid "Strength"
+msgstr ""
+
+msgid "Mode"
+msgstr ""
+
+msgid "Artistic Effects"
+msgstr ""
+
+msgid "Pencil Sketch ..."
+msgstr ""
+
+msgid "Watercolour ..."
+msgstr ""
+
+msgid "Halftone ..."
+msgstr ""
+
+msgid "Duotone ..."
+msgstr ""
+
+msgid "Chromatic Aberration ..."
+msgstr ""
+
+msgid "Pencil Sketch"
+msgstr ""
+
+msgid "Watercolour"
+msgstr ""
+
+msgid "Halftone"
+msgstr ""
+
+msgid "Duotone"
+msgstr ""
+
+msgid "Chromatic Aberration"
+msgstr ""
+
+msgid "Edges"
+msgstr ""
+
+msgid "Paper"
+msgstr ""
+
+msgid "Balance"
+msgstr ""
+
+msgid "Clear centre"
+msgstr ""
+
+msgid "Black dots"
+msgstr ""
+
+msgid "Colour dots"
+msgstr ""
+
+msgid "Pixels"
+msgstr ""
+
+msgid "Blue and gold"
+msgstr ""
+
+msgid "Purple and yellow"
+msgstr ""
+
+msgid "Red and cream"
+msgstr ""
+
+msgid "Green and pink"
+msgstr ""
+
+msgid "Colours A and B"
+msgstr ""
+
+msgid "Ink A, paper B"
+msgstr ""
+
+msgid "Grey pencil"
+msgstr ""
+
+msgid "Image colours"
+msgstr ""
+
+msgid "Outlines in A"
+msgstr ""
+
+msgid "Horizontal"
+msgstr ""
+
+msgid "Oil Painting ..."
+msgstr ""
+
+msgid "Pointillism ..."
+msgstr ""
+
+msgid "Frosted Glass ..."
+msgstr ""
+
+msgid "Comic ..."
+msgstr ""
+
+msgid "Oil Painting"
+msgstr ""
+
+msgid "Pointillism"
+msgstr ""
+
+msgid "Frosted Glass"
+msgstr ""
+
+msgid "Comic"
+msgstr ""
+
+msgid "Relief"
+msgstr ""
+
+msgid "Coverage"
+msgstr ""
+
+msgid "Variation"
+msgstr ""
+
+msgid "Grain"
+msgstr ""
+
+msgid "Outlines"
+msgstr ""
+
+msgid "Smoothing"
+msgstr ""
+
+msgid "White paper"
+msgstr ""
+
+msgid "Black paper"
+msgstr ""
+
+msgid "Cream paper"
+msgstr ""
+
+msgid "//Artistic Effects"
+msgstr ""
+
+msgid "///Pencil Sketch ..."
+msgstr ""
+
+msgid "///Watercolour ..."
+msgstr ""
+
+msgid "///Halftone ..."
+msgstr ""
+
+msgid "///Duotone ..."
+msgstr ""
+
+msgid "///Chromatic Aberration ..."
+msgstr ""
+
+msgid "///Oil Painting ..."
+msgstr ""
+
+msgid "///Pointillism ..."
+msgstr ""
+
+msgid "///Frosted Glass ..."
+msgstr ""
+
+msgid "///Comic ..."
+msgstr ""
+
+msgid "///Poster ..."
+msgstr ""
+
+msgid "Poster"
+msgstr ""
+
+msgid "Tones"
+msgstr ""
+
+msgid "Red, cream and blue"
+msgstr ""
+
+msgid "Black, red and cream"
+msgstr ""
+
+msgid "Pop yellow and violet"
+msgstr ""
+
+msgid "Green and sand"
+msgstr ""
+
+msgid "Shades of blue"
+msgstr ""
+
+msgid "Black and white"
+msgstr ""
+
+msgid "///Photo Effects ..."
+msgstr ""
+
+msgid "The CMYK export uses the saved file, and this image has changes that have not been saved.\nSave the RGB image first?"
+msgstr ""
+
+msgid "Save and export"
+msgstr ""
+
+#, c-format
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr ""
+
+msgid "Video import memory (MB)"
+msgstr ""
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr ""
+
+msgid "Put the animation editor in a window of its own"
+msgstr ""
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr ""
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr ""
+
+msgid "Move the selected image(s) one place forward"
+msgstr ""
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr ""
+
+msgid "Select Sound File"
+msgstr ""
+
+msgid "Fade-in (ms)"
+msgstr ""
+
+msgid "Fade-out"
+msgstr ""
+
+msgid "The sound fades in at the start of the video"
+msgstr ""
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr ""
+
+msgid "Smooth outline"
+msgstr ""
+
+msgid "Tension (%)"
+msgstr ""
+
+msgid "Show the curve as outline"
+msgstr ""
+
+msgid "Curve"
+msgstr ""
+
+msgid "//Show Painting Tools"
+msgstr ""
+
+msgid "Send to the Animation editor"
+msgstr ""
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr ""
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr ""
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr ""
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr ""
+
+msgid "Number of images x duration"
+msgstr ""
+
+msgid "Total duration (ms)"
+msgstr ""
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr ""
+
+msgid "Start index"
+msgstr ""
+
+msgid "Finish index"
+msgstr ""
+
+msgid "Delay (frames)"
+msgstr ""
+
+#, c-format
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr ""
+
+#, c-format
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr ""
+
+msgid "//Show Selected Layers"
+msgstr ""
+
+msgid "//Hide Selected Layers"
+msgstr ""
+
+msgid "//Show Only Selected Layers"
+msgstr ""
+
+msgid "Clear rows"
+msgstr ""
+
+msgid "Set every row of the table back to zero"
+msgstr ""
+
+msgid "Keep this position"
+msgstr ""
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr ""
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr ""
+
+#, c-format
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr ""
+
+#, c-format
+msgid "Full cycle = %i frames"
+msgstr ""
+
+msgid "Frames per row"
+msgstr ""
+
+msgid "No cycle yet: fill in a row"
+msgstr ""
+
+msgid "//Open Image Batch ..."
+msgstr ""
+
+msgid "Open Image Batch"
+msgstr ""
+
+#, c-format
+msgid "%i file(s) could not be opened"
+msgstr ""
+
+msgid "Angle (degrees)"
+msgstr ""
+
+msgid "Grid"
+msgstr ""
+
+msgid "Transparent corners (alpha channel)"
+msgstr ""
+
+msgid "Horizontal angle"
+msgstr ""
+
+msgid "Vertical angle"
+msgstr ""
+
+msgid "The image is too large for this skew."
+msgstr ""
+
+msgid "Keep proportions"
+msgstr ""
+
+msgid "Fill with colour A"
+msgstr ""
+
+msgid "Tiles"
+msgstr ""
+
+msgid "Mirrored tiles"
+msgstr ""
+
+msgid "Transparent (alpha channel)"
+msgstr ""
+
+msgid "Proportion"
+msgstr ""
+
+msgid "//Rotate ..."
+msgstr ""
+
+msgid "Isometric"
+msgstr ""
+
+msgid "Left side down"
+msgstr ""
+
+msgid "Right side down"
+msgstr ""
+
+msgid "Top side right"
+msgstr ""
+
+msgid "Bottom side right"
+msgstr ""
+
+msgid "Normalized scale"
+msgstr ""
+
+msgid "Mode and channels"
+msgstr ""
+
+msgid "Transparency"
+msgstr ""
+
+msgid "Levels and brightness"
+msgstr ""
+
+#, c-format
+msgid "Indexed, %d colours"
+msgstr ""
+
+#, c-format
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr ""
+
+msgid "mean brightness"
+msgstr ""
+
+msgid "Dimensions"
+msgstr ""
+
+msgid "//Black and White Threshold ..."
+msgstr ""
+
+msgid "//Recolour by Map ..."
+msgstr ""
+
+msgid "Colour of new images"
+msgstr ""
+
+msgid "Position of the top-left corner"
+msgstr ""
+
+msgid "X (centre)"
+msgstr ""
+
+msgid "Y (centre)"
+msgstr ""
+
+msgid "Layer centre"
+msgstr ""
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr ""
+
+msgid "Softness of the edge of the shape: 0 = hard edge, as for pixel art. Not used with a gradient"
+msgstr ""
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr ""
+
+msgid "Brush softness"
+msgstr ""
+
+msgid "Pattern size"
+msgstr ""
+
+msgid "Pattern starts with the stroke"
+msgstr ""
+
+msgid "Pattern offset"
+msgstr ""
+
+msgid "Pattern generator..."
+msgstr ""
+
+msgid "Pattern generator"
+msgstr ""
+
+msgid "Ordered dither (Bayer)"
+msgstr ""
+
+msgid "Halftone dots"
+msgstr ""
+
+msgid "Lines"
+msgstr ""
+
+msgid "Random noise"
+msgstr ""
+
+msgid "2 pixels"
+msgstr ""
+
+msgid "4 pixels"
+msgstr ""
+
+msgid "8 pixels"
+msgstr ""
+
+msgid "Diagonal /"
+msgstr ""
+
+msgid "Diagonal \\"
+msgstr ""
+
+msgid "Family"
+msgstr ""
+
+msgid "Density of colour A (%)"
+msgstr ""
+
+msgid "Structure size"
+msgstr ""
+
+msgid "Line direction"
+msgstr ""
+
+msgid "Dispersion (%)"
+msgstr ""
+
+msgid "Opacity of colour A (%)"
+msgstr ""
+
+msgid "Opacity of colour B (%)"
+msgstr ""
+
+msgid "Random opacity variation (%)"
+msgstr ""
+
+msgid "Random draw"
+msgstr ""
+
+msgid "Generate"
+msgstr ""
+
+msgid "Pattern offset X"
+msgstr ""
+
+msgid "Pattern offset Y"
+msgstr ""
+
+msgid "Choose pattern A..."
+msgstr ""
+
+msgid "Choose pattern B..."
+msgstr ""
+
+msgid "Pattern A active: click to switch it off"
+msgstr ""
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr ""
+
+msgid "Pattern B active: click to switch it off"
+msgstr ""
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr ""
+
+msgid "No pattern (plain colours)"
+msgstr ""
+
+msgid "Audio ..."
+msgstr ""
+
+msgid "Audio track"
+msgstr ""
+
+msgid "No audio"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr ""
+
+msgid "This audio file cannot be played"
+msgstr ""
+
+msgid "Audio track for the preview: none"
+msgstr ""
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr ""
+
+msgid "///Halftone Gradient ..."
+msgstr ""
+
+msgid "Halftone Gradient"
+msgstr ""
+
+msgid "Light to dark, left to right"
+msgstr ""
+
+msgid "Light to dark, right to left"
+msgstr ""
+
+msgid "Light to dark, top to bottom"
+msgstr ""
+
+msgid "Light to dark, bottom to top"
+msgstr ""
+
+msgid "Light to dark, diagonal"
+msgstr ""
+
+msgid "Dark in the centre"
+msgstr ""
+
+msgid "Light in the centre"
+msgstr ""
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr ""
+
+msgid "Save pattern"
+msgstr ""
+
+msgid "Delete pattern"
+msgstr ""
+
+msgid "The pattern library is full."
+msgstr ""
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr ""
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr ""
+
+msgid "//Pattern Generator ..."
+msgstr ""
+
+msgid "//Gradient Generator ..."
+msgstr ""
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr ""
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr ""
+
+msgid "Presets"
+msgstr ""
+
+msgid "The list of presets is full."
+msgstr ""
+
+msgid "Choose a preset first."
+msgstr ""
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr ""
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr ""
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr ""
+
+msgid "Open image"
+msgstr ""
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr ""
+
+msgid "Add as layer"
+msgstr ""
+
+msgid "Too many layers"
+msgstr ""
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr ""
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr ""
+
+msgid "Replace"
+msgstr ""
+
+msgid "Checkerboard"
+msgstr ""
+
+msgid "Bricks"
+msgstr ""
+
+msgid "Diamonds and squares"
+msgstr ""
+
+msgid "Zigzag"
+msgstr ""
+
+msgid "Direction"
+msgstr ""
+
+msgid "Slope 1:2 /"
+msgstr ""
+
+msgid "Slope 1:2 \\"
+msgstr ""
+
+msgid "Slope 2:1 /"
+msgstr ""
+
+msgid "Slope 2:1 \\"
+msgstr ""
+
+msgid "Choose pattern..."
+msgstr ""
+
+msgid "Replace the current image"
+msgstr ""
+
+msgid "Replace (lose changes)"
+msgstr ""
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr ""
+
+msgid "The current image is already saved."
+msgstr ""
+
+msgid "Gradient mode"
+msgstr ""
+
+msgid "Pattern mode"
+msgstr ""
+
+msgid "Colour mode"
+msgstr ""
+
+msgid "Blend"
+msgstr ""
+
+msgid "Shadow"
+msgstr ""
+
+msgid "Black"
+msgstr ""
+
+msgid "Colour A"
+msgstr ""
+
+msgid "Colour B"
+msgstr ""
+
+msgid "White"
+msgstr ""
+
+msgid "Blur"
+msgstr ""
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr ""
+
+msgid "Dark preview"
+msgstr ""
+
+msgid "Outline"
+msgstr ""
+
+msgid "Offset X, Y"
+msgstr ""
+
+msgid "Blur / Thickness"
+msgstr ""
+
+msgid "Stored"
+msgstr ""
+
+msgid "Bitmap size"
+msgstr ""
+
+msgid "Insert Text"
+msgstr ""
+
+msgid "Pixmap size"
+msgstr ""
+
+msgid "Bitmap geometry"
+msgstr ""
+
+msgid "Text colour"
+msgstr ""
+
+msgid "Click to choose a colour"
+msgstr ""
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr ""
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr ""
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr ""
+
+#, c-format
+msgid "Hide the font \"%s\""
+msgstr ""
+
+#, c-format
+msgid "Show hidden fonts (%d)"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Layered file"
+msgstr ""
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr ""
+
+msgid "Load Flattened Image"
+msgstr ""
+
+msgid "Add its layers"
+msgstr ""
+
+msgid "Replace with flattened image"
+msgstr ""
+
+msgid "Replace with its layers"
+msgstr ""
+
+msgid "Corner radius"
+msgstr ""
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr ""
+
+msgid "Replace the current layer"
+msgstr ""
+
+msgid "Replace the whole composition"
+msgstr ""
+
+msgid "Replace the whole composition with the flattened image"
+msgstr ""
+
+msgid "Replace the whole composition with its layers"
+msgstr ""
+
+msgid "//Distort ..."
+msgstr ""
+
+msgid "Distort"
+msgstr ""
+
+msgid "Perspective"
+msgstr ""
+
+msgid "Arc"
+msgstr ""
+
+msgid "Supersampling"
+msgstr ""
+
+msgid "Horizontal perspective (%)"
+msgstr ""
+
+msgid "Vertical perspective (%)"
+msgstr ""
+
+msgid "Arc angle (degrees)"
+msgstr ""
+
+msgid "Arc direction"
+msgstr ""
+
+msgid "The image is too large for this distortion."
+msgstr ""
+
+msgid "PDF Resolution (dpi)"
+msgstr ""
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr ""
+
+msgid "//Export to PDF ..."
+msgstr ""
+
+msgid "Export to PDF"
+msgstr ""
+
+msgid "PDF type"
+msgstr ""
+
+msgid "Screen (RGB)"
+msgstr ""
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr ""
+
+msgid "PDF intent"
+msgstr ""
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr ""
+
+msgid "%s - output intent: %s"
+msgstr ""
+
+msgid "Intent"
+msgstr ""
+
+msgid "Resol. (dpi)"
+msgstr ""
+
+msgid "JPEG quality (0=lossless)"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Current image"
+msgstr ""
+
+msgid "One page per layer"
+msgstr ""
+
+msgid "No visible layer to export."
+msgstr ""
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr ""
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr ""
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""
+
+msgid "Validate"
+msgstr ""
+
+#: otherwindow.c:2107
+msgid "Selected area"
+msgstr ""
+
+msgid "Automatic recovery copy (minutes, 0 = off)"
+msgstr ""
+
+msgid "A recovery file from a previous session was found (%s).\nDo you want to recover this work?\nIt comes back as a composition that is not saved yet."
+msgstr ""
+
+msgid "Discard"
+msgstr ""
+
+msgid "Recover"
+msgstr ""
+
+msgid "New Composition"
+msgstr ""
+
+msgid "A composition with layers is open. What do you want to create?"
+msgstr ""
+
+msgid "Transparent background"
+msgstr ""
+
+msgid "2 pixels (fine)"
+msgstr ""
+
+msgid "4 pixels (medium)"
+msgstr ""
+
+msgid "8 pixels (coarse)"
+msgstr ""
+
+msgid "Straight lines"
+msgstr ""
+
+msgid "Diagonal lines"
+msgstr ""
+
+msgid "Horizontal rows"
+msgstr ""
+
+msgid "Vertical rows"
+msgstr ""
+
+msgid "Diamonds"
+msgstr ""
+
+msgid "Squares"
+msgstr ""
+
+msgid "Colours A & B..."
+msgstr ""
+
+msgid "Softness of the edge of the line: 0 = hard edge, as for pixel art. Only for a size above 2, in an RGB image"
+msgstr ""
+
+msgid "Extra empty layer"
+msgstr ""
+
+msgid "At position 0 (under the images)"
+msgstr ""
+
+msgid "On top (last position)"
+msgstr ""
+
+msgid "Cartoon"
+msgstr ""
+
+msgid "Pop"
+msgstr ""
+
+msgid "Happy"
+msgstr ""
+
+msgid "Sad"
+msgstr ""
+
+msgid "Calm"
+msgstr ""
+
+msgid "Mood"
+msgstr ""
+
+msgid "Music generator"
+msgstr ""
+
+msgid "Tempo (beats per minute)"
+msgstr ""
+
+msgid "Duration (s)"
+msgstr ""
+
+msgid "Draw number"
+msgstr ""
+
+msgid "Another draw"
+msgstr ""
+
+msgid "Use this music ..."
+msgstr ""
+
+msgid "Save the music"
+msgstr ""
+
+msgid "Generate music ..."
+msgstr ""
+
+msgid "The music cannot be made or played"
+msgstr ""
+
+msgid "The same settings and the same draw number always give the same music"
+msgstr ""
+
+msgid "Dynamic"
+msgstr ""
+
+msgid "Select an existing audio file ..."
+msgstr ""
+
+msgid "Remove the audio"
+msgstr ""
+
+msgid "Jazz"
+msgstr ""
+
+msgid "Country"
+msgstr ""
+
+msgid "Waltz"
+msgstr ""
+
+msgid "Reggae"
+msgstr ""
+
+msgid "Blues"
+msgstr ""
+
+msgid "Sci-fi"
+msgstr ""
+
+msgid "Loop (no ending: the end joins the beginning)"
+msgstr ""
+
+msgid "Duration of the animation"
+msgstr ""
+
+msgid "Choir"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Marked"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Key"
+msgstr ""
+
+msgid "Harmony draw (key, chords)"
+msgstr ""
+
+msgid "Melody draw"
+msgstr ""
+
+msgid "Rhythm draw"
+msgstr ""
+
+msgid "Other harmony"
+msgstr ""
+
+msgid "Other melody"
+msgstr ""
+
+msgid "Other rhythm"
+msgstr ""
+
+msgid "Previous draw"
+msgstr ""
+
+msgid "The same settings and the same draws always give the same music. Each draw changes one part only"
+msgstr ""
+
+msgid "Melody instrument"
+msgstr ""
+
+msgid "Lead"
+msgstr ""
+
+msgid "Synth"
+msgstr ""
+
+msgid "Bell"
+msgstr ""
+
+msgid "Organ"
+msgstr ""
+
+msgid "Harmonica"
+msgstr ""
+
+msgid "Accordion"
+msgstr ""
+
+msgid "Saxophone"
+msgstr ""
+
+msgid "Trumpet"
+msgstr ""
+
+msgid "Guitar"
+msgstr ""
+
+msgid "Banjo"
+msgstr ""
+
+msgid "Electric piano"
+msgstr ""
+
+msgid "Pad"
+msgstr ""
+
+msgid "Strings"
+msgstr ""
+
+msgid "Drums"
+msgstr ""
+
+msgid "//Export Image Batch ..."
+msgstr ""
+
+msgid "Export the layers to a folder"
+msgstr ""
+
+msgid "Quality (JPEG, WebP, AVIF, JPEG XL)"
+msgstr ""
+
+msgid "Rendering intent (CMYK)"
+msgstr ""
+
+msgid "JPEG CMYK (ICC profiles)"
+msgstr ""
+
+msgid "Each layer becomes one image of the folder, at its own size"
+msgstr ""
+
+msgid "Transparent parts become white for JPEG and CMYK"
+msgstr ""
+
+msgid "CMYK profiles: Preferences, \"Paths\" tab"
+msgstr ""
+
+msgid "Folder of the exported layers"
+msgstr ""
+
+msgid "layers"
+msgstr ""
+
+msgid "The folder cannot be created"
+msgstr ""
+
+msgid "Exporting the layers"
+msgstr ""
+
+msgid "Exporting the layers: %i / %i"
+msgstr ""
+
+msgid "%i image(s) exported to %s"
+msgstr ""
+
+msgid "Stopped before the end"
+msgstr ""
+
+msgid "Some layers could not be exported"
+msgstr ""
+
+msgid "Opening the images"
+msgstr "Ouverture des images"
+
+msgid "Image %i / %i"
+msgstr "Image %i / %i"
+
+msgid "TIFF CMYK (ICC profiles)"
+msgstr "TIFF CMJN (profils ICC)"
+
+msgid "Compression (TIFF CMYK)"
+msgstr "Compression (TIFF CMJN)"
+
+msgid "LZW"
+msgstr "LZW"
+
+msgid "ZIP"
+msgstr "ZIP"
+
+msgid "///TIFF Perceptual ..."
+msgstr "///TIFF Perceptuel ..."
+
+msgid "///TIFF Relative ..."
+msgstr "///TIFF Relatif ..."
+
+msgid "///TIFF Grayscale ..."
+msgstr "///TIFF Niveaux de gris ..."
+
+msgid "The batch cannot be undone any more: a layer has been modified, added or removed since."
+msgstr ""
+
+msgid "//Invert Selection"
+msgstr ""
+
+msgid "There is no selection to invert."
+msgstr ""
+
+msgid "//Soften Selection ..."
+msgstr ""
+
+msgid "Soften Selection"
+msgstr ""
+
+msgid "There is no selection to soften."
+msgstr ""
+
+msgid "A mask already exists. The rectangle / polygon you drew replaces it. Continue?"
+msgstr ""
+
+msgid "The colours of an indexed image are in its palette: the change applies to the whole image, not to the selection."
+msgstr ""
+
+msgid "Colour Editor: colours A and B"
+msgstr ""
+
+msgid "Colour Editor: colours A and B are those of the text and of its shadow"
+msgstr ""
+
+msgid "//Selection to Mask"
+msgstr ""
+
+msgid "There is no selection to put in the mask."
+msgstr ""
+
+msgid "A mask already exists. The selection replaces it. Continue?"
+msgstr ""
+
+msgid "Tool level"
+msgstr ""
+
+msgid "//Tool Level ..."
+msgstr ""
+
+msgid "Select the Alpha, Selection or Mask channel to edit first."
+msgstr ""
+
+msgid "Effect Intensity"
+msgstr ""
+
+msgid "//Effect Intensity ..."
+msgstr ""
+
+msgid "The selection is too complex to invert."
+msgstr ""
+
+msgid "The change applies inside the selection (rectangle or polygon) only"
+msgstr ""
+
+msgid "The mask protects part of the image: the change does not apply where it protects, and fades along its soft edges"
+msgstr ""
+
+msgid "//Selection to Alpha"
+msgstr ""
+
+msgid "There is no selection to put in the alpha channel."
+msgstr ""
+
+msgid "An alpha channel already exists. The selection replaces it. Continue?"
+msgstr ""
+
+msgid "Cleared: opacity 0"
+msgstr ""
+
+msgid "Set: opacity 255"
+msgstr ""
+
+msgid "Invert Selection (the area, not the content)"
+msgstr ""
+
+msgid "Keep the audio track inside the .apop file"
+msgstr ""
+
+msgid "The audio track is %i MB. Keep it inside the file?"
+msgstr ""
+

@@ -1,0 +1,6582 @@
+# Simplified Chinese translation for mtpaint
+# This file is distributed under the same license as the mtpaint package.
+# Cecc <puppylinux@sohu.com>, 2008.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint 3.51\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2011-10-02 04:53+0000\n"
+"Last-Translator: Cecc <puppylinux.cn@gmail.com>\n"
+"Language-Team: Chinese (simplified) <puppylinux@sohu.com>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2011-10-02 05:04+0000\n"
+"X-Generator: Launchpad (build 14071)\n"
+"X-Rosetta-Version: 0.1\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "动画预览"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "播放"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "修复"
+
+#: src/ani.c:655 src/ani.c:1005 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "关闭"
+
+#: src/ani.c:709 src/ani.c:812 src/ani.c:1022 src/ani.c:1028 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3797 src/mainwindow.c:4045 src/otherwindow.c:931
+#: src/otherwindow.c:980 src/otherwindow.c:982 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "错误"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "无法建立输出目录"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "建立动画帧"
+
+#: src/ani.c:812
+msgid "Unable to save image"
+msgstr "无法保存图像"
+
+#: src/ani.c:840 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:8794 src/prefs.c:464
+msgid "Warning"
+msgstr "警告"
+
+#: src/ani.c:840
+msgid ""
+"Do you really want to clear all of the position and cycle data for all of "
+"the layers?"
+msgstr "您真要清除所有图层上的全部位置和循环数据吗？"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "否"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "是"
+
+#: src/ani.c:954
+msgid "Set Key Frame"
+msgstr "设置关键帧"
+
+#: src/ani.c:961
+msgid "Configure Animation"
+msgstr "配置动画"
+
+#: src/ani.c:964
+msgid "Output Files"
+msgstr "输出文件"
+
+#: src/ani.c:967
+msgid "Start frame"
+msgstr "起始帧"
+
+#: src/ani.c:969
+msgid "End frame"
+msgstr "结束帧"
+
+#: src/ani.c:971 src/shifter.c:267
+msgid "Delay"
+msgstr "延迟"
+
+#: src/ani.c:973
+msgid "Output path"
+msgstr "输出路径"
+
+#: src/ani.c:973 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "选择目录"
+
+#: src/ani.c:976
+msgid "File prefix"
+msgstr "文件前缀"
+
+#: src/ani.c:978 src/canvas.c:2096
+msgid "File Format"
+msgstr "文件格式"
+
+#: src/ani.c:982
+msgid "Positions"
+msgstr "位置"
+
+#: src/ani.c:997
+msgid "Cycling"
+msgstr "循环中"
+
+#: src/ani.c:1006
+msgid "Save"
+msgstr "保存"
+
+#: src/ani.c:1007 src/font.c:1577 src/otherwindow.c:868 src/otherwindow.c:1615
+#: src/otherwindow.c:1728 src/otherwindow.c:2938 src/otherwindow.c:3071
+#: src/otherwindow.c:3170
+msgid "Preview"
+msgstr "预览"
+
+#: src/ani.c:1008 src/shifter.c:285
+msgid "Create Frames"
+msgstr "创建帧"
+
+#: src/ani.c:1022
+msgid "You must have at least 2 layers to create an animation"
+msgstr "您必须至少有2层图层以建立动画"
+
+#: src/ani.c:1028
+msgid "You must save your layers file before creating an animation"
+msgstr "您必须在建立动画之前保存您的图层文件"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "图像太大无法转换。"
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1613
+#: src/otherwindow.c:2524 src/otherwindow.c:2583 src/otherwindow.c:3179
+msgid "Gradient"
+msgstr "渐变"
+
+#: src/canvas.c:393 src/otherwindow.c:840 src/otherwindow.c:842
+#: src/otherwindow.c:2074 src/otherwindow.c:3180
+msgid "Palette"
+msgstr "调色板"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:847 src/otherwindow.c:2757
+#: src/otherwindow.c:3180 src/png.c:781 src/png.c:995
+msgid "Clipboard"
+msgstr "剪贴板"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "数值"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:575 src/otherwindow.c:859
+#: src/otherwindow.c:3053 src/toolbar.c:318
+msgid "Red"
+msgstr "红色"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:575 src/otherwindow.c:860
+#: src/otherwindow.c:3053 src/toolbar.c:319
+msgid "Green"
+msgstr "绿色"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:575 src/otherwindow.c:861
+#: src/otherwindow.c:3053 src/toolbar.c:320
+msgid "Blue"
+msgstr "蓝色"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr "从 "
+
+#: src/canvas.c:403
+msgid "To "
+msgstr "到 "
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr "映射"
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr "MT"
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr "索贝尔"
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr "拉普拉斯"
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "形态学"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "边缘检测"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "边缘锐化"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "边缘柔化"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "差异化 X/Y"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1037 src/otherwindow.c:2685
+msgid "Gamma corrected"
+msgstr "伽马修正"
+
+#: src/canvas.c:530 src/memory.c:8219
+msgid "Gaussian Blur"
+msgstr "高斯模糊"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "半径"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "数量"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "阈值 "
+
+#: src/canvas.c:570 src/memory.c:8360
+msgid "Unsharp Mask"
+msgstr "钝化遮罩"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "外半径"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "内半径"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "标准化"
+
+#: src/canvas.c:611 src/memory.c:8512
+msgid "Difference of Gaussians"
+msgstr "高斯差异"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr "保护细节"
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Kuwahara-Nagao 模糊"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "此旋转所用图像太大。"
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "平滑"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "自由旋转"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "没有足够的内存来创建剪贴板"
+
+#: src/canvas.c:1172
+msgid ""
+"You have not allocated enough memory in the Preferences window to undo this "
+"action."
+msgstr ""
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr "无效的调色板文件"
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "无效的通道文件。"
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr "原始帧"
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr "合成帧"
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr "延迟不为零的合成帧"
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr "加载帧"
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr "加载到图层"
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr "加载第一帧"
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr "拆分帧"
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "查看动画"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "这是一个%s动画文件。"
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "这是一个多页的 %s 文件。"
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "文件太大，宽度必须小于 %i，高度必须小于 %i"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr "无法拆分帧"
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "无法导入文件"
+
+#: src/canvas.c:1465
+msgid ""
+"The file import library had to terminate due to a problem with the file "
+"(possibly corrupt image data or a truncated file). I have managed to load "
+"some data as the header seemed fine, but I would suggest you save this image "
+"to a new file to ensure this does not happen again."
+msgstr ""
+"文件导入函式库因文件问题终止（可能是图像数据损坏或文件被缩短）。 文件头似乎正"
+"常，我可以载入一些数据，不过我建议您保存此图像到新文件 以确保这样的事情不再发"
+"生。"
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr "动画太长,无法全部加载到图层中。"
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr "无法拆分动画中的所有帧。"
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2765
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "大小"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "宽度"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "高度"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3990 src/otherwindow.c:255
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:867
+#: src/otherwindow.c:1058 src/otherwindow.c:1727 src/otherwindow.c:2101
+#: src/otherwindow.c:2336 src/otherwindow.c:2538 src/otherwindow.c:2691
+#: src/otherwindow.c:2776 src/otherwindow.c:2937 src/otherwindow.c:3070
+#: src/otherwindow.c:3169 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "取消"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3992 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:591 src/otherwindow.c:871 src/otherwindow.c:1058
+#: src/otherwindow.c:1729 src/otherwindow.c:2101 src/otherwindow.c:2336
+#: src/otherwindow.c:2538 src/otherwindow.c:2691 src/otherwindow.c:2776
+#: src/otherwindow.c:3072 src/otherwindow.c:3171 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "确定"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "这是一个可缩放的 %s 文件。"
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "无法打开文件"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "不支持的文件格式"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "文件：%s 已经存在。您要改写它吗？"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "找到文件"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "否"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "是"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "不能导出还原图像"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "无法导出 ASCII 文件"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "无法保存文件：%s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "透明索引"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr "TIFF 压缩"
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "JPEG 保存质量(100 = 高)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr "ZIP 压缩(0=无)"
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "PNG 压缩 (0 = 无)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr "LZMA2 压缩(0=无)"
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr "ZSTD 压缩级别"
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "TGA RLE 压缩"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr "LBM PackBits 压缩"
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "JPEG2000 压缩 (0 = 无损)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr "WebP 压缩"
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr "WebP 保存质量(100=高)"
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr "V8 保存质量(100=高)"
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr "V8L 压缩(0=无)"
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "热点位于 X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "动画延迟"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "可逆的"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr "应用颜色配置文件"
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "载入图像文件"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "保存图像文件"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "载入调色板文件"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "保存调色板文件"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "导出还原图像"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "导出还原图像 (反向)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "您必须使用 16 或更少的调色板颜色来导出 ASCII 图案。"
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "导出 ASCII 图案"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "保存图层文件"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "选取帧目录"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "您必须保存至少一个帧以建立 GIF 动画。"
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "导出 GIF 动画"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "载入通道"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "保存通道"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "保存合成图像"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "建立通道"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "通道类型"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "初始通道状态"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "反向"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "已清除"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "设置"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "设置颜色 A 半径 B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "设置混色 A 到 B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "红色图像"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "绿色图像"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "蓝色图像"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1679
+msgid "Alpha"
+msgstr "透明效果"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1683
+msgid "Selection"
+msgstr "选择"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1687
+msgid "Mask"
+msgstr "遮罩"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "删除通道"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "临界通道"
+
+#: src/cpick.c:823 src/otherwindow.c:573 src/otherwindow.c:820
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "色调"
+
+#: src/cpick.c:827 src/otherwindow.c:573 src/otherwindow.c:818
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "饱和度"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr "十六进制"
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2530 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "不透明"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "创建字体索引"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "您必须为搜索字体选择一个目录。"
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "粘贴文本"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3578
+msgid "Text"
+msgstr "文本"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "字体"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "风格"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "文件名"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "字体名"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "抗锯齿"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "反向"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "背景颜色 ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr ""
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "斜体"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "旋转角度="
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr "对齐"
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr "间距"
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "字体目录"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "目录"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "新建目录"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "添加"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "移除"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "创建索引"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "在此输入文字"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "无法访问目录 %s"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "删除"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "重命名"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1666
+msgid "Create"
+msgstr "创建"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "输入新文件名"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "创建目录"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "输入新目录名"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "您确定要删除 \"%s\" ?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "无法删除"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "无法重命名"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "无法创建目录"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "向上"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "主目录"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "新建目录"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "显示隐藏文件"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "不区分大小写排序"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "名称"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "类型"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "修改日期"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "常规"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "键盘快捷键"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "鼠标快捷键"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "致谢"
+
+#: src/help.c:32
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (mtPaint 3.51) - 版权 (C) 2004-2026 作者群\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "作者列表请查看「致谢」部分。\n"
+
+#: src/help.c:34
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "AndyPop为自由软件；基于自由软件基金会发布的GNU通用公共许可，您可以再次散布它和/或修改它；可依版本3的授权，或是(依您的选择)任何之后的版本。\n"
+
+#: src/help.c:35
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "AndyPop 是希望它会有用而发行的，但是不做任何保证；也不暗示任何的适销性或特定目的的合用性。参看 GNU 通用公共许可来获得更多细节。\n"
+
+#: src/help.c:36
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "AndyPop 是一款基于 GTK3 的绘图程序，专为创建图标和像素图形而设计。它可以编辑索引调色板图像和 24 位 RGB 图像，并提供基本的绘画和调色板操作工具。它还具有通道、图层和动画等更强大的功能，以及无需外部依赖的图形效果，并可通过 CMYK 导出融入“Print”印刷工作流程。由于结构简单，它在 GNU/Linux、Windows 和较旧的 PC 硬件上都能良好运行。\n"
+
+#: src/help.c:37
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "有关 AndyPop 特性的完整文档包含在手册之中。如果您尚未得到它，您可以从 AndyPop 网站下载。\n"
+
+#: src/help.c:38
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "如果您喜欢 AndyPop 并想使用最新版本，或是您想提供一些反馈信息，那么您也许会对邮件列表感兴趣：\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr ""
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            新建图像"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            打开图像"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            保存图像"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      保存图层文件"
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            退出\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            选择整个图像"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Esc               取消选择，取消粘贴框"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 套索选择\n"
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            复制选择区对象到剪贴板"
+
+#: src/help.c:51
+msgid ""
+"  Ctrl-X            Copy selection to clipboard, and then paint current "
+"pattern to selection area"
+msgstr "  Ctrl-X            复制选择区对象到剪贴板并绘制当前图案到所选区域"
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            粘贴剪贴板到当前视图中心"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            粘贴剪贴板到它的来源位置"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      将剪贴板粘贴到新图层"
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  回车键             粘贴到画布"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  确认粘贴并将画布与剪贴板互换\n"
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  方向键             绘画模式 - 移动鼠标指针"
+
+#: src/help.c:58
+msgid ""
+"  Arrow keys        Selection Mode - Nudge selection box or paste box by one "
+"pixel"
+msgstr "  方向键             选择模式 - 以一个像素挪动选择框或粘贴框"
+
+#: src/help.c:59
+msgid ""
+"  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x "
+"pixels - x is defined by the Preferences window"
+msgstr ""
+"  Shift+方向键       以 x 个像素挪动鼠标指针，选择框或粘贴框 - x 由首选项窗口"
+"定义"
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+方向键        移动图层或调整选择框大小"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Arrows  按 x 像素移动图层或调整选区框大小\n"
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      绘画模式 - 模拟左键单击"
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         绘画模式 - 模拟右键单击\n"
+
+#: src/help.c:64
+msgid ""
+"  [ or ]            Change colour A to the next or previous palette item"
+msgstr "  [ 或 ]            把颜色 A 改为下一个或前一个调色板项目"
+
+#: src/help.c:65
+msgid ""
+"  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr "  Shift+[ 或 ]      把颜色 B 改为下一个或前一个调色板项目\n"
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            裁切图像到选择区域"
+
+#: src/help.c:67
+msgid ""
+"  Insert            Transform colours - i.e. Brightness, Contrast, "
+"Saturation, Posterize, Gamma"
+msgstr "  Insert            变换颜色 - 例如亮度，对比度，饱和度，海报化，伽马"
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            图像灰度处理"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G      图像灰度处理（伽玛修正）"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            镜像图像"
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      反转图像\n"
+
+#: src/help.c:72
+msgid ""
+"  Ctrl-T            Draw a rectangle around the selection area with the "
+"current fill"
+msgstr "  Ctrl-T            用当前填充在选择区域绘制一个矩形"
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      用当前填充填满选择区域"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            绘制一个椭圆跨越选择区域"
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      绘制一个填充椭圆跨越选择区域\n"
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            编辑颜色 A 和 B 的 RGB 值"
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            编辑所有调色板颜色\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            首选项"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            信息\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            撤销上次操作"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            恢复上一次操作\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           文字工具 (GTK+)"
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 文字工具 (FreeType)\n"
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V                 查看窗口"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L                 图层窗口\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            切换“隐藏图像”模式"
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 切换“对齐到图块网格”模式\n"
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 交换颜色 A 和 B"
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 选择颜色\n"
+
+#: src/help.c:90
+msgid ""
+"  A                 Draw open arrow head when using the line tool (size set "
+"by flow setting)"
+msgstr "  A                 使用直线工具时绘制开放箭头（大小由流量设置规定）"
+
+#: src/help.c:91
+msgid ""
+"  S                 Draw closed arrow head when using the line tool (size "
+"set by flow setting)\n"
+msgstr "  S                 使用直线工具时绘制封闭箭头（大小由流量设置规定）\n"
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr "  D                 直线工具"
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 填充工具\n"
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               主编辑窗口 - 放大"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 主编辑窗口 - 缩小"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         查看窗口 - 放大"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           查看窗口 - 缩小\n"
+
+#: src/help.c:98
+#, no-c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 缩放 10%"
+
+#: src/help.c:99
+#, no-c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 缩放 25%"
+
+#: src/help.c:100
+#, no-c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 缩放 50%"
+
+#: src/help.c:101
+#, no-c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 缩放 100%"
+
+#: src/help.c:102
+#, no-c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 缩放 400%"
+
+#: src/help.c:103
+#, no-c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 缩放 800%"
+
+#: src/help.c:104
+#, no-c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 缩放 1200%"
+
+#: src/help.c:105
+#, no-c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 缩放 1600%"
+
+#: src/help.c:106
+#, no-c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 缩放 2000%\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         编辑图像通道"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         编辑透明通道"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         编辑选定的通道"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         编辑蒙版通道\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1                帮助"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2                选择样式"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3                选择画笔"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4                绘画工具"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                切换主工具栏"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                切换工具工具栏"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                切换设置工具栏"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                切换调色板"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9                选取工具"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               切换停靠区\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   保存当前剪贴板到文件 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  从文件 1-12 载入剪贴板\n"
+
+#: src/help.c:123
+msgid ""
+"  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad "
+"numbers)"
+msgstr ""
+"  Ctrl + 1, 2, ... , 0 设置不透明度为10%, 20%, ... , 100%（主键盘或小键盘数字"
+"键）"
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + 或 =     增加不透明度 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          减少不透明度 1\n"
+
+#: src/help.c:126
+msgid ""
+"  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr "  Home              显示或隐藏主窗口菜单/工具栏/状态栏/调色板"
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           缩放图像"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         调整图像画布大小"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               全景窗口"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  左键                  使用当前工具绘制到画布"
+
+#: src/help.c:133
+msgid ""
+"  Middle button        Selects the point which will be the centre of the "
+"image after the next zoom"
+msgstr "  中键                  选取下次缩放后作为图像中心的点"
+
+#: src/help.c:134
+msgid ""
+"  Right button         Commit paste to canvas / Stop drawing current line / "
+"Cancel selection\n"
+msgstr "  右键                  粘贴到画布/停止画当前的直线/取消选择\n"
+
+#: src/help.c:135
+msgid ""
+"  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in "
+"or out via the Preferences window\n"
+msgstr ""
+"  转动滚轮               在 GTK+2/3 上使用者可通过首选项窗口设置使用鼠标滚轮"
+"进行缩放\n"
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+左键             从鼠标指针下选择颜色 A"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Left button     克隆工具 - 选择源"
+
+#: src/help.c:138
+msgid ""
+"  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour "
+"in A (RGB images only)"
+msgstr ""
+"  Ctrl+中键             创建颜色 A/B 和基于 A 中 RGB 颜色的图案（仅 RGB 图"
+"像）"
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+右键             从鼠标指针下选择颜色 B"
+
+#: src/help.c:140
+msgid ""
+"  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest "
+"point"
+msgstr ""
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+滚轮             向左或向右移动主编辑窗口\n"
+
+#: src/help.c:142
+msgid ""
+"  Ctrl+Double click    Set colour A or B to average colour under brush "
+"square or selection marquee (RGB only)\n"
+msgstr ""
+"  Ctrl+双击             设置颜色 A 或 B 为笔刷方格或选取框下的平均色（仅"
+"RGB）\n"
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the "
+"image after the next zoom\n"
+"\n"
+msgstr ""
+"  Shift+右键            选取下次缩放后作为图像中心的点\n"
+"\n"
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "您可在移动鼠标的同时锁定 X/Y 坐标：\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                强迫鼠标移动为垂直线"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           强迫鼠标移动为水平线"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint 由 Dmitry Groshev 维护。\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr ""
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr ""
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to "
+"the project, and are therefore worthy of gracious thanks for their "
+"generosity and hard work:\n"
+"\n"
+msgstr ""
+"下列人士（以字母排序）对本项目有直接贡献，对他们的慷慨和辛勤工作表示衷心感"
+"谢：\n"
+"\n"
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "作者群\n"
+
+#: src/help.c:154
+msgid ""
+"Dmitry Groshev - Contributing developer for version 2.30. Lead developer and "
+"maintainer from version 3.00 to the present."
+msgstr ""
+"Dmitry Groshev - version 2.30 贡献开发者。从 version 3.00 到现在的主导开发者"
+"和维护者。"
+
+#: src/help.c:155
+msgid ""
+"Mark Tyler - Original author and maintainer up to version 3.00, occasional "
+"contributor thereafter."
+msgstr "Mark Tyler - 原作者和直到 version 3.00 的维护者，其后的偶尔贡献者。"
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more "
+"information.\n"
+"\n"
+msgstr ""
+"Xiaolin Wu - Wu 量化方法的作者，请看 wu.c 以获取更多信息。\n"
+"\n"
+
+#: src/help.c:157
+msgid ""
+"General Contributions (Feedback and Ideas for improvements unless otherwise "
+"stated)\n"
+msgstr "一般贡献者（反馈和改进意见，除另有说明外）\n"
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - 网站重设计 2005年4月"
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr ""
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr ""
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr ""
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr ""
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr ""
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr ""
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr ""
+
+#: src/help.c:166
+msgid ""
+"Eddie Kohler - Created Gifsicle which is needed for the creation and viewing "
+"of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr ""
+"Eddie Kohler - 用于建立和查看 GIF 动画文件的 Gifsicle 的作者 http://www.lcdf."
+"org/gifsicle/"
+
+#: src/help.c:167
+msgid ""
+"Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta "
+"registration"
+msgstr ""
+"Guadalinex 团队（Junta de Andalucia）- 参考指南，Launchpad/Rosetta 注册"
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr ""
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr ""
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr ""
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr ""
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr ""
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr ""
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr ""
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "翻译\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "巴西葡萄牙语 - Paulo Trevizan, Valter Nazianzeno"
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "捷克语 - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "荷兰语 - Hans Strijards, Pjotr"
+
+#: src/help.c:181
+msgid ""
+"French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+msgstr ""
+"法语 - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe "
+"Etienne"
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "加利西亚语 - Miguel Anxo Bouzada"
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "德语 - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr ""
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr "意大利语 - Angelo Gemmi"
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr "日语 - Norihiro YONEDA"
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr ""
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "波兰语 - Bartosz Kaszubowski, LucaS"
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "葡萄牙语 - Israel G. Lugo, Tiago Silva"
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "俄语 - Sergey Irupin, Dmitry Groshev"
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr "简体中文 - Cecc"
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr "斯洛伐克语 - Jozef Riha"
+
+#: src/help.c:193
+msgid ""
+"Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel "
+"Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+"西班牙语 - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, "
+"Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "瑞典语 - Daniel Nylander, Daniel Eriksson"
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr ""
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "繁体中文 - Wei-Lun Chao"
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "土耳其语 - Muhammet Kara, Tutku Dalmaz"
+
+#: src/info.c:258
+msgid "Information"
+msgstr "信息"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "内存"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "用于主文件 + 还原图像的全部内存"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "撤销/重做/最大撤销次数"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "未使用的"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "独特 RGB 像素数"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "图层"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "图层内存总计"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "颜色柱状图"
+
+#: src/info.c:289 src/otherwindow.c:1614
+msgid "Index"
+msgstr "索引"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr "画布像素"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "剪贴板 = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "剪贴板 = %i x %i x RGB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr "段落前分页"
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "颜色索引总计 - %i 在 %i 中已使用"
+
+#: src/inifile.c:966
+msgid ""
+"Could not find home directory. Using current directory as home directory."
+msgstr "无法找到主目录。使用当前目录作为主目录。"
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "背景"
+
+#: src/layer.c:122 src/mainwindow.c:5931
+msgid "(Modified)"
+msgstr "(已修改)"
+
+#: src/layer.c:123 src/mainwindow.c:5932
+msgid "Untitled"
+msgstr "无标题"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "您真的要删除图层 %i (%s) 吗？"
+
+#: src/layer.c:380
+msgid ""
+"One or more of the layers contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr "一个或更多的图层包含未保存的修改，您确定放弃这些修改吗？"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "取消操作"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "放弃修改"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d 层无法成功加载"
+
+#: src/layer.c:826
+msgid ""
+"One or more of the image layers has not been saved.  You must save each "
+"image individually before saving the layers text file in order to load this "
+"composite image in the future."
+msgstr ""
+"一个或多个图层未保存。您必须在保存图层文本文件之前单独地保存每个图像， 以便后"
+"面载入这个合成图像。"
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "您真的要删除全部的图层吗？"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "您不可以再添加更多图层。"
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "新建图层"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "提升"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "降低"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "复制图层"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "图层居中"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "删除图层"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "关闭图层窗口"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "图层名称"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "位置"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "透明色"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "在主窗口中显示全部图层"
+
+#: src/mainwindow.c:67 src/otherwindow.c:844 src/otherwindow.c:2756
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "图像"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1613
+#: src/otherwindow.c:2302
+msgid "RGB"
+msgstr ""
+
+#: src/mainwindow.c:69 src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "sRGB"
+msgstr ""
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "没有未使用的颜色可移除！"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "调色板不包含 RGB 值相同的两种颜色"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid ""
+"The palette contains %i colours that have identical RGB values.  Do you "
+"really want to merge them into one index and realign the canvas?"
+msgstr ""
+"调色板包含%i种 RGB 值相同的颜色。您真的要将它们合并到一个索引并且重新对齐画布"
+"吗？"
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "已索引"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid ""
+"You are trying to save an %s image to an %s file which is not possible.  I "
+"would suggest you save with a PNG extension."
+msgstr ""
+"您正试图将图像%s保存到文件%s，这是无法实现的。我建议您将其保存为 PNG 格式文"
+"件。"
+
+#: src/mainwindow.c:500
+#, c-format
+msgid ""
+"You are trying to save an %s file with a palette of more than %d colours.  "
+"Either use another format or reduce the palette to %d colours."
+msgstr ""
+"您正试图保存的文件%s所用调色板的颜色数多于%d种。请使用另一种格式或将调色板颜"
+"色数减少为%d种。"
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "无法载入剪贴板"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "无法保存剪贴板"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr "放大"
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr "缩小"
+
+#: src/mainwindow.c:779
+#, no-c-format
+msgid "10% zoom"
+msgstr "缩放 10%"
+
+#: src/mainwindow.c:781
+#, no-c-format
+msgid "25% zoom"
+msgstr "缩放 25%"
+
+#: src/mainwindow.c:783
+#, no-c-format
+msgid "50% zoom"
+msgstr "缩放 50%"
+
+#: src/mainwindow.c:785
+#, no-c-format
+msgid "100% zoom"
+msgstr "缩放 100%"
+
+#: src/mainwindow.c:787
+#, no-c-format
+msgid "400% zoom"
+msgstr "缩放 400%"
+
+#: src/mainwindow.c:789
+#, no-c-format
+msgid "600% zoom"
+msgstr "缩放 600%"
+
+#: src/mainwindow.c:791
+#, no-c-format
+msgid "800% zoom"
+msgstr "缩放 800%"
+
+#: src/mainwindow.c:793
+#, no-c-format
+msgid "1000% zoom"
+msgstr "缩放 1000%"
+
+#: src/mainwindow.c:795
+#, no-c-format
+msgid "1200% zoom"
+msgstr "缩放 1200%"
+
+#: src/mainwindow.c:797
+#, no-c-format
+msgid "1600% zoom"
+msgstr "缩放 1600%"
+
+#: src/mainwindow.c:799
+#, no-c-format
+msgid "2000% zoom"
+msgstr "缩放 2000%"
+
+#: src/mainwindow.c:801
+#, no-c-format
+msgid "4000% zoom"
+msgstr "缩放 4000%"
+
+#: src/mainwindow.c:803
+#, no-c-format
+msgid "8000% zoom"
+msgstr "缩放 8000%"
+
+#: src/mainwindow.c:805
+#, no-c-format
+msgid "10% opacity"
+msgstr "不透明度 10%"
+
+#: src/mainwindow.c:807
+#, no-c-format
+msgid "20% opacity"
+msgstr "不透明度 20%"
+
+#: src/mainwindow.c:809
+#, no-c-format
+msgid "30% opacity"
+msgstr "不透明度 30%"
+
+#: src/mainwindow.c:811
+#, no-c-format
+msgid "40% opacity"
+msgstr "不透明度 40%"
+
+#: src/mainwindow.c:813
+#, no-c-format
+msgid "50% opacity"
+msgstr "不透明度 50%"
+
+#: src/mainwindow.c:815
+#, no-c-format
+msgid "60% opacity"
+msgstr "不透明度 60%"
+
+#: src/mainwindow.c:817
+#, no-c-format
+msgid "70% opacity"
+msgstr "不透明度 70%"
+
+#: src/mainwindow.c:819
+#, no-c-format
+msgid "80% opacity"
+msgstr "不透明度 80%"
+
+#: src/mainwindow.c:821
+#, no-c-format
+msgid "90% opacity"
+msgstr "不透明度 90%"
+
+#: src/mainwindow.c:823
+#, no-c-format
+msgid "100% opacity"
+msgstr "不透明度 100%"
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr "增加不透明度"
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr "降低不透明度"
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr "绘制开口箭头"
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr "绘制闭合箭头"
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr "上一个颜色 A"
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr "下一个颜色 A"
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr "上一个颜色 B"
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr "下一个颜色 B"
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr "上一个图案"
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr "下一个图案"
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr "更大的画笔"
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr "更小的画笔"
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr "视图窗口 - 放大"
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr "视图窗口 - 缩小"
+
+#: src/mainwindow.c:1027
+msgid ""
+"This canvas/palette contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr "此画布/调色板包含未保存的修改。您确定放弃这些修改吗？"
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "您确定要退出吗？"
+
+#: src/mainwindow.c:3754
+msgid "Empty string or broken quoting"
+msgstr "空字符串或引号错误"
+
+#: src/mainwindow.c:3755
+msgid "Script must begin with a command"
+msgstr "脚本必须以命令开头"
+
+#: src/mainwindow.c:3756
+msgid "Script nesting limit exceeded"
+msgstr "超出脚本嵌套限制"
+
+#: src/mainwindow.c:3765
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "“%s”不匹配任何项目"
+
+#: src/mainwindow.c:3767
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "“%s”匹配的项目不可通过脚本操作"
+
+#: src/mainwindow.c:3769
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "“%s”匹配的项目已被禁用"
+
+#: src/mainwindow.c:3788
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "“%s”的值不适合该项目"
+
+#: src/mainwindow.c:3969
+msgid "Script"
+msgstr "脚本"
+
+#: src/mainwindow.c:3982 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "动作"
+
+#: src/mainwindow.c:3991 src/spawn.c:666
+msgid "Execute"
+msgstr "运行"
+
+#: src/mainwindow.c:4045
+msgid "Unable to load script"
+msgstr "无法加载脚本"
+
+#: src/mainwindow.c:5182
+msgid "/_File"
+msgstr "/文件(_F)"
+
+#: src/mainwindow.c:5184
+msgid "//New"
+msgstr "//新建"
+
+#: src/mainwindow.c:5186
+msgid "//Open ..."
+msgstr "//打开…"
+
+#: src/mainwindow.c:5188 src/mainwindow.c:5669
+msgid "//Save"
+msgstr "//保存"
+
+#: src/mainwindow.c:5190 src/mainwindow.c:5549 src/mainwindow.c:5627
+#: src/mainwindow.c:5671
+msgid "//Save As ..."
+msgstr "//另存为…"
+
+#: src/mainwindow.c:5192
+msgid "//Export Undo Images ..."
+msgstr "//导出还原图像…"
+
+#: src/mainwindow.c:5194
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//导出还原图像（反向）…"
+
+#: src/mainwindow.c:5196
+msgid "//Export ASCII Art ..."
+msgstr "//导出 ASCII 图案…"
+
+#: src/mainwindow.c:5198
+msgid "//Export Animated GIF ..."
+msgstr "//导出 GIF 动画…"
+
+#: src/mainwindow.c:5201
+msgid "//Actions"
+msgstr "//动作"
+
+#: src/mainwindow.c:5235 src/mainwindow.c:5488
+msgid "///Configure"
+msgstr "///配置"
+
+#: src/mainwindow.c:5290
+msgid "//Quit"
+msgstr "//退出"
+
+#: src/mainwindow.c:5293
+msgid "/_Edit"
+msgstr "/编辑(_E)"
+
+#: src/mainwindow.c:5295
+msgid "//Undo"
+msgstr "//撤消"
+
+#: src/mainwindow.c:5297
+msgid "//Redo"
+msgstr "//重做"
+
+#: src/mainwindow.c:5300
+msgid "//Cut"
+msgstr "//剪切"
+
+#: src/mainwindow.c:5302
+msgid "//Copy"
+msgstr "//复制"
+
+#: src/mainwindow.c:5304
+msgid "//Copy To Palette"
+msgstr "//复制到调色板"
+
+#: src/mainwindow.c:5306
+msgid "//Paste To Centre"
+msgstr "//粘贴到中心"
+
+#: src/mainwindow.c:5308
+msgid "//Paste To New Layer"
+msgstr "//粘贴到新图层"
+
+#: src/mainwindow.c:5310
+msgid "//Paste"
+msgstr "//粘贴"
+
+#: src/mainwindow.c:5312
+msgid "//Paste Text"
+msgstr "//粘贴文本"
+
+#: src/mainwindow.c:5318
+msgid "//Paste Text (FreeType)"
+msgstr "//粘贴文本 (FreeType)"
+
+#: src/mainwindow.c:5321
+msgid "//Paste Palette"
+msgstr "//粘贴调色板"
+
+#: src/mainwindow.c:5323
+msgid "//Load Clipboard"
+msgstr "//载入剪贴板"
+
+#: src/mainwindow.c:5350
+msgid "//Save Clipboard"
+msgstr "//保存剪贴板"
+
+#: src/mainwindow.c:5377
+msgid "//Import Clipboard from System"
+msgstr "//从系统导入剪贴板"
+
+#: src/mainwindow.c:5378
+msgid "//Export Clipboard to System"
+msgstr "//导出剪贴板到系统"
+
+#: src/mainwindow.c:5381
+msgid "//Choose Pattern ..."
+msgstr "//选取图案…"
+
+#: src/mainwindow.c:5383
+msgid "//Choose Brush ..."
+msgstr "//选取笔刷…"
+
+#: src/mainwindow.c:5385
+msgid "//Choose Colour ..."
+msgstr "//选择颜色 ..."
+
+#: src/mainwindow.c:5392
+msgid "/_View"
+msgstr "/查看(_V)"
+
+#: src/mainwindow.c:5394
+msgid "//Show Main Toolbar"
+msgstr "//显示主工具栏"
+
+#: src/mainwindow.c:5396
+msgid "//Show Tools Toolbar"
+msgstr "//显示工具工具栏"
+
+#: src/mainwindow.c:5399
+msgid "//Show Settings Toolbar"
+msgstr "//显示设置工具栏"
+
+#: src/mainwindow.c:5402
+msgid "//Show Dock"
+msgstr "//显示停靠"
+
+#: src/mainwindow.c:5404
+msgid "//Show Palette"
+msgstr "//显示调色板"
+
+#: src/mainwindow.c:5406
+msgid "//Show Status Bar"
+msgstr "//显示状态栏"
+
+#: src/mainwindow.c:5409
+msgid "//Toggle Image View"
+msgstr "//切换为图像查看"
+
+#: src/mainwindow.c:5413
+msgid "//Centralize Image"
+msgstr "//图像居中"
+
+#: src/mainwindow.c:5414
+msgid "//Show Zoom Grid"
+msgstr "//显示缩放格线"
+
+#: src/mainwindow.c:5415
+msgid "//Snap To Tile Grid"
+msgstr "//对齐到图块网格"
+
+#: src/mainwindow.c:5417
+msgid "//Configure Grid ..."
+msgstr "//配置网格…"
+
+#: src/mainwindow.c:5418
+msgid "//Tracing Image ..."
+msgstr "//描摹图像…"
+
+#: src/mainwindow.c:5421
+msgid "//View Window"
+msgstr "//查看窗口"
+
+#: src/mainwindow.c:5423
+msgid "//Horizontal Split"
+msgstr "//水平分隔"
+
+#: src/mainwindow.c:5425
+msgid "//Focus View Window"
+msgstr "//同步查看窗口"
+
+#: src/mainwindow.c:5427
+msgid "//Pan Window"
+msgstr "//全景窗口"
+
+#: src/mainwindow.c:5430
+msgid "//Layers Window"
+msgstr "//图层窗口"
+
+#: src/mainwindow.c:5433
+msgid "/_Image"
+msgstr "/图像(_I)"
+
+#: src/mainwindow.c:5436
+msgid "//Convert To RGB"
+msgstr "//转换到 RGB"
+
+#: src/mainwindow.c:5438
+msgid "//Convert To Indexed ..."
+msgstr "//转换到索引值…"
+
+#: src/mainwindow.c:5441
+msgid "//Scale Canvas ..."
+msgstr "//伸缩画布…"
+
+#: src/mainwindow.c:5443
+msgid "//Resize Canvas ..."
+msgstr "//调整画布大小…"
+
+#: src/mainwindow.c:5445
+msgid "//Crop"
+msgstr "//裁切"
+
+#: src/mainwindow.c:5448 src/mainwindow.c:5517
+msgid "//Flip Vertically"
+msgstr "//垂直翻转"
+
+#: src/mainwindow.c:5449 src/mainwindow.c:5519
+msgid "//Flip Horizontally"
+msgstr "//水平翻转"
+
+#: src/mainwindow.c:5452 src/mainwindow.c:5521
+msgid "//Rotate Clockwise"
+msgstr "//顺时针旋转"
+
+#: src/mainwindow.c:5453 src/mainwindow.c:5523
+msgid "//Rotate Anti-Clockwise"
+msgstr "//逆时针旋转"
+
+#: src/mainwindow.c:5454
+msgid "//Free Rotate ..."
+msgstr "//自由旋转…"
+
+#: src/mainwindow.c:5455
+msgid "//Skew ..."
+msgstr "//倾斜…"
+
+#: src/mainwindow.c:5458
+msgid "//Segment ..."
+msgstr "//分割 ..."
+
+#: src/mainwindow.c:5462
+msgid "//Script ..."
+msgstr "//脚本 ..."
+
+#: src/mainwindow.c:5464
+msgid "//Scripts"
+msgstr "//脚本"
+
+#: src/mainwindow.c:5491
+msgid "//Information ..."
+msgstr "//信息…"
+
+#: src/mainwindow.c:5494
+msgid "//Preferences ..."
+msgstr "//首选项…"
+
+#: src/mainwindow.c:5497
+msgid "/_Selection"
+msgstr "/选择(_S)"
+
+#: src/mainwindow.c:5499
+msgid "//Select All"
+msgstr "//全选"
+
+#: src/mainwindow.c:5501
+msgid "//Select None (Esc)"
+msgstr "//全部不选(Esc)"
+
+#: src/mainwindow.c:5503
+msgid "//Lasso Selection"
+msgstr "//套索选择"
+
+#: src/mainwindow.c:5505
+msgid "//Lasso Selection Cut"
+msgstr "//剪切套索选择区"
+
+#: src/mainwindow.c:5508
+msgid "//Outline Selection"
+msgstr "//描边选择"
+
+#: src/mainwindow.c:5510
+msgid "//Fill Selection"
+msgstr "//填充选择"
+
+#: src/mainwindow.c:5512
+msgid "//Outline Ellipse"
+msgstr "//描边椭圆"
+
+#: src/mainwindow.c:5514
+msgid "//Fill Ellipse"
+msgstr "//填充椭圆"
+
+#: src/mainwindow.c:5526
+msgid "//Horizontal Ramp"
+msgstr "//水平渐变"
+
+#: src/mainwindow.c:5528
+msgid "//Vertical Ramp"
+msgstr "//垂直渐变"
+
+#: src/mainwindow.c:5531
+msgid "//Alpha Blend A,B"
+msgstr "//透明混色 A，B"
+
+#: src/mainwindow.c:5533
+msgid "//Move Alpha to Mask"
+msgstr "//移动透明到遮罩"
+
+#: src/mainwindow.c:5535
+msgid "//Mask Colour A,B"
+msgstr "//遮罩颜色 A，B"
+
+#: src/mainwindow.c:5537
+msgid "//Unmask Colour A,B"
+msgstr "//取消遮罩颜色 A，B"
+
+#: src/mainwindow.c:5539
+msgid "//Mask All Colours"
+msgstr "//遮罩所有颜色"
+
+#: src/mainwindow.c:5541
+msgid "//Clear Mask"
+msgstr "//清除遮罩"
+
+#: src/mainwindow.c:5544
+msgid "/_Palette"
+msgstr "/调色板(_P)"
+
+#: src/mainwindow.c:5548 src/mainwindow.c:5626
+msgid "//Load ..."
+msgstr "//载入…"
+
+#: src/mainwindow.c:5550
+msgid "//Load Default"
+msgstr "//载入默认调色板"
+
+#: src/mainwindow.c:5552
+msgid "//Mask All"
+msgstr "//全部遮罩"
+
+#: src/mainwindow.c:5553
+msgid "//Mask None"
+msgstr "//无遮罩"
+
+#: src/mainwindow.c:5555
+msgid "//Swap A & B"
+msgstr "//交换 A 和 B"
+
+#: src/mainwindow.c:5557
+msgid "//Edit Colour A & B ..."
+msgstr "//编辑 A 和 B 的颜色…"
+
+#: src/mainwindow.c:5559
+msgid "//Dither A"
+msgstr "//抖动 A"
+
+#: src/mainwindow.c:5561
+msgid "//Palette Editor ..."
+msgstr "//调色板编辑器…"
+
+#: src/mainwindow.c:5563
+msgid "//Set Palette Size ..."
+msgstr "//设置调色板大小…"
+
+#: src/mainwindow.c:5564
+msgid "//Merge Duplicate Colours"
+msgstr "//合并重复的颜色"
+
+#: src/mainwindow.c:5566
+msgid "//Remove Unused Colours"
+msgstr "//移除未使用的颜色"
+
+#: src/mainwindow.c:5569
+msgid "//Create Quantized ..."
+msgstr "//建立量化…"
+
+#: src/mainwindow.c:5572
+msgid "//Sort Colours ..."
+msgstr "//颜色排序…"
+
+#: src/mainwindow.c:5573
+msgid "//Palette Shifter ..."
+msgstr "//调色板变换…"
+
+#: src/mainwindow.c:5574
+msgid "//Pick Gradient ..."
+msgstr "//选取渐变 ..."
+
+#: src/mainwindow.c:5576
+msgid "/Effe_cts"
+msgstr "/效果(_C)"
+
+#: src/mainwindow.c:5578
+msgid "//Transform Colour ..."
+msgstr "//变换颜色…"
+
+#: src/mainwindow.c:5580
+msgid "//Invert"
+msgstr "//反向"
+
+#: src/mainwindow.c:5582
+msgid "//Greyscale"
+msgstr "//灰阶"
+
+#: src/mainwindow.c:5584
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//灰度处理（伽玛修正）"
+
+#: src/mainwindow.c:5586
+msgid "//Normalize"
+msgstr "//归一化"
+
+#: src/mainwindow.c:5587 src/mainwindow.c:5658
+msgid "//Threshold ..."
+msgstr "//阈值…"
+
+#: src/mainwindow.c:5588
+msgid "//Map ..."
+msgstr "//映射 ..."
+
+#: src/mainwindow.c:5590
+msgid "//Isometric Transformation"
+msgstr "//等量变换"
+
+#: src/mainwindow.c:5592
+msgid "///Left Side Down"
+msgstr "///左侧向下"
+
+#: src/mainwindow.c:5593
+msgid "///Right Side Down"
+msgstr "///右侧向下"
+
+#: src/mainwindow.c:5594
+msgid "///Top Side Right"
+msgstr "///顶端向右"
+
+#: src/mainwindow.c:5595
+msgid "///Bottom Side Right"
+msgstr "///底侧向右"
+
+#: src/mainwindow.c:5598
+msgid "//Edge Detect ..."
+msgstr "//边缘检测…"
+
+#: src/mainwindow.c:5600
+msgid "//Difference of Gaussians ..."
+msgstr "//高斯差异…"
+
+#: src/mainwindow.c:5602
+msgid "//Sharpen ..."
+msgstr "//锐化…"
+
+#: src/mainwindow.c:5604
+msgid "//Unsharp Mask ..."
+msgstr "//钝化遮罩…"
+
+#: src/mainwindow.c:5606
+msgid "//Soften ..."
+msgstr "//柔化…"
+
+#: src/mainwindow.c:5608
+msgid "//Gaussian Blur ..."
+msgstr "//高斯模糊…"
+
+#: src/mainwindow.c:5610
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Kuwahara-Nagao 模糊…"
+
+#: src/mainwindow.c:5612
+msgid "//Emboss"
+msgstr "//浮雕"
+
+#: src/mainwindow.c:5614
+msgid "//Dilate"
+msgstr "//膨胀"
+
+#: src/mainwindow.c:5616
+msgid "//Erode"
+msgstr "//腐蚀"
+
+#: src/mainwindow.c:5619
+msgid "///Solid Noise ..."
+msgstr "///固态噪点 ..."
+
+#: src/mainwindow.c:5620
+msgid "///Bacteria ..."
+msgstr "///菌化…"
+
+#: src/mainwindow.c:5623
+msgid "/Cha_nnels"
+msgstr "/通道(_N)"
+
+#: src/mainwindow.c:5625
+msgid "//New ..."
+msgstr "//新建…"
+
+#: src/mainwindow.c:5628
+msgid "//Delete ..."
+msgstr "//删除…"
+
+#: src/mainwindow.c:5632
+msgid "//Edit Image"
+msgstr "//编辑图像"
+
+#: src/mainwindow.c:5635
+msgid "//Edit Alpha"
+msgstr "//编辑透明"
+
+#: src/mainwindow.c:5638
+msgid "//Edit Selection"
+msgstr "//编辑选择"
+
+#: src/mainwindow.c:5641
+msgid "//Edit Mask"
+msgstr "//编辑遮罩"
+
+#: src/mainwindow.c:5645
+msgid "//Hide Image"
+msgstr "//隐藏图像"
+
+#: src/mainwindow.c:5648
+msgid "//Disable Alpha"
+msgstr "//停用透明"
+
+#: src/mainwindow.c:5651
+msgid "//Disable Selection"
+msgstr "//停用选择"
+
+#: src/mainwindow.c:5654
+msgid "//Disable Mask"
+msgstr "//停用遮罩"
+
+#: src/mainwindow.c:5657
+msgid "//Couple RGBA Operations"
+msgstr "//结合 RGBA 操作"
+
+#: src/mainwindow.c:5659
+msgid "//Unassociate Alpha"
+msgstr "//解除关联透明"
+
+#: src/mainwindow.c:5663
+msgid "//View Alpha as an Overlay"
+msgstr "//将透明作为外罩查看"
+
+#: src/mainwindow.c:5664
+msgid "//Configure Overlays ..."
+msgstr "//配置外罩…"
+
+#: src/mainwindow.c:5666
+msgid "/_Layers"
+msgstr "/图层(_L)"
+
+#: src/mainwindow.c:5668
+msgid "//New Layer"
+msgstr "//新建图层"
+
+#: src/mainwindow.c:5672
+msgid "//Save Composite Image ..."
+msgstr "//保存合成图像…"
+
+#: src/mainwindow.c:5673
+msgid "//Composite to New Layer"
+msgstr "//合并到新图层"
+
+#: src/mainwindow.c:5674
+msgid "//Remove All Layers"
+msgstr "//移除所有图层"
+
+#: src/mainwindow.c:5676
+msgid "//Configure Animation ..."
+msgstr "//配置动画…"
+
+#: src/mainwindow.c:5677
+msgid "//Preview Animation ..."
+msgstr "//预览动画…"
+
+#: src/mainwindow.c:5678
+msgid "//Set Key Frame ..."
+msgstr "//设置关键帧…"
+
+#: src/mainwindow.c:5679
+msgid "//Remove All Key Frames ..."
+msgstr "//移除所有关键帧…"
+
+#: src/mainwindow.c:5681
+msgid "/More..."
+msgstr "/更多…"
+
+#: src/mainwindow.c:5683
+msgid "/_Help"
+msgstr "/帮助(_H)"
+
+#: src/mainwindow.c:5684
+msgid "//Documentation"
+msgstr "//文件"
+
+#: src/mainwindow.c:5686
+msgid "//About"
+msgstr "//关于"
+
+#: src/mainwindow.c:5689
+msgid "//Keyboard Shortcuts ..."
+msgstr "//键盘快捷键 ..."
+
+#: src/mainwindow.c:5690
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//重新绑定快捷键"
+
+#: src/memory.c:2800
+msgid "Quantize Pass 1"
+msgstr "量化,第 1 遍"
+
+#: src/memory.c:2854
+msgid "Quantize Pass 2"
+msgstr "量化,第 2 遍"
+
+#: src/memory.c:3073 src/memory.c:3458
+msgid "Converting to Indexed Palette"
+msgstr "转换到索引过的调色板"
+
+#: src/memory.c:5135 src/otherwindow.c:540
+msgid "Bacteria Effect"
+msgstr "菌化效果"
+
+#: src/memory.c:5170
+msgid "Rotating"
+msgstr "旋转"
+
+#: src/memory.c:5511
+msgid "Free Rotation"
+msgstr "自由旋转"
+
+#: src/memory.c:6096
+msgid "Scaling Image"
+msgstr "伸缩图像"
+
+#: src/memory.c:7560
+msgid "Counting Unique RGB Pixels"
+msgstr "计算唯一 RGB 像素"
+
+#: src/memory.c:7608
+msgid "Applying Effect"
+msgstr "应用效果"
+
+#: src/memory.c:8792
+msgid "Kuwahara-Nagao Filter"
+msgstr "Kuwahara-Nagao 过滤"
+
+#: src/memory.c:10456 src/otherwindow.c:2665
+msgid "Skew"
+msgstr "倾斜"
+
+#: src/memory.c:10630
+msgid "Segmentation Pass 1"
+msgstr "分割,第 1 遍"
+
+#: src/memory.c:10757
+msgid "Segmentation Pass 2"
+msgstr "分割,第 2 遍"
+
+#: src/memory.c:11019 src/otherwindow.c:3156
+msgid "Solid Noise"
+msgstr "固态噪点"
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "请稍等…"
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "停止"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr "已禁用"
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "滤色"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr "窗口"
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr "输入"
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr "设备:"
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr "模式:"
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr "轴"
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr ""
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr ""
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr "压力:"
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr "X 倾斜:"
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr "Y 倾斜:"
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr "滚轮:"
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr "无"
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "24 位 RGB"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3179
+msgid "Greyscale"
+msgstr "灰度"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "索引过的调色板"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "从剪贴板"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "抓取屏幕快照"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "新建图像"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3164
+msgid "Colours"
+msgstr "颜色"
+
+#: src/otherwindow.c:409
+msgid "Pattern Chooser"
+msgstr "图案选择器"
+
+#: src/otherwindow.c:497
+msgid "Set Palette Size"
+msgstr "设置调色板大小"
+
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:870
+#: src/otherwindow.c:2538 src/otherwindow.c:2776 src/otherwindow.c:2939
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "应用"
+
+#: src/otherwindow.c:573
+msgid "Luminance"
+msgstr "亮度"
+
+#: src/otherwindow.c:573 src/otherwindow.c:814
+msgid "Brightness"
+msgstr "亮度"
+
+#: src/otherwindow.c:574
+msgid "Distance to A"
+msgstr "到 A 的距离"
+
+#: src/otherwindow.c:575
+msgid "Projection to A->B"
+msgstr "A->B 投影"
+
+#: src/otherwindow.c:576
+msgid "Frequency"
+msgstr "频率"
+
+#: src/otherwindow.c:580
+msgid "Sort Palette Colours"
+msgstr "调色板颜色排序"
+
+#: src/otherwindow.c:582
+msgid "Start Index"
+msgstr "开始索引"
+
+#: src/otherwindow.c:583
+msgid "End Index"
+msgstr "结束索引"
+
+#: src/otherwindow.c:589
+msgid "Reverse Order"
+msgstr "反向排序"
+
+#: src/otherwindow.c:805
+msgid "Bitwise"
+msgstr "按位"
+
+#: src/otherwindow.c:805
+msgid "Truncated"
+msgstr "截断"
+
+#: src/otherwindow.c:805
+msgid "Rounded"
+msgstr "四舍五入"
+
+#: src/otherwindow.c:809 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "变换颜色"
+
+#: src/otherwindow.c:812
+msgid "Gamma"
+msgstr "伽玛"
+
+#: src/otherwindow.c:816
+msgid "Contrast"
+msgstr "对比"
+
+#: src/otherwindow.c:822 src/otherwindow.c:1674
+msgid "Posterize"
+msgstr "色调分离"
+
+#: src/otherwindow.c:831
+msgid "Show Detail"
+msgstr "显示明细"
+
+#: src/otherwindow.c:836
+msgid "Posterize type"
+msgstr "色调分离类型"
+
+#: src/otherwindow.c:857
+msgid "Auto-Preview"
+msgstr "自动预览"
+
+#: src/otherwindow.c:869
+msgid "Reset"
+msgstr "重置"
+
+#: src/otherwindow.c:931
+msgid "New geometry is the same as now - nothing to do."
+msgstr "新坐标位置与现在相同 - 无变化。"
+
+#: src/otherwindow.c:980
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "操作系统无法为此操作分配内存。"
+
+#: src/otherwindow.c:982
+msgid ""
+"You have not allocated enough memory in the Preferences window for this "
+"operation."
+msgstr "您未在首选项窗口中为此项操作分配足够的内存。"
+
+#: src/otherwindow.c:993 src/otherwindow.c:2495
+msgid "Mirror"
+msgstr "镜像"
+
+#: src/otherwindow.c:993 src/otherwindow.c:994
+msgid "Tile"
+msgstr "平铺效果"
+
+#: src/otherwindow.c:993
+msgid "Void"
+msgstr "空"
+
+#: src/otherwindow.c:994 src/shifter.c:283
+msgid "Clear"
+msgstr "清除"
+
+#: src/otherwindow.c:994
+msgid "Mirror tile"
+msgstr "镜像平铺效果"
+
+#: src/otherwindow.c:996
+msgid "Nearest Neighbour"
+msgstr "最近的邻居"
+
+#: src/otherwindow.c:997
+msgid "Bilinear / Area Mapping"
+msgstr "双线性/区域映射"
+
+#: src/otherwindow.c:998
+msgid "Bicubic"
+msgstr "双立体"
+
+#: src/otherwindow.c:999
+msgid "Bicubic edged"
+msgstr "双立体边缘化"
+
+#: src/otherwindow.c:1000
+msgid "Bicubic better"
+msgstr "双立体优化"
+
+#: src/otherwindow.c:1001
+msgid "Bicubic sharper"
+msgstr "双立体锐化"
+
+#: src/otherwindow.c:1002
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+#: src/otherwindow.c:1008
+msgid "Scale Canvas"
+msgstr "伸缩画布"
+
+#: src/otherwindow.c:1009
+msgid "Resize Canvas"
+msgstr "调整画布大小"
+
+#: src/otherwindow.c:1012
+msgid "Original      "
+msgstr "原值      "
+
+#: src/otherwindow.c:1013
+msgid "New"
+msgstr "新值"
+
+#: src/otherwindow.c:1014
+msgid "Width     "
+msgstr "宽       "
+
+#: src/otherwindow.c:1018
+msgid "Height    "
+msgstr "高       "
+
+#: src/otherwindow.c:1023 src/otherwindow.c:2514 src/otherwindow.c:2672
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr "偏移"
+
+#: src/otherwindow.c:1026 src/otherwindow.c:1615 src/viewer.c:1209
+msgid "Centre"
+msgstr "居中"
+
+#: src/otherwindow.c:1033 src/otherwindow.c:1052
+msgid "Fix Aspect Ratio"
+msgstr "修复高宽比"
+
+#: src/otherwindow.c:1039 src/otherwindow.c:2070 src/toolbar.c:312
+msgid "Settings"
+msgstr "配置"
+
+#: src/otherwindow.c:1046
+msgid "Sharper image reduction"
+msgstr "锐化缩小图像"
+
+#: src/otherwindow.c:1047
+msgid "Boundary extension"
+msgstr "边界扩展"
+
+#: src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "HSV"
+msgstr ""
+
+#: src/otherwindow.c:1614
+msgid "Highlight"
+msgstr "高亮"
+
+#: src/otherwindow.c:1615
+msgid "Limit"
+msgstr "限制"
+
+#: src/otherwindow.c:1616
+msgid "Sphere"
+msgstr "球体"
+
+#: src/otherwindow.c:1616 src/otherwindow.c:2670
+msgid "Angle"
+msgstr "角度"
+
+#: src/otherwindow.c:1616
+msgid "Cube"
+msgstr "立方体"
+
+#: src/otherwindow.c:1617
+msgid "Opaque"
+msgstr "不透明"
+
+#: src/otherwindow.c:1617
+msgid "Border"
+msgstr "分界"
+
+#: src/otherwindow.c:1618
+msgid "Transparent"
+msgstr "透明"
+
+#: src/otherwindow.c:1618
+msgid "Tile "
+msgstr "平铺 "
+
+#: src/otherwindow.c:1618
+msgid "Segment"
+msgstr "分段"
+
+#: src/otherwindow.c:1656
+msgid "Scale"
+msgstr "缩放"
+
+#: src/otherwindow.c:1657 src/otherwindow.c:3059
+msgid "From"
+msgstr "从"
+
+#: src/otherwindow.c:1659 src/otherwindow.c:3061
+msgid "To"
+msgstr "到"
+
+#: src/otherwindow.c:1699
+msgid "Range"
+msgstr "范围"
+
+#: src/otherwindow.c:1702
+msgid "Inverse"
+msgstr "反向"
+
+#: src/otherwindow.c:1710
+msgid "Smart grid"
+msgstr "智能网格"
+
+#: src/otherwindow.c:1712
+msgid "Tile grid"
+msgstr "平铺网格"
+
+#: src/otherwindow.c:1714
+msgid "Minimum grid zoom"
+msgstr "最小格线缩放"
+
+#: src/otherwindow.c:1717
+msgid "Tile width"
+msgstr "平铺宽"
+
+#: src/otherwindow.c:1720
+msgid "Tile height"
+msgstr "平铺高"
+
+#: src/otherwindow.c:1744
+msgid "Palette Editor"
+msgstr "调色板编辑器"
+
+#: src/otherwindow.c:1763
+msgid "Configure Overlays"
+msgstr "配置外罩"
+
+#: src/otherwindow.c:1782
+msgid "Colour Editor"
+msgstr "颜色编辑器"
+
+#: src/otherwindow.c:1818 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "颜色选择模式"
+
+#: src/otherwindow.c:1843
+msgid "Configure Grid"
+msgstr "配置网格"
+
+#: src/otherwindow.c:2045
+msgid "Exact Conversion"
+msgstr "精确转换"
+
+#: src/otherwindow.c:2045
+msgid "Use Current Palette"
+msgstr "使用当前调色板"
+
+#: src/otherwindow.c:2046
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN 量化（慢但质量更好）"
+
+#: src/otherwindow.c:2047
+msgid "Wu Quantize (fast)"
+msgstr "Wu 量化（快速）"
+
+#: src/otherwindow.c:2048
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "最大 - 最小量化（适合小调色盘和抖动）"
+
+#: src/otherwindow.c:2049 src/otherwindow.c:2495 src/otherwindow.c:2756
+#: src/png.c:2794 src/prefs.c:377
+msgid "None"
+msgstr "无"
+
+#: src/otherwindow.c:2049
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+#: src/otherwindow.c:2049
+msgid "Stucki"
+msgstr ""
+
+#: src/otherwindow.c:2052
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg（快速）"
+
+#: src/otherwindow.c:2052
+msgid "Dithered (effect)"
+msgstr "抖动（效果）"
+
+#: src/otherwindow.c:2053
+msgid "Scattered (effect)"
+msgstr "分散（效果）"
+
+#: src/otherwindow.c:2054
+msgid "Gamut"
+msgstr "色域"
+
+#: src/otherwindow.c:2054
+msgid "Weakly"
+msgstr "弱化"
+
+#: src/otherwindow.c:2054
+msgid "Strongly"
+msgstr "强化"
+
+#: src/otherwindow.c:2055
+msgid "Off"
+msgstr "关闭"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Sum"
+msgstr "单独/总和"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Split"
+msgstr "单独/分割"
+
+#: src/otherwindow.c:2056
+msgid "Length/Sum"
+msgstr "长度/总和"
+
+#: src/otherwindow.c:2056
+msgid "Length/Split"
+msgstr "长度/分割"
+
+#: src/otherwindow.c:2057
+msgid "Largest (Linf)"
+msgstr "最大（Linf）"
+
+#: src/otherwindow.c:2057
+msgid "Sum (L1)"
+msgstr "总和（L1）"
+
+#: src/otherwindow.c:2057
+msgid "Euclidean (L2)"
+msgstr "欧几里德（L2）"
+
+#: src/otherwindow.c:2061
+msgid "Create Quantized"
+msgstr "建立量化"
+
+#: src/otherwindow.c:2062
+msgid "Convert To Indexed"
+msgstr "转换到索引"
+
+#: src/otherwindow.c:2065
+msgid "Indexed Colours To Use"
+msgstr "所使用的索引颜色"
+
+#: src/otherwindow.c:2078
+msgid "Truncate palette"
+msgstr "缩短调色板"
+
+#: src/otherwindow.c:2079
+msgid "Diameter based weighting"
+msgstr "基于直径的称量"
+
+#: src/otherwindow.c:2084
+msgid "Dither"
+msgstr "抖动"
+
+#: src/otherwindow.c:2087 src/otherwindow.c:2584 src/otherwindow.c:2928
+msgid "Colour space"
+msgstr "色彩空间"
+
+#: src/otherwindow.c:2088 src/otherwindow.c:2929
+msgid "Difference measure"
+msgstr "差异度测量"
+
+#: src/otherwindow.c:2089
+msgid "Reduce colour bleed"
+msgstr "减少渗色"
+
+#: src/otherwindow.c:2090
+msgid "Serpentine scan"
+msgstr "蛇形扫描"
+
+#: src/otherwindow.c:2092
+msgid "Error propagation, %"
+msgstr "误差传播，%"
+
+#: src/otherwindow.c:2093
+msgid "Selective error propagation"
+msgstr "选择性误差传播"
+
+#: src/otherwindow.c:2097
+msgid "Full error precision"
+msgstr "全误差精度"
+
+#: src/otherwindow.c:2302
+msgid "Backward HSV"
+msgstr "HSV 反向"
+
+#: src/otherwindow.c:2303 src/otherwindow.c:2326
+msgid "Constant"
+msgstr "常量"
+
+#: src/otherwindow.c:2307
+msgid "Edit Gradient"
+msgstr "编辑渐变"
+
+#: src/otherwindow.c:2329
+msgid "Points:"
+msgstr "点:"
+
+#: src/otherwindow.c:2493
+msgid "Linear"
+msgstr "线性的"
+
+#: src/otherwindow.c:2493 src/otherwindow.c:2703
+msgid "Bilinear"
+msgstr "双线性"
+
+#: src/otherwindow.c:2493
+msgid "Radial"
+msgstr "放射状的"
+
+#: src/otherwindow.c:2494
+msgid "Square"
+msgstr "方形的"
+
+#: src/otherwindow.c:2494
+msgid "Angular"
+msgstr "有角的"
+
+#: src/otherwindow.c:2494
+msgid "Conical"
+msgstr "锥形的"
+
+#: src/otherwindow.c:2495
+msgid "Level "
+msgstr "级别 "
+
+#: src/otherwindow.c:2495
+msgid "Repeat"
+msgstr "重复"
+
+#: src/otherwindow.c:2496
+msgid "A to B"
+msgstr "A 到 B"
+
+#: src/otherwindow.c:2496
+msgid "A to B (RGB)"
+msgstr "A 到 B (RGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (sRGB)"
+msgstr "A 到 B (sRGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (HSV)"
+msgstr "A 到 B (HSV)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (backward HSV)"
+msgstr "A 到 B (反向HSV)"
+
+#: src/otherwindow.c:2498
+msgid "A only"
+msgstr "仅 A"
+
+#: src/otherwindow.c:2498 src/otherwindow.c:2500
+msgid "Custom"
+msgstr "自定义"
+
+#: src/otherwindow.c:2499
+msgid "Current to 0"
+msgstr "当前到 0"
+
+#: src/otherwindow.c:2499
+msgid "Current only"
+msgstr "仅当前"
+
+#: src/otherwindow.c:2504
+msgid "Configure Gradient"
+msgstr "设置渐变"
+
+#: src/otherwindow.c:2507 src/png.c:1001
+msgid "Channel"
+msgstr "通道"
+
+#: src/otherwindow.c:2512
+msgid "Length"
+msgstr "长度"
+
+#: src/otherwindow.c:2513
+msgid "Repeat length"
+msgstr "重复长度"
+
+#: src/otherwindow.c:2515
+msgid "Gradient type"
+msgstr "渐变类型"
+
+#: src/otherwindow.c:2516
+msgid "Extension type"
+msgstr "扩展类型"
+
+#: src/otherwindow.c:2517
+msgid "Distance type"
+msgstr "距离类型"
+
+#: src/otherwindow.c:2518
+msgid "Preview opacity"
+msgstr "预览不透明度"
+
+#: src/otherwindow.c:2527 src/otherwindow.c:2533 src/toolbar.c:309
+msgid "Reverse"
+msgstr "反向"
+
+#: src/otherwindow.c:2528 src/otherwindow.c:2534
+msgid "Edit Custom"
+msgstr "编辑自定义"
+
+#: src/otherwindow.c:2592
+msgid "Pick Gradient"
+msgstr "选取渐变"
+
+#: src/otherwindow.c:2668
+msgid "Horizontal "
+msgstr "水平 "
+
+#: src/otherwindow.c:2674
+msgid "At distance"
+msgstr "距离"
+
+#: src/otherwindow.c:2675
+msgid "Vertical"
+msgstr "垂直线"
+
+#: src/otherwindow.c:2756
+msgid "Unchanged"
+msgstr "未改变"
+
+#: src/otherwindow.c:2761
+msgid "Tracing Image"
+msgstr "描摹图像"
+
+#: src/otherwindow.c:2763 src/toolbar.c:315
+msgid "Source"
+msgstr "来源"
+
+#: src/otherwindow.c:2768
+msgid "Origin"
+msgstr "位移"
+
+#: src/otherwindow.c:2771
+msgid "Relative scale"
+msgstr "相对比例"
+
+#: src/otherwindow.c:2774
+msgid "Display"
+msgstr "显示"
+
+#: src/otherwindow.c:2926
+msgid "Segment Image"
+msgstr "分割图像"
+
+#: src/otherwindow.c:2931 src/toolbar.c:304
+msgid "Threshold"
+msgstr "阈值"
+
+#: src/otherwindow.c:2933
+msgid "Level"
+msgstr "水平的"
+
+#: src/otherwindow.c:2934
+msgid "Minimum size"
+msgstr "最小尺寸"
+
+#: src/otherwindow.c:3053
+msgid "Max"
+msgstr "最大"
+
+#: src/otherwindow.c:3053
+msgid "Min"
+msgstr "最小"
+
+#: src/otherwindow.c:3057
+msgid "Threshold Image"
+msgstr "阈值图像"
+
+#: src/otherwindow.c:3158
+msgid "Seed"
+msgstr "种子"
+
+#: src/otherwindow.c:3160
+msgid "X span"
+msgstr "X 跨度"
+
+#: src/otherwindow.c:3161
+msgid "Y span"
+msgstr "Y 跨度"
+
+#: src/otherwindow.c:3162
+msgid "Octaves"
+msgstr "倍频"
+
+#: src/png.c:620
+#, c-format
+msgid "Saving %s image"
+msgstr "保存图像 %s 中"
+
+#: src/png.c:620
+#, c-format
+msgid "Loading %s image"
+msgstr "加载 %s 图像中"
+
+#: src/png.c:998
+msgid "Layer"
+msgstr "图层"
+
+#: src/png.c:3577
+msgid "Lossless"
+msgstr "无损"
+
+#: src/png.c:3577
+msgid "Default"
+msgstr "默认"
+
+#: src/png.c:3577
+msgid "Picture"
+msgstr "图片"
+
+#: src/png.c:3577
+msgid "Photo"
+msgstr "照片"
+
+#: src/png.c:3578
+msgid "Drawing"
+msgstr "绘图"
+
+#: src/png.c:3578
+msgid "Icon"
+msgstr "图标"
+
+#: src/png.c:8370
+msgid "Applying colour profile"
+msgstr "正在应用颜色配置文件"
+
+#: src/png.c:8792
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d/%d 的帧不能保存为%s，改为以 PNG 格式保存"
+
+#: src/png.c:8809
+msgid "Explode frames"
+msgstr "拆分帧"
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "系统默认语言"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "简体中文"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "繁体中文"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "捷克语"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "荷兰语"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "英语(英国)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "法语"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "加利西亚语"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "德语"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr "匈牙利语"
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "意大利语"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "日语"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr "卡拜尔语"
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "波兰语"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "葡萄牙语"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "葡萄牙语(巴西)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "俄语"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "斯洛伐克语"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "西班牙语"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "瑞典语"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr "他加禄语"
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "土耳其语"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "当前设备"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "压力"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "首选项"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr "最大线程数(0 为自动检测)"
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr "每个渲染线程的最小千像素数"
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "用于还原的最大内存(MB)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "最大撤销次数"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr "图层共享还原内存(%)"
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr "Bayer 主图案"
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "默认使用伽马修正"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr "绘画时使用伽马校正"
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr "A 和 B 使用独立图案"
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr "优化透明方格"
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "停用查看窗口透明"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr "按图层启用叠加层"
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "语言"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"选择首选翻译语言\n"
+"\n"
+"您需要重启mtPaint\n"
+"让其完全生效"
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "界面"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "灰度背景"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "选框跳越像素设置"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "最大全景窗口大小"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "粘贴时显示剪贴板图像"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "鼠标光标 = 工具"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "确认退出"
+
+#: src/prefs.c:207
+msgid "Q key quits AndyPop"
+msgstr "Q 键退出 AndyPop"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr "方向键滚动画布"
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "改换工具时粘贴"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "工具配置对话框居中"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "新图像缩放设置为100%"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr "在光标位置缩放"
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "鼠标滚轮 = 缩放"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "使用菜单图标"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "文件"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr "XBM X 热点"
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr "XBM Y 热点"
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "最近使用的文件"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr "进度条沉默限制"
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "读取16 位 TGA 为5:6:5 BGR"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "以自下而上的行序写 TGA"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr "可逆图像加载中"
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr "压缩 (RGB)"
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr "压缩(索引色)"
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr "压缩(单色)"
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr "启用预测器"
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr "压缩模式"
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr "蒙版平面的通道"
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr "忽略透明颜色"
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr "PackBits 压缩"
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "将索引色写为平面位图 (PBM)"
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "路径"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "剪贴板文件"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "选取剪贴板文件"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "HTML 浏览程序"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "选择浏览程序"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "索引手册位置"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "选择索引手册文件"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "默认调色板"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "选择默认调色板"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "默认图案"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "选择默认图案"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr "默认 CSS"
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr "选择默认 CSS 文件"
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr "默认主题"
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr "选择默认主题文件"
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "状态栏"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "画布宽度和高度"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "光标 X,Y"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr "像素[I] {RGB}"
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "矩形选择区宽度和高度"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "撤销/重做"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "绘图板"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "设备设置"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "配置设备"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "工具变量"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "流畅"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "测试区域"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "系数"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr "此按键为内置按键"
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr "重新映射"
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "帧"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "调色板变换"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "开始"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "完成"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "修复调色板"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "配置文件动作"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "命令"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "尝试运行 %2$s 时报告错误 %1$i"
+
+#: src/spawn.c:979
+msgid ""
+"I am unable to find the documentation.  Either you need to download the "
+"mtPaint Handbook from the web site and install it, or you need to set the "
+"correct location in the Preferences window."
+msgstr ""
+"我无法找到文档。您需要从网上下载 mtPaint 手册并安装它，或者在首选项窗口中设置"
+"正确的路径。"
+
+#: src/spawn.c:1018
+msgid ""
+"There was a problem running the HTML browser.  You need to set the correct "
+"program name in the Preferences window."
+msgstr "运行 HTML 浏览器出现问题。您需要在首选项窗口中设置正确的程序名。"
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "辅助线程无响应。请保存您的工作并退出程序。"
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "RGB 立方体"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "根据图像通道"
+
+#: src/toolbar.c:149
+msgid "Progressive tolerance"
+msgstr "渐进容差"
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "填充设置"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr "顾及不透明模式"
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "斑点配置"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr "对齐"
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr "克隆设置"
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr "按选区通道"
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr "套索设置"
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr "绘制的时间间隔"
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr "正常"
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "颜色"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr "更多饱和度"
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "叠加"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "分割"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "减淡"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "加深"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "强光"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "柔光"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "差异"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "较暗"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "较亮"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "颗粒提取"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "颗粒合并"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "混合模式"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "连续模式"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "不透明模式"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "色调模式"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "色调 +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "混合模式"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "停用全部遮罩"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "渐变模式"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "设置工具栏"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "剪切"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "复制"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "粘贴"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "撤消"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "重做"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "全景窗口"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr "更多…"
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "绘制"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "随机"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr "填充"
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "直线"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "涂抹"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "克隆"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "建立选区"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "多边形选择"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "放置渐变"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "套索选择"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "描边椭圆"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "填充椭圆"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "描边选择"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "填充选择"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "垂直翻转选择区域"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "水平翻转选择区域"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "顺时针旋转选择区域"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "逆时针旋转选择区域"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "浏览"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr "新按键 ..."
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "“%s”不匹配任何控件"
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "“%s”的值不适合“%s”控件"
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "关于"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr "未选择字体"
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr "左"
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr "右"
+
+#~ msgid "Create GIF frames"
+#~ msgstr "创建 GIF 帧"
+
+#~ msgid ""
+#~ "You are trying to save an XPM file with more than 4096 colours.  Either "
+#~ "use another format or posterize the image to 4 bits, or otherwise reduce "
+#~ "the number of colours."
+#~ msgstr ""
+#~ "您正试图保存多于 4096 种颜色的 XPM 文件。建议您或者使用另外一种格式， 或者"
+#~ "将多色调图像分色为 4 位，或者减少颜色数。"
+
+#~ msgid "Store Values"
+#~ msgstr "保存数值"
+
+#~ msgid "File: %s invalid - palette not updated"
+#~ msgstr "文件：%s 无效 调色板未更新"
+
+#~ msgid "Distance to A+B"
+#~ msgstr "到 A+B 的距离"
+
+#~ msgid "Edit Frames"
+#~ msgstr "编辑帧"
+
+#~ msgid "The palette does not contain enough colours to do a merge"
+#~ msgstr "调色盘不包含足够的颜色来做合并"
+
+#~ msgid "There are too many identical palette items to be reduced."
+#~ msgstr "有太多相同的调色盘项目可以来缩小。"
+
+#~ msgid "/View/Command Line Window"
+#~ msgstr "/查看/命令列窗口"
+
+#~ msgid "Grid colour RGB"
+#~ msgstr "格线颜色RGB"
+
+#~ msgid "Zoom"
+#~ msgstr "缩放"
+
+#~ msgid "%i Files on Command Line"
+#~ msgstr "%i个文件在命令列上"
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "AVIF 保存质量(100=最高)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "AVIF 速度(0=慢/最佳)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "JPEG XL 保存质量(100=最高)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "JPEG XL 编码力度(1=快,9=最佳)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "自动调整 (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "删除图层"
+
+msgid "Composite to New Layer"
+msgstr "合成到新图层"
+
+msgid "Save Composite Image ..."
+msgstr "保存合成图像 ..."
+
+msgid "Remove All Layers"
+msgstr "移除所有图层"
+
+msgid "Please save the image to a file first"
+msgstr "请先将图像保存为文件"
+
+msgid "CMYK profile paths are not configured.\nSet them in Preferences, under the \"Paths\" tab."
+msgstr "未配置 CMYK 配置文件路径。\n请在“首选项”的“路径”选项卡中设置。"
+
+msgid "CMYK export failed: %s"
+msgstr "CMYK 导出失败:%s"
+
+msgid "unknown error"
+msgstr "未知错误"
+
+msgid "Exported to: %s"
+msgstr "已导出到:%s"
+
+msgid "Success"
+msgstr "成功"
+
+msgid "//Export CMYK"
+msgstr "//导出 CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///感知 ..."
+
+msgid "///Relative ..."
+msgstr "///相对 ..."
+
+msgid "///Grayscale ..."
+msgstr "///灰度 ..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//显示模式工具栏"
+
+msgid "//Show Effects Bar"
+msgstr "//显示效果栏"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//显示翻转/旋转按钮"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//显示通道按钮(RGB/Alpha)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//显示通道按钮(选区/蒙版)"
+
+msgid "//Show Settings && Layers"
+msgstr "//显示设置和图层"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//自动调整 (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "设置和图层"
+
+msgid "Show tile grid"
+msgstr "显示图块网格"
+
+msgid "Max (L∞)"
+msgstr "最大值 (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "欧氏 (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "仅选区(图像保持 RGB)"
+
+msgid "Gradient shape"
+msgstr "渐变形状"
+
+msgid "Gradient fill"
+msgstr "渐变填充"
+
+msgid "Gradient length"
+msgstr "渐变长度"
+
+msgid "Fixed position"
+msgstr "固定位置"
+
+msgid "Gradient colours"
+msgstr "渐变颜色"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "渐变平坦区"
+
+msgid "Gradient band width"
+msgstr "渐变带宽度"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "渐变的长度(角向形状以度为单位)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "填充重复或镜像时,重复带的宽度"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "渐变开始前纯色 A 的长度"
+
+msgid "Opacity start"
+msgstr "起始不透明度"
+
+msgid "Opacity end"
+msgstr "结束不透明度"
+
+msgid "Adapt"
+msgstr "适应"
+
+msgid "Latvian"
+msgstr "拉脱维亚语"
+
+msgid "Save Quality (100=High)"
+msgstr "保存质量(100=最高)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "编码器速度(0=慢/最佳,10=快)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "编码器力度(1=快,9=慢/最佳)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "CMYK 导出:源 ICC 配置文件"
+
+msgid "Select Source ICC Profile"
+msgstr "选择源 ICC 配置文件"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "CMYK 导出:CMYK ICC 配置文件"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "选择 CMYK 目标 ICC 配置文件"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "CMYK 导出:灰度 ICC 配置文件"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "选择灰度目标 ICC 配置文件"
+
+msgid "View: %d%%"
+msgstr "视图:%d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "通道值"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "渐变模式:绘画和填充工具使用渐变(右键:设置)"
+
+msgid "Edit Image"
+msgstr "编辑图像"
+
+msgid "Hide Image"
+msgstr "隐藏图像"
+
+msgid "Edit Alpha"
+msgstr "编辑 Alpha"
+
+msgid "Disable Alpha"
+msgstr "禁用 Alpha"
+
+msgid "Edit Selection"
+msgstr "编辑选区"
+
+msgid "Disable Selection"
+msgstr "禁用选区"
+
+msgid "Edit Mask"
+msgstr "编辑蒙版"
+
+msgid "Disable Mask"
+msgstr "禁用蒙版"
+
+msgid "Layer opacity"
+msgstr "图层不透明度"
+
+msgid "Tool size"
+msgstr "工具大小"
+
+msgid "Tool flow"
+msgstr "工具流量"
+
+msgid "Tool opacity"
+msgstr "工具不透明度"
+
+msgid "Alpha channel transparency"
+msgstr "Alpha 通道透明度"
+
+msgid "Selection channel transparency"
+msgstr "选区通道透明度"
+
+msgid "Protection channel transparency"
+msgstr "保护通道透明度"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "帧已在撤销历史中创建(不显示在屏幕上)。要将它们保存为图像文件,请使用 文件 -> 导出撤销图像 ..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "请先放置或取消粘贴的区域"
+
+msgid "//Polygon from Channel"
+msgstr "//通道转多边形"
+
+msgid "///Selection"
+msgstr "///选区"
+
+msgid "///Alpha"
+msgstr "///Alpha"
+
+msgid "///Mask"
+msgstr "///蒙版"
+
+msgid "There is no %s channel"
+msgstr "没有 %s 通道"
+
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "%s 通道中没有足够大的区域来生成多边形"
+
+msgid "The %s channel is empty"
+msgstr "%s 通道为空"
+
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "仅转换了 %s 通道中最大的区域:其他区域已被忽略"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "灰度(伽马校正)"
+
+msgid "Unsharp Mask ..."
+msgstr "USM 锐化 ..."
+
+msgid "Gaussian Blur ..."
+msgstr "高斯模糊 ..."
+
+msgid "Dilate"
+msgstr "膨胀"
+
+msgid "Erode"
+msgstr "腐蚀"
+
+msgid "//Save Current Image"
+msgstr "//保存当前图像"
+
+msgid "//Save Current Image As ..."
+msgstr "//当前图像另存为 ..."
+
+msgid "//Save Current Composition"
+msgstr "//保存当前合成"
+
+msgid "//Save Current Composition As ..."
+msgstr "//当前合成另存为 ..."
+
+msgid "Save Current Image"
+msgstr "保存当前图像"
+
+msgid "Save Composition"
+msgstr "保存合成"
+
+msgid "Square brush"
+msgstr "方形画笔"
+
+msgid "Round brush"
+msgstr "圆形画笔"
+
+msgid "Spray brush"
+msgstr "喷雾画笔"
+
+msgid "Diagonal lines brush"
+msgstr "斜线画笔"
+
+msgid "Arrow head size"
+msgstr "箭头大小"
+
+msgid "Tolerance"
+msgstr "容差"
+
+msgid "//Show Tile Grid"
+msgstr "//显示图块网格"
+
+msgid "Backward diagonal lines brush"
+msgstr "反斜线画笔"
+
+msgid "Horizontal lines brush"
+msgstr "水平线画笔"
+
+msgid "Vertical lines brush"
+msgstr "垂直线画笔"
+
+msgid "Right-click for other directions"
+msgstr "右键选择其他方向"
+
+msgid "Pattern A"
+msgstr "图案 A"
+
+msgid "Pattern B"
+msgstr "图案 B"
+
+msgid "//Animation Editor ..."
+msgstr "//动画编辑器 ..."
+
+msgid "Animation"
+msgstr "动画"
+
+msgid "Frame %i / %i  -  %i ms"
+msgstr "帧 %i / %i  -  %i 毫秒"
+
+msgid "%i frames, %.2f s"
+msgstr "%i 帧,%.2f 秒"
+
+msgid "Delay (ms)"
+msgstr "延迟(毫秒)"
+
+msgid "Include background"
+msgstr "包含背景"
+
+msgid "Loop"
+msgstr "循环"
+
+msgid "All delays (ms)"
+msgstr "所有延迟(毫秒)"
+
+msgid "Export animated WebP ..."
+msgstr "导出动画 WebP ..."
+
+msgid "Export animated WebP"
+msgstr "导出动画 WebP"
+
+msgid "Play / Pause"
+msgstr "播放 / 暂停"
+
+msgid "Previous frame"
+msgstr "上一帧"
+
+msgid "Next frame"
+msgstr "下一帧"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "构建动画至少需要 2 个图层"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "此版本不支持动画 WebP(缺少 libwebpmux)"
+
+msgid "Exporting frame %i / %i"
+msgstr "正在导出帧 %i / %i"
+
+msgid "Animation saved"
+msgstr "动画已保存"
+
+msgid "Export ..."
+msgstr "导出 ..."
+
+msgid "Export animation"
+msgstr "导出动画"
+
+msgid "Unable to save file"
+msgstr "无法保存文件"
+
+msgid "Transition after frame %i:"
+msgstr "第 %i 帧之后的过渡:"
+
+msgid "Cross-fade"
+msgstr "交叉淡化"
+
+msgid "Move"
+msgstr "移动"
+
+msgid "Move + fade"
+msgstr "移动 + 淡化"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "淡化:本帧淡出的同时下一帧淡入。移动:本帧移动到下一帧的位置和不透明度"
+
+msgid "Number of in-between images"
+msgstr "中间图像数量"
+
+msgid "images"
+msgstr "张图像"
+
+msgid "Apply to all"
+msgstr "应用于全部"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "帧 %i / %i (+%i/%i)  -  %i 毫秒"
+
+msgid "One layer per image"
+msgstr "每图像一个图层"
+
+msgid "Layers stay"
+msgstr "图层保留"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "每图像一个图层:每个图层是动画的一张图像。图层保留:图层依次或同时出现,并留在原位"
+
+msgid "Image %i / %i  -  %i ms"
+msgstr "图像 %i / %i  -  %i 毫秒"
+
+msgid "Layer %i:"
+msgstr "图层 %i:"
+
+msgid "Starts at image"
+msgstr "起始于图像"
+
+msgid "Image where this layer starts to move"
+msgstr "此图层开始移动的图像"
+
+msgid "No. of images"
+msgstr "图像数"
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "移动持续的图像数;0 = 立即出现"
+
+msgid "Comes from"
+msgstr "来自"
+
+msgid "From the left, outside the picture"
+msgstr "从左侧,画面之外"
+
+msgid "From the right, outside the picture"
+msgstr "从右侧,画面之外"
+
+msgid "From the top, outside the picture"
+msgstr "从顶部,画面之外"
+
+msgid "From the bottom, outside the picture"
+msgstr "从底部,画面之外"
+
+msgid "Start position"
+msgstr "起始位置"
+
+msgid "Opacity %"
+msgstr "不透明度 %"
+
+msgid "Opacity at the start"
+msgstr "起始不透明度"
+
+msgid "No movement"
+msgstr "无移动"
+
+msgid "Total images"
+msgstr "总图像数"
+
+msgid "Length of the animation"
+msgstr "动画的长度"
+
+msgid "Delay of each image (ms)"
+msgstr "每张图像的延迟(毫秒)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "起始不透明度;与图层自身的不透明度相同则表示不淡入淡出"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "移除起始位置;不透明度设置保持不变"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "到达时的不透明度:图层自身的不透明度,同样显示在图层窗口中"
+
+msgid "Arrival"
+msgstr "到达"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "每张图像的持续时间,以毫秒为单位"
+
+msgid "Enters from"
+msgstr "进入方向"
+
+msgid "Opacity at the start of the movement"
+msgstr "移动开始时的不透明度"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "到达时的位置:图层自身的位置,同样显示在图层窗口中"
+
+msgid "Play this layer"
+msgstr "播放此图层"
+
+msgid "Play this frame"
+msgstr "播放此帧"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "仅播放所选图层的移动,在分配给它的图像上"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "仅播放所选帧及其过渡,按其自身的时长"
+
+msgid "Selected layer only"
+msgstr "仅所选图层"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "仅预览:隐藏其他图层(背景选项仍然适用)。不影响导出"
+
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "图像 %i / %i  -  %i 毫秒  -  总计 %.2f 秒"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "帧 %i / %i (+%i/%i)  -  %i 毫秒  -  %i 张图像,%.2f 秒"
+
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "帧 %i / %i  -  %i 毫秒  -  %i 张图像,%.2f 秒"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "开:仅播放所选图层的移动,在分配给它的图像上(勾选“循环”则重复)。关:停止"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "开:仅播放所选帧及其过渡,按其自身的时长(勾选“循环”则重复)。关:停止"
+
+msgid "Animation (%i x %i px)"
+msgstr "动画(%i x %i 像素)"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "图层 %i  -  图像 %i:X %i,Y %i,不透明度 %i %%"
+
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "图层 %i%s  -  图像 %i:尚未出现"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "开始模拟,橙色框为动画"
+
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i x %i 像素"
+
+msgid "Point %i"
+msgstr "点 %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "中间点:图层在给定的图像处经过此点"
+
+msgid "Image where the layer is on this point"
+msgstr "图层位于此点的图像"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "移除起始位置和中间点,将图层居中于图层 0,并将不透明度和缩放恢复为 100"
+
+msgid "Quality"
+msgstr "质量"
+
+msgid "Colours (4 to 256)"
+msgstr "颜色数(4 至 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "颜色数(0 = 全部,否则 4 至 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "图像完美,文件较大。取消勾选:文件较小,有一定损失"
+
+msgid "Fewer colours give a smaller file"
+msgstr "颜色越少,文件越小"
+
+msgid "Dithering"
+msgstr "抖动"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "用固定图案柔化渐变;文件略大"
+
+msgid "Zoom %"
+msgstr "缩放 %"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "图层 %i  -  图像 %i:X %i,Y %i,不透明度 %i %%,缩放 %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "移动开始时的缩放,围绕图层中心(100 = 原始大小)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "到达时的缩放,围绕图层中心;之后图层保持此大小(100 = 原始大小)"
+
+msgid "Start position (centre of the layer)"
+msgstr "起始位置(图层中心)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "到达位置(图层中心):即图层自身的位置,图层窗口显示的是其左上角"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "仅预览:隐藏除背景外的其他图层。不影响导出"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "图层 0  -  动画的背景:此处无需动画"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "第 1 帧是图层 0,即动画的基准:此处无需设置"
+
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "帧 %i  -  其图层的位置、不透明度和缩放"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "位置(图层中心);图层窗口显示的是其左上角"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "图层的不透明度,同样显示在图层窗口中"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "围绕图层中心缩放(100 = 原始大小)"
+
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "图像 %i / %i  -  %i 毫秒 (%.1f 帧/秒)  -  总计 %.2f 秒"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "图层 %i%s  -  图像 %i:X %i,Y %i,不透明度 %i %%,缩放 %i %%  -  %.1f 帧/秒"
+
+msgid "Colours (0 = all)"
+msgstr "颜色数(0 = 全部)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "调色板算法。Wu:快。PNN:慢,质量更好。Max-Min:最适合小调色板和抖动"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//动画编辑器:图层保留 ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//动画编辑器:每图像一个图层 ..."
+
+msgid "Play from the start"
+msgstr "从头播放"
+
+msgid "Fixed background"
+msgstr "固定背景"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "图层 0 在整个动画中始终位于每张图像之下。动画从图层 1 开始"
+
+msgid "Centre the layer on layer 0"
+msgstr "将图层居中于图层 0"
+
+msgid "Initial"
+msgstr "初始"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "将图层放回编辑器首次打开时的位置"
+
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "帧 %i  -  过渡图像 %i / %i(此图像的值)"
+
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "图层 %i / %i (+%i/%i, %i %%)  -  图像 %i / %i  -  %i 毫秒 (%.1f 帧/秒)  -  总计 %.2f 秒"
+
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "图层 %i / %i  -  图像 %i / %i  -  %i 毫秒 (%.1f 帧/秒)  -  总计 %.2f 秒"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "将每个图层恢复到起始值(居中、不透明度 100、缩放 100、无过渡)?"
+
+msgid "Reset all"
+msgstr "全部重置"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "每个图层恢复到起始值:居中、不透明度 100、缩放 100、无过渡"
+
+msgid "Give this delay to every frame"
+msgstr "将此延迟应用于每一帧"
+
+msgid "Transition"
+msgstr "过渡"
+
+msgid "after frame %i:"
+msgstr "在第 %i 帧之后:"
+
+msgid "Save animation"
+msgstr "保存动画"
+
+msgid "Higher quality gives a heavier file"
+msgstr "质量越高,文件越大"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "视频不会自行重复:动画将重复这么多次"
+
+msgid "White background"
+msgstr "白色背景"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0:全彩。否则为所有图像共用的调色板(图形化外观;文件不会更小)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "混合调色板颜色以模拟其他颜色,代价是出现可见的图案,且视频大约重三倍"
+
+msgid "Free"
+msgstr "自由"
+
+msgid "Google Ads GIF"
+msgstr "Google Ads 用 GIF"
+
+msgid "IAB 15 s max"
+msgstr "IAB 最长 15 秒"
+
+msgid "Smooth (25 fps)"
+msgstr "流畅(25 帧/秒)"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "常见广告格式的动画延迟和时长。当动画超出格式允许的时长时,信息栏会发出警告"
+
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  超过格式的 %i 秒"
+
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "动画已保存  -  %i KB:超过广告横幅通常要求的 150 KB"
+
+msgid "Play from the first image / Pause"
+msgstr "从第一帧播放 / 暂停"
+
+msgid "Ordered (stable)"
+msgstr "有序(稳定)"
+
+msgid "Print effect (stable)"
+msgstr "压印(稳定)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg(可能闪烁)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki(可能闪烁)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "抖动用点来模拟缺失的颜色。有序和压印保持固定图案。Floyd-Steinberg、Stucki、Atkinson、Burkes 和 Sierra Lite 会扩散误差:图像变化处的点会移动,动画可能闪烁。抖动会使文件变大,视频最多可达三倍"
+
+msgid "//Show Animation Buttons"
+msgstr "//显示动画按钮"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "动画编辑器:每图像一个图层"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "动画编辑器:图层保留"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "将每个图层恢复为起始值(无移动,各一张图像,居中,不透明度 100,缩放 100)?"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "每个图层恢复为起始值:无移动,各一张图像,居中,不透明度 100,缩放 100。格式恢复为“自由”"
+
+msgid "ms"
+msgstr "毫秒"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "相同的轨迹,以毫秒计(图像数 x 延迟);四舍五入为整数个图像"
+
+msgid "Image delay"
+msgstr "图像延迟"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "此轨迹中每张图像的延迟,以毫秒为单位。多条轨迹重叠处使用最短的延迟"
+
+msgid "How the durations are calculated"
+msgstr "时长如何计算"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "动画是一系列图像。每张图像在屏幕上停留一段时间,即它的延迟。总时长是这些延迟之和。"
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "每个图层是一张图像。你为每张图像设置延迟(“所有延迟”会给所有图像相同的延迟)。总时长 = 图层数 x 延迟。示例:7 张图像 x 250 毫秒 = 1.75 秒。"
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "图层进入并在多张图像上移动。你设置总图像数、每张图像的延迟,以及每个图层的起始图像和其轨迹的图像数。总时长 = 总图像数 x 延迟。示例:120 张图像 x 250 毫秒 = 30 秒。"
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "图层可以有自己的延迟。多个图层同时移动处,图像取最短的延迟,使最快的运动保持流畅。没有图层移动的图像保留通用延迟。"
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "更改总数只会在最后一个图层之后增加或删除余量:图层不会移动,除非新的总数将其截断。"
+
+msgid "Ad formats"
+msgstr "广告格式"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "格式只设置数值。每图像一个图层:设置延迟,图像数即图层数。图层保留:设置延迟和总数,图层按比例分布在这个时长上。之后若修改其中任何一个值,格式会恢复为“自由”。"
+
+msgid "//Animation Help ..."
+msgstr "//动画帮助 ..."
+
+msgid "Help on the Animation window"
+msgstr "关于动画窗口的帮助"
+
+msgid "Ordered (Bayer)"
+msgstr "有序 (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson(可能闪烁)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes(可能闪烁)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite(可能闪烁)"
+
+msgid "All visible layers"
+msgstr "所有可见图层"
+
+msgid "Selected layers"
+msgstr "选中的图层"
+
+msgid "//Undo Batch"
+msgstr "//撤销批处理"
+
+msgid "//Redo Batch"
+msgstr "//重做批处理"
+
+msgid "Convert To RGB"
+msgstr "转换为 RGB"
+
+msgid "Convert to RGB"
+msgstr "转换为 RGB"
+
+msgid "Common palette"
+msgstr "公共调色板"
+
+msgid "Individual palette"
+msgstr "独立调色板"
+
+msgid "Palette of selected layers"
+msgstr "选中图层的调色板"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "部分可见图层被跳过:该操作不适用于它们的类型。"
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "无法创建公共调色板:颜色过多,无法精确转换。"
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "混合模式的源必须为“正常”才能填充所有图层。"
+
+msgid "Show the image of this row in the viewer"
+msgstr "在查看器中显示此行的图像"
+
+msgid "Sound"
+msgstr "声音"
+
+msgid "Sound track"
+msgstr "音轨"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "添加到视频的声音(mp3、ogg、wav、flac、m4a ...);默认为合成的音轨(如有)"
+
+msgid "No sound"
+msgstr "无声音"
+
+msgid "Offset (ms)"
+msgstr "偏移(毫秒)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "正值:声音比视频晚开始。负值:跳过声音的开头"
+
+msgid "Fade-out (ms)"
+msgstr "结尾淡出(毫秒)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "声音在视频结尾处淡出"
+
+msgid "Loop the sound"
+msgstr "重复声音"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "如果声音比视频短,则重新开始。否则之后为静音;较长的声音总是被截断"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "打开视频需要 ffmpeg 和 ffprobe"
+
+msgid "Cannot read this video"
+msgstr "无法读取此视频"
+
+msgid "Open a video"
+msgstr "打开视频"
+
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i x %i,%.2f 帧/秒,%.2f 秒"
+
+msgid "Start (s)"
+msgstr "开始(秒)"
+
+msgid "End (s)"
+msgstr "结束(秒)"
+
+msgid "Maximum width (0 = original)"
+msgstr "最大宽度(0 = 原始)"
+
+msgid "One image out of"
+msgstr "每隔几张取一张"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "图像的最大宽度。达到内存限制时,图像数会减少"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "每这么多张保留一张。最小值由图层限制和内存决定"
+
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "片段:%.2f 秒,%.2f 帧/秒 = %i 张图像。每 %i 张保留一张:%i 个图层,每层延迟 %i 毫秒"
+
+msgid "The end must be after the start"
+msgstr "结束必须在开始之后"
+
+msgid "ffmpeg could not extract the images"
+msgstr "ffmpeg 无法提取图像"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "勾选“仅所选图层”后,当显示的图像是表格行(起点、途经点、终点)时,将图层拖到此处"
+
+msgid "Show the others, faded"
+msgstr "显示其他图层(变淡)"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "以淡化方式显示其他图层,以帮助放置所选图层。在这里它们既不能被选择也不能被移动"
+
+msgid "Proportional (sizes and positions)"
+msgstr "按比例(大小和位置)"
+
+msgid "Disappears after image"
+msgstr "在此图像之后消失"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "图层显示的最后一张图像;之后它会突然消失;0 = 一直保留到结束。不能早于其移动的结束"
+
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "图层 %i%s  -  图像 %i:已消失"
+
+msgid "Short 3 s (10 fps)"
+msgstr "短 3 秒(10 帧/秒)"
+
+msgid "Light (12 fps)"
+msgstr "轻量(12 帧/秒)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "幻灯片(每张图像 1 秒)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "每个图层进入后会留在屏幕上直到动画结束。设置了“在此图像之后消失”后,它会显示到该图像为止,然后突然消失;它不能早于其移动的结束而消失。0 表示保留到结束。"
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "每个图层在移动开始时有一个缩放,到达时有一个缩放(百分比,围绕图层中心),并有两个可选的中间点。“每图像一个图层”的缩放与“图层保留”的缩放相互独立:切换时各模式保留自己的值。"
+
+msgid "Space starts or stops the playback."
+msgstr "空格键开始或停止播放。"
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "列表旁边的 + 按钮会以你选择的名称保存当前的延迟和时长(延迟仅限每图像一个图层模式);该格式随后会出现在列表中。- 按钮删除选中的自定义格式。"
+
+msgid "Heavy animations"
+msgstr "大型动画"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "解码后,每张图像在播放它的查看器中占用 宽度 x 高度 x 4 字节的内存。大型动画(例如 125 张 1500 x 833 像素的图像,约 600 MB)可能需要很长时间才能加载,或使某些查看器卡死。缩小图像(图像 > 缩放画布,勾选“按比例”)会让它轻得多。"
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "将当前的延迟和时长保存为自定义格式,并添加到列表中"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "删除选中的自定义格式(内置格式无法删除)"
+
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "你最多可以保留 %i 个自定义格式:请先删除一个"
+
+msgid "%i images x %i ms"
+msgstr "%i 张图像 x %i 毫秒"
+
+msgid "%i ms per image"
+msgstr "每张图像 %i 毫秒"
+
+msgid "Save as format"
+msgstr "另存为格式"
+
+msgid "Name of the format"
+msgstr "格式名称"
+
+msgid "This name is already used by a built-in format"
+msgstr "此名称已被内置格式使用"
+
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "此动画很大:解码后,%i 张 %i x %i 像素的图像约占用 %i MB。某些查看器会变慢或卡死。先缩小图像(图像 > 缩放画布,按比例)会轻得多。仍要导出吗?"
+
+msgid "Colour A: click to edit"
+msgstr "颜色 A:点击编辑"
+
+msgid "Colour B: click to edit"
+msgstr "颜色 B:点击编辑"
+
+msgid "Previous layer"
+msgstr "上一个图层"
+
+msgid "Next layer"
+msgstr "下一个图层"
+
+msgid "Exporting the video ..."
+msgstr "正在导出视频 ..."
+
+msgid "Finishing the video ..."
+msgstr "正在完成视频 ..."
+
+msgid "Export cancelled"
+msgstr "导出已取消"
+
+msgid "Colours and patterns common to all layers"
+msgstr "所有图层共用的颜色和图案"
+
+msgid "Do you really want to delete these %i layers ?"
+msgstr "确实要删除这 %i 个图层吗?"
+
+msgid "Sepia"
+msgstr "怀旧棕"
+
+msgid "Warm"
+msgstr "暖色"
+
+msgid "Cold"
+msgstr "冷色"
+
+msgid "Teal and orange"
+msgstr "青橙色调"
+
+msgid "Black and white (contrast)"
+msgstr "黑白(对比)"
+
+msgid "Faded"
+msgstr "褪色"
+
+msgid "Old film"
+msgstr "老电影"
+
+msgid "Pop colours"
+msgstr "波普色彩"
+
+msgid "Look (LUT)"
+msgstr "风格(LUT)"
+
+msgid "Intensity"
+msgstr "强度"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "风格(LUT):包含 .cube 文件的文件夹"
+
+msgid "Select LUT Folder"
+msgstr "选择 LUT 文件夹"
+
+msgid "Golden hour"
+msgstr "黄金时刻"
+
+msgid "Day for night"
+msgstr "日夜转换"
+
+msgid "Cross process"
+msgstr "交叉冲印"
+
+msgid "Bleach bypass"
+msgstr "留银工艺"
+
+msgid "Cyanotype"
+msgstr "氰版照相"
+
+msgid "Soft black and white"
+msgstr "柔和黑白"
+
+msgid "Idx"
+msgstr "索引"
+
+msgid "Indexed"
+msgstr "索引色"
+
+msgid "%s : %s, %i x %i"
+msgstr "%s:%s,%i x %i"
+
+msgid "Show Selected Layers"
+msgstr "显示选中的图层"
+
+msgid "Hide Selected Layers"
+msgstr "隐藏选中的图层"
+
+msgid "Show Only Selected Layers"
+msgstr "仅显示选中的图层"
+
+msgid "Select All Layers"
+msgstr "选择所有图层"
+
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+msgid "%i MB"
+msgstr "%i MB"
+
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "内存:约 %s / %s(%i 个 %i x %i 像素的图层)"
+
+msgid "Saving layers"
+msgstr "正在保存图层"
+
+msgid "Saving layers: %i / %i"
+msgstr "正在保存图层:%i / %i"
+
+msgid "Writing the file"
+msgstr "正在写入文件"
+
+msgid "Opening layers"
+msgstr "正在打开图层"
+
+msgid "Opening layers: %i / %i"
+msgstr "正在打开图层:%i / %i"
+
+msgid "Extracting images"
+msgstr "正在提取图像"
+
+msgid "Extracting images: %i / %i"
+msgstr "正在提取图像:%i / %i"
+
+msgid "Rotation °"
+msgstr "旋转 °"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "图层 %i%s  -  图像 %i:X %i,Y %i,不透明度 %i %%,缩放 %i %%,旋转 %i °  -  %.1f 帧/秒"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "移动开始时的旋转,以度为单位顺时针,围绕图层中心(360 = 一整圈)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "到达时的旋转,以度为单位顺时针,围绕图层中心;之后图层保持此角度"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "移除起始位置和中间点,将图层居中于图层 0,并将不透明度和缩放恢复为 100,旋转恢复为 0"
+
+msgid "Curves"
+msgstr "曲线"
+
+msgid "Save as LUT"
+msgstr "另存为 LUT"
+
+msgid "Save as LUT ..."
+msgstr "另存为 LUT ..."
+
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "正在保存图层:%i / %i(%i 个未更改)"
+
+msgid "Approximate settings"
+msgstr "粗略调整"
+
+msgid "Affected channels"
+msgstr "受影响的通道"
+
+msgid "Channel off"
+msgstr "通道已禁用"
+
+msgid "Palette range"
+msgstr "调色板范围"
+
+msgid "Levels"
+msgstr "色阶"
+
+msgid "Output"
+msgstr "输出"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Pick the black point in the image"
+msgstr "在图像中选取黑场"
+
+msgid "Pick the white point in the image"
+msgstr "在图像中选取白场"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "从图像像素添加曲线点"
+
+msgid "Print proof"
+msgstr "校样"
+
+msgid "Relative"
+msgstr "相对"
+
+msgid "Perceptual"
+msgstr "感知"
+
+msgid "Gamut warning"
+msgstr "色域警告"
+
+msgid "Grayscale"
+msgstr "灰度"
+
+msgid "Paint colour"
+msgstr "绘画颜色"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "颜色的来源。绘画颜色:颜色 A(右键为颜色 B);该模式将其与图像组合。图层:该图层同一位置的像素。"
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "绘画颜色(或从源中取得的像素)在混合之前先经过颜色调整。源为“图像”时,画笔会修饰它所绘制内容的颜色。"
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "保留这些设置并激活混合模式:现在可以用它绘画、填充矩形和椭圆或绘制线条。"
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "显示整个图像以此混合模式用颜色 A 绘制的效果,仅在屏幕上:图像不会被修改。源不是“正常”时不显示,“变换颜色”也不显示。"
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "仅屏幕模拟:显示图像印刷后的样子。图像本身不会被修改。"
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "点击“应用”时会真正修改图像的颜色:打印机无法再现的颜色被压缩到其色域内。请使用校样(色域警告)来检查结果。"
+
+msgid "The grayscale ICC profile is not configured.\nSet it in Preferences, under the \"Paths\" tab."
+msgstr "未设置灰度 ICC 配置文件。\n请在“首选项”的“路径”选项卡中设置。"
+
+msgid "The ICC profiles cannot be used.\nCheck them in Preferences, under the \"Paths\" tab."
+msgstr "无法使用 ICC 配置文件。\n请在“首选项”的“路径”选项卡中检查它们。"
+
+msgid "Bring into gamut"
+msgstr "压缩到色域内"
+
+msgid "Soft portrait"
+msgstr "柔和人像"
+
+msgid "Vivid landscape"
+msgstr "生动风景"
+
+msgid "Matte"
+msgstr "哑光"
+
+msgid "Forest"
+msgstr "森林"
+
+msgid "Seventies"
+msgstr "七十年代"
+
+msgid "High key"
+msgstr "高调"
+
+msgid "Photo Effects"
+msgstr "照片效果"
+
+msgid "Photo Effects ..."
+msgstr "照片效果 ..."
+
+msgid "Vignette"
+msgstr "暗角"
+
+msgid "Softness"
+msgstr "柔和度"
+
+msgid "Roundness"
+msgstr "圆度"
+
+msgid "Glow"
+msgstr "辉光"
+
+msgid "Strength"
+msgstr "强度"
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "Artistic Effects"
+msgstr "艺术效果"
+
+msgid "Pencil Sketch ..."
+msgstr "铅笔素描 ..."
+
+msgid "Watercolour ..."
+msgstr "水彩 ..."
+
+msgid "Halftone ..."
+msgstr "半色调 ..."
+
+msgid "Duotone ..."
+msgstr "双色调 ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "色差 ..."
+
+msgid "Pencil Sketch"
+msgstr "铅笔素描"
+
+msgid "Watercolour"
+msgstr "水彩"
+
+msgid "Halftone"
+msgstr "半色调"
+
+msgid "Duotone"
+msgstr "双色调"
+
+msgid "Chromatic Aberration"
+msgstr "色差"
+
+msgid "Edges"
+msgstr "边缘"
+
+msgid "Paper"
+msgstr "纸张"
+
+msgid "Balance"
+msgstr "平衡"
+
+msgid "Clear centre"
+msgstr "中心亮"
+
+msgid "Black dots"
+msgstr "黑点"
+
+msgid "Colour dots"
+msgstr "彩色点"
+
+msgid "Pixels"
+msgstr "像素"
+
+msgid "Blue and gold"
+msgstr "蓝与金"
+
+msgid "Purple and yellow"
+msgstr "紫与黄"
+
+msgid "Red and cream"
+msgstr "红与奶油色"
+
+msgid "Green and pink"
+msgstr "绿与粉"
+
+msgid "Colours A and B"
+msgstr "颜色 A 和 B"
+
+msgid "Ink A, paper B"
+msgstr "墨水 A,纸张 B"
+
+msgid "Grey pencil"
+msgstr "灰色铅笔"
+
+msgid "Image colours"
+msgstr "图像颜色"
+
+msgid "Outlines in A"
+msgstr "A 色轮廓"
+
+msgid "Horizontal"
+msgstr "水平"
+
+msgid "Oil Painting ..."
+msgstr "油画 ..."
+
+msgid "Pointillism ..."
+msgstr "点彩 ..."
+
+msgid "Frosted Glass ..."
+msgstr "磨砂玻璃 ..."
+
+msgid "Comic ..."
+msgstr "系列 ..."
+
+msgid "Oil Painting"
+msgstr "油画"
+
+msgid "Pointillism"
+msgstr "点彩"
+
+msgid "Frosted Glass"
+msgstr "磨砂玻璃"
+
+msgid "Comic"
+msgstr "系列"
+
+msgid "Relief"
+msgstr "浮雕"
+
+msgid "Coverage"
+msgstr "覆盖度"
+
+msgid "Variation"
+msgstr "变化"
+
+msgid "Grain"
+msgstr "颗粒"
+
+msgid "Outlines"
+msgstr "轮廓"
+
+msgid "Smoothing"
+msgstr "平滑"
+
+msgid "White paper"
+msgstr "白纸"
+
+msgid "Black paper"
+msgstr "黑纸"
+
+msgid "Cream paper"
+msgstr "奶油色纸"
+
+msgid "//Artistic Effects"
+msgstr "//艺术效果"
+
+msgid "///Pencil Sketch ..."
+msgstr "///铅笔素描 ..."
+
+msgid "///Watercolour ..."
+msgstr "///水彩 ..."
+
+msgid "///Halftone ..."
+msgstr "///半色调 ..."
+
+msgid "///Duotone ..."
+msgstr "///双色调 ..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///色差 ..."
+
+msgid "///Oil Painting ..."
+msgstr "///油画 ..."
+
+msgid "///Pointillism ..."
+msgstr "///点彩 ..."
+
+msgid "///Frosted Glass ..."
+msgstr "///磨砂玻璃 ..."
+
+msgid "///Comic ..."
+msgstr "///系列 ..."
+
+msgid "///Poster ..."
+msgstr "///海报 ..."
+
+msgid "Poster"
+msgstr "海报"
+
+msgid "Tones"
+msgstr "色调"
+
+msgid "Red, cream and blue"
+msgstr "红、奶油色和蓝"
+
+msgid "Black, red and cream"
+msgstr "黑、红和奶油色"
+
+msgid "Pop yellow and violet"
+msgstr "波普黄与紫"
+
+msgid "Green and sand"
+msgstr "绿与沙色"
+
+msgid "Shades of blue"
+msgstr "蓝色调"
+
+msgid "Black and white"
+msgstr "黑白"
+
+msgid "///Photo Effects ..."
+msgstr "///照片效果 ..."
+
+msgid "The CMYK export uses the saved file, and this image has changes that have not been saved.\nSave the RGB image first?"
+msgstr "CMYK 导出使用已保存的文件,而此图像有未保存的更改。\n先保存 RGB 图像吗?"
+
+msgid "Save and export"
+msgstr "保存并导出"
+
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "内存限制:%i MB。宽度和图像数会相互调整。"
+
+msgid "Video import memory (MB)"
+msgstr "视频导入内存(MB)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "图层在动画中有自己的时间安排,现在可能出现空档。使用动画窗口中的重置按钮可让图像恢复连续"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "将动画编辑器放在单独的窗口中"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "将动画编辑器停靠在主窗口中图像旁边"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "将选中的图像后移一步。按住 Ctrl 或 Shift 点击缩略图可多选"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "将选中的图像前移一步"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "删除选中的图像(即图层):会先询问你"
+
+msgid "Select Sound File"
+msgstr "选择声音文件"
+
+msgid "Fade-in (ms)"
+msgstr "淡入(毫秒)"
+
+msgid "Fade-out"
+msgstr "结尾淡出"
+
+msgid "The sound fades in at the start of the video"
+msgstr "声音在视频开头逐渐淡入"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "曲线:张力(%),0 为直线"
+
+msgid "Smooth outline"
+msgstr "平滑轮廓"
+
+msgid "Tension (%)"
+msgstr "张力(%)"
+
+msgid "Show the curve as outline"
+msgstr "将曲线显示为轮廓"
+
+msgid "Curve"
+msgstr "曲线"
+
+msgid "//Show Painting Tools"
+msgstr "//显示绘画工具"
+
+msgid "Send to the Animation editor"
+msgstr "发送到动画编辑器"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "没有可发送的内容:请至少让一行的起点与其终点不同。"
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "周期超出编辑器的接受范围:已在 2000 张图像处截断。"
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "没有足够的空间容纳周期的图像(图层或内存)。"
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "周期对于图层和内存限制来说太长:几个位置只保留一个,每张图像持续更长时间。"
+
+msgid "Number of images x duration"
+msgstr "图像数 x 时长"
+
+msgid "Total duration (ms)"
+msgstr "总时长(毫秒)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "整个动画的时长:每张图像的延迟由此推导。更改总图像数会将图层分布到新的时长上并保持该时长"
+
+msgid "Start index"
+msgstr "起始索引"
+
+msgid "Finish index"
+msgstr "结束索引"
+
+msgid "Delay (frames)"
+msgstr "延迟(帧)"
+
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "完整周期 = %i 帧  -  过多(最多 %i):每 %i 帧保留 1 帧"
+
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "完整周期 = %i 帧  -  编辑器中没有更多空间了"
+
+msgid "//Show Selected Layers"
+msgstr "//显示选中的图层"
+
+msgid "//Hide Selected Layers"
+msgstr "//隐藏选中的图层"
+
+msgid "//Show Only Selected Layers"
+msgstr "//仅显示选中的图层"
+
+msgid "Clear rows"
+msgstr "清空行"
+
+msgid "Set every row of the table back to zero"
+msgstr "将表格的所有行归零"
+
+msgid "Keep this position"
+msgstr "保留此位置"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "滑块位置处显示的调色板成为图像的调色板(可撤销)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "从此图层为周期的每个位置创建一个图层,并在其上打开动画编辑器"
+
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "完整周期 = %i 帧(各行再次重合:%s)"
+
+msgid "Full cycle = %i frames"
+msgstr "完整周期 = %i 帧"
+
+msgid "Frames per row"
+msgstr "每行帧数"
+
+msgid "No cycle yet: fill in a row"
+msgstr "尚无周期:请填写一行"
+
+msgid "//Open Several Images ..."
+msgstr "//打开多张图像 ..."
+
+msgid "Open Several Images"
+msgstr "打开多张图像"
+
+msgid "%i file(s) could not be opened"
+msgstr "无法打开 %i 个文件"
+
+msgid "Angle (degrees)"
+msgstr "角度(度)"
+
+msgid "Grid"
+msgstr "网格"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "透明角(Alpha 通道)"
+
+msgid "Horizontal angle"
+msgstr "水平角度"
+
+msgid "Vertical angle"
+msgstr "垂直角度"
+
+msgid "The image is too large for this skew."
+msgstr "图像对于此倾斜来说太大。"
+
+msgid "Keep proportions"
+msgstr "保持比例"
+
+msgid "Fill with colour A"
+msgstr "用颜色 A 填充"
+
+msgid "Tiles"
+msgstr "平铺"
+
+msgid "Mirrored tiles"
+msgstr "镜像平铺"
+
+msgid "Transparent (alpha channel)"
+msgstr "透明(Alpha 通道)"
+
+msgid "Proportion"
+msgstr "比例"
+
+msgid "//Rotate ..."
+msgstr "//旋转 ..."
+
+msgid "Isometric"
+msgstr "等距"
+
+msgid "Left side down"
+msgstr "左侧向下"
+
+msgid "Right side down"
+msgstr "右侧向下"
+
+msgid "Top side right"
+msgstr "上边向右"
+
+msgid "Bottom side right"
+msgstr "下边向右"
+
+msgid "Normalized scale"
+msgstr "归一化比例"
+
+msgid "Mode and channels"
+msgstr "模式和通道"
+
+msgid "Transparency"
+msgstr "透明度"
+
+msgid "Levels and brightness"
+msgstr "色阶和亮度"
+
+msgid "Indexed, %d colours"
+msgstr "索引色,%d 种颜色"
+
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "不透明 %.1f%%,透明 %.1f%%,半透明 %.1f%%"
+
+msgid "mean brightness"
+msgstr "平均亮度"
+
+msgid "Dimensions"
+msgstr "尺寸"
+
+msgid "//Black and White Threshold ..."
+msgstr "//黑白阈值 ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//按映射重新着色 ..."
+
+msgid "Colour of new images"
+msgstr "新图像的颜色"
+
+msgid "Position of the top-left corner"
+msgstr "左上角的位置"
+
+msgid "X (centre)"
+msgstr "X(中心)"
+
+msgid "Y (centre)"
+msgstr "Y(中心)"
+
+msgid "Layer centre"
+msgstr "图层中心"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//显示通道按钮(RGB/Alpha/蒙版)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "圆形画笔边缘的柔和度:0 = 硬边,如像素画。仅适用于圆形画笔"
+
+msgid "Brush softness"
+msgstr "画笔柔和度"
+
+msgid "Pattern size"
+msgstr "图案大小"
+
+msgid "Pattern starts with the stroke"
+msgstr "图案从笔画开始处起算"
+
+msgid "Pattern offset"
+msgstr "图案偏移"
+
+msgid "Pattern generator..."
+msgstr "图案生成器..."
+
+msgid "Pattern generator"
+msgstr "图案生成器"
+
+msgid "Ordered dither (Bayer)"
+msgstr "有序抖动 (Bayer)"
+
+msgid "Halftone dots"
+msgstr "半色调点"
+
+msgid "Lines"
+msgstr "线条"
+
+msgid "Random noise"
+msgstr "随机噪点"
+
+msgid "2 pixels"
+msgstr "2 像素"
+
+msgid "4 pixels"
+msgstr "4 像素"
+
+msgid "8 pixels"
+msgstr "8 像素"
+
+msgid "Diagonal /"
+msgstr "对角线 /"
+
+msgid "Diagonal \\"
+msgstr "对角线 \\"
+
+msgid "Family"
+msgstr "系列"
+
+msgid "Density of colour A (%)"
+msgstr "颜色 A 的密度(%)"
+
+msgid "Structure size"
+msgstr "纹理大小"
+
+msgid "Line direction"
+msgstr "线条方向"
+
+msgid "Dispersion (%)"
+msgstr "扩散(%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "颜色 A 的不透明度(%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "颜色 B 的不透明度(%)"
+
+msgid "Random opacity variation (%)"
+msgstr "不透明度的随机变化(%)"
+
+msgid "Random draw"
+msgstr "随机种子"
+
+msgid "Generate"
+msgstr "生成"
+
+msgid "Pattern offset X"
+msgstr "图案 X 偏移"
+
+msgid "Pattern offset Y"
+msgstr "图案 Y 偏移"
+
+msgid "Choose pattern A..."
+msgstr "选择图案 A..."
+
+msgid "Choose pattern B..."
+msgstr "选择图案 B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "图案 A 已启用:点击停用"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "图案 A 已停用:点击启用"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "图案 B 已启用:点击停用"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "图案 B 已停用:点击启用"
+
+msgid "No pattern (plain colours)"
+msgstr "无图案(纯色)"
+
+msgid "Audio ..."
+msgstr "声音 ..."
+
+msgid "Audio track"
+msgstr "音轨"
+
+msgid "No audio"
+msgstr "无声音"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "声音文件(WAV、MP3、FLAC、OGG)"
+
+msgid "This audio file cannot be played"
+msgstr "无法播放此声音文件"
+
+msgid "Audio track for the preview: none"
+msgstr "预览音轨:无"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "随预览播放的音轨(WAV、MP3、FLAC 或 OGG);预览总是从第一帧开始播放它"
+
+msgid "///Halftone Gradient ..."
+msgstr "///半色调渐变 ..."
+
+msgid "Halftone Gradient"
+msgstr "半色调渐变"
+
+msgid "Light to dark, left to right"
+msgstr "从亮到暗,从左到右"
+
+msgid "Light to dark, right to left"
+msgstr "从亮到暗,从右到左"
+
+msgid "Light to dark, top to bottom"
+msgstr "从亮到暗,从上到下"
+
+msgid "Light to dark, bottom to top"
+msgstr "从亮到暗,从下到上"
+
+msgid "Light to dark, diagonal"
+msgstr "从亮到暗,对角线"
+
+msgid "Dark in the centre"
+msgstr "中心暗"
+
+msgid "Light in the centre"
+msgstr "中心亮"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "未勾选:渐变跟随你绘制的笔画。图像中心仅用于预览。"
+
+msgid "Save pattern"
+msgstr "保存图案"
+
+msgid "Delete pattern"
+msgstr "删除图案"
+
+msgid "The pattern library is full."
+msgstr "图案库已满。"
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "图案网格中已没有空位:图案会被保存但不会显示。"
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "图案 A 不是你保存的图案之一。"
+
+msgid "//Pattern Generator ..."
+msgstr "//图案生成器 ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//渐变生成器 ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "按住 Ctrl 或 Shift 点击缩略图可选择多张图像;拖动可移动它们;Delete 键删除它们(会先询问你)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "点击:选择一个图案。要创建图案:编辑 > 图案生成器 (F2)"
+
+msgid "Presets"
+msgstr "预设"
+
+msgid "The list of presets is full."
+msgstr "预设列表已满。"
+
+msgid "Choose a preset first."
+msgstr "请先选择一个预设。"
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "未勾选:图案固定在图像上,因此笔画可以衔接。勾选:图案在每次笔画开始时重新开始。仅在绘画时可见。"
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "渐变。左键:开启/关闭渐变模式。右键:渐变设置"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "颜色、画笔和图案。底部(图案):左键 = 开启/关闭图案模式,右键 = 图案生成器"
+
+msgid "Open image"
+msgstr "打开图像"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "已有一张图像打开。你想如何处理新图像?"
+
+msgid "Add as layer"
+msgstr "作为图层添加"
+
+msgid "Too many layers"
+msgstr "图层过多"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "源图层的位置(真正移动,包括在图层中);“取消”会将其放回原位。"
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "工具的不透明度:与工具栏中的设置相同。"
+
+msgid "Replace"
+msgstr "替换"
+
+msgid "Checkerboard"
+msgstr "棋盘"
+
+msgid "Bricks"
+msgstr "砖块"
+
+msgid "Diamonds and squares"
+msgstr "菱形和方形"
+
+msgid "Zigzag"
+msgstr "锯齿形"
+
+msgid "Direction"
+msgstr "方向"
+
+msgid "Slope 1:2 /"
+msgstr "斜率 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "斜率 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "斜率 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "斜率 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "选择图案..."
+
+msgid "Replace the current image"
+msgstr "替换当前图像"
+
+msgid "Replace (lose changes)"
+msgstr "替换(丢失更改)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "当前图像尚未保存:替换时其更改将丢失。"
+
+msgid "The current image is already saved."
+msgstr "当前图像已保存。"
+
+msgid "Gradient mode"
+msgstr "渐变模式"
+
+msgid "Pattern mode"
+msgstr "图案模式"
+
+msgid "Colour mode"
+msgstr "颜色模式"
+
+msgid "Blend"
+msgstr "混合"
+
+msgid "Shadow"
+msgstr "阴影"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "Colour A"
+msgstr "颜色 A"
+
+msgid "Colour B"
+msgstr "颜色 B"
+
+msgid "White"
+msgstr "白色"
+
+msgid "Blur"
+msgstr "模糊"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "颜色编辑器:颜色 A 是文字的颜色"
+
+msgid "Dark preview"
+msgstr "深色预览"
+
+msgid "Outline"
+msgstr "轮廓"
+
+msgid "Offset X, Y"
+msgstr "偏移 X、Y"
+
+msgid "Blur / Thickness"
+msgstr "模糊 / 粗细"
+
+msgid "Stored"
+msgstr "已保存"
+
+msgid "Bitmap size"
+msgstr "位图大小"
+
+msgid "Insert Text"
+msgstr "插入文本"
+
+msgid "Pixmap size"
+msgstr "像素图大小"
+
+msgid "Bitmap geometry"
+msgstr "位图几何"
+
+msgid "Text colour"
+msgstr "文字颜色"
+
+msgid "Click to choose a colour"
+msgstr "点击选择颜色"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - 自 4.0 版起的主要开发者和 AndyPop 负责人。"
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - AI 编程助手,与 V. Copovi 合作,历经约 800 至 1000 次连续迭代。"
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "图层 0(背景):其大小决定最终合成的大小。无法删除。"
+
+msgid "Hide the font \"%s\""
+msgstr "隐藏字体“%s”"
+
+msgid "Show hidden fonts (%d)"
+msgstr "显示隐藏字体 (%d)"
+
+msgid "Arabic"
+msgstr "阿拉伯语"
+
+msgid "Layered file"
+msgstr "分层文件"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "这是一个分层的 %s 文件。"
+
+msgid "Load Flattened Image"
+msgstr "加载合并后的图像"
+
+msgid "Add its layers"
+msgstr "添加其图层"
+
+msgid "Replace with flattened image"
+msgstr "用合并后的图像替换"
+
+msgid "Replace with its layers"
+msgstr "用其图层替换"
+
+msgid "Corner radius"
+msgstr "圆角半径"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "矩形的圆角半径（像素）：0 = 直角。椭圆不使用"
+
+msgid "Replace the current layer"
+msgstr "替换当前图层"
+
+msgid "Replace the whole composition"
+msgstr "替换整个合成"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "用合并后的图像替换整个合成"
+
+msgid "Replace the whole composition with its layers"
+msgstr "用其图层替换整个合成"
+
+msgid "//Distort ..."
+msgstr "//扭曲 ..."
+
+msgid "Distort"
+msgstr "扭曲"
+
+msgid "Perspective"
+msgstr "透视"
+
+msgid "Arc"
+msgstr "弧形"
+
+msgid "Supersampling"
+msgstr "超采样"
+
+msgid "Horizontal perspective (%)"
+msgstr "水平透视 (%)"
+
+msgid "Vertical perspective (%)"
+msgstr "垂直透视 (%)"
+
+msgid "Arc angle (degrees)"
+msgstr "弧形角度（度）"
+
+msgid "Arc direction"
+msgstr "弧形方向"
+
+msgid "The image is too large for this distortion."
+msgstr "图像太大，无法进行此扭曲。"
+
+msgid "PDF Resolution (dpi)"
+msgstr "PDF 分辨率 (dpi)"
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr "PDF 的 JPEG 质量 (0=无损)"
+
+msgid "//Export to PDF ..."
+msgstr "//导出为 PDF ..."
+
+msgid "Export to PDF"
+msgstr "导出为 PDF"
+
+msgid "PDF type"
+msgstr "PDF 类型"
+
+msgid "Screen (RGB)"
+msgstr "屏幕 (RGB)"
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr "PDF/X-4（印刷，ICC 配置文件）"
+
+msgid "PDF intent"
+msgstr "PDF 意图"
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr "PDF/X-1a（印刷，CMYK）"
+
+msgid "%s - output intent: %s"
+msgstr "%s - 输出意图：%s"
+
+msgid "Intent"
+msgstr "意图"
+
+msgid "Resol. (dpi)"
+msgstr "分辨率 (dpi)"
+
+msgid "JPEG quality (0=lossless)"
+msgstr "JPEG 质量 (0=无损)"
+
+msgid "Pages"
+msgstr "页面"
+
+msgid "Current image"
+msgstr "当前图像"
+
+msgid "One page per layer"
+msgstr "每个图层一页"
+
+msgid "No visible layer to export."
+msgstr "没有可导出的可见图层。"
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr "动画已保存  -  %s"
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""

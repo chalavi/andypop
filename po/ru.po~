@@ -1,0 +1,4439 @@
+# Russian translation for mtpaint
+# Copyright (c) (c) 2005 Canonical Ltd, and Rosetta Contributors 2005
+# This file is distributed under the same license as the mtpaint package.
+# Sergei Irupin <biblelamp@gmail.com>, 2008.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2020-05-07 13:54+0300\n"
+"Last-Translator: Dmitry Groshev <wjaguar@users.sourceforge.net>\n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "Просмотр анимации"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "Запустить"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "Зафиксировать"
+
+#: src/ani.c:655 src/ani.c:1005 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/ani.c:709 src/ani.c:812 src/ani.c:1022 src/ani.c:1028 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3797 src/mainwindow.c:4045 src/otherwindow.c:931
+#: src/otherwindow.c:980 src/otherwindow.c:982 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "Ошибка"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "Невозможно создать каталог для вывода"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "Создание фреймов анимации"
+
+#: src/ani.c:812
+msgid "Unable to save image"
+msgstr "Невозможно сохранить изображение"
+
+#: src/ani.c:840 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:8794 src/prefs.c:464
+msgid "Warning"
+msgstr "Внимание"
+
+#: src/ani.c:840
+msgid ""
+"Do you really want to clear all of the position and cycle data for all of "
+"the layers?"
+msgstr ""
+"Вы действительно хотите очистить все данные положения и циклов для всех "
+"слоев?"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "Нет"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "Да"
+
+#: src/ani.c:954
+msgid "Set Key Frame"
+msgstr "Установить ключевой кадр"
+
+#: src/ani.c:961
+msgid "Configure Animation"
+msgstr "Настройка анимации"
+
+#: src/ani.c:964
+msgid "Output Files"
+msgstr "Файл вывода"
+
+#: src/ani.c:967
+msgid "Start frame"
+msgstr "Стартовый кадр"
+
+#: src/ani.c:969
+msgid "End frame"
+msgstr "Конечный кадр"
+
+#: src/ani.c:971 src/shifter.c:267
+msgid "Delay"
+msgstr "Задержка"
+
+#: src/ani.c:973
+msgid "Output path"
+msgstr "Путь для вывода"
+
+#: src/ani.c:973 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "Выбрать каталог"
+
+#: src/ani.c:976
+msgid "File prefix"
+msgstr "Префикс файла"
+
+#: src/ani.c:978 src/canvas.c:2096
+msgid "File Format"
+msgstr "Формат файла"
+
+#: src/ani.c:982
+msgid "Positions"
+msgstr "Позиции"
+
+#: src/ani.c:997
+msgid "Cycling"
+msgstr "Циклы"
+
+#: src/ani.c:1006
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/ani.c:1007 src/font.c:1577 src/otherwindow.c:868 src/otherwindow.c:1615
+#: src/otherwindow.c:1728 src/otherwindow.c:2938 src/otherwindow.c:3071
+#: src/otherwindow.c:3170
+msgid "Preview"
+msgstr "Просмотр"
+
+#: src/ani.c:1008 src/shifter.c:285
+msgid "Create Frames"
+msgstr "Создать кадры"
+
+#: src/ani.c:1022
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Вы должны иметь по крайней мере 2 слоя для создания анимации"
+
+#: src/ani.c:1028
+msgid "You must save your layers file before creating an animation"
+msgstr "Вы должны сохранить файл слоев, прежде чем создавать анимацию"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "Изображение слишком велико для преобразования."
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1613
+#: src/otherwindow.c:2524 src/otherwindow.c:2583 src/otherwindow.c:3179
+msgid "Gradient"
+msgstr "Градиент"
+
+#: src/canvas.c:393 src/otherwindow.c:840 src/otherwindow.c:842
+#: src/otherwindow.c:2074 src/otherwindow.c:3180
+msgid "Palette"
+msgstr "Палитра"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:847 src/otherwindow.c:2757
+#: src/otherwindow.c:3180 src/png.c:781 src/png.c:995
+msgid "Clipboard"
+msgstr "Буфер обмена"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "Значение"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:575 src/otherwindow.c:859
+#: src/otherwindow.c:3053 src/toolbar.c:318
+msgid "Red"
+msgstr "Красный"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:575 src/otherwindow.c:860
+#: src/otherwindow.c:3053 src/toolbar.c:319
+msgid "Green"
+msgstr "Зеленый"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:575 src/otherwindow.c:861
+#: src/otherwindow.c:3053 src/toolbar.c:320
+msgid "Blue"
+msgstr "Синий"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr "Из "
+
+#: src/canvas.c:403
+msgid "To "
+msgstr "На "
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr "Отобразить"
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr "МТ"
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr "Собел"
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr "Превитт"
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr "Кирш"
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr "Робертс"
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr "Лаплас"
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "Морфологический"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "Выделить границы"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "Резкие границы"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "Сглаженные границы"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "Отдельно по X и Y"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1037 src/otherwindow.c:2685
+msgid "Gamma corrected"
+msgstr "Гамма-коррекция"
+
+#: src/canvas.c:530 src/memory.c:8219
+msgid "Gaussian Blur"
+msgstr "Гауссово размывание"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "Радиус"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "Величина"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "Порог "
+
+#: src/canvas.c:570 src/memory.c:8360
+msgid "Unsharp Mask"
+msgstr "Нерезкая маска"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "Наружный радиус"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "Внутренний радиус"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "Нормализация"
+
+#: src/canvas.c:611 src/memory.c:8512
+msgid "Difference of Gaussians"
+msgstr "Разница по Гауссу"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr "Защитить детали"
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Размывание Кувахары-Нагао"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "Изображение слишком велико для поворота."
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "Сглаживание"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "Поворот"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "Не хватает памяти для создания буфера обмена"
+
+#: src/canvas.c:1172
+msgid ""
+"You have not allocated enough memory in the Preferences window to undo this "
+"action."
+msgstr ""
+"Вы не выделили достаточно памяти в окне настроек для отмены этой операции."
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr "Неверный файл палитры"
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "Неверный файл канала."
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr "Необработанные кадры"
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr "Сведенные кадры"
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr "Сведенные кадры с ненулевой задержкой"
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr "Загрузить кадры"
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr "Загрузить в слои"
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr "Загрузить первый кадр"
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr "Распаковать кадры"
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "Просмотреть анимацию"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Это анимированный файл %s."
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Это многостраничный файл %s."
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Файл слишком велик, должно быть <= ширина=%i высота=%i"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr "Не удалось распаковать кадры"
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "Не удалось загрузить файл"
+
+#: src/canvas.c:1465
+msgid ""
+"The file import library had to terminate due to a problem with the file "
+"(possibly corrupt image data or a truncated file). I have managed to load "
+"some data as the header seemed fine, but I would suggest you save this image "
+"to a new file to ensure this does not happen again."
+msgstr ""
+"Библиотека импорта файла вернула ошибку из-за проблемы с файлом (возможно, "
+"повреждены данные изображения, или файл усечен). Часть данных удалось "
+"загрузить, но следовало бы сохранить эту картинку в новом файле, чтобы "
+"проблема не повторилась."
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr "Анимация слишком длинная чтобы целиком загрузить ее в слои."
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr "Удалось распаковать не все кадры анимации."
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2765
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "Размер"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "Ширина"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "Высота"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3990 src/otherwindow.c:255
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:867
+#: src/otherwindow.c:1058 src/otherwindow.c:1727 src/otherwindow.c:2101
+#: src/otherwindow.c:2336 src/otherwindow.c:2538 src/otherwindow.c:2691
+#: src/otherwindow.c:2776 src/otherwindow.c:2937 src/otherwindow.c:3070
+#: src/otherwindow.c:3169 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "Отменить"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3992 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:591 src/otherwindow.c:871 src/otherwindow.c:1058
+#: src/otherwindow.c:1729 src/otherwindow.c:2101 src/otherwindow.c:2336
+#: src/otherwindow.c:2538 src/otherwindow.c:2691 src/otherwindow.c:2776
+#: src/otherwindow.c:3072 src/otherwindow.c:3171 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "OK"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Это масштабируемый файл %s."
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "Невозможно открыть файл"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "Неподдерживаемый формат файла"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Файл: %s уже существует. Вы хотите его перезаписать?"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "Файл найден"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "НЕТ"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "ДА"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "Невозможно экспортировать отмененные изображения"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "Невозможно экспортировать ASCII файл"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Невозможно сохранить файл: %s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "Прозрачный цвет"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr "TIFF сжатие"
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "JPEG качество (100=высшее)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr "ZIP сжатие (0=нет)"
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "PNG сжатие (0=нет)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr "LZMA2 сжатие (0=нет)"
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr "ZSTD уровень сжатия"
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "TGA RLE-сжатие"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr "LBM сжатие PackBits"
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "JPEG2000 сжатие (0=без потерь)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr "WebP сжатие"
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr "WebP качество (100=высшее)"
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr "V8 качество (100=высшее)"
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr "V8L сжатие (0=нет)"
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "Горячая точка at X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "Задержка анимации"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "С отменой"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr "Применить цветовой профиль"
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "Загрузить изображение"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "Сохранить изображение"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "Загрузить палитру"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "Сохранить палитру"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "Экспортировать отмененные изображения"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "Экспортировать отмененные изображения (с последнего)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr ""
+"Вы должны иметь не больше 16 цветов в палитре для экспорта ASCII картинки."
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "Экспортировать в ASCII"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "Сохранить файлы слоев"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "Выберите каталог для кадров"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr ""
+"Вы должны сохранить по крайней мере один кадр для создания анимированного "
+"GIF."
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "Экспорт GIF анимации"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "Загрузить канал"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "Сохранить канал"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "Сохранить составное изображение"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "Создать канал"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "Тип канала"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "Начальное состояние канала"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "Инвертированный"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "Очищен"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "Заполнен"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "Цвет A радиус B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "Переход от A к B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "Канал красного"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "Канал зеленого"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "Канал синего"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1679
+msgid "Alpha"
+msgstr "Альфа"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1683
+msgid "Selection"
+msgstr "Выделение"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1687
+msgid "Mask"
+msgstr "Маска"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "Удалить каналы"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "Порог канала"
+
+#: src/cpick.c:823 src/otherwindow.c:573 src/otherwindow.c:820
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "Тон"
+
+#: src/cpick.c:827 src/otherwindow.c:573 src/otherwindow.c:818
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "Насыщенность"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr ""
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2530 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "Непрозрачность"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "Создание индекса шрифтов"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "Вы должны выбрать как минимум один каталог для поиска шрифтов."
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "Вставить текст"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3578
+msgid "Text"
+msgstr "Текст"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "Шрифт"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "Стиль"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "Имя файла"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "Начертание"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "Антиалиасинг"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "Инвертировать"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "Цвет фона ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr ""
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "Наклонный"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "Угол поворота ="
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr "Выравнивание"
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr "Разрядка"
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "Каталоги шрифтов"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "Каталог"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "Новый каталог"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "Добавить"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "Удалить"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "Создать индекс"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "Введите текст здесь"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Невозможно войти в каталог %s"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "Удалить"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "Переименовать"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1666
+msgid "Create"
+msgstr "Создать"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "Введите новое имя файла"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "Создать каталог"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "Введите имя нового каталога"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Вы действительно хотите удалить \"%s\" ?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "Невозможно удалить"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "Невозможно переименовать"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "Невозможно создать каталог"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "На уровень выше"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "Домашний каталог"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "Создать новый каталог"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "Показать скрытые файлы"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "Не учитывать регистр"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "Имя"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "Тип"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "Изменен"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "Основное"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "Комбинации клавиш"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "Комбинации мыши"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "Разработчики"
+
+#: src/help.c:32
+msgid "mtPaint 3.51 - Copyright (C) 2004-2021 The Authors\n"
+msgstr "mtPaint 3.51 - Copyright (C) 2004-2021 авторы\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Список всех авторов смотрите в закладке 'Разработчики'.\n"
+
+#: src/help.c:34
+msgid ""
+"mtPaint is free software; you can redistribute it and/or modify it under the "
+"terms of the GNU General Public License as published by the Free Software "
+"Foundation; either version 3 of the License, or (at your option) any later "
+"version.\n"
+msgstr ""
+"mtPaint - свободное программное обеспечение, вы можете распространять и/или "
+"изменять его на условиях GNU General Public License, опубликованной Free "
+"Software Foundation; либо версии 3 лицензии, либо (по вашему выбору) любой "
+"более поздней версии.\n"
+
+#: src/help.c:35
+msgid ""
+"mtPaint is distributed in the hope that it will be useful, but WITHOUT ANY "
+"WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS "
+"FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more "
+"details.\n"
+msgstr ""
+"mtPaint распространяется в надежде, что он будет полезен, но БЕЗ КАКИХ-ЛИБО "
+"ГАРАНТИЙ; даже без подразумеваемых гарантий КОММЕРЧЕСКОЙ ПРИГОДНОСТИ или "
+"ПРИГОДНОСТИ ДЛЯ ОПРЕДЕЛЕННОЙ ЦЕЛИ. Смотрите GNU General Public License для "
+"более детальной информации.\n"
+
+#: src/help.c:36
+msgid ""
+"mtPaint is a simple GTK+1/2/3 painting program designed for creating icons "
+"and pixel based artwork. It can edit indexed palette or 24 bit RGB images "
+"and offers basic painting and palette manipulation tools. It also has "
+"several other more powerful features such as channels, layers and animation. "
+"Due to its simplicity and lack of dependencies it runs well on GNU/Linux, "
+"Windows and older PC hardware.\n"
+msgstr ""
+"mtPaint - простая программа рисования для GTK+1/2/3, предназначенная для "
+"создания иконок и пиксельной графики. Он может работать с индексированными и "
+"24-битными RGB изображениями и предоставляет базовые инструменты для "
+"рисования и манипуляций с палитрой. Он также имеет и более мощные функции, "
+"такие как каналы, слои и анимация. Из-за своей простоты и отсутствия "
+"зависимостей программа хорошо работает под GNU/Linux, Windows и на "
+"компьютерах c устаревшим железом.\n"
+
+#: src/help.c:37
+msgid ""
+"There is full documentation of mtPaint's features contained in a handbook.  "
+"If you don't already have this, you can download it from the mtPaint "
+"website.\n"
+msgstr ""
+"Полная документация по возможностям mtPaint содержится в Руководстве "
+"пользователя. Если у вас нет этого Руководства, вы можете скачать его с "
+"сайта mtPaint.\n"
+
+#: src/help.c:38
+msgid ""
+"If you like mtPaint and you want to keep up to date with new releases, or "
+"you want to give some feedback, then the mailing lists may be of interest to "
+"you:\n"
+msgstr ""
+"Если вам понравится mtPaint и вы хотите идти в ногу с новыми выпусками, или "
+"хотите поделиться своим мнением, то эти списки рассылки могут представлять "
+"для вас интерес:\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Создать новое изображение"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Открыть изображение"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            Сохранить изображение"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      Сохранить файл слоев"
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Выйти из программы\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            Выбрать все изображение"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            Ничего не выбирать, отменить вставку"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Выделение лассо\n"
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Копировать отмеченное в буфер обмена"
+
+#: src/help.c:51
+msgid ""
+"  Ctrl-X            Copy selection to clipboard, and then paint current "
+"pattern to selection area"
+msgstr ""
+"  Ctrl-X            Копировать отмеченное в буфер обмена и закрасить текущим "
+"шаблоном выбранную область"
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Вставить буфер обмена в центр текущего просмотра"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            Вставить буфер обмена в место копирования"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Вставить буфер обмена в новый слой"
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Фиксировать вставку на холсте"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr ""
+"  Shift+Enter/Return  Фиксировать вставку и скопировать затертую ею область "
+"в буфер обмена\n"
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Стрелки           Режим рисования - перемещение указателя мыши"
+
+#: src/help.c:58
+msgid ""
+"  Arrow keys        Selection Mode - Nudge selection box or paste box by one "
+"pixel"
+msgstr ""
+"  Стрелки           Режим выделения - перемещение прямоугольника выделения"
+
+#: src/help.c:59
+msgid ""
+"  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x "
+"pixels - x is defined by the Preferences window"
+msgstr ""
+"  Shift+стрелки     Перемещение мыши и выделения на x пикселов - x "
+"определяется в окне настроек"
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+стрелки      Перемещение слоя или изменение размера выделения"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr ""
+"  Ctrl+Shift+Arrows  Перемещение слоя или изменение размера выделения на x "
+"пикселов\n"
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      Режим рисования - Имитировать левую кнопку мыши"
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         Режим рисования - Имитировать правую кнопку мыши\n"
+
+#: src/help.c:64
+msgid ""
+"  [ or ]            Change colour A to the next or previous palette item"
+msgstr ""
+"  [ or ]            Изменить цвет A на следующий или предыдущий в палитре"
+
+#: src/help.c:65
+msgid ""
+"  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr ""
+"  Shift+[ or ]      Изменить цвет B на следующий или предыдущий в палитре\n"
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            Обрезать изображение по размеру выделения"
+
+#: src/help.c:67
+msgid ""
+"  Insert            Transform colours - i.e. Brightness, Contrast, "
+"Saturation, Posterize, Gamma"
+msgstr ""
+"  Insert            Преобразование цветов - т.e. яркость, контраст, "
+"насыщенность, постеризация, гамма"
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Изображение - в градации серого"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr ""
+"  Shift-Ctrl-G      Изображение - в градации серого (с гамма-коррекцией)"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            Перевернуть изображение по горизонтали"
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      Инвертировать изображение\n"
+
+#: src/help.c:72
+msgid ""
+"  Ctrl-T            Draw a rectangle around the selection area with the "
+"current fill"
+msgstr ""
+"  Ctrl-T            Рисовать прямоугольник вокруг выделения с текущим "
+"заполнением"
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      Заполнить выделенную область текущим заполнением"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            Рисовать эллипс в выделенной области"
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      Рисовать заполненный эллипс в выделенной области\n"
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            Редактировать значения RGB для цветов A и B"
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            Редактировать все цвета палитры\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Настройки"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Информация\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            Отменить последнее действие"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            Вернуть отмененное действие\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Вставка текста (GTK+)"
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Вставка текста (FreeType)\n"
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V                 Окно просмотра"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Окно слоев\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            Скрыть/показать изображение"
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 Вкл/выкл прилипание к сетке тайлов\n"
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Обменять цвета A и B"
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Выбрать цвет\n"
+
+#: src/help.c:90
+msgid ""
+"  A                 Draw open arrow head when using the line tool (size set "
+"by flow setting)"
+msgstr ""
+"  A                 Нарисовать открытую стрелку в режиме рисования линий "
+"(размер задается Flow)"
+
+#: src/help.c:91
+msgid ""
+"  S                 Draw closed arrow head when using the line tool (size "
+"set by flow setting)\n"
+msgstr ""
+"  S                 Нарисовать закрытую стрелку в режиме рисования линий "
+"(размер задается Flow)\n"
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr "  D                 Инструмент рисования линий"
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Инструмент заливки\n"
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Увеличить масштаб главного окна"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Уменьшить масштаб главного окна"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         Увеличить масштаб просмотра"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           Уменьшить масштаб просмотра\n"
+
+#: src/help.c:98
+#, c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 Масштаб 10%"
+
+#: src/help.c:99
+#, c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 Масштаб 25%"
+
+#: src/help.c:100
+#, c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 Масштаб 50%"
+
+#: src/help.c:101
+#, c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 Масштаб 100%"
+
+#: src/help.c:102
+#, c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 Масштаб 400%"
+
+#: src/help.c:103
+#, c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 Масштаб 800%"
+
+#: src/help.c:104
+#, c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 Масштаб 1200%"
+
+#: src/help.c:105
+#, c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 Масштаб 1600%"
+
+#: src/help.c:106
+#, c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 Масштаб 2000%\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         Редактировать канал изображения"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         Редактировать альфа-канал"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         Редактировать канал выделения"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         Редактировать канал маски\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1                Справка"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2                Выбор шаблона"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3                Выбор кисти"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4                Инструмент рисования"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                Вкл/выкл главную панель"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                Вкл/выкл панель инструментов"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                Вкл/выкл панель установок"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                Вкл/выкл палитру"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9                Инструмент выбора"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Вкл/выкл боковую панель\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Сохранить буфер обмена в файл 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Загрузить буфер обмена из файла 1-12\n"
+
+#: src/help.c:123
+msgid ""
+"  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad "
+"numbers)"
+msgstr ""
+"  Ctrl + 1, 2, ... , 0  Установить непрозрачность 10%, 20%, ... , 100% "
+"(основной или цифровой клавиатурой)"
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =     Увеличение непрозрачности на 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Уменьшение непрозрачности на 1\n"
+
+#: src/help.c:126
+msgid ""
+"  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr ""
+"  Home              Показать или скрыть главное меню/панель инструментов/"
+"строку статуса/палитру"
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           Масштабирование изображения"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Изменение размера холста"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               Окно навигации"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Левая кнопка         Рисовать на холсте выбранным инструментом"
+
+#: src/help.c:133
+msgid ""
+"  Middle button        Selects the point which will be the centre of the "
+"image after the next zoom"
+msgstr ""
+"  Средняя кнопка       Выделить точку, которая будет в центре изображения "
+"после следующего увеличения"
+
+#: src/help.c:134
+msgid ""
+"  Right button         Commit paste to canvas / Stop drawing current line / "
+"Cancel selection\n"
+msgstr ""
+"  Правая кнопка        Зафиксировать вставку на холст / Остановить рисование "
+"текущей линии / Отменить выделение\n"
+
+#: src/help.c:135
+msgid ""
+"  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in "
+"or out via the Preferences window\n"
+msgstr ""
+"  Колесо мыши          В GTK+2/3 пользователь может масштабировать "
+"изображение, включив эту возможность в настройках\n"
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Левая кнопка    Выбрать цвет А из-под указателя мыши"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Левая кнопка    Клонирование - выбрать источник"
+
+#: src/help.c:138
+msgid ""
+"  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour "
+"in A (RGB images only)"
+msgstr ""
+"  Ctrl+Средняя кнопка  Создать цвет A/B и шаблон на базе RGB цвета A (только "
+"для RGB изображений)"
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Правая кнопка   Выбрать цвет B из-под указателя мыши"
+
+#: src/help.c:140
+msgid ""
+"  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest "
+"point"
+msgstr ""
+"  Ctrl+Правая кнопка   Многоугольник - Удалить последнюю/ближайшую вершину"
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Колесо мыши     Прокручивать главное окно влево или вправо\n"
+
+#: src/help.c:142
+msgid ""
+"  Ctrl+Double click    Set colour A or B to average colour under brush "
+"square or selection marquee (RGB only)\n"
+msgstr ""
+"  Ctrl+Двойной щелчок  Установить цвет A или B в усредненный цвет области "
+"под кистью или в рамке выделения (только RGB)\n"
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the "
+"image after the next zoom\n"
+"\n"
+msgstr ""
+"  Shift+Правая кнопка  Выбрать точку, которая будет в центре после "
+"следующего масштабирования\n"
+"\n"
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Вы можете фиксировать X/Y координаты при перемещении мыши:\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Удержание движения мыши строго по вертикали"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Удержание движения мыши строго по горизонтали"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint сопровождает Дмитрий Грошев.\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to "
+"the project, and are therefore worthy of gracious thanks for their "
+"generosity and hard work:\n"
+"\n"
+msgstr ""
+"Следующие лица (в алфавитном порядке) внесли свой вклад непосредственно в "
+"проект, и поэтому заслуживает щедрой благодарности за их великодушие и "
+"трудолюбие:\n"
+"\n"
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "Авторы\n"
+
+#: src/help.c:154
+msgid ""
+"Dmitry Groshev - Contributing developer for version 2.30. Lead developer and "
+"maintainer from version 3.00 to the present."
+msgstr ""
+"Дмитрий Грошев - участник разработки версии 2.30. Ведущий разработчик и "
+"руководитель проекта с версии 3.00 по настоящее время."
+
+#: src/help.c:155
+msgid ""
+"Mark Tyler - Original author and maintainer up to version 3.00, occasional "
+"contributor thereafter."
+msgstr ""
+"Mark Tyler - автор программы и руководитель проекта до версии 3.00, "
+"продолжает делать свой вклад время от времени."
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more "
+"information.\n"
+"\n"
+msgstr ""
+"Xiaolin Wu - написал метод квантизации Wu - смотрите wu.c для получения "
+"дополнительной информации.\n"
+"\n"
+
+#: src/help.c:157
+msgid ""
+"General Contributions (Feedback and Ideas for improvements unless otherwise "
+"stated)\n"
+msgstr ""
+"Общие вклады (обратная связь и идеи для улучшений, если не указано иное)\n"
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - редизайн сайта, апрель 2005"
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr ""
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr "Александр Прокудин"
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr ""
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr ""
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr ""
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr ""
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr ""
+
+#: src/help.c:166
+msgid ""
+"Eddie Kohler - Created Gifsicle which is needed for the creation and viewing "
+"of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr ""
+"Eddie Kohler - создал Gifsicle, которая необходима для создания и просмотра "
+"анимированных GIF файлов http://www.lcdf.org/gifsicle/"
+
+#: src/help.c:167
+msgid ""
+"Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta "
+"registration"
+msgstr ""
+"Guadalinex Team (Junta de Andalucia) - страница руководства, регистрация на "
+"Launchpad/Rosetta"
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr ""
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr ""
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr ""
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr ""
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr ""
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr ""
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr ""
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr ""
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "Переводы\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Бразильский португальский - Paulo Trevizan, Valter Nazianzeno"
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "Чешский - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Голландский - Hans Strijards, Pjotr"
+
+#: src/help.c:181
+msgid ""
+"French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+msgstr ""
+"Французский - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Галисийский - Miguel Anxo Bouzada"
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Немецкий - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr "Венгерский - Ur Balazs"
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr "Итальянский - Angelo Gemmi"
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Японский - Norihiro YONEDA"
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr "Кабильский - Yacine Bouklif"
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Польский - Bartosz Kaszubowski, LucaS"
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Португальский - Israel G. Lugo, Tiago Silva"
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Русский - Сергей Ирюпин, Дмитрий Грошев"
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr "Китайский - Cecc"
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr "Словацкий - Jozef Riha"
+
+#: src/help.c:193
+msgid ""
+"Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel "
+"Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+"Испанский - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, "
+"Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "Шведский - Daniel Nylander, Daniel Eriksson"
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr "Тагальский - Anjelo delCarmen"
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Тайванский китайский - Wei-Lun Chao"
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Турецкий - Muhammet Kara, Tutku Dalmaz"
+
+#: src/info.c:258
+msgid "Information"
+msgstr "Информация"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "Память"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "Всего памяти для главного изображения + отмены"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "Отмена/Возврат/Максимальная глубина отмены"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "Неиспользуемые"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "Уникальные RGB пикселы"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "Слои"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "Всего памяти для слоев"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "Гистограмма цветов"
+
+#: src/info.c:289 src/otherwindow.c:1614
+msgid "Index"
+msgstr "Индекс"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr "Пикселов в изображении"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Буфер обмена = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Буфер обмена = %i x %i x RGB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr "Пикселов вне палитры"
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Итоги по палитре - используется %i из %i"
+
+#: src/inifile.c:966
+msgid ""
+"Could not find home directory. Using current directory as home directory."
+msgstr ""
+"Не удалось найти домашний каталог. Использую текущий каталог в качестве "
+"домашнего."
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "Фон"
+
+#: src/layer.c:122 src/mainwindow.c:5931
+msgid "(Modified)"
+msgstr "(изменено)"
+
+#: src/layer.c:123 src/mainwindow.c:5932
+msgid "Untitled"
+msgstr "Без названия"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Вы действительно хотите удалить слой %i (%s) ?"
+
+#: src/layer.c:380
+msgid ""
+"One or more of the layers contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+"Изменения в одном или нескольких слоях не сохранены. Вы действительно хотите "
+"потерять изменения?"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "Отменить операцию"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "Потеря изменений"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d слоев загрузить не удалось"
+
+#: src/layer.c:826
+msgid ""
+"One or more of the image layers has not been saved.  You must save each "
+"image individually before saving the layers text file in order to load this "
+"composite image in the future."
+msgstr ""
+"Один или несколько слоев изображения не были сохранены. Вы должны сохранить "
+"каждое изображения по отдельности перед сохранением файла слоев для загрузки "
+"этого составного изображения в будущем."
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "Вы действительно хотите удалить все слои?"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "Вы не можете добавлять новые слои."
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "Новый слой"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "Поднять"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "Опустить"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "Дублировать слой"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "Центрировать слой"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "Удалить слой"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "Закрыть окно слоев"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "Имя слоя"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "Позиция"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "Прозрачный цвет"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "Показать все слои в главном окне"
+
+#: src/mainwindow.c:67 src/otherwindow.c:844 src/otherwindow.c:2756
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "Изображение"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1613
+#: src/otherwindow.c:2302
+msgid "RGB"
+msgstr ""
+
+#: src/mainwindow.c:69 src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "sRGB"
+msgstr ""
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "Неиспользуемых цветов нет!"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Палитра не содержит цветов с одинаковыми значениями RGB"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid ""
+"The palette contains %i colours that have identical RGB values.  Do you "
+"really want to merge them into one index and realign the canvas?"
+msgstr ""
+"Палитра содержит %i цветов с одинаковыми значениями RGB. Вы действительно "
+"хотите объединить их в один индекс и обновить холст?"
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "с палитрой"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid ""
+"You are trying to save an %s image to an %s file which is not possible.  I "
+"would suggest you save with a PNG extension."
+msgstr ""
+"Вы пытаетесь сохранить изображение %s в файл %s, что невозможно. Предлагаю "
+"вам сохранить его с расширением PNG."
+
+#: src/mainwindow.c:500
+#, c-format
+msgid ""
+"You are trying to save an %s file with a palette of more than %d colours.  "
+"Either use another format or reduce the palette to %d colours."
+msgstr ""
+"Вы пытаетесь сохранить %s файл с палитрой более %d цветов. Используйте "
+"другой формат либо уменьшите палитру до %d цветов."
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "Невозможно загрузить буфер обмена"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "Невозможно сохранить буфер обмена"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr "Увеличить масштаб"
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr "Уменьшить масштаб"
+
+#: src/mainwindow.c:779
+#, c-format
+msgid "10% zoom"
+msgstr "Масштаб 10%"
+
+#: src/mainwindow.c:781
+#, c-format
+msgid "25% zoom"
+msgstr "Масштаб 25%"
+
+#: src/mainwindow.c:783
+#, c-format
+msgid "50% zoom"
+msgstr "Масштаб 50%"
+
+#: src/mainwindow.c:785
+#, c-format
+msgid "100% zoom"
+msgstr "Масштаб 100%"
+
+#: src/mainwindow.c:787
+#, c-format
+msgid "400% zoom"
+msgstr "Масштаб 400%"
+
+#: src/mainwindow.c:789
+#, c-format
+msgid "600% zoom"
+msgstr "Масштаб 600%"
+
+#: src/mainwindow.c:791
+#, c-format
+msgid "800% zoom"
+msgstr "Масштаб 800%"
+
+#: src/mainwindow.c:793
+#, c-format
+msgid "1000% zoom"
+msgstr "Масштаб 1000%"
+
+#: src/mainwindow.c:795
+#, c-format
+msgid "1200% zoom"
+msgstr "Масштаб 1200%"
+
+#: src/mainwindow.c:797
+#, c-format
+msgid "1600% zoom"
+msgstr "Масштаб 1600%"
+
+#: src/mainwindow.c:799
+#, c-format
+msgid "2000% zoom"
+msgstr "Масштаб 2000%"
+
+#: src/mainwindow.c:801
+#, c-format
+msgid "4000% zoom"
+msgstr "Масштаб 4000%"
+
+#: src/mainwindow.c:803
+#, c-format
+msgid "8000% zoom"
+msgstr "Масштаб 8000%"
+
+#: src/mainwindow.c:805
+#, c-format
+msgid "10% opacity"
+msgstr "Непрозрачность 10%"
+
+#: src/mainwindow.c:807
+#, c-format
+msgid "20% opacity"
+msgstr "Непрозрачность 20%"
+
+#: src/mainwindow.c:809
+#, c-format
+msgid "30% opacity"
+msgstr "Непрозрачность 30%"
+
+#: src/mainwindow.c:811
+#, c-format
+msgid "40% opacity"
+msgstr "Непрозрачность 40%"
+
+#: src/mainwindow.c:813
+#, c-format
+msgid "50% opacity"
+msgstr "Непрозрачность 50%"
+
+#: src/mainwindow.c:815
+#, c-format
+msgid "60% opacity"
+msgstr "Непрозрачность 60%"
+
+#: src/mainwindow.c:817
+#, c-format
+msgid "70% opacity"
+msgstr "Непрозрачность 70%"
+
+#: src/mainwindow.c:819
+#, c-format
+msgid "80% opacity"
+msgstr "Непрозрачность 80%"
+
+#: src/mainwindow.c:821
+#, c-format
+msgid "90% opacity"
+msgstr "Непрозрачность 90%"
+
+#: src/mainwindow.c:823
+#, c-format
+msgid "100% opacity"
+msgstr "Непрозрачность 100%"
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr "Увеличить непрозрачность"
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr "Уменьшить непрозрачность"
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr "Нарисовать открытую стрелку"
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr "Нарисовать закрытую стрелку"
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr "Предыдущий цвет A"
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr "Следующий цвет A"
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr "Предыдущий цвет B"
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr "Следующий цвет B"
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr "Предыдущий шаблон"
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr "Следующий шаблон"
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr "Увеличить кисть"
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr "Уменьшить кисть"
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr "Увеличить масштаб просмотра"
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr "Уменьшить масштаб просмотра"
+
+#: src/mainwindow.c:1027
+msgid ""
+"This canvas/palette contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+"Этот холст/палитра содержит изменения, которые не были сохранены. Вы "
+"действительно хотите потерять эти изменения?"
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "Вы действительно хотите выйти?"
+
+#: src/mainwindow.c:3754
+msgid "Empty string or broken quoting"
+msgstr "Пустая строка или неверные кавычки"
+
+#: src/mainwindow.c:3755
+msgid "Script must begin with a command"
+msgstr "Сценарий должен начинаться с команды"
+
+#: src/mainwindow.c:3756
+msgid "Script nesting limit exceeded"
+msgstr "Запредельная глубина вложения сценариев"
+
+#: src/mainwindow.c:3765
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' не совпало ни с каким элементом"
+
+#: src/mainwindow.c:3767
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' совпало с элементом, недоступным из сценария"
+
+#: src/mainwindow.c:3769
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' совпало с отключенным элементом"
+
+#: src/mainwindow.c:3788
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "'%s' значение не подошло элементу"
+
+#: src/mainwindow.c:3969
+msgid "Script"
+msgstr "Сценарий"
+
+#: src/mainwindow.c:3982 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "Действие"
+
+#: src/mainwindow.c:3991 src/spawn.c:666
+msgid "Execute"
+msgstr "Выполнить"
+
+#: src/mainwindow.c:4045
+msgid "Unable to load script"
+msgstr "Невозможно загрузить сценарий"
+
+#: src/mainwindow.c:5182
+msgid "/_File"
+msgstr "/_Файл"
+
+#: src/mainwindow.c:5184
+msgid "//New"
+msgstr "//Новый"
+
+#: src/mainwindow.c:5186
+msgid "//Open ..."
+msgstr "//Открыть ..."
+
+#: src/mainwindow.c:5188 src/mainwindow.c:5669
+msgid "//Save"
+msgstr "//Сохранить"
+
+#: src/mainwindow.c:5190 src/mainwindow.c:5549 src/mainwindow.c:5627
+#: src/mainwindow.c:5671
+msgid "//Save As ..."
+msgstr "//Сохранить как ..."
+
+#: src/mainwindow.c:5192
+msgid "//Export Undo Images ..."
+msgstr "//Экспорт отмененных изображений ..."
+
+#: src/mainwindow.c:5194
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Экспорт отмененных изображений (с конца) ..."
+
+#: src/mainwindow.c:5196
+msgid "//Export ASCII Art ..."
+msgstr "//Экспорт ASCII картинки ..."
+
+#: src/mainwindow.c:5198
+msgid "//Export Animated GIF ..."
+msgstr "//Экспорт анимированного GIF ..."
+
+#: src/mainwindow.c:5201
+msgid "//Actions"
+msgstr "//Действия"
+
+#: src/mainwindow.c:5235 src/mainwindow.c:5488
+msgid "///Configure"
+msgstr "///Настроить"
+
+#: src/mainwindow.c:5290
+msgid "//Quit"
+msgstr "//Выход"
+
+#: src/mainwindow.c:5293
+msgid "/_Edit"
+msgstr "/_Правка"
+
+#: src/mainwindow.c:5295
+msgid "//Undo"
+msgstr "//Отменить"
+
+#: src/mainwindow.c:5297
+msgid "//Redo"
+msgstr "//Вернуть"
+
+#: src/mainwindow.c:5300
+msgid "//Cut"
+msgstr "//Вырезать"
+
+#: src/mainwindow.c:5302
+msgid "//Copy"
+msgstr "//Копировать"
+
+#: src/mainwindow.c:5304
+msgid "//Copy To Palette"
+msgstr "//Копировать в палитру"
+
+#: src/mainwindow.c:5306
+msgid "//Paste To Centre"
+msgstr "//Вставить в центр"
+
+#: src/mainwindow.c:5308
+msgid "//Paste To New Layer"
+msgstr "//Вставить в новый слой"
+
+#: src/mainwindow.c:5310
+msgid "//Paste"
+msgstr "//Вставить"
+
+#: src/mainwindow.c:5312
+msgid "//Paste Text"
+msgstr "//Вставить текст"
+
+#: src/mainwindow.c:5318
+msgid "//Paste Text (FreeType)"
+msgstr "//Вставить текст (FreeType)"
+
+#: src/mainwindow.c:5321
+msgid "//Paste Palette"
+msgstr "//Вставить палитру"
+
+#: src/mainwindow.c:5323
+msgid "//Load Clipboard"
+msgstr "//Загрузить буфер обмена"
+
+#: src/mainwindow.c:5350
+msgid "//Save Clipboard"
+msgstr "//Сохранить буфер обмена"
+
+#: src/mainwindow.c:5377
+msgid "//Import Clipboard from System"
+msgstr "//Заполнить буфер обмена из системного"
+
+#: src/mainwindow.c:5378
+msgid "//Export Clipboard to System"
+msgstr "//Передать буфер обмена в системный"
+
+#: src/mainwindow.c:5381
+msgid "//Choose Pattern ..."
+msgstr "//Выбрать шаблон ..."
+
+#: src/mainwindow.c:5383
+msgid "//Choose Brush ..."
+msgstr "//Выбрать кисть ..."
+
+#: src/mainwindow.c:5385
+msgid "//Choose Colour ..."
+msgstr "//Выбрать цвет ..."
+
+#: src/mainwindow.c:5392
+msgid "/_View"
+msgstr "/_Вид"
+
+#: src/mainwindow.c:5394
+msgid "//Show Main Toolbar"
+msgstr "//Основная панель"
+
+#: src/mainwindow.c:5396
+msgid "//Show Tools Toolbar"
+msgstr "//Панель инструментов"
+
+#: src/mainwindow.c:5399
+msgid "//Show Settings Toolbar"
+msgstr "//Панель настроек"
+
+#: src/mainwindow.c:5402
+msgid "//Show Dock"
+msgstr "//Боковая панель"
+
+#: src/mainwindow.c:5404
+msgid "//Show Palette"
+msgstr "//Палитра"
+
+#: src/mainwindow.c:5406
+msgid "//Show Status Bar"
+msgstr "//Строка статуса"
+
+#: src/mainwindow.c:5409
+msgid "//Toggle Image View"
+msgstr "//Режим просмотра"
+
+#: src/mainwindow.c:5413
+msgid "//Centralize Image"
+msgstr "//Центрировать изображение"
+
+#: src/mainwindow.c:5414
+msgid "//Show Zoom Grid"
+msgstr "//Показать сетку"
+
+#: src/mainwindow.c:5415
+msgid "//Snap To Tile Grid"
+msgstr "//Прилипать к сетке тайлов"
+
+#: src/mainwindow.c:5417
+msgid "//Configure Grid ..."
+msgstr "//Настроить сетку ..."
+
+#: src/mainwindow.c:5418
+msgid "//Tracing Image ..."
+msgstr "//Трафаретное изображение ..."
+
+#: src/mainwindow.c:5421
+msgid "//View Window"
+msgstr "//Окно просмотра"
+
+#: src/mainwindow.c:5423
+msgid "//Horizontal Split"
+msgstr "//Горизонтальное деление"
+
+#: src/mainwindow.c:5425
+msgid "//Focus View Window"
+msgstr "//Синхронизация окна просмотра"
+
+#: src/mainwindow.c:5427
+msgid "//Pan Window"
+msgstr "//Окно навигации"
+
+#: src/mainwindow.c:5430
+msgid "//Layers Window"
+msgstr "//Окно слоев"
+
+#: src/mainwindow.c:5433
+msgid "/_Image"
+msgstr "/_Изображение"
+
+#: src/mainwindow.c:5436
+msgid "//Convert To RGB"
+msgstr "//Преобразовать в RGB"
+
+#: src/mainwindow.c:5438
+msgid "//Convert To Indexed ..."
+msgstr "//Преобразовать в индексированное ..."
+
+#: src/mainwindow.c:5441
+msgid "//Scale Canvas ..."
+msgstr "//Размер изображения ..."
+
+#: src/mainwindow.c:5443
+msgid "//Resize Canvas ..."
+msgstr "//Размер холста ..."
+
+#: src/mainwindow.c:5445
+msgid "//Crop"
+msgstr "//Обрезать"
+
+#: src/mainwindow.c:5448 src/mainwindow.c:5517
+msgid "//Flip Vertically"
+msgstr "//Перевернуть по вертикали"
+
+#: src/mainwindow.c:5449 src/mainwindow.c:5519
+msgid "//Flip Horizontally"
+msgstr "//Перевернуть по горизонтали"
+
+#: src/mainwindow.c:5452 src/mainwindow.c:5521
+msgid "//Rotate Clockwise"
+msgstr "//Повернуть по часовой"
+
+#: src/mainwindow.c:5453 src/mainwindow.c:5523
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Повернуть против часовой"
+
+#: src/mainwindow.c:5454
+msgid "//Free Rotate ..."
+msgstr "//Повернуть произвольно ..."
+
+#: src/mainwindow.c:5455
+msgid "//Skew ..."
+msgstr "//Наклонить ..."
+
+#: src/mainwindow.c:5458
+msgid "//Segment ..."
+msgstr "//Сегментировать ..."
+
+#: src/mainwindow.c:5462
+msgid "//Script ..."
+msgstr "//Сценарий ..."
+
+#: src/mainwindow.c:5464
+msgid "//Scripts"
+msgstr "//Сценарии"
+
+#: src/mainwindow.c:5491
+msgid "//Information ..."
+msgstr "//Информация ..."
+
+#: src/mainwindow.c:5494
+msgid "//Preferences ..."
+msgstr "//Настройки ..."
+
+#: src/mainwindow.c:5497
+msgid "/_Selection"
+msgstr "/В_ыделение"
+
+#: src/mainwindow.c:5499
+msgid "//Select All"
+msgstr "//Выделить все"
+
+#: src/mainwindow.c:5501
+msgid "//Select None (Esc)"
+msgstr "//Отменить выделение (Esc)"
+
+#: src/mainwindow.c:5503
+msgid "//Lasso Selection"
+msgstr "//Выделение лассо"
+
+#: src/mainwindow.c:5505
+msgid "//Lasso Selection Cut"
+msgstr "//Выделить+вырезать лассо"
+
+#: src/mainwindow.c:5508
+msgid "//Outline Selection"
+msgstr "//Контур"
+
+#: src/mainwindow.c:5510
+msgid "//Fill Selection"
+msgstr "//Заполнить"
+
+#: src/mainwindow.c:5512
+msgid "//Outline Ellipse"
+msgstr "//Контур эллипса"
+
+#: src/mainwindow.c:5514
+msgid "//Fill Ellipse"
+msgstr "//Заполненный эллипс"
+
+#: src/mainwindow.c:5526
+msgid "//Horizontal Ramp"
+msgstr "//Горизонтальный переход цвета"
+
+#: src/mainwindow.c:5528
+msgid "//Vertical Ramp"
+msgstr "//Вертикальный переход цвета"
+
+#: src/mainwindow.c:5531
+msgid "//Alpha Blend A,B"
+msgstr "//Переход А->В в маску"
+
+#: src/mainwindow.c:5533
+msgid "//Move Alpha to Mask"
+msgstr "//Сделать альфа-канал маской"
+
+#: src/mainwindow.c:5535
+msgid "//Mask Colour A,B"
+msgstr "//Маскировать цвета А,В"
+
+#: src/mainwindow.c:5537
+msgid "//Unmask Colour A,B"
+msgstr "//Размаскировать цвета A,В"
+
+#: src/mainwindow.c:5539
+msgid "//Mask All Colours"
+msgstr "//Маскировать все цвета"
+
+#: src/mainwindow.c:5541
+msgid "//Clear Mask"
+msgstr "//Очистить маску"
+
+#: src/mainwindow.c:5544
+msgid "/_Palette"
+msgstr "/_Палитра"
+
+#: src/mainwindow.c:5548 src/mainwindow.c:5626
+msgid "//Load ..."
+msgstr "//Загрузить ..."
+
+#: src/mainwindow.c:5550
+msgid "//Load Default"
+msgstr "//Загрузить по умолчанию"
+
+#: src/mainwindow.c:5552
+msgid "//Mask All"
+msgstr "//Маскировать все"
+
+#: src/mainwindow.c:5553
+msgid "//Mask None"
+msgstr "//Размаскировать все"
+
+#: src/mainwindow.c:5555
+msgid "//Swap A & B"
+msgstr "//Обменять A с B"
+
+#: src/mainwindow.c:5557
+msgid "//Edit Colour A & B ..."
+msgstr "//Изменить A и B ..."
+
+#: src/mainwindow.c:5559
+msgid "//Dither A"
+msgstr "//Смесь цветов для A"
+
+#: src/mainwindow.c:5561
+msgid "//Palette Editor ..."
+msgstr "//Редактор палитры ..."
+
+#: src/mainwindow.c:5563
+msgid "//Set Palette Size ..."
+msgstr "//Установить размер палитры ..."
+
+#: src/mainwindow.c:5564
+msgid "//Merge Duplicate Colours"
+msgstr "//Слияние повторяющихся цветов"
+
+#: src/mainwindow.c:5566
+msgid "//Remove Unused Colours"
+msgstr "//Удаление неиспользуемых цветов"
+
+#: src/mainwindow.c:5569
+msgid "//Create Quantized ..."
+msgstr "//Создать квантизацией ..."
+
+#: src/mainwindow.c:5572
+msgid "//Sort Colours ..."
+msgstr "//Сортировать цвета ..."
+
+#: src/mainwindow.c:5573
+msgid "//Palette Shifter ..."
+msgstr "//Сдвиг палитры ..."
+
+#: src/mainwindow.c:5574
+msgid "//Pick Gradient ..."
+msgstr "//Подобрать градиент ..."
+
+#: src/mainwindow.c:5576
+msgid "/Effe_cts"
+msgstr "/_Эффекты"
+
+#: src/mainwindow.c:5578
+msgid "//Transform Colour ..."
+msgstr "//Трансформация цветов ..."
+
+#: src/mainwindow.c:5580
+msgid "//Invert"
+msgstr "//Инвертирование"
+
+#: src/mainwindow.c:5582
+msgid "//Greyscale"
+msgstr "//Оттенки серого"
+
+#: src/mainwindow.c:5584
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Оттенки серого (с гамма-коррекцией)"
+
+#: src/mainwindow.c:5586
+msgid "//Normalize"
+msgstr "//Нормировка"
+
+#: src/mainwindow.c:5587 src/mainwindow.c:5658
+msgid "//Threshold ..."
+msgstr "//Порог ..."
+
+#: src/mainwindow.c:5588
+msgid "//Map ..."
+msgstr "//Отобразить ..."
+
+#: src/mainwindow.c:5590
+msgid "//Isometric Transformation"
+msgstr "//Изометрическое преобразование"
+
+#: src/mainwindow.c:5592
+msgid "///Left Side Down"
+msgstr "///Левый край вниз"
+
+#: src/mainwindow.c:5593
+msgid "///Right Side Down"
+msgstr "///Правый край вниз"
+
+#: src/mainwindow.c:5594
+msgid "///Top Side Right"
+msgstr "///Верхний край вправо"
+
+#: src/mainwindow.c:5595
+msgid "///Bottom Side Right"
+msgstr "///Нижний край вправо"
+
+#: src/mainwindow.c:5598
+msgid "//Edge Detect ..."
+msgstr "//Выделить границы ..."
+
+#: src/mainwindow.c:5600
+msgid "//Difference of Gaussians ..."
+msgstr "//Разница по Гауссу ..."
+
+#: src/mainwindow.c:5602
+msgid "//Sharpen ..."
+msgstr "//Резкость ..."
+
+#: src/mainwindow.c:5604
+msgid "//Unsharp Mask ..."
+msgstr "//Нерезкая маска ..."
+
+#: src/mainwindow.c:5606
+msgid "//Soften ..."
+msgstr "//Сгладить ..."
+
+#: src/mainwindow.c:5608
+msgid "//Gaussian Blur ..."
+msgstr "//Гауссово размывание ..."
+
+#: src/mainwindow.c:5610
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Размывание Кувахары-Нагао ..."
+
+#: src/mainwindow.c:5612
+msgid "//Emboss"
+msgstr "//Барельеф"
+
+#: src/mainwindow.c:5614
+msgid "//Dilate"
+msgstr "//Дилатация"
+
+#: src/mainwindow.c:5616
+msgid "//Erode"
+msgstr "//Эрозия"
+
+#: src/mainwindow.c:5619
+msgid "//Solid Noise ..."
+msgstr "//Сплошной шум ..."
+
+#: src/mainwindow.c:5620
+msgid "//Bacteria ..."
+msgstr "//Бактерии ..."
+
+#: src/mainwindow.c:5623
+msgid "/Cha_nnels"
+msgstr "/_Каналы"
+
+#: src/mainwindow.c:5625
+msgid "//New ..."
+msgstr "//Новый ..."
+
+#: src/mainwindow.c:5628
+msgid "//Delete ..."
+msgstr "//Удалить ..."
+
+#: src/mainwindow.c:5632
+msgid "//Edit Image"
+msgstr "//Редактировать изображение"
+
+#: src/mainwindow.c:5635
+msgid "//Edit Alpha"
+msgstr "//Редактировать альфа"
+
+#: src/mainwindow.c:5638
+msgid "//Edit Selection"
+msgstr "//Редактировать выделение"
+
+#: src/mainwindow.c:5641
+msgid "//Edit Mask"
+msgstr "//Редактировать маску"
+
+#: src/mainwindow.c:5645
+msgid "//Hide Image"
+msgstr "//Скрыть изображение"
+
+#: src/mainwindow.c:5648
+msgid "//Disable Alpha"
+msgstr "//Выключить альфа"
+
+#: src/mainwindow.c:5651
+msgid "//Disable Selection"
+msgstr "//Выключить выделение"
+
+#: src/mainwindow.c:5654
+msgid "//Disable Mask"
+msgstr "//Выключить маску"
+
+#: src/mainwindow.c:5657
+msgid "//Couple RGBA Operations"
+msgstr "//Разрешить RGBA операции"
+
+#: src/mainwindow.c:5659
+msgid "//Unassociate Alpha"
+msgstr "//Отделить альфа"
+
+#: src/mainwindow.c:5663
+msgid "//View Alpha as an Overlay"
+msgstr "//Показать альфа как наложение"
+
+#: src/mainwindow.c:5664
+msgid "//Configure Overlays ..."
+msgstr "//Настроить наложение ..."
+
+#: src/mainwindow.c:5666
+msgid "/_Layers"
+msgstr "/_Слои"
+
+#: src/mainwindow.c:5668
+msgid "//New Layer"
+msgstr "//Новый слой"
+
+#: src/mainwindow.c:5672
+msgid "//Save Composite Image ..."
+msgstr "//Сохранить составное изображение ..."
+
+#: src/mainwindow.c:5673
+msgid "//Composite to New Layer"
+msgstr "//Составное изображение в новый слой"
+
+#: src/mainwindow.c:5674
+msgid "//Remove All Layers"
+msgstr "//Удалить все слои"
+
+#: src/mainwindow.c:5676
+msgid "//Configure Animation ..."
+msgstr "//Настроить анимацию ..."
+
+#: src/mainwindow.c:5677
+msgid "//Preview Animation ..."
+msgstr "//Просмотр анимации ..."
+
+#: src/mainwindow.c:5678
+msgid "//Set Key Frame ..."
+msgstr "//Установить ключевой кадр ..."
+
+#: src/mainwindow.c:5679
+msgid "//Remove All Key Frames ..."
+msgstr "//Удалить все ключевые кадры ..."
+
+#: src/mainwindow.c:5681
+msgid "/More..."
+msgstr "/Дальше..."
+
+#: src/mainwindow.c:5683
+msgid "/_Help"
+msgstr "/С_правка"
+
+#: src/mainwindow.c:5684
+msgid "//Documentation"
+msgstr "//Документация"
+
+#: src/mainwindow.c:5686
+msgid "//About"
+msgstr "//О программе"
+
+#: src/mainwindow.c:5689
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Горячие клавиши ..."
+
+#: src/mainwindow.c:5690
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//Переопределить горячие клавиши"
+
+#: src/memory.c:2800
+msgid "Quantize Pass 1"
+msgstr "Квантизация - проход 1"
+
+#: src/memory.c:2854
+msgid "Quantize Pass 2"
+msgstr "Квантизация - проход 2"
+
+#: src/memory.c:3073 src/memory.c:3458
+msgid "Converting to Indexed Palette"
+msgstr "Преобразование в индексированную палитру"
+
+#: src/memory.c:5135 src/otherwindow.c:540
+msgid "Bacteria Effect"
+msgstr "Эффект Бактерии"
+
+#: src/memory.c:5170
+msgid "Rotating"
+msgstr "Поворот"
+
+#: src/memory.c:5511
+msgid "Free Rotation"
+msgstr "Произвольный поворот"
+
+#: src/memory.c:6096
+msgid "Scaling Image"
+msgstr "Масштабирование изображения"
+
+#: src/memory.c:7560
+msgid "Counting Unique RGB Pixels"
+msgstr "Подсчет уникальных RGB пикселей"
+
+#: src/memory.c:7608
+msgid "Applying Effect"
+msgstr "Применение эффекта"
+
+#: src/memory.c:8792
+msgid "Kuwahara-Nagao Filter"
+msgstr "Фильтр Кувахары-Нагао"
+
+#: src/memory.c:10456 src/otherwindow.c:2665
+msgid "Skew"
+msgstr "Наклон"
+
+#: src/memory.c:10630
+msgid "Segmentation Pass 1"
+msgstr "Сегментирование - проход 1"
+
+#: src/memory.c:10757
+msgid "Segmentation Pass 2"
+msgstr "Сегментирование - проход 2"
+
+#: src/memory.c:11019 src/otherwindow.c:3156
+msgid "Solid Noise"
+msgstr "Сплошной шум"
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "Подождите ..."
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "СТОП"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr "Выключен"
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "Экран"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr "Окно"
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr "Ввод"
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr "Устройство:"
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr "Режим:"
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr "Оси"
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr ""
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr ""
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr "Нажим:"
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr "Наклон по X:"
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr "Наклон по Y:"
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr "Колесо:"
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr "нет"
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "24-битный RGB"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3179
+msgid "Greyscale"
+msgstr "Оттенки серого"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "Индексированная палитра"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "Из буфера обмена"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "Снимок экрана"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "Новое изображение"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3164
+msgid "Colours"
+msgstr "Цвета"
+
+#: src/otherwindow.c:409
+msgid "Pattern Chooser"
+msgstr "Выбор шаблона"
+
+#: src/otherwindow.c:497
+msgid "Set Palette Size"
+msgstr "Установить размер палитры"
+
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:870
+#: src/otherwindow.c:2538 src/otherwindow.c:2776 src/otherwindow.c:2939
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "Применить"
+
+#: src/otherwindow.c:573
+msgid "Luminance"
+msgstr "Яркость"
+
+#: src/otherwindow.c:573 src/otherwindow.c:814
+msgid "Brightness"
+msgstr "Яркость"
+
+#: src/otherwindow.c:574
+msgid "Distance to A"
+msgstr "Расстояние до А"
+
+#: src/otherwindow.c:575
+msgid "Projection to A->B"
+msgstr "Проекция на A->B"
+
+#: src/otherwindow.c:576
+msgid "Frequency"
+msgstr "Встречаемость"
+
+#: src/otherwindow.c:580
+msgid "Sort Palette Colours"
+msgstr "Сортировать цвета палитры"
+
+#: src/otherwindow.c:582
+msgid "Start Index"
+msgstr "Начальный индекс"
+
+#: src/otherwindow.c:583
+msgid "End Index"
+msgstr "Конечный индекс"
+
+#: src/otherwindow.c:589
+msgid "Reverse Order"
+msgstr "В обратном порядке"
+
+#: src/otherwindow.c:805
+msgid "Bitwise"
+msgstr "Побитовая"
+
+#: src/otherwindow.c:805
+msgid "Truncated"
+msgstr "Усеченная"
+
+#: src/otherwindow.c:805
+msgid "Rounded"
+msgstr "Округленная"
+
+#: src/otherwindow.c:809 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "Трансформация цветов"
+
+#: src/otherwindow.c:812
+msgid "Gamma"
+msgstr "Гамма"
+
+#: src/otherwindow.c:816
+msgid "Contrast"
+msgstr "Контраст"
+
+#: src/otherwindow.c:822 src/otherwindow.c:1674
+#, fuzzy
+msgid "Posterize"
+msgstr "Постеризация"
+
+#: src/otherwindow.c:831
+msgid "Show Detail"
+msgstr "Показать детали"
+
+#: src/otherwindow.c:836
+msgid "Posterize type"
+msgstr "Тип постеризации"
+
+#: src/otherwindow.c:857
+msgid "Auto-Preview"
+msgstr "Авто-предпросмотр"
+
+#: src/otherwindow.c:869
+msgid "Reset"
+msgstr "Сбросить"
+
+#: src/otherwindow.c:931
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Новая геометрия та же что и сейчас - ничего не делать."
+
+#: src/otherwindow.c:980
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Операционная система не может выделить память для этой операции."
+
+#: src/otherwindow.c:982
+msgid ""
+"You have not allocated enough memory in the Preferences window for this "
+"operation."
+msgstr "Вы не выделили достаточно памяти в окне настроек для этой операции."
+
+#: src/otherwindow.c:993 src/otherwindow.c:2495
+msgid "Mirror"
+msgstr "Зеркало"
+
+#: src/otherwindow.c:993 src/otherwindow.c:994
+msgid "Tile"
+msgstr "Черепица"
+
+#: src/otherwindow.c:993
+msgid "Void"
+msgstr "Пустота"
+
+#: src/otherwindow.c:994 src/shifter.c:283
+msgid "Clear"
+msgstr "Очистить"
+
+#: src/otherwindow.c:994
+msgid "Mirror tile"
+msgstr "Зеркальная черепица"
+
+#: src/otherwindow.c:996
+msgid "Nearest Neighbour"
+msgstr "Ближайший"
+
+#: src/otherwindow.c:997
+msgid "Bilinear / Area Mapping"
+msgstr "Билинейный/Площадь"
+
+#: src/otherwindow.c:998
+msgid "Bicubic"
+msgstr "Бикубический"
+
+#: src/otherwindow.c:999
+msgid "Bicubic edged"
+msgstr "Бикубический контурный"
+
+#: src/otherwindow.c:1000
+msgid "Bicubic better"
+msgstr "Бикубический улучшенный"
+
+#: src/otherwindow.c:1001
+msgid "Bicubic sharper"
+msgstr "Бикубический резкий"
+
+#: src/otherwindow.c:1002
+msgid "Blackman-Harris"
+msgstr "Блэкман-Харрис"
+
+#: src/otherwindow.c:1008
+msgid "Scale Canvas"
+msgstr "Масштабирование холста"
+
+#: src/otherwindow.c:1009
+msgid "Resize Canvas"
+msgstr "Изменение размера холста"
+
+#: src/otherwindow.c:1012
+msgid "Original      "
+msgstr "Исходный      "
+
+#: src/otherwindow.c:1013
+msgid "New"
+msgstr "Новый"
+
+#: src/otherwindow.c:1014
+msgid "Width     "
+msgstr "Ширина     "
+
+#: src/otherwindow.c:1018
+msgid "Height    "
+msgstr "Высота    "
+
+#: src/otherwindow.c:1023 src/otherwindow.c:2514 src/otherwindow.c:2672
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr "Смещение"
+
+#: src/otherwindow.c:1026 src/otherwindow.c:1615 src/viewer.c:1209
+msgid "Centre"
+msgstr "Центр"
+
+#: src/otherwindow.c:1033 src/otherwindow.c:1052
+msgid "Fix Aspect Ratio"
+msgstr "Фиксировать соотношение сторон"
+
+#: src/otherwindow.c:1039 src/otherwindow.c:2070 src/toolbar.c:312
+msgid "Settings"
+msgstr "Настройки"
+
+#: src/otherwindow.c:1046
+msgid "Sharper image reduction"
+msgstr "Повысить четкость при уменьшении"
+
+#: src/otherwindow.c:1047
+msgid "Boundary extension"
+msgstr "Продолжение за границы"
+
+#: src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "HSV"
+msgstr "HSV"
+
+#: src/otherwindow.c:1614
+msgid "Highlight"
+msgstr "Подсветка"
+
+#: src/otherwindow.c:1615
+msgid "Limit"
+msgstr "Предел"
+
+#: src/otherwindow.c:1616
+msgid "Sphere"
+msgstr "Сфера"
+
+#: src/otherwindow.c:1616 src/otherwindow.c:2670
+msgid "Angle"
+msgstr "Угол"
+
+#: src/otherwindow.c:1616
+msgid "Cube"
+msgstr "Куб"
+
+#: src/otherwindow.c:1617
+msgid "Opaque"
+msgstr "Непрозрачный"
+
+#: src/otherwindow.c:1617
+msgid "Border"
+msgstr "Граница"
+
+#: src/otherwindow.c:1618
+msgid "Transparent"
+msgstr "Прозрачный"
+
+#: src/otherwindow.c:1618
+msgid "Tile "
+msgstr "Тайл"
+
+#: src/otherwindow.c:1618
+msgid "Segment"
+msgstr "Сегмент"
+
+#: src/otherwindow.c:1656
+msgid "Scale"
+msgstr "Переход"
+
+#: src/otherwindow.c:1657 src/otherwindow.c:3059
+msgid "From"
+msgstr "От"
+
+#: src/otherwindow.c:1659 src/otherwindow.c:3061
+msgid "To"
+msgstr "До"
+
+#: src/otherwindow.c:1699
+msgid "Range"
+msgstr "Дистанция"
+
+#: src/otherwindow.c:1702
+msgid "Inverse"
+msgstr "Инвертировать"
+
+#: src/otherwindow.c:1710
+msgid "Smart grid"
+msgstr "\"Умная сетка\""
+
+#: src/otherwindow.c:1712
+msgid "Tile grid"
+msgstr "Сетка тайлов"
+
+#: src/otherwindow.c:1714
+msgid "Minimum grid zoom"
+msgstr "Минимальный масштаб для сетки"
+
+#: src/otherwindow.c:1717
+msgid "Tile width"
+msgstr "Ширина тайлов"
+
+#: src/otherwindow.c:1720
+msgid "Tile height"
+msgstr "Высота тайлов"
+
+#: src/otherwindow.c:1744
+msgid "Palette Editor"
+msgstr "Редактор палитры"
+
+#: src/otherwindow.c:1763
+msgid "Configure Overlays"
+msgstr "Настройка наложения"
+
+#: src/otherwindow.c:1782
+msgid "Colour Editor"
+msgstr "Редактор цветов"
+
+#: src/otherwindow.c:1818 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "Режим выбора по цвету"
+
+#: src/otherwindow.c:1843
+msgid "Configure Grid"
+msgstr "Настроить сетку"
+
+#: src/otherwindow.c:2045
+msgid "Exact Conversion"
+msgstr "Точное соответствие"
+
+#: src/otherwindow.c:2045
+msgid "Use Current Palette"
+msgstr "Текущая палитра"
+
+#: src/otherwindow.c:2046
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN квантизация (медленно но качественно)"
+
+#: src/otherwindow.c:2047
+msgid "Wu Quantize (fast)"
+msgstr "Квантизация Wu (быстро)"
+
+#: src/otherwindow.c:2048
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Max-Min квантизация (лучшая для небольших палитр и dithering'а)"
+
+#: src/otherwindow.c:2049 src/otherwindow.c:2495 src/otherwindow.c:2756
+#: src/png.c:2794 src/prefs.c:377
+msgid "None"
+msgstr "Нет"
+
+#: src/otherwindow.c:2049
+msgid "Floyd-Steinberg"
+msgstr "Флойд-Стейнберг"
+
+#: src/otherwindow.c:2049
+msgid "Stucki"
+msgstr "Stucki"
+
+#: src/otherwindow.c:2052
+msgid "Floyd-Steinberg (quick)"
+msgstr "Флойд-Стейнберг (быстрый)"
+
+#: src/otherwindow.c:2052
+msgid "Dithered (effect)"
+msgstr "Dithered (эффект)"
+
+#: src/otherwindow.c:2053
+msgid "Scattered (effect)"
+msgstr "Scattered (эффект)"
+
+#: src/otherwindow.c:2054
+msgid "Gamut"
+msgstr "Гамут"
+
+#: src/otherwindow.c:2054
+msgid "Weakly"
+msgstr "Слабо"
+
+#: src/otherwindow.c:2054
+msgid "Strongly"
+msgstr "Сильно"
+
+#: src/otherwindow.c:2055
+msgid "Off"
+msgstr "Нет"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Sum"
+msgstr "Раздельно/Сумма"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Split"
+msgstr "Раздельно/Сброс"
+
+#: src/otherwindow.c:2056
+msgid "Length/Sum"
+msgstr "Длина/Сумма"
+
+#: src/otherwindow.c:2056
+msgid "Length/Split"
+msgstr "Длина/Сброс"
+
+#: src/otherwindow.c:2057
+msgid "Largest (Linf)"
+msgstr "Наибольшее (Linf)"
+
+#: src/otherwindow.c:2057
+msgid "Sum (L1)"
+msgstr "Сумма (L1)"
+
+#: src/otherwindow.c:2057
+msgid "Euclidean (L2)"
+msgstr "Эвклидово (L2)"
+
+#: src/otherwindow.c:2061
+msgid "Create Quantized"
+msgstr "Создать квантизацией"
+
+#: src/otherwindow.c:2062
+msgid "Convert To Indexed"
+msgstr "Преобразовать в индексированное"
+
+#: src/otherwindow.c:2065
+msgid "Indexed Colours To Use"
+msgstr "Число цветов"
+
+#: src/otherwindow.c:2078
+msgid "Truncate palette"
+msgstr "Обрезать палитру"
+
+#: src/otherwindow.c:2079
+msgid "Diameter based weighting"
+msgstr "Вес как диаметр"
+
+#: src/otherwindow.c:2084
+msgid "Dither"
+msgstr "Dither"
+
+#: src/otherwindow.c:2087 src/otherwindow.c:2584 src/otherwindow.c:2928
+msgid "Colour space"
+msgstr "Цветовое пространство"
+
+#: src/otherwindow.c:2088 src/otherwindow.c:2929
+msgid "Difference measure"
+msgstr "Мера расстояния"
+
+#: src/otherwindow.c:2089
+msgid "Reduce colour bleed"
+msgstr "Ограничить растекание"
+
+#: src/otherwindow.c:2090
+msgid "Serpentine scan"
+msgstr "Сканирование зигзагом"
+
+#: src/otherwindow.c:2092
+msgid "Error propagation, %"
+msgstr "Распространение ошибки, %"
+
+#: src/otherwindow.c:2093
+msgid "Selective error propagation"
+msgstr "Выборочное распространение ошибки"
+
+#: src/otherwindow.c:2097
+msgid "Full error precision"
+msgstr "Полная точность ошибки"
+
+#: src/otherwindow.c:2302
+msgid "Backward HSV"
+msgstr "Обратный HSV"
+
+#: src/otherwindow.c:2303 src/otherwindow.c:2326
+msgid "Constant"
+msgstr "Постоянный"
+
+#: src/otherwindow.c:2307
+msgid "Edit Gradient"
+msgstr "Редактировать градиент"
+
+#: src/otherwindow.c:2329
+msgid "Points:"
+msgstr "Точек:"
+
+#: src/otherwindow.c:2493
+msgid "Linear"
+msgstr "Линейный"
+
+#: src/otherwindow.c:2493 src/otherwindow.c:2703
+msgid "Bilinear"
+msgstr "Билинейный"
+
+#: src/otherwindow.c:2493
+msgid "Radial"
+msgstr "Круговой"
+
+#: src/otherwindow.c:2494
+msgid "Square"
+msgstr "Квадратный"
+
+#: src/otherwindow.c:2494
+msgid "Angular"
+msgstr "Угловой"
+
+#: src/otherwindow.c:2494
+msgid "Conical"
+msgstr "Конический"
+
+#: src/otherwindow.c:2495
+msgid "Level "
+msgstr "Удерживать"
+
+#: src/otherwindow.c:2495
+msgid "Repeat"
+msgstr "Повторить"
+
+#: src/otherwindow.c:2496
+msgid "A to B"
+msgstr "От A к B"
+
+#: src/otherwindow.c:2496
+msgid "A to B (RGB)"
+msgstr "От A к B (RGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (sRGB)"
+msgstr "От A к B (sRGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (HSV)"
+msgstr "От A к B (HSV)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (backward HSV)"
+msgstr "От A к B (обратный HSV)"
+
+#: src/otherwindow.c:2498
+msgid "A only"
+msgstr "Только A"
+
+#: src/otherwindow.c:2498 src/otherwindow.c:2500
+msgid "Custom"
+msgstr "Пользовательский"
+
+#: src/otherwindow.c:2499
+msgid "Current to 0"
+msgstr "От текущего до 0"
+
+#: src/otherwindow.c:2499
+msgid "Current only"
+msgstr "Только текущий"
+
+#: src/otherwindow.c:2504
+msgid "Configure Gradient"
+msgstr "Настройка градиента"
+
+#: src/otherwindow.c:2507 src/png.c:1001
+msgid "Channel"
+msgstr "Канал"
+
+#: src/otherwindow.c:2512
+msgid "Length"
+msgstr "Длина"
+
+#: src/otherwindow.c:2513
+msgid "Repeat length"
+msgstr "Длина повтора"
+
+#: src/otherwindow.c:2515
+msgid "Gradient type"
+msgstr "Тип градиента"
+
+#: src/otherwindow.c:2516
+msgid "Extension type"
+msgstr "Тип продолжения"
+
+#: src/otherwindow.c:2517
+msgid "Distance type"
+msgstr "Тип расстояния"
+
+#: src/otherwindow.c:2518
+msgid "Preview opacity"
+msgstr "Непрозрачность при просмотре"
+
+#: src/otherwindow.c:2527 src/otherwindow.c:2533 src/toolbar.c:309
+msgid "Reverse"
+msgstr "Обратный"
+
+#: src/otherwindow.c:2528 src/otherwindow.c:2534
+msgid "Edit Custom"
+msgstr "Редактировать"
+
+#: src/otherwindow.c:2592
+msgid "Pick Gradient"
+msgstr "Подбор градиента"
+
+#: src/otherwindow.c:2668
+msgid "Horizontal "
+msgstr "Горизонтальный "
+
+#: src/otherwindow.c:2674
+msgid "At distance"
+msgstr "На расстоянии"
+
+#: src/otherwindow.c:2675
+msgid "Vertical"
+msgstr "Вертикальный"
+
+#: src/otherwindow.c:2756
+msgid "Unchanged"
+msgstr "Не меняется"
+
+#: src/otherwindow.c:2761
+msgid "Tracing Image"
+msgstr "Трафаретное изображение"
+
+#: src/otherwindow.c:2763 src/toolbar.c:315
+msgid "Source"
+msgstr "Источник"
+
+#: src/otherwindow.c:2768
+msgid "Origin"
+msgstr "Начало координат"
+
+#: src/otherwindow.c:2771
+msgid "Relative scale"
+msgstr "Относительный масштаб"
+
+#: src/otherwindow.c:2774
+msgid "Display"
+msgstr "Показать"
+
+#: src/otherwindow.c:2926
+msgid "Segment Image"
+msgstr "Сегментирование изображения"
+
+#: src/otherwindow.c:2931 src/toolbar.c:304
+msgid "Threshold"
+msgstr "Порог"
+
+#: src/otherwindow.c:2933
+msgid "Level"
+msgstr "Уровень"
+
+#: src/otherwindow.c:2934
+msgid "Minimum size"
+msgstr "Минимальный размер"
+
+#: src/otherwindow.c:3053
+msgid "Max"
+msgstr "Наибольшее"
+
+#: src/otherwindow.c:3053
+msgid "Min"
+msgstr "Наименьшее"
+
+#: src/otherwindow.c:3057
+msgid "Threshold Image"
+msgstr "Порог"
+
+#: src/otherwindow.c:3158
+msgid "Seed"
+msgstr "Зерно"
+
+#: src/otherwindow.c:3160
+msgid "X span"
+msgstr "Шаг по X"
+
+#: src/otherwindow.c:3161
+msgid "Y span"
+msgstr "Шаг по Y"
+
+#: src/otherwindow.c:3162
+msgid "Octaves"
+msgstr "Октавы"
+
+#: src/png.c:620
+#, c-format
+msgid "Saving %s image"
+msgstr "Сохранение изображения: %s"
+
+#: src/png.c:620
+#, c-format
+msgid "Loading %s image"
+msgstr "Загрузка изображения: %s"
+
+#: src/png.c:998
+msgid "Layer"
+msgstr "Слой"
+
+#: src/png.c:3577
+msgid "Lossless"
+msgstr "Без потерь"
+
+#: src/png.c:3577
+msgid "Default"
+msgstr "По умолчанию"
+
+#: src/png.c:3577
+msgid "Picture"
+msgstr "Картина"
+
+#: src/png.c:3577
+msgid "Photo"
+msgstr "Фото"
+
+#: src/png.c:3578
+msgid "Drawing"
+msgstr "Рисунок"
+
+#: src/png.c:3578
+msgid "Icon"
+msgstr "Иконка"
+
+#: src/png.c:8370
+msgid "Applying colour profile"
+msgstr "Применение цветового профиля"
+
+#: src/png.c:8792
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d из %d кадров нельзя было сохранить в %s - сохранены в PNG"
+
+#: src/png.c:8809
+msgid "Explode frames"
+msgstr "Распаковка кадров"
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "Язык системы по умолчанию"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "Китайский"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "Китайский (Тайванский)"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "Чешский"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "Голландский"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "Английский (UK)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "Французский"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "Галисийский"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "Немецкий"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr "Венгерский"
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "Итальянский"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "Японский"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr "Кабильский"
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "Польский"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "Португальский"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "Португальский (Бразильский)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "Русский"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "Словацкий"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "Испанский"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "Шведский"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr "Тагальский"
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "Турецкий"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "Текущее устройство"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "Давление"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "Настройки"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr "Число потоков (0 - определить)"
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr "Минимум тыс.пикселов на поток отрисовки"
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "Максимум памяти для отмены (МБ)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "Максимум уровней отмены"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr "Общая для всех слоев область отмены (%)"
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr "Базовый шаблон Байера"
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "Включать гамма-коррекцию по умолчанию"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr "Гамма-коррекция при рисовании"
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr "Отдельные шаблоны для A и B"
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr "Оптимизировать клетки фона"
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "Отключить прозрачность в окне просмотра"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr "Включать наложение отдельно для каждого слоя"
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "Язык"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Выберите язык\n"
+"\n"
+"Вам нужно будет перезапустить mtPaint\n"
+"чтобы язык полностью сменился"
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "Серый фон"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "Шаг перемещения выделения"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "Размер окна навигации"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "Показывать буфер обмена при вставке"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "Показывать инструмент на курсоре"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "Подтверждать выход"
+
+#: src/prefs.c:207
+msgid "Q key quits mtPaint"
+msgstr "Выход по клавише Q"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr "Прокрутка холста стрелками"
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "Вставка при смене инструмента"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "Центрировать диалоги настроек"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "Масштаб 100% для новых изображений"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr "Центрировать масштаб на позиции курсора"
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Колесо прокрутки меняет масштаб"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "Показывать иконки в меню"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "Файлы"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr "X горячей точки XBM"
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr "Y горячей точки XBM"
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "Недавно открытые файлы"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr "Предел когда показывать прогрессбар"
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Загружать 16-битные TGA как 5:6:5 BGR"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "Сохранять TGA с порядком строк снизу вверх"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr "Отменяемая загрузка изображений"
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr "Сжатие (RGB)"
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr "Сжатие (индексированные)"
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr "Сжатие (монохромные)"
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr "Включить предсказатель"
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr "Режим сжатия"
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr "Канал для плоскости маски"
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr "Игнорировать прозрачный цвет"
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr "Сжатие PackBits"
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Сохранять индексированные как Planar Bitmap (PBM)"
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "Пути"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "Файлы буфера обмена"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "Выберите файл буфера обмена"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "Программа просмотра HTML"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "Выбрать программу просиотра"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "Путь к Руководству пользователя"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "Выбрать index-файл Руководства пользователя"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "Палитра по умолчанию"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "Выбрать палитру по умолчанию"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "Шаблоны по умолчанию"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "Выбрать файл шаблонов по умолчанию"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr "CSS по умолчанию"
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr "Выбрать файл CSS по умолчанию"
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr "Тема по умолчанию"
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr "Выбрать файл темы по умолчанию"
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "Строка статуса"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "Размеры холста"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "Координаты курсора"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr "Цвет пиксела"
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "Размеры выделения"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "Отменить/Вернуть"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "Планшет"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "Настройки устройства"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "Конфигурация устройства"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "Переменная"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "Поток"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "Тестовая область"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "Множитель"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr "Эта клавиша встроена в код"
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+"Эта клавиша привязана к:\n"
+"\"%s\""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr "Перепривязать"
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr "Горячие клавиши"
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "Кадры"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "Сдвиг палитры"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "Начало"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "Конец"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "Зафиксировать палитру"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "Настроить действия с файлами"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "Команда"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Ошибка %i при попытке запустить %s"
+
+#: src/spawn.c:979
+msgid ""
+"I am unable to find the documentation.  Either you need to download the "
+"mtPaint Handbook from the web site and install it, or you need to set the "
+"correct location in the Preferences window."
+msgstr ""
+"Документация не найдена. Либо вам нужно скачать Руководство пользователя с "
+"сайта программы и установить его, либо указать правильный путь к нему в окне "
+"настроек."
+
+#: src/spawn.c:1018
+msgid ""
+"There was a problem running the HTML browser.  You need to set the correct "
+"program name in the Preferences window."
+msgstr ""
+"Не удалось запустить программу просмотра HTML. Вам нужно указать правильное "
+"имя программы в окне настроек."
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr ""
+"Вспомогательный поток не отвечает. Сохраните файлы и выйдите из программы."
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "RGB-куб"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "По каналу изображения"
+
+#: src/toolbar.c:149
+msgid "Gradient-driven"
+msgstr "По градиенту"
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "Настройки заливки"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr "Учитывать режим непрозрачности"
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "Настройки размазывания"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr "С выравниванием"
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr "Настройки клонирования"
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr "По каналу выделения"
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr "Настройки лассо"
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr "Шаг кисти"
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr "Обычный"
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "Цвет"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr "Повысить насыщенность"
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "Умножение"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "Деление"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "Осветление"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "Затемнение"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "Направленный свет"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "Рассеянный свет"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "Разница"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "Замена темным"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "Замена светлым"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "Извлечение зерна"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "Объединение зерна"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "Режим смешивания"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "Режим непрерывности"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "Режим непрозрачности"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "Режим оттенков"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "Оттенок +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "Режим смешивания"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "Отключить все маски"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "Режим градиента"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "Панель установок"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "Вырезать"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "Копировать"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "Вставить"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "Отменить"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "Вернуть"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "Окно навигации"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr "Дальше..."
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "Рисовать"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "Перетасовка"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr "Заливка"
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "Прямая линия"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "Размазывание"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "Клонирование"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "Выделение прямоугольником"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "Выделение многоугольником"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "Разместить градиент"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "Выделение лассо"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "Контур эллипса"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "Заполненный эллипс"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "Обвести выделение"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "Заполнить выделенное"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "Перевернуть выделение по вертикали"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "Перевернуть выделение по горизонтали"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "Повернуть выделение по часовой"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Повернуть выделение против часовой"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "Выбрать"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr "Новая клавиша ..."
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' не совпало ни с каким виджетом"
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "Значение '%s' не подходит виджету '%s'"
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "О программе"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr "Шрифт не выбран"
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr "Влево"
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr "Вправо"
+
+#, fuzzy
+#~ msgid ""
+#~ "You are trying to save an XPM file with more than 4096 colours.  Either "
+#~ "use another format or posterize the image to 4 bits, or otherwise reduce "
+#~ "the number of colours."
+#~ msgstr ""
+#~ "Вы пытаетесь сохранить XPM файл с более чем 4096 цветов. Используйте "
+#~ "другой формат, либо постеризуйте изображение в 4 бита, либо иным образом "
+#~ "уменьшите количество цветов."
+
+#~ msgid "Create GIF frames"
+#~ msgstr "Создать GIF кадры"
+
+#~ msgid "Store Values"
+#~ msgstr "Сохранить значения"
+
+#~ msgid "File: %s invalid - palette not updated"
+#~ msgstr "Файл: %s неверный - палитра не обновлялась"
+
+#~ msgid "Distance to A+B"
+#~ msgstr "Расстояние до А+B"
+
+#~ msgid "Edit Frames"
+#~ msgstr "Редактировать кадры"
+
+#~ msgid "  C                 Command Line Window"
+#~ msgstr "  C                 Окно командной строки"
+
+#~ msgid "The palette does not contain enough colours to do a merge"
+#~ msgstr "В палитре недостаточно цветов для слияния"
+
+#~ msgid "There are too many identical palette items to be reduced."
+#~ msgstr "В палитре слишком много одинаковых цветов."
+
+#~ msgid "/View/Command Line Window"
+#~ msgstr "/Вид/Окно командной строки"
+
+#~ msgid "Grid colour RGB"
+#~ msgstr "Цвет сетки (RGB)"
+
+#~ msgid "Zoom"
+#~ msgstr "Масштаб"
+
+#~ msgid "%i Files on Command Line"
+#~ msgstr "%i файлов в командной строке"

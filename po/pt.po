@@ -1,0 +1,6633 @@
+# Portuguese translation for mtpaint
+# Copyright (c) (c) 2005 Canonical Ltd, and Rosetta Contributors 2005
+# This file is distributed under the same license as the mtpaint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2005.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2008-06-19 18:04+0000\n"
+"Last-Translator: Tiago Silva <Unknown>\n"
+"Language-Team: Portuguese <pt@li.org>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2009-01-18 12:36+0000\n"
+"X-Generator: Launchpad (build Unknown)\n"
+"X-Rosetta-Version: 0.1\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "Pré-visualização da animação"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "Reproduzir"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "Corrigir"
+
+#: src/ani.c:655 src/ani.c:1005 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "Fechar"
+
+#: src/ani.c:709 src/ani.c:812 src/ani.c:1022 src/ani.c:1028 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3797 src/mainwindow.c:4045 src/otherwindow.c:931
+#: src/otherwindow.c:980 src/otherwindow.c:982 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "Erro"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "Não foi possível criar o diretório de saída"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "A criar fotogramas da animação"
+
+#: src/ani.c:812
+msgid "Unable to save image"
+msgstr "Impossível gravar imagem"
+
+#: src/ani.c:840 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:8794 src/prefs.c:464
+msgid "Warning"
+msgstr "Aviso"
+
+#: src/ani.c:840
+msgid ""
+"Do you really want to clear all of the position and cycle data for all of "
+"the layers?"
+msgstr ""
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "Não"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "Sim"
+
+#: src/ani.c:954
+msgid "Set Key Frame"
+msgstr "Definir fotograma-chave"
+
+#: src/ani.c:961
+msgid "Configure Animation"
+msgstr "Configurar Animação"
+
+#: src/ani.c:964
+msgid "Output Files"
+msgstr "Ficheiros de saída"
+
+#: src/ani.c:967
+msgid "Start frame"
+msgstr "Fotograma inicial"
+
+#: src/ani.c:969
+msgid "End frame"
+msgstr "Fotograma final"
+
+#: src/ani.c:971 src/shifter.c:267
+msgid "Delay"
+msgstr "Atraso"
+
+#: src/ani.c:973
+msgid "Output path"
+msgstr "Caminho de saída"
+
+#: src/ani.c:973 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "Selecionar diretório"
+
+#: src/ani.c:976
+msgid "File prefix"
+msgstr "Prefixo do ficheiro"
+
+#: src/ani.c:978 src/canvas.c:2096
+msgid "File Format"
+msgstr "Formato de Ficheiro"
+
+#: src/ani.c:982
+msgid "Positions"
+msgstr "Posições"
+
+#: src/ani.c:997
+msgid "Cycling"
+msgstr "Ciclo"
+
+#: src/ani.c:1006
+msgid "Save"
+msgstr "Guardar"
+
+#: src/ani.c:1007 src/font.c:1577 src/otherwindow.c:868 src/otherwindow.c:1615
+#: src/otherwindow.c:1728 src/otherwindow.c:2938 src/otherwindow.c:3071
+#: src/otherwindow.c:3170
+msgid "Preview"
+msgstr "Previsualizar"
+
+#: src/ani.c:1008 src/shifter.c:285
+msgid "Create Frames"
+msgstr "Criar fotogramas"
+
+#: src/ani.c:1022
+msgid "You must have at least 2 layers to create an animation"
+msgstr "São necessárias pelo menos 2 camadas para criar uma animação"
+
+#: src/ani.c:1028
+msgid "You must save your layers file before creating an animation"
+msgstr "Tem de guardar o ficheiro de camadas antes de criar uma animação"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "A imagem é demasiado grande para transformar."
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1613
+#: src/otherwindow.c:2524 src/otherwindow.c:2583 src/otherwindow.c:3179
+msgid "Gradient"
+msgstr "Gradiente"
+
+#: src/canvas.c:393 src/otherwindow.c:840 src/otherwindow.c:842
+#: src/otherwindow.c:2074 src/otherwindow.c:3180
+msgid "Palette"
+msgstr "Palete"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:847 src/otherwindow.c:2757
+#: src/otherwindow.c:3180 src/png.c:781 src/png.c:995
+msgid "Clipboard"
+msgstr "Área de Transferência"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "Valor"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:575 src/otherwindow.c:859
+#: src/otherwindow.c:3053 src/toolbar.c:318
+msgid "Red"
+msgstr "Vermelho"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:575 src/otherwindow.c:860
+#: src/otherwindow.c:3053 src/toolbar.c:319
+msgid "Green"
+msgstr "Verde"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:575 src/otherwindow.c:861
+#: src/otherwindow.c:3053 src/toolbar.c:320
+msgid "Blue"
+msgstr "Azul"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr "De "
+
+#: src/canvas.c:403
+msgid "To "
+msgstr "Até "
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr "Mapa"
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr "MT"
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr "Sobel"
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr "Prewitt"
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr "Kirsch"
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr "Roberts"
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr "Laplace"
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "Morfológico"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "Deteção de contornos"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "Realce de contornos"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "Suavização de contornos"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "X/Y diferentes"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1037 src/otherwindow.c:2685
+msgid "Gamma corrected"
+msgstr "Com correção gama"
+
+#: src/canvas.c:530 src/memory.c:8219
+msgid "Gaussian Blur"
+msgstr "Desfocagem gaussiana"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "Raio"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "Quantidade"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "Limiar "
+
+#: src/canvas.c:570 src/memory.c:8360
+msgid "Unsharp Mask"
+msgstr "Máscara de nitidez"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "Raio exterior"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "Raio interior"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "Normalizar"
+
+#: src/canvas.c:611 src/memory.c:8512
+msgid "Difference of Gaussians"
+msgstr "Diferença de gaussianas"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr "Proteger detalhes"
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Desfocagem Kuwahara-Nagao"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "A imagem é demasiado grande para esta rotação."
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "Suavizar"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "Rotação livre"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "Memória insuficiente para criar a área de transferência"
+
+#: src/canvas.c:1172
+msgid ""
+"You have not allocated enough memory in the Preferences window to undo this "
+"action."
+msgstr ""
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr "Ficheiro de paleta inválido"
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "Ficheiro de canal inválido."
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr "Fotogramas em bruto"
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr "Fotogramas compostos"
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr "Fotogramas compostos com atraso diferente de zero"
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr "Carregar fotogramas"
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr "Carregar para camadas"
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr "Carregar o primeiro fotograma"
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr "Decompor fotogramas"
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "Ver animação"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Este é um ficheiro %s animado."
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Este é um ficheiro %s de várias páginas."
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "O ficheiro é demasiado grande, tem de ser <= a largura=%i altura=%i"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr "Não foi possível decompor os fotogramas"
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "Não se consegue carregar o ficheiro"
+
+#: src/canvas.c:1465
+msgid ""
+"The file import library had to terminate due to a problem with the file "
+"(possibly corrupt image data or a truncated file). I have managed to load "
+"some data as the header seemed fine, but I would suggest you save this image "
+"to a new file to ensure this does not happen again."
+msgstr ""
+"A libraría de importação teve de terminar devido a um problema com o "
+"ficheiro (dados de imagem possivelmente corruptos ou ficheiro truncado). Eu "
+"consegui carregar alguns dados uma vez que o cabeçalho aparentava estar bem, "
+"mas sugeria que grave esta imagem para um novo ficheiro para garantir que "
+"isto não volte a acontecer."
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr "A animação é demasiado longa para ser carregada toda em camadas."
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr "Não foi possível decompor todos os fotogramas da animação."
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2765
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "Tamanho"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "Largura"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "Altura"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3990 src/otherwindow.c:255
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:867
+#: src/otherwindow.c:1058 src/otherwindow.c:1727 src/otherwindow.c:2101
+#: src/otherwindow.c:2336 src/otherwindow.c:2538 src/otherwindow.c:2691
+#: src/otherwindow.c:2776 src/otherwindow.c:2937 src/otherwindow.c:3070
+#: src/otherwindow.c:3169 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3992 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:591 src/otherwindow.c:871 src/otherwindow.c:1058
+#: src/otherwindow.c:1729 src/otherwindow.c:2101 src/otherwindow.c:2336
+#: src/otherwindow.c:2538 src/otherwindow.c:2691 src/otherwindow.c:2776
+#: src/otherwindow.c:3072 src/otherwindow.c:3171 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "OK"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Este é um ficheiro %s escalável."
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "Não foi possível abrir o ficheiro"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "Formato de ficheiro não suportado"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "O ficheiro %s já existe. Deseja sobreescrevê-lo?"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "Ficheiro Encontrado"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "NÃO"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "SIM"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "Não foi possível exportar as imagens de anulação"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "Não se consegue exportar o ficheiro ASCII"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Não se consegue gravar o ficheiro: %s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "Índice de transparência"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr "Compressão TIFF"
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "Qualidade de Gravação JPEG (100=Alta)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr "Compressão ZIP (0=nenhuma)"
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "Compressão PNG (0=nenhuma)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr "Compressão LZMA2 (0=nenhuma)"
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr "Nível de compressão ZSTD"
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "Compressão RLE TGA"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr "Compressão PackBits LBM"
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "Compressão JPEG2000 (0=sem perdas)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr "Compressão WebP"
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr "Qualidade de gravação WebP (100=alta)"
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr "Qualidade de gravação V8 (100=alta)"
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr "Compressão V8L (0=nenhuma)"
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "Ponto ativo em X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "Atraso da animação"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "Anulável"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr "Aplicar perfil de cor"
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "Carregar Ficheiro de Imagem"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "Gravar Ficheiro de Imagem"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "Carregar Ficheiro de Paleta"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "Gravar Ficheiro de Paleta"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "Exportar imagens de anulação"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "Exportar imagens de anulação (invertidas)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "Deve ter 16 cores de paleta ou menos para exportar arte ASCII."
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "Exportar Arte ASCII"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "Gravar Ficheiros de Camadas"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "Escolher o diretório dos fotogramas"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "É preciso guardar pelo menos um fotograma para criar um GIF animado."
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "Exportar animação GIF"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "Carregar Canal"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "Guardar Canal"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "Guardar imagem composta"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "Criar Canal"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "Tipo de Canal"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "Estado inicial do canal"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "Invertido"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "Limpo"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "Definido"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "Definir cor A raio B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "Definir mistura de A para B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "Imagem vermelha"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "Imagem verde"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "Imagem azul"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1679
+msgid "Alpha"
+msgstr "Alfa"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1683
+msgid "Selection"
+msgstr "Selecção"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1687
+msgid "Mask"
+msgstr "Máscara"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "Eliminar Canais"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "Limiar do canal"
+
+#: src/cpick.c:823 src/otherwindow.c:573 src/otherwindow.c:820
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "Tonalidade"
+
+#: src/cpick.c:827 src/otherwindow.c:573 src/otherwindow.c:818
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "Saturação"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr "Hex"
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2530 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "Opacidade"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "A criar o índice de tipos de letra"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "Tem de selecionar pelo menos um diretório onde procurar tipos de letra."
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "Colar Texto"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3578
+msgid "Text"
+msgstr "Texto"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "Tipo de letra"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "Estilo"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "Nome do ficheiro"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "Face"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "Antialias"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "Inverter"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "Cor de fundo ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr ""
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "Oblíquo"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "Ângulo de rotação ="
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr "Alinhar"
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr "Espaçamento"
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "Diretórios de tipos de letra"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "Diretório"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "Novo diretório"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "Adicionar"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "Remover"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "Criar índice"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "Introduzir Texto Aqui"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Não foi possível aceder ao diretório %s"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "Eliminar"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "Mudar o nome"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1666
+msgid "Create"
+msgstr "Criar"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "Introduza o novo nome do ficheiro"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "Criar diretório"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "Introduza o nome do novo diretório"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Deseja mesmo eliminar \"%s\" ?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "Não foi possível eliminar"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "Não foi possível mudar o nome"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "Não foi possível criar o diretório"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "Acima"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "Início"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "Criar novo diretório"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "Mostrar ficheiros ocultos"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "Ordenar sem distinguir maiúsculas"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "Nome"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "Tipo"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "Modificado"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "Geral"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "Atalhos de teclado"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "Atalhos de mouse"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "Créditos"
+
+#: src/help.c:32
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (derivado do mtPaint 3.51) - Copyright (C) 2004-2026 Os Autores\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Consulte a secção «Créditos» para a lista dos autores.\n"
+
+#: src/help.c:34
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "O AndyPop é software livre; pode redistribuí-lo e/ou modificá-lo nos termos da Licença Pública Geral GNU, publicada pela Free Software Foundation, na versão 3 da Licença ou (à sua escolha) em qualquer versão posterior.\n"
+
+#: src/help.c:35
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "O AndyPop é distribuído na esperança de que seja útil, mas SEM QUALQUER GARANTIA; sem sequer a garantia implícita de COMERCIALIZAÇÃO ou ADEQUAÇÃO A UM FIM ESPECÍFICO.  Consulte a Licença Pública Geral GNU para mais detalhes.\n"
+
+#: src/help.c:36
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "O AndyPop é um programa de pintura GTK3 concebido para criar ícones e gráficos baseados em píxeis. Pode editar imagens de paleta indexada ou RGB de 24 bits e oferece ferramentas básicas de pintura e de manipulação de paleta. Tem também funcionalidades mais poderosas, como canais, camadas e animação, bem como efeitos gráficos sem dependências externas e integração num fluxo de trabalho «Print» com exportações CMYK. Graças à sua simplicidade, funciona bem em GNU/Linux, Windows e em computadores mais antigos.\n"
+
+#: src/help.c:37
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "Existe documentação completa das funcionalidades do AndyPop num manual.  Se ainda não o tem, pode transferi-lo do sítio web do AndyPop.\n"
+
+#: src/help.c:38
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "Se gosta do AndyPop e quer manter-se a par das novas versões, ou deseja dar a sua opinião, as listas de correio podem interessar-lhe:\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr ""
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Criar nova imagem"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Abrir imagem"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            Guardar imagem"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      Guardar o ficheiro de camadas"
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Sair do programa\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            Selecionar toda a imagem"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Esc               Não selecionar nada, cancelar a caixa de colagem"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Seleção em laço\n"
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Copiar a seleção para a área de transferência"
+
+#: src/help.c:51
+msgid ""
+"  Ctrl-X            Copy selection to clipboard, and then paint current "
+"pattern to selection area"
+msgstr ""
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Colar a área de transferência no centro da vista atual"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            Colar a área de transferência no local de onde foi copiada"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Colar a área de transferência numa nova camada"
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Confirmar a colagem na tela"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter      Confirmar a colagem e trocar a tela com a área de transferência\n"
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Teclas de seta    Modo pintura - Mover o ponteiro do rato"
+
+#: src/help.c:58
+msgid ""
+"  Arrow keys        Selection Mode - Nudge selection box or paste box by one "
+"pixel"
+msgstr ""
+
+#: src/help.c:59
+msgid ""
+"  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x "
+"pixels - x is defined by the Preferences window"
+msgstr ""
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+Setas       Mover a camada ou redimensionar a seleção"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Setas  Mover a camada ou redimensionar a seleção em x píxeis\n"
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter            Modo pintura - Simular clique esquerdo"
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace        Modo pintura - Simular clique direito\n"
+
+#: src/help.c:64
+msgid ""
+"  [ or ]            Change colour A to the next or previous palette item"
+msgstr ""
+
+#: src/help.c:65
+msgid ""
+"  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr ""
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            Recortar a imagem à seleção"
+
+#: src/help.c:67
+msgid ""
+"  Insert            Transform colours - i.e. Brightness, Contrast, "
+"Saturation, Posterize, Gamma"
+msgstr ""
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Converter a imagem em escala de cinzentos"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G     Converter a imagem em escala de cinzentos (correção gama)"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            Espelhar a imagem"
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I     Inverter a imagem\n"
+
+#: src/help.c:72
+msgid ""
+"  Ctrl-T            Draw a rectangle around the selection area with the "
+"current fill"
+msgstr ""
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      Preencher a área selecionada com o preenchimento atual"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            Desenhar uma elipse que ocupe a área selecionada"
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      Desenhar uma elipse preenchida que ocupe a área selecionada\n"
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            Editar os valores RGB das cores A e B"
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            Editar todas as cores da paleta\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Preferências"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Informação\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            Anular a última ação"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            Refazer uma ação anulada\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Ferramenta Texto (GTK+)"
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Ferramenta Texto (FreeType)\n"
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V                 Janela de vista"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Janela de camadas\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            Ativar/desativar o modo Ocultar imagem"
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 Ativar/desativar o ajuste à grelha\n"
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Trocar as cores A e B"
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Escolher cor\n"
+
+#: src/help.c:90
+msgid ""
+"  A                 Draw open arrow head when using the line tool (size set "
+"by flow setting)"
+msgstr ""
+
+#: src/help.c:91
+msgid ""
+"  S                 Draw closed arrow head when using the line tool (size "
+"set by flow setting)\n"
+msgstr ""
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr "  D                 Ferramenta Linha"
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Ferramenta Preenchimento\n"
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Janela principal de edição - Aproximar"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Janela principal de edição - Afastar"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         Janela de vista - Aproximar"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           Janela de vista - Afastar\n"
+
+#: src/help.c:98
+#, no-c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 Zoom 10%"
+
+#: src/help.c:99
+#, no-c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 Zoom 25%"
+
+#: src/help.c:100
+#, no-c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 Zoom 50%"
+
+#: src/help.c:101
+#, no-c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 Zoom 100%"
+
+#: src/help.c:102
+#, no-c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 Zoom 400%"
+
+#: src/help.c:103
+#, no-c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 Zoom 800%"
+
+#: src/help.c:104
+#, no-c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 Zoom 1200%"
+
+#: src/help.c:105
+#, no-c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 Zoom 1600%"
+
+#: src/help.c:106
+#, no-c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 Zoom 2000%\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         Editar o canal da imagem"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         Editar o canal alfa"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         Editar o canal de seleção"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         Editar o canal de máscara\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1                Ajuda"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2                Escolher padrão"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3                Escolher pincel"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4                Ferramenta de pintura"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                Mostrar/ocultar a barra principal"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                Mostrar/ocultar a barra de ferramentas"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                Mostrar/ocultar a barra de definições"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                Mostrar/ocultar a paleta"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9                Ferramenta de seleção"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Mostrar/ocultar a área acoplável\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Guardar a área de transferência atual no ficheiro 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Carregar a área de transferência do ficheiro 1-12\n"
+
+#: src/help.c:123
+msgid ""
+"  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad "
+"numbers)"
+msgstr ""
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + ou =     Aumentar a opacidade em 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Diminuir a opacidade em 1\n"
+
+#: src/help.c:126
+msgid ""
+"  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr ""
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           Escalar imagem"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Redimensionar a tela da imagem"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               Janela de deslocamento"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Botão esquerdo         Pintar na tela com a ferramenta atual"
+
+#: src/help.c:133
+msgid ""
+"  Middle button        Selects the point which will be the centre of the "
+"image after the next zoom"
+msgstr ""
+
+#: src/help.c:134
+msgid ""
+"  Right button         Commit paste to canvas / Stop drawing current line / "
+"Cancel selection\n"
+msgstr ""
+
+#: src/help.c:135
+msgid ""
+"  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in "
+"or out via the Preferences window\n"
+msgstr ""
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Botão esquerdo    Escolher a cor A sob o ponteiro do rato"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Botão esquerdo     Ferramenta Clonar - Escolher origem"
+
+#: src/help.c:138
+msgid ""
+"  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour "
+"in A (RGB images only)"
+msgstr ""
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Botão direito     Escolher a cor B sob o ponteiro do rato"
+
+#: src/help.c:140
+msgid ""
+"  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest "
+"point"
+msgstr ""
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Roda do rato   Desloca a janela principal de edição para a esquerda ou direita\n"
+
+#: src/help.c:142
+msgid ""
+"  Ctrl+Double click    Set colour A or B to average colour under brush "
+"square or selection marquee (RGB only)\n"
+msgstr ""
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the "
+"image after the next zoom\n"
+"\n"
+msgstr ""
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Pode fixar as coordenadas X/Y ao mover o rato:\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift               Restringir os movimentos do rato à linha vertical"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl          Restringir os movimentos do rato à linha horizontal"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "O mtPaint é mantido por Dmitry Groshev.\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr ""
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr ""
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to "
+"the project, and are therefore worthy of gracious thanks for their "
+"generosity and hard work:\n"
+"\n"
+msgstr ""
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "Autores\n"
+
+#: src/help.c:154
+msgid ""
+"Dmitry Groshev - Contributing developer for version 2.30. Lead developer and "
+"maintainer from version 3.00 to the present."
+msgstr ""
+
+#: src/help.c:155
+msgid ""
+"Mark Tyler - Original author and maintainer up to version 3.00, occasional "
+"contributor thereafter."
+msgstr ""
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more "
+"information.\n"
+"\n"
+msgstr ""
+
+#: src/help.c:157
+msgid ""
+"General Contributions (Feedback and Ideas for improvements unless otherwise "
+"stated)\n"
+msgstr ""
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr ""
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr ""
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr ""
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr ""
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr ""
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr ""
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr ""
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr ""
+
+#: src/help.c:166
+msgid ""
+"Eddie Kohler - Created Gifsicle which is needed for the creation and viewing "
+"of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr ""
+
+#: src/help.c:167
+msgid ""
+"Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta "
+"registration"
+msgstr ""
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr ""
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr ""
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr ""
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr ""
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr ""
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr ""
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr ""
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr ""
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "Traduções\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr ""
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr ""
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr ""
+
+#: src/help.c:181
+msgid ""
+"French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, "
+"Philippe Etienne, Victor Copovi"
+msgstr ""
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr ""
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr ""
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr ""
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr ""
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr ""
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr ""
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr ""
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr ""
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr ""
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr ""
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr ""
+
+#: src/help.c:193
+msgid ""
+"Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel "
+"Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr ""
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr ""
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr ""
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr ""
+
+#: src/info.c:258
+msgid "Information"
+msgstr "Informação"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "Memória"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "Memória total para imagens principal e de desfazer"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "Níveis de anulação / refazer usados (máx.)"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "Não Utilizado"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "Píxeis RGB únicos"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "Camadas"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "Utilização total de memória das camadas"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "Histograma de cores"
+
+#: src/info.c:289 src/otherwindow.c:1614
+msgid "Index"
+msgstr "Índice"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr "Píxeis da tela"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Área de transferência = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Área de transferência = %i x %i x RGB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr "Órfãos"
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Totais do índice de cores - %i de %i usados"
+
+#: src/inifile.c:966
+msgid ""
+"Could not find home directory. Using current directory as home directory."
+msgstr ""
+"Não se conseguiu encontrar a directoria \"home\". A usar a directoria actual "
+"como directoria \"home\"."
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "Fundo"
+
+#: src/layer.c:122 src/mainwindow.c:5931
+msgid "(Modified)"
+msgstr "(Modificado)"
+
+#: src/layer.c:123 src/mainwindow.c:5932
+msgid "Untitled"
+msgstr "Sem título"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Deseja mesmo apagar a camada %i (%s) ?"
+
+#: src/layer.c:380
+msgid ""
+"One or more of the layers contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+"Uma ou mais das camadas contêm alterações que ainda não foram gravadas. "
+"Deseja mesmo perder essas alterações?"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "Cancelar Operação"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "Perder Alterações"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d camadas não foram carregadas"
+
+#: src/layer.c:826
+msgid ""
+"One or more of the image layers has not been saved.  You must save each "
+"image individually before saving the layers text file in order to load this "
+"composite image in the future."
+msgstr ""
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "Deseja mesmo apagar todas as camadas?"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "Não pode acrescentar mais camadas."
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "Nova Camada"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "Aumentar"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "Diminuir"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "Duplicar Camada"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "Centrar Camada"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "Apagar Camada"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "Fechar Janela de Camadas"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "Nome da Camada"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "Posição"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "Cor Transparente"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "Mostrar todas as camadas na janela principal"
+
+#: src/mainwindow.c:67 src/otherwindow.c:844 src/otherwindow.c:2756
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "Imagem"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1613
+#: src/otherwindow.c:2302
+msgid "RGB"
+msgstr "RGB"
+
+#: src/mainwindow.c:69 src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "sRGB"
+msgstr ""
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "Não havia cores não usadas para remover!"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "A paleta não contém 2 cores que tenham valores RGB idênticos"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid ""
+"The palette contains %i colours that have identical RGB values.  Do you "
+"really want to merge them into one index and realign the canvas?"
+msgstr ""
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "indexada"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid ""
+"You are trying to save an %s image to an %s file which is not possible.  I "
+"would suggest you save with a PNG extension."
+msgstr ""
+
+#: src/mainwindow.c:500
+#, c-format
+msgid ""
+"You are trying to save an %s file with a palette of more than %d colours.  "
+"Either use another format or reduce the palette to %d colours."
+msgstr ""
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "Não foi possível carregar a área de transferência"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "Não foi possível guardar a área de transferência"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr "Aproximar"
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr "Afastar"
+
+#: src/mainwindow.c:779
+#, no-c-format
+msgid "10% zoom"
+msgstr "Zoom 10%"
+
+#: src/mainwindow.c:781
+#, no-c-format
+msgid "25% zoom"
+msgstr "Zoom 25%"
+
+#: src/mainwindow.c:783
+#, no-c-format
+msgid "50% zoom"
+msgstr "Zoom 50%"
+
+#: src/mainwindow.c:785
+#, no-c-format
+msgid "100% zoom"
+msgstr "Zoom 100%"
+
+#: src/mainwindow.c:787
+#, no-c-format
+msgid "400% zoom"
+msgstr "Zoom 400%"
+
+#: src/mainwindow.c:789
+#, no-c-format
+msgid "600% zoom"
+msgstr "Zoom 600%"
+
+#: src/mainwindow.c:791
+#, no-c-format
+msgid "800% zoom"
+msgstr "Zoom 800%"
+
+#: src/mainwindow.c:793
+#, no-c-format
+msgid "1000% zoom"
+msgstr "Zoom 1000%"
+
+#: src/mainwindow.c:795
+#, no-c-format
+msgid "1200% zoom"
+msgstr "Zoom 1200%"
+
+#: src/mainwindow.c:797
+#, no-c-format
+msgid "1600% zoom"
+msgstr "Zoom 1600%"
+
+#: src/mainwindow.c:799
+#, no-c-format
+msgid "2000% zoom"
+msgstr "Zoom 2000%"
+
+#: src/mainwindow.c:801
+#, no-c-format
+msgid "4000% zoom"
+msgstr "Zoom 4000%"
+
+#: src/mainwindow.c:803
+#, no-c-format
+msgid "8000% zoom"
+msgstr "Zoom 8000%"
+
+#: src/mainwindow.c:805
+#, no-c-format
+msgid "10% opacity"
+msgstr "Opacidade 10%"
+
+#: src/mainwindow.c:807
+#, no-c-format
+msgid "20% opacity"
+msgstr "Opacidade 20%"
+
+#: src/mainwindow.c:809
+#, no-c-format
+msgid "30% opacity"
+msgstr "Opacidade 30%"
+
+#: src/mainwindow.c:811
+#, no-c-format
+msgid "40% opacity"
+msgstr "Opacidade 40%"
+
+#: src/mainwindow.c:813
+#, no-c-format
+msgid "50% opacity"
+msgstr "Opacidade 50%"
+
+#: src/mainwindow.c:815
+#, no-c-format
+msgid "60% opacity"
+msgstr "Opacidade 60%"
+
+#: src/mainwindow.c:817
+#, no-c-format
+msgid "70% opacity"
+msgstr "Opacidade 70%"
+
+#: src/mainwindow.c:819
+#, no-c-format
+msgid "80% opacity"
+msgstr "Opacidade 80%"
+
+#: src/mainwindow.c:821
+#, no-c-format
+msgid "90% opacity"
+msgstr "Opacidade 90%"
+
+#: src/mainwindow.c:823
+#, no-c-format
+msgid "100% opacity"
+msgstr "Opacidade 100%"
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr "Aumentar a opacidade"
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr "Diminuir a opacidade"
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr "Desenhar ponta de seta aberta"
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr "Desenhar ponta de seta fechada"
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr "Cor A anterior"
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr "Cor A seguinte"
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr "Cor B anterior"
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr "Cor B seguinte"
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr "Padrão anterior"
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr "Padrão seguinte"
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr "Pincel maior"
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr "Pincel menor"
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr "Janela de vista - Aproximar"
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr "Janela de vista - Afastar"
+
+#: src/mainwindow.c:1027
+msgid ""
+"This canvas/palette contains changes that have not been saved.  Do you "
+"really want to lose these changes?"
+msgstr ""
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "Deseja mesmo sair?"
+
+#: src/mainwindow.c:3754
+msgid "Empty string or broken quoting"
+msgstr "Cadeia vazia ou aspas mal fechadas"
+
+#: src/mainwindow.c:3755
+msgid "Script must begin with a command"
+msgstr "O script tem de começar com um comando"
+
+#: src/mainwindow.c:3756
+msgid "Script nesting limit exceeded"
+msgstr "Limite de aninhamento do script excedido"
+
+#: src/mainwindow.c:3765
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' não corresponde a nenhum elemento"
+
+#: src/mainwindow.c:3767
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' corresponde a um elemento não utilizável em scripts"
+
+#: src/mainwindow.c:3769
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' corresponde a um elemento desativado"
+
+#: src/mainwindow.c:3788
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "O valor de '%s' não é adequado ao elemento"
+
+#: src/mainwindow.c:3969
+msgid "Script"
+msgstr "Script"
+
+#: src/mainwindow.c:3982 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "Ação"
+
+#: src/mainwindow.c:3991 src/spawn.c:666
+msgid "Execute"
+msgstr "Executar"
+
+#: src/mainwindow.c:4045
+msgid "Unable to load script"
+msgstr "Não foi possível carregar o script"
+
+#: src/mainwindow.c:5182
+msgid "/_File"
+msgstr "/_Ficheiro"
+
+#: src/mainwindow.c:5184
+msgid "//New"
+msgstr "//Novo"
+
+#: src/mainwindow.c:5186
+msgid "//Open ..."
+msgstr "//Abrir ..."
+
+#: src/mainwindow.c:5188 src/mainwindow.c:5669
+msgid "//Save"
+msgstr "//Gravar"
+
+#: src/mainwindow.c:5190 src/mainwindow.c:5549 src/mainwindow.c:5627
+#: src/mainwindow.c:5671
+msgid "//Save As ..."
+msgstr "//Gravar Como ..."
+
+#: src/mainwindow.c:5192
+msgid "//Export Undo Images ..."
+msgstr "//Exportar imagens de anulação ..."
+
+#: src/mainwindow.c:5194
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Exportar imagens de anulação (invertidas) ..."
+
+#: src/mainwindow.c:5196
+msgid "//Export ASCII Art ..."
+msgstr "//Exportar Arte ASCII ..."
+
+#: src/mainwindow.c:5198
+msgid "//Export Animated GIF ..."
+msgstr "//Exportar GIF animado ..."
+
+#: src/mainwindow.c:5201
+msgid "//Actions"
+msgstr "//Ações"
+
+#: src/mainwindow.c:5235 src/mainwindow.c:5488
+msgid "///Configure"
+msgstr "///Configurar"
+
+#: src/mainwindow.c:5290
+msgid "//Quit"
+msgstr "//Sair"
+
+#: src/mainwindow.c:5293
+msgid "/_Edit"
+msgstr "/_Editar"
+
+#: src/mainwindow.c:5295
+msgid "//Undo"
+msgstr "//Anular"
+
+#: src/mainwindow.c:5297
+msgid "//Redo"
+msgstr "//Refazer"
+
+#: src/mainwindow.c:5300
+msgid "//Cut"
+msgstr "//Cortar"
+
+#: src/mainwindow.c:5302
+msgid "//Copy"
+msgstr "//Copiar"
+
+#: src/mainwindow.c:5304
+msgid "//Copy To Palette"
+msgstr "//Copiar para a paleta"
+
+#: src/mainwindow.c:5306
+msgid "//Paste To Centre"
+msgstr "//Colar ao centro"
+
+#: src/mainwindow.c:5308
+msgid "//Paste To New Layer"
+msgstr "//Colar Em Nova Camada"
+
+#: src/mainwindow.c:5310
+msgid "//Paste"
+msgstr "//Colar"
+
+#: src/mainwindow.c:5312
+msgid "//Paste Text"
+msgstr "//Colar Texto"
+
+#: src/mainwindow.c:5318
+msgid "//Paste Text (FreeType)"
+msgstr "//Colar texto (FreeType)"
+
+#: src/mainwindow.c:5321
+msgid "//Paste Palette"
+msgstr "//Colar paleta"
+
+#: src/mainwindow.c:5323
+msgid "//Load Clipboard"
+msgstr "//Carregar área de transferência"
+
+#: src/mainwindow.c:5350
+msgid "//Save Clipboard"
+msgstr "//Guardar área de transferência"
+
+#: src/mainwindow.c:5377
+msgid "//Import Clipboard from System"
+msgstr "//Importar área de transferência do sistema"
+
+#: src/mainwindow.c:5378
+msgid "//Export Clipboard to System"
+msgstr "//Exportar área de transferência para o sistema"
+
+#: src/mainwindow.c:5381
+msgid "//Choose Pattern ..."
+msgstr "//Escolher padrão ..."
+
+#: src/mainwindow.c:5383
+msgid "//Choose Brush ..."
+msgstr "//Escolher pincel ..."
+
+#: src/mainwindow.c:5385
+msgid "//Choose Colour ..."
+msgstr "//Escolher cor ..."
+
+#: src/mainwindow.c:5392
+msgid "/_View"
+msgstr "/_Ver"
+
+#: src/mainwindow.c:5394
+msgid "//Show Main Toolbar"
+msgstr "//Mostrar barra principal"
+
+#: src/mainwindow.c:5396
+msgid "//Show Tools Toolbar"
+msgstr "//Mostrar barra de ferramentas"
+
+#: src/mainwindow.c:5399
+msgid "//Show Settings Toolbar"
+msgstr "//Mostrar barra de definições"
+
+#: src/mainwindow.c:5402
+msgid "//Show Dock"
+msgstr "//Mostrar área acoplável"
+
+#: src/mainwindow.c:5404
+msgid "//Show Palette"
+msgstr "//Mostrar paleta"
+
+#: src/mainwindow.c:5406
+msgid "//Show Status Bar"
+msgstr "//Mostrar barra de estado"
+
+#: src/mainwindow.c:5409
+msgid "//Toggle Image View"
+msgstr "//Alternar vista da imagem"
+
+#: src/mainwindow.c:5413
+msgid "//Centralize Image"
+msgstr "//Centrar imagem"
+
+#: src/mainwindow.c:5414
+msgid "//Show Zoom Grid"
+msgstr "//Mostrar grelha de zoom"
+
+#: src/mainwindow.c:5415
+msgid "//Snap To Tile Grid"
+msgstr "//Ajustar à grelha"
+
+#: src/mainwindow.c:5417
+msgid "//Configure Grid ..."
+msgstr "//Configurar grelha ..."
+
+#: src/mainwindow.c:5418
+msgid "//Tracing Image ..."
+msgstr "//Imagem de decalque ..."
+
+#: src/mainwindow.c:5421
+msgid "//View Window"
+msgstr "//Janela de vista"
+
+#: src/mainwindow.c:5423
+msgid "//Horizontal Split"
+msgstr "//Divisão horizontal"
+
+#: src/mainwindow.c:5425
+msgid "//Focus View Window"
+msgstr "//Focar a janela de vista"
+
+#: src/mainwindow.c:5427
+msgid "//Pan Window"
+msgstr "//Janela de deslocamento"
+
+#: src/mainwindow.c:5430
+msgid "//Layers Window"
+msgstr "//Janela de camadas"
+
+#: src/mainwindow.c:5433
+msgid "/_Image"
+msgstr "/_Imagem"
+
+#: src/mainwindow.c:5436
+msgid "//Convert To RGB"
+msgstr "//Converter para RGB"
+
+#: src/mainwindow.c:5438
+msgid "//Convert To Indexed ..."
+msgstr "//Converter para indexada ..."
+
+#: src/mainwindow.c:5441
+msgid "//Scale Canvas ..."
+msgstr "//Escalar tela ..."
+
+#: src/mainwindow.c:5443
+msgid "//Resize Canvas ..."
+msgstr "//Redimensionar tela ..."
+
+#: src/mainwindow.c:5445
+msgid "//Crop"
+msgstr "//Recortar"
+
+#: src/mainwindow.c:5448 src/mainwindow.c:5517
+msgid "//Flip Vertically"
+msgstr "//Inverter verticalmente"
+
+#: src/mainwindow.c:5449 src/mainwindow.c:5519
+msgid "//Flip Horizontally"
+msgstr "//Inverter horizontalmente"
+
+#: src/mainwindow.c:5452 src/mainwindow.c:5521
+msgid "//Rotate Clockwise"
+msgstr "//Rodar no sentido horário"
+
+#: src/mainwindow.c:5453 src/mainwindow.c:5523
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Rodar no sentido anti-horário"
+
+#: src/mainwindow.c:5454
+msgid "//Free Rotate ..."
+msgstr "//Rotação livre ..."
+
+#: src/mainwindow.c:5455
+msgid "//Skew ..."
+msgstr "//Inclinar ..."
+
+#: src/mainwindow.c:5458
+msgid "//Segment ..."
+msgstr "//Segmentar ..."
+
+#: src/mainwindow.c:5462
+msgid "//Script ..."
+msgstr "//Script ..."
+
+#: src/mainwindow.c:5464
+msgid "//Scripts"
+msgstr "//Scripts"
+
+#: src/mainwindow.c:5491
+msgid "//Information ..."
+msgstr "//Informação ..."
+
+#: src/mainwindow.c:5494
+msgid "//Preferences ..."
+msgstr "//Preferências ..."
+
+#: src/mainwindow.c:5497
+msgid "/_Selection"
+msgstr "/_Seleção"
+
+#: src/mainwindow.c:5499
+msgid "//Select All"
+msgstr "//Selecionar tudo"
+
+#: src/mainwindow.c:5501
+msgid "//Select None (Esc)"
+msgstr "//Não selecionar nada (Esc)"
+
+#: src/mainwindow.c:5503
+msgid "//Lasso Selection"
+msgstr "//Seleção em laço"
+
+#: src/mainwindow.c:5505
+msgid "//Lasso Selection Cut"
+msgstr "//Cortar seleção em laço"
+
+#: src/mainwindow.c:5508
+msgid "//Outline Selection"
+msgstr "//Contornar seleção"
+
+#: src/mainwindow.c:5510
+msgid "//Fill Selection"
+msgstr "//Preencher seleção"
+
+#: src/mainwindow.c:5512
+msgid "//Outline Ellipse"
+msgstr "//Contornar elipse"
+
+#: src/mainwindow.c:5514
+msgid "//Fill Ellipse"
+msgstr "//Preencher elipse"
+
+#: src/mainwindow.c:5526
+msgid "//Horizontal Ramp"
+msgstr "//Rampa horizontal"
+
+#: src/mainwindow.c:5528
+msgid "//Vertical Ramp"
+msgstr "//Rampa vertical"
+
+#: src/mainwindow.c:5531
+msgid "//Alpha Blend A,B"
+msgstr "//Mistura alfa A,B"
+
+#: src/mainwindow.c:5533
+msgid "//Move Alpha to Mask"
+msgstr "//Mover alfa para a máscara"
+
+#: src/mainwindow.c:5535
+msgid "//Mask Colour A,B"
+msgstr "//Mascarar cor A,B"
+
+#: src/mainwindow.c:5537
+msgid "//Unmask Colour A,B"
+msgstr "//Desmascarar cor A,B"
+
+#: src/mainwindow.c:5539
+msgid "//Mask All Colours"
+msgstr "//Mascarar todas as cores"
+
+#: src/mainwindow.c:5541
+msgid "//Clear Mask"
+msgstr "//Limpar máscara"
+
+#: src/mainwindow.c:5544
+msgid "/_Palette"
+msgstr "/_Paleta"
+
+#: src/mainwindow.c:5548 src/mainwindow.c:5626
+msgid "//Load ..."
+msgstr "//Carregar ..."
+
+#: src/mainwindow.c:5550
+msgid "//Load Default"
+msgstr "//Carregar predefinida"
+
+#: src/mainwindow.c:5552
+msgid "//Mask All"
+msgstr "//Mascarar tudo"
+
+#: src/mainwindow.c:5553
+msgid "//Mask None"
+msgstr "//Não mascarar nada"
+
+#: src/mainwindow.c:5555
+msgid "//Swap A & B"
+msgstr "//Trocar A e B"
+
+#: src/mainwindow.c:5557
+msgid "//Edit Colour A & B ..."
+msgstr "//Editar cor A e B ..."
+
+#: src/mainwindow.c:5559
+msgid "//Dither A"
+msgstr "//Pontilhar A"
+
+#: src/mainwindow.c:5561
+msgid "//Palette Editor ..."
+msgstr "//Editor de paleta ..."
+
+#: src/mainwindow.c:5563
+msgid "//Set Palette Size ..."
+msgstr "//Definir tamanho da paleta ..."
+
+#: src/mainwindow.c:5564
+msgid "//Merge Duplicate Colours"
+msgstr "//Fundir cores duplicadas"
+
+#: src/mainwindow.c:5566
+msgid "//Remove Unused Colours"
+msgstr "//Remover cores não usadas"
+
+#: src/mainwindow.c:5569
+msgid "//Create Quantized ..."
+msgstr "//Criar quantizada ..."
+
+#: src/mainwindow.c:5572
+msgid "//Sort Colours ..."
+msgstr "//Ordenar cores ..."
+
+#: src/mainwindow.c:5573
+msgid "//Palette Shifter ..."
+msgstr "//Deslocador de paleta ..."
+
+#: src/mainwindow.c:5574
+msgid "//Pick Gradient ..."
+msgstr "//Escolher gradiente ..."
+
+#: src/mainwindow.c:5576
+msgid "/Effe_cts"
+msgstr "/E_feitos"
+
+#: src/mainwindow.c:5578
+msgid "//Transform Colour ..."
+msgstr "//Transformar cor ..."
+
+#: src/mainwindow.c:5580
+msgid "//Invert"
+msgstr "//Inverter"
+
+#: src/mainwindow.c:5582
+msgid "//Greyscale"
+msgstr "//Escala de cinzentos"
+
+#: src/mainwindow.c:5584
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Escala de cinzentos (correção gama)"
+
+#: src/mainwindow.c:5586
+msgid "//Normalize"
+msgstr "//Normalizar"
+
+#: src/mainwindow.c:5587 src/mainwindow.c:5658
+msgid "//Threshold ..."
+msgstr "//Limiar ..."
+
+#: src/mainwindow.c:5588
+msgid "//Map ..."
+msgstr "//Mapa ..."
+
+#: src/mainwindow.c:5590
+msgid "//Isometric Transformation"
+msgstr "//Transformação isométrica"
+
+#: src/mainwindow.c:5592
+msgid "///Left Side Down"
+msgstr "///Lado esquerdo para baixo"
+
+#: src/mainwindow.c:5593
+msgid "///Right Side Down"
+msgstr "///Lado direito para baixo"
+
+#: src/mainwindow.c:5594
+msgid "///Top Side Right"
+msgstr "///Lado superior para a direita"
+
+#: src/mainwindow.c:5595
+msgid "///Bottom Side Right"
+msgstr "///Lado inferior para a direita"
+
+#: src/mainwindow.c:5598
+msgid "//Edge Detect ..."
+msgstr "//Deteção de contornos ..."
+
+#: src/mainwindow.c:5600
+msgid "//Difference of Gaussians ..."
+msgstr "//Diferença de gaussianas ..."
+
+#: src/mainwindow.c:5602
+msgid "//Sharpen ..."
+msgstr "//Nitidez ..."
+
+#: src/mainwindow.c:5604
+msgid "//Unsharp Mask ..."
+msgstr "//Máscara de nitidez ..."
+
+#: src/mainwindow.c:5606
+msgid "//Soften ..."
+msgstr "//Suavizar ..."
+
+#: src/mainwindow.c:5608
+msgid "//Gaussian Blur ..."
+msgstr "//Desfocagem gaussiana ..."
+
+#: src/mainwindow.c:5610
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Desfocagem Kuwahara-Nagao ..."
+
+#: src/mainwindow.c:5612
+msgid "//Emboss"
+msgstr "//Relevo"
+
+#: src/mainwindow.c:5614
+msgid "//Dilate"
+msgstr "//Dilatar"
+
+#: src/mainwindow.c:5616
+msgid "//Erode"
+msgstr "//Erodir"
+
+#: src/mainwindow.c:5619
+msgid "///Solid Noise ..."
+msgstr "///Ruído sólido ..."
+
+#: src/mainwindow.c:5620
+msgid "///Bacteria ..."
+msgstr "///Bactérias ..."
+
+#: src/mainwindow.c:5623
+msgid "/Cha_nnels"
+msgstr "/_Canais"
+
+#: src/mainwindow.c:5625
+msgid "//New ..."
+msgstr "//Novo ..."
+
+#: src/mainwindow.c:5628
+msgid "//Delete ..."
+msgstr "//Eliminar ..."
+
+#: src/mainwindow.c:5632
+msgid "//Edit Image"
+msgstr "//Editar imagem"
+
+#: src/mainwindow.c:5635
+msgid "//Edit Alpha"
+msgstr "//Editar alfa"
+
+#: src/mainwindow.c:5638
+msgid "//Edit Selection"
+msgstr "//Editar seleção"
+
+#: src/mainwindow.c:5641
+msgid "//Edit Mask"
+msgstr "//Editar máscara"
+
+#: src/mainwindow.c:5645
+msgid "//Hide Image"
+msgstr "//Ocultar imagem"
+
+#: src/mainwindow.c:5648
+msgid "//Disable Alpha"
+msgstr "//Desativar alfa"
+
+#: src/mainwindow.c:5651
+msgid "//Disable Selection"
+msgstr "//Desativar seleção"
+
+#: src/mainwindow.c:5654
+msgid "//Disable Mask"
+msgstr "//Desativar máscara"
+
+#: src/mainwindow.c:5657
+msgid "//Couple RGBA Operations"
+msgstr "//Acoplar operações RGBA"
+
+#: src/mainwindow.c:5659
+msgid "//Unassociate Alpha"
+msgstr "//Dissociar alfa"
+
+#: src/mainwindow.c:5663
+msgid "//View Alpha as an Overlay"
+msgstr "//Ver alfa como sobreposição"
+
+#: src/mainwindow.c:5664
+msgid "//Configure Overlays ..."
+msgstr "//Configurar sobreposições ..."
+
+#: src/mainwindow.c:5666
+msgid "/_Layers"
+msgstr "/_Camadas"
+
+#: src/mainwindow.c:5668
+msgid "//New Layer"
+msgstr "//Nova camada"
+
+#: src/mainwindow.c:5672
+msgid "//Save Composite Image ..."
+msgstr "//Guardar imagem composta ..."
+
+#: src/mainwindow.c:5673
+msgid "//Composite to New Layer"
+msgstr "//Compor numa nova camada"
+
+#: src/mainwindow.c:5674
+msgid "//Remove All Layers"
+msgstr "//Remover todas as camadas"
+
+#: src/mainwindow.c:5676
+msgid "//Configure Animation ..."
+msgstr "//Configurar animação ..."
+
+#: src/mainwindow.c:5677
+msgid "//Preview Animation ..."
+msgstr "//Pré-visualizar animação ..."
+
+#: src/mainwindow.c:5678
+msgid "//Set Key Frame ..."
+msgstr "//Definir fotograma-chave ..."
+
+#: src/mainwindow.c:5679
+msgid "//Remove All Key Frames ..."
+msgstr "//Remover todos os fotogramas-chave ..."
+
+#: src/mainwindow.c:5681
+msgid "/More..."
+msgstr "/Mais..."
+
+#: src/mainwindow.c:5683
+msgid "/_Help"
+msgstr "/_Ajuda"
+
+#: src/mainwindow.c:5684
+msgid "//Documentation"
+msgstr "//Documentação"
+
+#: src/mainwindow.c:5686
+msgid "//About"
+msgstr "//Acerca de"
+
+#: src/mainwindow.c:5689
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Atalhos de teclado ..."
+
+#: src/mainwindow.c:5690
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//Religar códigos de tecla dos atalhos"
+
+#: src/memory.c:2800
+msgid "Quantize Pass 1"
+msgstr "Quantização, passo 1"
+
+#: src/memory.c:2854
+msgid "Quantize Pass 2"
+msgstr "Quantização, passo 2"
+
+#: src/memory.c:3073 src/memory.c:3458
+msgid "Converting to Indexed Palette"
+msgstr "A converter para Paleta Indexada"
+
+#: src/memory.c:5135 src/otherwindow.c:540
+msgid "Bacteria Effect"
+msgstr "Efeito de bactérias"
+
+#: src/memory.c:5170
+msgid "Rotating"
+msgstr "A rodar"
+
+#: src/memory.c:5511
+msgid "Free Rotation"
+msgstr "Rotação livre"
+
+#: src/memory.c:6096
+msgid "Scaling Image"
+msgstr "A escalar a imagem"
+
+#: src/memory.c:7560
+msgid "Counting Unique RGB Pixels"
+msgstr "A contar píxeis RGB únicos"
+
+#: src/memory.c:7608
+msgid "Applying Effect"
+msgstr "A Aplicar Efeito"
+
+#: src/memory.c:8792
+msgid "Kuwahara-Nagao Filter"
+msgstr "Filtro Kuwahara-Nagao"
+
+#: src/memory.c:10456 src/otherwindow.c:2665
+msgid "Skew"
+msgstr "Inclinação"
+
+#: src/memory.c:10630
+msgid "Segmentation Pass 1"
+msgstr "Segmentação, passo 1"
+
+#: src/memory.c:10757
+msgid "Segmentation Pass 2"
+msgstr "Segmentação, passo 2"
+
+#: src/memory.c:11019 src/otherwindow.c:3156
+msgid "Solid Noise"
+msgstr "Ruído sólido"
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "Por Favor Espere ..."
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "STOP"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr "Desativado"
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "Ecrã"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr "Janela"
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr "Entrada"
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr "Dispositivo:"
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr "Modo:"
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr "Eixos"
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr ""
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr ""
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr "Pressão:"
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr "Inclinação X:"
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr "Inclinação Y:"
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr "Roda:"
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr "nenhum"
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "RGB de 24 bits"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3179
+msgid "Greyscale"
+msgstr "Escala de Cinzentos"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "Paleta Indexada"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "Da área de transferência"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "Capturar o ecrã"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "Nova Imagem"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3164
+msgid "Colours"
+msgstr "Cores"
+
+#: src/otherwindow.c:409
+msgid "Pattern Chooser"
+msgstr "Selector de Padrões"
+
+#: src/otherwindow.c:497
+msgid "Set Palette Size"
+msgstr "Ajustar Tamanho da Paleta"
+
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:870
+#: src/otherwindow.c:2538 src/otherwindow.c:2776 src/otherwindow.c:2939
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "Aplicar"
+
+#: src/otherwindow.c:573
+msgid "Luminance"
+msgstr "Luminância"
+
+#: src/otherwindow.c:573 src/otherwindow.c:814
+msgid "Brightness"
+msgstr "Luminosidade"
+
+#: src/otherwindow.c:574
+msgid "Distance to A"
+msgstr "Distância a A"
+
+#: src/otherwindow.c:575
+msgid "Projection to A->B"
+msgstr "Projeção em A->B"
+
+#: src/otherwindow.c:576
+msgid "Frequency"
+msgstr "Frequência"
+
+#: src/otherwindow.c:580
+msgid "Sort Palette Colours"
+msgstr "Ordenar Cores da Paleta"
+
+#: src/otherwindow.c:582
+msgid "Start Index"
+msgstr "Índice Inicial"
+
+#: src/otherwindow.c:583
+msgid "End Index"
+msgstr "Índice Final"
+
+#: src/otherwindow.c:589
+msgid "Reverse Order"
+msgstr "Ordem Inversa"
+
+#: src/otherwindow.c:805
+msgid "Bitwise"
+msgstr "Bit a bit"
+
+#: src/otherwindow.c:805
+msgid "Truncated"
+msgstr "Truncado"
+
+#: src/otherwindow.c:805
+msgid "Rounded"
+msgstr "Arredondado"
+
+#: src/otherwindow.c:809 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "Transformar Cor"
+
+#: src/otherwindow.c:812
+msgid "Gamma"
+msgstr "Gama"
+
+#: src/otherwindow.c:816
+msgid "Contrast"
+msgstr "Contraste"
+
+#: src/otherwindow.c:822 src/otherwindow.c:1674
+msgid "Posterize"
+msgstr "Posterizar"
+
+#: src/otherwindow.c:831
+msgid "Show Detail"
+msgstr "Mostrar detalhe"
+
+#: src/otherwindow.c:836
+msgid "Posterize type"
+msgstr "Tipo de posterização"
+
+#: src/otherwindow.c:857
+msgid "Auto-Preview"
+msgstr "Auto-Previsualização"
+
+#: src/otherwindow.c:869
+msgid "Reset"
+msgstr "Repor"
+
+#: src/otherwindow.c:931
+msgid "New geometry is the same as now - nothing to do."
+msgstr "A nova geometria é igual à atual - nada a fazer."
+
+#: src/otherwindow.c:980
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "O sistema operativo não consegue alocar a memória para esta operação."
+
+#: src/otherwindow.c:982
+msgid ""
+"You have not allocated enough memory in the Preferences window for this "
+"operation."
+msgstr ""
+
+#: src/otherwindow.c:993 src/otherwindow.c:2495
+msgid "Mirror"
+msgstr "Espelho"
+
+#: src/otherwindow.c:993 src/otherwindow.c:994
+msgid "Tile"
+msgstr "Mosaico"
+
+#: src/otherwindow.c:993
+msgid "Void"
+msgstr "Vazio"
+
+#: src/otherwindow.c:994 src/shifter.c:283
+msgid "Clear"
+msgstr "Limpar"
+
+#: src/otherwindow.c:994
+msgid "Mirror tile"
+msgstr "Mosaico espelhado"
+
+#: src/otherwindow.c:996
+msgid "Nearest Neighbour"
+msgstr "Vizinho mais próximo"
+
+#: src/otherwindow.c:997
+msgid "Bilinear / Area Mapping"
+msgstr "Bilinear / mapeamento por área"
+
+#: src/otherwindow.c:998
+msgid "Bicubic"
+msgstr "Bicúbica"
+
+#: src/otherwindow.c:999
+msgid "Bicubic edged"
+msgstr "Bicúbica com bordas"
+
+#: src/otherwindow.c:1000
+msgid "Bicubic better"
+msgstr "Bicúbica melhor"
+
+#: src/otherwindow.c:1001
+msgid "Bicubic sharper"
+msgstr "Bicúbica mais nítida"
+
+#: src/otherwindow.c:1002
+msgid "Blackman-Harris"
+msgstr ""
+
+#: src/otherwindow.c:1008
+msgid "Scale Canvas"
+msgstr "Escalar tela"
+
+#: src/otherwindow.c:1009
+msgid "Resize Canvas"
+msgstr "Redimensionar Tela"
+
+#: src/otherwindow.c:1012
+msgid "Original      "
+msgstr "Original      "
+
+#: src/otherwindow.c:1013
+msgid "New"
+msgstr "Novo"
+
+#: src/otherwindow.c:1014
+msgid "Width     "
+msgstr "Largura     "
+
+#: src/otherwindow.c:1018
+msgid "Height    "
+msgstr "Altura    "
+
+#: src/otherwindow.c:1023 src/otherwindow.c:2514 src/otherwindow.c:2672
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr "Deslocamento"
+
+#: src/otherwindow.c:1026 src/otherwindow.c:1615 src/viewer.c:1209
+msgid "Centre"
+msgstr "Centro"
+
+#: src/otherwindow.c:1033 src/otherwindow.c:1052
+msgid "Fix Aspect Ratio"
+msgstr "Fixar proporção"
+
+#: src/otherwindow.c:1039 src/otherwindow.c:2070 src/toolbar.c:312
+msgid "Settings"
+msgstr "Definições"
+
+#: src/otherwindow.c:1046
+msgid "Sharper image reduction"
+msgstr "Redução de imagem mais nítida"
+
+#: src/otherwindow.c:1047
+msgid "Boundary extension"
+msgstr "Extensão do limite"
+
+#: src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "HSV"
+msgstr "HSV"
+
+#: src/otherwindow.c:1614
+msgid "Highlight"
+msgstr "Realçar"
+
+#: src/otherwindow.c:1615
+msgid "Limit"
+msgstr "Limite"
+
+#: src/otherwindow.c:1616
+msgid "Sphere"
+msgstr "Esfera"
+
+#: src/otherwindow.c:1616 src/otherwindow.c:2670
+msgid "Angle"
+msgstr "Ângulo"
+
+#: src/otherwindow.c:1616
+msgid "Cube"
+msgstr "Cubo"
+
+#: src/otherwindow.c:1617
+msgid "Opaque"
+msgstr "Opaco"
+
+#: src/otherwindow.c:1617
+msgid "Border"
+msgstr "Borda"
+
+#: src/otherwindow.c:1618
+msgid "Transparent"
+msgstr "Transparente"
+
+#: src/otherwindow.c:1618
+msgid "Tile "
+msgstr "Mosaico "
+
+#: src/otherwindow.c:1618
+msgid "Segment"
+msgstr "Segmento"
+
+#: src/otherwindow.c:1656
+msgid "Scale"
+msgstr "Escala"
+
+#: src/otherwindow.c:1657 src/otherwindow.c:3059
+msgid "From"
+msgstr "De"
+
+#: src/otherwindow.c:1659 src/otherwindow.c:3061
+msgid "To"
+msgstr "Até"
+
+#: src/otherwindow.c:1699
+msgid "Range"
+msgstr "Intervalo"
+
+#: src/otherwindow.c:1702
+msgid "Inverse"
+msgstr "Inverso"
+
+#: src/otherwindow.c:1710
+msgid "Smart grid"
+msgstr "Grelha inteligente"
+
+#: src/otherwindow.c:1712
+msgid "Tile grid"
+msgstr "Grelha de mosaicos"
+
+#: src/otherwindow.c:1714
+msgid "Minimum grid zoom"
+msgstr "Zoom mínimo da grelha"
+
+#: src/otherwindow.c:1717
+msgid "Tile width"
+msgstr "Largura do mosaico"
+
+#: src/otherwindow.c:1720
+msgid "Tile height"
+msgstr "Altura do mosaico"
+
+#: src/otherwindow.c:1744
+msgid "Palette Editor"
+msgstr "Editor de paleta"
+
+#: src/otherwindow.c:1763
+msgid "Configure Overlays"
+msgstr "Configurar sobreposições"
+
+#: src/otherwindow.c:1782
+msgid "Colour Editor"
+msgstr "Editor de cor"
+
+#: src/otherwindow.c:1818 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "Modo seletivo por cor"
+
+#: src/otherwindow.c:1843
+msgid "Configure Grid"
+msgstr "Configurar grelha"
+
+#: src/otherwindow.c:2045
+msgid "Exact Conversion"
+msgstr "Conversão Exacta"
+
+#: src/otherwindow.c:2045
+msgid "Use Current Palette"
+msgstr "Usar a paleta atual"
+
+#: src/otherwindow.c:2046
+msgid "PNN Quantize (slow, better quality)"
+msgstr "Quantização PNN (lenta, melhor qualidade)"
+
+#: src/otherwindow.c:2047
+msgid "Wu Quantize (fast)"
+msgstr "Quantização Wu (rápida)"
+
+#: src/otherwindow.c:2048
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Quantização Max-Min (a melhor para paletas pequenas e pontilhado)"
+
+#: src/otherwindow.c:2049 src/otherwindow.c:2495 src/otherwindow.c:2756
+#: src/png.c:2794 src/prefs.c:377
+msgid "None"
+msgstr "Nenhum"
+
+#: src/otherwindow.c:2049
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+#: src/otherwindow.c:2049
+msgid "Stucki"
+msgstr "Stucki"
+
+#: src/otherwindow.c:2052
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (rápido)"
+
+#: src/otherwindow.c:2052
+msgid "Dithered (effect)"
+msgstr "Pontilhado (efeito)"
+
+#: src/otherwindow.c:2053
+msgid "Scattered (effect)"
+msgstr "Disperso (efeito)"
+
+#: src/otherwindow.c:2054
+msgid "Gamut"
+msgstr "Gama de cores"
+
+#: src/otherwindow.c:2054
+msgid "Weakly"
+msgstr "Fracamente"
+
+#: src/otherwindow.c:2054
+msgid "Strongly"
+msgstr "Fortemente"
+
+#: src/otherwindow.c:2055
+msgid "Off"
+msgstr "Desligado"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Sum"
+msgstr "Separado/Soma"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Split"
+msgstr "Separado/Divisão"
+
+#: src/otherwindow.c:2056
+msgid "Length/Sum"
+msgstr "Comprimento/Soma"
+
+#: src/otherwindow.c:2056
+msgid "Length/Split"
+msgstr "Comprimento/Divisão"
+
+#: src/otherwindow.c:2057
+msgid "Largest (Linf)"
+msgstr "Maior (Linf)"
+
+#: src/otherwindow.c:2057
+msgid "Sum (L1)"
+msgstr "Soma (L1)"
+
+#: src/otherwindow.c:2057
+msgid "Euclidean (L2)"
+msgstr "Euclidiana (L2)"
+
+#: src/otherwindow.c:2061
+msgid "Create Quantized"
+msgstr "Criar quantizada"
+
+#: src/otherwindow.c:2062
+msgid "Convert To Indexed"
+msgstr "Converter Para Indexado"
+
+#: src/otherwindow.c:2065
+msgid "Indexed Colours To Use"
+msgstr "Cores Indexadas A Usar"
+
+#: src/otherwindow.c:2078
+msgid "Truncate palette"
+msgstr "Truncar a paleta"
+
+#: src/otherwindow.c:2079
+msgid "Diameter based weighting"
+msgstr "Ponderação baseada no diâmetro"
+
+#: src/otherwindow.c:2084
+msgid "Dither"
+msgstr "Pontilhado"
+
+#: src/otherwindow.c:2087 src/otherwindow.c:2584 src/otherwindow.c:2928
+msgid "Colour space"
+msgstr "Espaço de cor"
+
+#: src/otherwindow.c:2088 src/otherwindow.c:2929
+msgid "Difference measure"
+msgstr "Medida de diferença"
+
+#: src/otherwindow.c:2089
+msgid "Reduce colour bleed"
+msgstr "Reduzir a mistura de cores"
+
+#: src/otherwindow.c:2090
+msgid "Serpentine scan"
+msgstr "Varrimento em serpentina"
+
+#: src/otherwindow.c:2092
+msgid "Error propagation, %"
+msgstr "Propagação do erro, %"
+
+#: src/otherwindow.c:2093
+msgid "Selective error propagation"
+msgstr "Propagação seletiva do erro"
+
+#: src/otherwindow.c:2097
+msgid "Full error precision"
+msgstr "Precisão total do erro"
+
+#: src/otherwindow.c:2302
+msgid "Backward HSV"
+msgstr "HSV invertido"
+
+#: src/otherwindow.c:2303 src/otherwindow.c:2326
+msgid "Constant"
+msgstr "Constante"
+
+#: src/otherwindow.c:2307
+msgid "Edit Gradient"
+msgstr "Editar gradiente"
+
+#: src/otherwindow.c:2329
+msgid "Points:"
+msgstr "Pontos:"
+
+#: src/otherwindow.c:2493
+msgid "Linear"
+msgstr "Linear"
+
+#: src/otherwindow.c:2493 src/otherwindow.c:2703
+msgid "Bilinear"
+msgstr "Bilinear"
+
+#: src/otherwindow.c:2493
+msgid "Radial"
+msgstr "Radial"
+
+#: src/otherwindow.c:2494
+msgid "Square"
+msgstr "Quadrado"
+
+#: src/otherwindow.c:2494
+msgid "Angular"
+msgstr "Angular"
+
+#: src/otherwindow.c:2494
+msgid "Conical"
+msgstr "Cónico"
+
+#: src/otherwindow.c:2495
+msgid "Level "
+msgstr "Nível "
+
+#: src/otherwindow.c:2495
+msgid "Repeat"
+msgstr "Repetir"
+
+#: src/otherwindow.c:2496
+msgid "A to B"
+msgstr "A para B"
+
+#: src/otherwindow.c:2496
+msgid "A to B (RGB)"
+msgstr "A para B (RGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (sRGB)"
+msgstr "A para B (sRGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (HSV)"
+msgstr "A para B (HSV)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (backward HSV)"
+msgstr "A para B (HSV invertido)"
+
+#: src/otherwindow.c:2498
+msgid "A only"
+msgstr "Só A"
+
+#: src/otherwindow.c:2498 src/otherwindow.c:2500
+msgid "Custom"
+msgstr "Personalizado"
+
+#: src/otherwindow.c:2499
+msgid "Current to 0"
+msgstr "Atual para 0"
+
+#: src/otherwindow.c:2499
+msgid "Current only"
+msgstr "Só o atual"
+
+#: src/otherwindow.c:2504
+msgid "Configure Gradient"
+msgstr "Configurar gradiente"
+
+#: src/otherwindow.c:2507 src/png.c:1001
+msgid "Channel"
+msgstr "Canal"
+
+#: src/otherwindow.c:2512
+msgid "Length"
+msgstr "Comprimento"
+
+#: src/otherwindow.c:2513
+msgid "Repeat length"
+msgstr "Comprimento de repetição"
+
+#: src/otherwindow.c:2515
+msgid "Gradient type"
+msgstr "Tipo de gradiente"
+
+#: src/otherwindow.c:2516
+msgid "Extension type"
+msgstr "Tipo de extensão"
+
+#: src/otherwindow.c:2517
+msgid "Distance type"
+msgstr "Tipo de distância"
+
+#: src/otherwindow.c:2518
+msgid "Preview opacity"
+msgstr "Opacidade da pré-visualização"
+
+#: src/otherwindow.c:2527 src/otherwindow.c:2533 src/toolbar.c:309
+msgid "Reverse"
+msgstr "Inverter"
+
+#: src/otherwindow.c:2528 src/otherwindow.c:2534
+msgid "Edit Custom"
+msgstr "Editar personalizado"
+
+#: src/otherwindow.c:2592
+msgid "Pick Gradient"
+msgstr "Escolher gradiente"
+
+#: src/otherwindow.c:2668
+msgid "Horizontal "
+msgstr "Horizontal "
+
+#: src/otherwindow.c:2674
+msgid "At distance"
+msgstr "À distância"
+
+#: src/otherwindow.c:2675
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/otherwindow.c:2756
+msgid "Unchanged"
+msgstr "Inalterado"
+
+#: src/otherwindow.c:2761
+msgid "Tracing Image"
+msgstr "Imagem de decalque"
+
+#: src/otherwindow.c:2763 src/toolbar.c:315
+msgid "Source"
+msgstr "Origem"
+
+#: src/otherwindow.c:2768
+msgid "Origin"
+msgstr "Origem das coordenadas"
+
+#: src/otherwindow.c:2771
+msgid "Relative scale"
+msgstr "Escala relativa"
+
+#: src/otherwindow.c:2774
+msgid "Display"
+msgstr "Visualização"
+
+#: src/otherwindow.c:2926
+msgid "Segment Image"
+msgstr "Segmentar imagem"
+
+#: src/otherwindow.c:2931 src/toolbar.c:304
+msgid "Threshold"
+msgstr "Limiar"
+
+#: src/otherwindow.c:2933
+msgid "Level"
+msgstr "Nível"
+
+#: src/otherwindow.c:2934
+msgid "Minimum size"
+msgstr "Tamanho mínimo"
+
+#: src/otherwindow.c:3053
+msgid "Max"
+msgstr "Máx."
+
+#: src/otherwindow.c:3053
+msgid "Min"
+msgstr "Mín."
+
+#: src/otherwindow.c:3057
+msgid "Threshold Image"
+msgstr "Aplicar limiar à imagem"
+
+#: src/otherwindow.c:3158
+msgid "Seed"
+msgstr "Semente"
+
+#: src/otherwindow.c:3160
+msgid "X span"
+msgstr "Extensão X"
+
+#: src/otherwindow.c:3161
+msgid "Y span"
+msgstr "Extensão Y"
+
+#: src/otherwindow.c:3162
+msgid "Octaves"
+msgstr "Oitavas"
+
+#: src/png.c:620
+#, c-format
+msgid "Saving %s image"
+msgstr "A guardar a imagem %s"
+
+#: src/png.c:620
+#, c-format
+msgid "Loading %s image"
+msgstr "A carregar a imagem %s"
+
+#: src/png.c:998
+msgid "Layer"
+msgstr "Camada"
+
+#: src/png.c:3577
+msgid "Lossless"
+msgstr "Sem perdas"
+
+#: src/png.c:3577
+msgid "Default"
+msgstr "Predefinido"
+
+#: src/png.c:3577
+msgid "Picture"
+msgstr "Imagem"
+
+#: src/png.c:3577
+msgid "Photo"
+msgstr "Foto"
+
+#: src/png.c:3578
+msgid "Drawing"
+msgstr "Desenho"
+
+#: src/png.c:3578
+msgid "Icon"
+msgstr "Ícone"
+
+#: src/png.c:8370
+msgid "Applying colour profile"
+msgstr "A aplicar o perfil de cor"
+
+#: src/png.c:8792
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d de %d fotogramas não puderam ser guardados como %s - guardados como PNG"
+
+#: src/png.c:8809
+msgid "Explode frames"
+msgstr "Decompor fotogramas"
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "Linguagem por Omissão do Sistema"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "Chinês (simplificado)"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "Chinês (taiwanês)"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "Checo"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "Neerlandês"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "Inglês (UK)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "Francês"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "Galego"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "Alemão"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr "Húngaro"
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "Italiano"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "Japonês"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr "Cabila"
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "Polaco"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "Português"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "Português (Brasileiro)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "Russo"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "Eslovaco"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "Espanhol"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "Sueco"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr "Tagalo"
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "Turco"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "Dispositivo atual"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "Pressão"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "Preferências"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr "Máx. de threads (0 = deteção automática)"
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr "Mín. de kpíxeis por thread de renderização"
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "Memória máxima usada para anular (MB)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "Máx. de níveis de anulação"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr "Espaço comum de anulação das camadas (%)"
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr "Padrão mestre de Bayer"
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "Usar correção gama por predefinição"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr "Usar correção gama ao pintar"
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr "Padrões separados para A e B"
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr "Otimizar o xadrez do alfa"
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "Desativar as transparências da janela de vista"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr "Ativar sobreposições por camada"
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "Língua"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Seleccionar língua de tradução preferida\n"
+"\n"
+"Terá de reiniciar o mtPaint\n"
+"para que tome efeito"
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "Interface"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "Fundo em escala de cinzentos"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "Píxeis de deslocamento da seleção"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "Tamanho máx. da janela de deslocamento"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "Mostrar a área de transferência ao colar"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "Cursor do rato = ferramenta"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "Comfirmar Saída"
+
+#: src/prefs.c:207
+msgid "Q key quits AndyPop"
+msgstr "A tecla Q fecha o AndyPop"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr "As setas deslocam a tela"
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "Mudar de ferramenta confirma a colagem"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "Centrar as janelas de definições das ferramentas"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "Uma imagem nova põe o zoom em 100%"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr "Zoom na posição do cursor"
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Roda do rato = zoom"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "Usar ícones nos menus"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "Ficheiros"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr "Ponto ativo X do XBM"
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr "Ponto ativo Y do XBM"
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "Ficheiros Usados Recentemente"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr "Limite de silêncio da barra de progresso"
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Ler TGA de 16 bits como BGR 5:6:5"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "Escrever TGA com as linhas de baixo para cima"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr "Carregamento de imagem anulável"
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr "Compressão (RGB)"
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr "Compressão (indexada)"
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr "Compressão (monocromática)"
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr "Ativar preditor"
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr "Modo de compressão"
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr "Canal para o plano de máscara"
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr "Ignorar a cor transparente"
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr "Compressão PackBits"
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Escrever indexada como bitmap planar (PBM)"
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "Caminhos"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "Ficheiros da área de transferência"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "Seleccionar Ficheiro de Clipboard"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "Programa de navegação HTML"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "Selecionar o programa de navegação"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "Localização do índice do manual"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "Selecionar o ficheiro de índice do manual"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "Paleta predefinida"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "Selecionar a paleta predefinida"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "Padrões predefinidos"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "Selecionar o ficheiro de padrões predefinido"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr "CSS predefinido"
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr "Selecionar o ficheiro CSS predefinido"
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr "Tema predefinido"
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr "Selecionar o ficheiro de tema predefinido"
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "Barra de Estado"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "Geometria da tela"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "Cursor X,Y"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr "Píxel [I] {RGB}"
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "Geometria da seleção"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "Desfazer / Refazer"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "Definições do dispositivo"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "Configurar dispositivo"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "Variável da ferramenta"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "Fluxo"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "Área de Teste"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "Factor"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr "Esta tecla é integrada"
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr "Reatribuir"
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr "Atalhos de teclado"
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "Fotogramas"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "Deslocador de paleta"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "Começar"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "Finalizar"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "Fixar paleta"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "Configurar ações de ficheiro"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "Comando"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Erro %i comunicado ao tentar executar %s"
+
+#: src/spawn.c:979
+msgid ""
+"I am unable to find the documentation.  Either you need to download the "
+"mtPaint Handbook from the web site and install it, or you need to set the "
+"correct location in the Preferences window."
+msgstr ""
+
+#: src/spawn.c:1018
+msgid ""
+"There was a problem running the HTML browser.  You need to set the correct "
+"program name in the Preferences window."
+msgstr ""
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "O thread auxiliar não responde. Guarde o seu trabalho e saia do programa."
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "Cubo RGB"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "Por canal da imagem"
+
+#: src/toolbar.c:149
+msgid "Progressive tolerance"
+msgstr "Tolerância progressiva"
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "Definições de preenchimento"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr "Respeitar o modo de opacidade"
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "Definições de esborratar"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr "Alinhado"
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr "Definições de clonagem"
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr "Por canal de seleção"
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr "Definições do laço"
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr "Espaçamento do pincel"
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr "Normal"
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "Cor"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr "Saturar mais"
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "Multiplicar"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "Dividir"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "Sub-Exposição"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "Super-Exposição"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "Luz Sólida"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "Luz Suave"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "Diferença"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "Escurecer"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "Clarear"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "Extractor Grão"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "Misturar Grão"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "Modo de mistura"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "Modo contínuo"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "Modo de opacidade"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "Modo de tonalidade"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "Tonalidade +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "Modo de mistura"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "Desativar todas as máscaras"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "Modo gradiente"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "Barra de definições"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "Cortar"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "Colar"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "Desfazer"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "Refazer"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "Janela de deslocamento"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr "Mais..."
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "Pintar"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "Baralhar"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr "Preencher"
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "Linha Recta"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "Esborratar"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "Clonar"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "Seleccionar"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "Selecção de Polígono"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "Colocar gradiente"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "Seleção em laço"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "Contorno de elipse"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "Elipse preenchida"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "Selecção de Contorno"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "Preencher Selecção"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "Inverter seleção verticalmente"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "Inverter seleção horizontalmente"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "Rodar seleção no sentido horário"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Rodar seleção no sentido anti-horário"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "Procurar"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr "Nova tecla ..."
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' não corresponde a nenhum controlo"
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "O valor de '%s' não é adequado ao controlo '%s'"
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "Acerca de"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr "Nenhum tipo de letra selecionado"
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr "Esquerda"
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr "Direita"
+
+#~ msgid "File: %s invalid - palette not updated"
+#~ msgstr "Ficheiro %s inválido - paleta não actualizada"
+
+#~ msgid "%i Files on Command Line"
+#~ msgstr "%i Ficheiros na Linha de Comandos"
+
+#~ msgid "Not enough memory to rotate image"
+#~ msgstr "Memória insuficiente para rotar a imagem."
+
+#~ msgid "Not enough memory to rotate clipboard"
+#~ msgstr "Memória insuficiente para rotar a área de transferência"
+
+#~ msgid "File is too big, must be <= to width=%i height=%i : %s"
+#~ msgstr ""
+#~ "O ficheiro é demasiado grande, deve ser <= a largura=%i altura=%i : %s"
+
+#~ msgid "Could not open %s: %s"
+#~ msgstr "Não se conseguiu abrir %s: %s"
+
+#~ msgid "Error closing %s: %s"
+#~ msgstr "Erro ao fechar %s: %s"
+
+#~ msgid "Could not write to %s: %s"
+#~ msgstr "Não se conseguiu escrever em %s: %s"
+
+#~ msgid "patterns_user.c created in current directory"
+#~ msgstr "patters_user.c criado na directoria actual"
+
+#~ msgid "Current image is not 94x94x3 so I cannot create patterns_user.c"
+#~ msgstr ""
+#~ "A imagem actual não é 94x94x3 portanto não posso criar patterns_user.c"
+
+#~ msgid ""
+#~ "You are trying to save an RGB image to an XPM file which is not "
+#~ "possible.  I would suggest you save with a PNG extension."
+#~ msgstr ""
+#~ "Está a tentar gravar uma imagem RGB num ficheiro XPM, o qual não é "
+#~ "possível. Sugiro que grave com uma extensão PNG."
+
+#~ msgid ""
+#~ "You are trying to save an RGB image to a GIF file which is not possible.  "
+#~ "I would suggest you save with a PNG extension."
+#~ msgstr ""
+#~ "Está a tentar gravar uma imagem RGB num ficheiro GIF, o qual não é "
+#~ "possível. Sugiro que grave com uma extensão PNG."
+
+#~ msgid ""
+#~ "You are trying to save an XBM file with a palette of more than 2 "
+#~ "colours.  Either use another format or reduce the palette to 2 colours."
+#~ msgstr ""
+#~ "Está a tentar gravar um ficheiro XBM com uma paleta de mais de 2 cores. "
+#~ "Use outro formato ou reduza a paleta a 2 cores."
+
+#~ msgid ""
+#~ "You are trying to save an indexed canvas to a JPEG file which is not "
+#~ "possible.  I would suggest you save with a PNG extension."
+#~ msgstr ""
+#~ "Está a tentar gravar uma tela indexada num ficheiro JPEG, o qual não é "
+#~ "possível. Sugiro que grave com uma extensão PNG."
+
+#~ msgid ""
+#~ "You are trying to save an LSS16 file with a palette of more than 16 "
+#~ "colours.  Either use another format or reduce the palette to 16 colours."
+#~ msgstr ""
+#~ "Está a tentar gravar um ficheiro LSS16 com uma paleta de mais de 16 "
+#~ "cores. Use outro formato ou reduza a paleta a 16 cores."
+
+#~ msgid "/Edit/Create Patterns"
+#~ msgstr "/Editar/Create Patterns"
+
+#~ msgid "/File/%i"
+#~ msgstr "/Ficheiro/%i"
+
+#~ msgid "Loading PNG image"
+#~ msgstr "A Carregar Imagem PNG"
+
+#~ msgid "Saving PNG image"
+#~ msgstr "A Gravar Imagem PNG"
+
+#~ msgid "Loading GIF image"
+#~ msgstr "A Carregar Imagem GIF"
+
+#~ msgid "Saving GIF image"
+#~ msgstr "A Gravar Imagem GIF"
+
+#~ msgid "Loading JPEG image"
+#~ msgstr "A Carregar Imagem JPEG"
+
+#~ msgid "Saving JPEG image"
+#~ msgstr "A guardar imagem JPEG"
+
+#~ msgid "Loading TIFF image"
+#~ msgstr "A carregar imagem TIFF"
+
+#~ msgid "Saving TIFF image"
+#~ msgstr "A guardar imagem TIFF"
+
+#~ msgid "Loading BMP image"
+#~ msgstr "A carregar imagem BMP"
+
+#~ msgid "Saving BMP image"
+#~ msgstr "A guardar imagem BMP"
+
+#~ msgid "Loading XPM image"
+#~ msgstr "A carregar imagem XPM"
+
+#~ msgid "Saving XPM image"
+#~ msgstr "A guardar imagem XPM"
+
+#~ msgid "Loading XBM image"
+#~ msgstr "A Carregar Imagem XPM"
+
+#~ msgid "Saving XBM image"
+#~ msgstr "A Gravar Imagem XBM"
+
+#~ msgid "Loading LSS16 image"
+#~ msgstr "A Carregar Imagem LSS16"
+
+#~ msgid "Saving LSS16 image"
+#~ msgstr "A Gravar Imagem LSS16"
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "Qualidade de gravação AVIF (100=alta)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "Velocidade AVIF (0=lenta/melhor)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "Qualidade de gravação JPEG XL (100=alta)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "Esforço JPEG XL (1=rápido, 9=melhor)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "Ajuste automático (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "Eliminar camadas"
+
+msgid "Composite to New Layer"
+msgstr "Compor numa nova camada"
+
+msgid "Save Composite Image ..."
+msgstr "Guardar imagem composta ..."
+
+msgid "Remove All Layers"
+msgstr "Remover todas as camadas"
+
+msgid "Please save the image to a file first"
+msgstr "Guarde primeiro a imagem num ficheiro"
+
+msgid "CMYK profile paths are not configured.\nSet them in Preferences, under the \"Paths\" tab."
+msgstr "Os caminhos dos perfis CMYK não estão configurados.\nDefina-os em Preferências, no separador \"Caminhos\"."
+
+msgid "CMYK export failed: %s"
+msgstr "Falha na exportação CMYK: %s"
+
+msgid "unknown error"
+msgstr "erro desconhecido"
+
+msgid "Exported to: %s"
+msgstr "Exportado para: %s"
+
+msgid "Success"
+msgstr "Sucesso"
+
+msgid "//Export CMYK"
+msgstr "//Exportar CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///Percetual ..."
+
+msgid "///Relative ..."
+msgstr "///Relativo ..."
+
+msgid "///Grayscale ..."
+msgstr "///Escala de cinzentos ..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//Mostrar barra de modos"
+
+msgid "//Show Effects Bar"
+msgstr "//Mostrar barra de efeitos"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//Mostrar botões Espelhar/Rodar"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//Mostrar botões de canais (RGB/Alfa)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//Mostrar botões de canais (Seleção/Máscara)"
+
+msgid "//Show Settings && Layers"
+msgstr "//Mostrar Definições && Camadas"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//Ajuste automático (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "Definições && Camadas"
+
+msgid "Show tile grid"
+msgstr "Mostrar grelha de mosaicos"
+
+msgid "Max (L∞)"
+msgstr "Máx (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "Eucl. (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "Só a seleção (a imagem continua RGB)"
+
+msgid "Gradient shape"
+msgstr "Forma do gradiente"
+
+msgid "Gradient fill"
+msgstr "Preenchimento em gradiente"
+
+msgid "Gradient length"
+msgstr "Comprimento do gradiente"
+
+msgid "Fixed position"
+msgstr "Posição fixa"
+
+msgid "Gradient colours"
+msgstr "Cores do gradiente"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "Zona plana do gradiente"
+
+msgid "Gradient band width"
+msgstr "Largura da banda do gradiente"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "Comprimento do gradiente (graus nas formas angulares)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "Largura de uma banda que se repete, quando o preenchimento se repete ou se espelha"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "Comprimento da cor A uniforme antes do início do gradiente"
+
+msgid "Opacity start"
+msgstr "Opacidade inicial"
+
+msgid "Opacity end"
+msgstr "Opacidade final"
+
+msgid "Adapt"
+msgstr "Adaptar"
+
+msgid "Latvian"
+msgstr "Letão"
+
+msgid "Save Quality (100=High)"
+msgstr "Qualidade de gravação (100=alta)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "Velocidade do codificador (0=lenta/melhor, 10=rápida)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "Esforço do codificador (1=rápido, 9=lento/melhor)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "Exportação CMYK: perfil ICC de origem"
+
+msgid "Select Source ICC Profile"
+msgstr "Selecionar o perfil ICC de origem"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "Exportação CMYK: perfil ICC CMYK"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "Selecionar o perfil ICC CMYK de destino"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "Exportação CMYK: perfil ICC em escala de cinzentos"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "Selecionar o perfil ICC de destino em escala de cinzentos"
+
+msgid "View: %d%%"
+msgstr "Vista: %d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "Valor do canal"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "Modo gradiente: as ferramentas de pintura e preenchimento usam o gradiente (clique direito: definições)"
+
+msgid "Edit Image"
+msgstr "Editar imagem"
+
+msgid "Hide Image"
+msgstr "Ocultar imagem"
+
+msgid "Edit Alpha"
+msgstr "Editar alfa"
+
+msgid "Disable Alpha"
+msgstr "Desativar alfa"
+
+msgid "Edit Selection"
+msgstr "Editar seleção"
+
+msgid "Disable Selection"
+msgstr "Desativar seleção"
+
+msgid "Edit Mask"
+msgstr "Editar máscara"
+
+msgid "Disable Mask"
+msgstr "Desativar máscara"
+
+msgid "Layer opacity"
+msgstr "Opacidade da camada"
+
+msgid "Tool size"
+msgstr "Tamanho da ferramenta"
+
+msgid "Tool flow"
+msgstr "Fluxo da ferramenta"
+
+msgid "Tool opacity"
+msgstr "Opacidade da ferramenta"
+
+msgid "Alpha channel transparency"
+msgstr "Transparência do canal alfa"
+
+msgid "Selection channel transparency"
+msgstr "Transparência do canal de seleção"
+
+msgid "Protection channel transparency"
+msgstr "Transparência do canal de proteção"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "Os fotogramas foram criados no histórico de anulação (não mostrado no ecrã). Para os guardar como ficheiros de imagem, use Ficheiro -> Exportar imagens de anulação ..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "Coloque ou cancele primeiro a área colada"
+
+msgid "//Polygon from Channel"
+msgstr "//Polígono a partir do canal"
+
+msgid "///Selection"
+msgstr "///Seleção"
+
+msgid "///Alpha"
+msgstr "///Alfa"
+
+msgid "///Mask"
+msgstr "///Máscara"
+
+msgid "There is no %s channel"
+msgstr "Não existe o canal %s"
+
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "O canal %s não tem uma área suficientemente grande para criar um polígono"
+
+msgid "The %s channel is empty"
+msgstr "O canal %s está vazio"
+
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "Só a maior área do canal %s foi convertida: as outras áreas foram ignoradas"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "Escala de cinzentos (correção gama)"
+
+msgid "Unsharp Mask ..."
+msgstr "Máscara de nitidez ..."
+
+msgid "Gaussian Blur ..."
+msgstr "Desfocagem gaussiana ..."
+
+msgid "Dilate"
+msgstr "Dilatar"
+
+msgid "Erode"
+msgstr "Erodir"
+
+msgid "//Save Current Image"
+msgstr "//Guardar a imagem atual"
+
+msgid "//Save Current Image As ..."
+msgstr "//Guardar a imagem atual como ..."
+
+msgid "//Save Current Composition"
+msgstr "//Guardar a composição atual"
+
+msgid "//Save Current Composition As ..."
+msgstr "//Guardar a composição atual como ..."
+
+msgid "Save Current Image"
+msgstr "Guardar a imagem atual"
+
+msgid "Save Composition"
+msgstr "Guardar composição"
+
+msgid "Square brush"
+msgstr "Pincel quadrado"
+
+msgid "Round brush"
+msgstr "Pincel redondo"
+
+msgid "Spray brush"
+msgstr "Pincel de spray"
+
+msgid "Diagonal lines brush"
+msgstr "Pincel de linhas diagonais"
+
+msgid "Arrow head size"
+msgstr "Tamanho da ponta de seta"
+
+msgid "Tolerance"
+msgstr "Tolerância"
+
+msgid "//Show Tile Grid"
+msgstr "//Mostrar grelha de mosaicos"
+
+msgid "Backward diagonal lines brush"
+msgstr "Pincel de linhas diagonais inversas"
+
+msgid "Horizontal lines brush"
+msgstr "Pincel de linhas horizontais"
+
+msgid "Vertical lines brush"
+msgstr "Pincel de linhas verticais"
+
+msgid "Right-click for other directions"
+msgstr "Clique direito para outras direções"
+
+msgid "Pattern A"
+msgstr "Padrão A"
+
+msgid "Pattern B"
+msgstr "Padrão B"
+
+msgid "//Animation Editor ..."
+msgstr "//Editor de animação ..."
+
+msgid "Animation"
+msgstr "Animação"
+
+msgid "Frame %i / %i  -  %i ms"
+msgstr "Fotograma %i / %i  -  %i ms"
+
+msgid "%i frames, %.2f s"
+msgstr "%i fotogramas, %.2f s"
+
+msgid "Delay (ms)"
+msgstr "Atraso (ms)"
+
+msgid "Include background"
+msgstr "Incluir o fundo"
+
+msgid "Loop"
+msgstr "Repetir"
+
+msgid "All delays (ms)"
+msgstr "Todos os atrasos (ms)"
+
+msgid "Export animated WebP ..."
+msgstr "Exportar WebP animado ..."
+
+msgid "Export animated WebP"
+msgstr "Exportar WebP animado"
+
+msgid "Play / Pause"
+msgstr "Reproduzir / Pausa"
+
+msgid "Previous frame"
+msgstr "Fotograma anterior"
+
+msgid "Next frame"
+msgstr "Fotograma seguinte"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "São necessárias pelo menos 2 camadas para criar uma animação"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "Esta versão não tem suporte para WebP animado (falta a libwebpmux)"
+
+msgid "Exporting frame %i / %i"
+msgstr "A exportar o fotograma %i / %i"
+
+msgid "Animation saved"
+msgstr "Animação guardada"
+
+msgid "Export ..."
+msgstr "Exportar ..."
+
+msgid "Export animation"
+msgstr "Exportar animação"
+
+msgid "Unable to save file"
+msgstr "Não foi possível guardar o ficheiro"
+
+msgid "Transition after frame %i:"
+msgstr "Transição após o fotograma %i:"
+
+msgid "Cross-fade"
+msgstr "Fusão cruzada"
+
+msgid "Move"
+msgstr "Movimento"
+
+msgid "Move + fade"
+msgstr "Movimento + desvanecimento"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "Desvanecimento: este fotograma desvanece enquanto o seguinte aparece. Movimento: este fotograma desloca-se para a posição e opacidade do seguinte"
+
+msgid "Number of in-between images"
+msgstr "Número de imagens intermédias"
+
+msgid "images"
+msgstr "imagens"
+
+msgid "Apply to all"
+msgstr "Aplicar a todos"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "Fotograma %i / %i (+%i/%i)  -  %i ms"
+
+msgid "One layer per image"
+msgstr "Uma camada por imagem"
+
+msgid "Layers stay"
+msgstr "As camadas ficam"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "Uma camada por imagem: cada camada é uma imagem da animação. As camadas ficam: as camadas chegam uma após outra, ou em conjunto, e ficam no lugar"
+
+msgid "Image %i / %i  -  %i ms"
+msgstr "Imagem %i / %i  -  %i ms"
+
+msgid "Layer %i:"
+msgstr "Camada %i:"
+
+msgid "Starts at image"
+msgstr "Começa na imagem"
+
+msgid "Image where this layer starts to move"
+msgstr "Imagem em que esta camada começa a mover-se"
+
+msgid "No. of images"
+msgstr "N.º de imagens"
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "Número de imagens que o movimento dura; 0 = aparece de uma vez"
+
+msgid "Comes from"
+msgstr "Vem de"
+
+msgid "From the left, outside the picture"
+msgstr "Da esquerda, fora da imagem"
+
+msgid "From the right, outside the picture"
+msgstr "Da direita, fora da imagem"
+
+msgid "From the top, outside the picture"
+msgstr "De cima, fora da imagem"
+
+msgid "From the bottom, outside the picture"
+msgstr "De baixo, fora da imagem"
+
+msgid "Start position"
+msgstr "Posição inicial"
+
+msgid "Opacity %"
+msgstr "Opacidade %"
+
+msgid "Opacity at the start"
+msgstr "Opacidade no início"
+
+msgid "No movement"
+msgstr "Sem movimento"
+
+msgid "Total images"
+msgstr "Total de imagens"
+
+msgid "Length of the animation"
+msgstr "Duração da animação"
+
+msgid "Delay of each image (ms)"
+msgstr "Atraso de cada imagem (ms)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "Opacidade no início; igual à da própria camada significa sem desvanecimento"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "Remover a posição inicial; a definição de opacidade é mantida"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "Opacidade à chegada: a opacidade da própria camada, também mostrada na janela das camadas"
+
+msgid "Arrival"
+msgstr "Chegada"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "Duração de cada imagem, em milissegundos"
+
+msgid "Enters from"
+msgstr "Entra por"
+
+msgid "Opacity at the start of the movement"
+msgstr "Opacidade no início do movimento"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "Posição à chegada: a posição da própria camada, também mostrada na janela das camadas"
+
+msgid "Play this layer"
+msgstr "Reproduzir esta camada"
+
+msgid "Play this frame"
+msgstr "Reproduzir este fotograma"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "Reproduz apenas o movimento da camada selecionada, nas imagens que lhe são atribuídas"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "Reproduz apenas o fotograma selecionado e a sua transição, durante a sua duração"
+
+msgid "Selected layer only"
+msgstr "Apenas a camada selecionada"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "Apenas pré-visualização: oculta as outras camadas (a opção de fundo continua a aplicar-se). As exportações não são afetadas"
+
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "Imagem %i / %i  -  %i ms  -  total %.2f s"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "Fotograma %i / %i (+%i/%i)  -  %i ms  -  %i imagens, %.2f s"
+
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "Fotograma %i / %i  -  %i ms  -  %i imagens, %.2f s"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "ON: reproduz apenas o movimento da camada selecionada, nas imagens que lhe são atribuídas (repetido se Repetir estiver ativo). OFF: pára"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "ON: reproduz apenas o fotograma selecionado e a sua transição, durante a sua duração (repetido se Repetir estiver ativo). OFF: pára"
+
+msgid "Animation (%i x %i px)"
+msgstr "Animação (%i x %i px)"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "Camada %i  -  imagem %i: X %i, Y %i, opacidade %i %%"
+
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "Camada %i%s  -  imagem %i: ainda não está presente"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "inicia a simulação, a moldura laranja é a animação"
+
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i x %i px"
+
+msgid "Point %i"
+msgstr "Ponto %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "Ponto intermédio: a camada passa por ele na imagem indicada"
+
+msgid "Image where the layer is on this point"
+msgstr "Imagem em que a camada está neste ponto"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "Remover a posição inicial e os pontos intermédios, centrar a camada na camada 0 e repor a opacidade e o zoom em 100"
+
+msgid "Quality"
+msgstr "Qualidade"
+
+msgid "Colours (4 to 256)"
+msgstr "Cores (4 a 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "Cores (0 = todas, senão 4 a 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "Imagem perfeita, ficheiro mais pesado. Desmarcado: ficheiro mais pequeno, com alguma perda"
+
+msgid "Fewer colours give a smaller file"
+msgstr "Menos cores dão um ficheiro mais pequeno"
+
+msgid "Dithering"
+msgstr "Pontilhado"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "Suaviza os gradientes com um padrão fixo; o ficheiro fica um pouco mais pesado"
+
+msgid "Zoom %"
+msgstr "Zoom %"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "Camada %i  -  imagem %i: X %i, Y %i, opacidade %i %%, zoom %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "Zoom no início do movimento, em torno do centro da camada (100 = o seu tamanho)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "Zoom à chegada, em torno do centro da camada; a camada mantém depois este tamanho (100 = o seu tamanho)"
+
+msgid "Start position (centre of the layer)"
+msgstr "Posição inicial (centro da camada)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "Posição à chegada (centro da camada): é a posição da própria camada, a janela das camadas mostra o seu canto superior esquerdo"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "Apenas pré-visualização: oculta as outras camadas, exceto o fundo. As exportações não são afetadas"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "Camada 0  -  o fundo da animação: nada para animar aqui"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "O fotograma 1 é a camada 0, a referência da animação: nada para definir aqui"
+
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "Fotograma %i  -  posição, opacidade e zoom da sua camada"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "Posição (centro da camada); a janela das camadas mostra o seu canto superior esquerdo"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "Opacidade da camada, também mostrada na janela das camadas"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "Zoom em torno do centro da camada (100 = o seu tamanho)"
+
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Imagem %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "Camada %i%s  -  imagem %i: X %i, Y %i, opacidade %i %%, zoom %i %%  -  %.1f fps"
+
+msgid "Colours (0 = all)"
+msgstr "Cores (0 = todas)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "Algoritmo da paleta. Wu: rápido. PNN: lento, melhor qualidade. Max-Min: o melhor para paletas pequenas e pontilhado"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//Editor de animação: as camadas ficam ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//Editor de animação: uma camada por imagem ..."
+
+msgid "Play from the start"
+msgstr "Reproduzir desde o início"
+
+msgid "Fixed background"
+msgstr "Fundo fixo"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "A camada 0 fica por baixo de todas as imagens, durante toda a animação. A animação começa então na camada 1"
+
+msgid "Centre the layer on layer 0"
+msgstr "Centrar a camada na camada 0"
+
+msgid "Initial"
+msgstr "Inicial"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "Repor a camada onde estava quando o editor foi aberto pela primeira vez"
+
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "Fotograma %i  -  imagem de transição %i / %i (valores desta imagem)"
+
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Camada %i / %i (+%i/%i, %i %%)  -  imagem %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Camada %i / %i  -  imagem %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "Repor cada camada nos seus valores iniciais (centrada, opacidade 100, zoom 100, sem transição)?"
+
+msgid "Reset all"
+msgstr "Repor tudo"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "Cada camada volta aos valores iniciais: centrada, opacidade 100, zoom 100, sem transição"
+
+msgid "Give this delay to every frame"
+msgstr "Dar este atraso a cada fotograma"
+
+msgid "Transition"
+msgstr "Transição"
+
+msgid "after frame %i:"
+msgstr "após o fotograma %i:"
+
+msgid "Save animation"
+msgstr "Guardar animação"
+
+msgid "Higher quality gives a heavier file"
+msgstr "Uma qualidade mais alta dá um ficheiro mais pesado"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "Um vídeo não se repete sozinho: a animação é repetida este número de vezes"
+
+msgid "White background"
+msgstr "Fundo branco"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0: cor completa. Caso contrário, uma paleta partilhada por todas as imagens (aspeto gráfico; o ficheiro não fica mais leve)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "Mistura cores da paleta para imitar as outras, à custa de um padrão visível e de um vídeo cerca de três vezes mais pesado"
+
+msgid "Free"
+msgstr "Livre"
+
+msgid "Google Ads GIF"
+msgstr "GIF do Google Ads"
+
+msgid "IAB 15 s max"
+msgstr "IAB 15 s máx."
+
+msgid "Smooth (25 fps)"
+msgstr "Fluido (25 imagens/s)"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "Atraso e duração da animação para um formato publicitário comum. A linha de informação avisa quando a animação é mais longa do que o formato permite"
+
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  mais do que os %i s do formato"
+
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "Animação guardada  -  %i KB: acima dos 150 KB habitualmente exigidos para banners publicitários"
+
+msgid "Play from the first image / Pause"
+msgstr "Reproduzir desde a primeira imagem / Pausa"
+
+msgid "Ordered (stable)"
+msgstr "Ordenado (estável)"
+
+msgid "Print effect (stable)"
+msgstr "Efeito de impressão (estável)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg (pode cintilar)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki (pode cintilar)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "O pontilhado imita as cores em falta com pontos. Ordenado e efeito de impressão mantêm um padrão fixo. Floyd-Steinberg, Stucki, Atkinson, Burkes e Sierra Lite propagam o erro: onde a imagem muda, os pontos movem-se e a animação pode cintilar. O pontilhado torna os ficheiros mais pesados, até três vezes num vídeo"
+
+msgid "//Show Animation Buttons"
+msgstr "//Mostrar botões de animação"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "Editor de animação: uma camada por imagem"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "Editor de animação: as camadas ficam"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "Repor cada camada nos seus valores iniciais (sem movimento, uma imagem cada, centrada, opacidade 100, zoom 100)?"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "Cada camada volta aos valores iniciais: sem movimento, uma imagem cada, centrada, opacidade 100, zoom 100. O formato volta a Livre"
+
+msgid "ms"
+msgstr "ms"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "O mesmo percurso em milissegundos (imagens x atraso); arredondado para um número inteiro de imagens"
+
+msgid "Image delay"
+msgstr "Atraso da imagem"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "Atraso de cada imagem deste percurso, em milissegundos. Onde vários percursos se sobrepõem, usa-se o atraso mais curto"
+
+msgid "How the durations are calculated"
+msgstr "Como são calculadas as durações"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "Uma animação é uma série de imagens. Cada imagem permanece no ecrã durante algum tempo, o seu atraso. A duração total é a soma destes atrasos."
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "Cada camada é uma imagem. Define-se o atraso de cada imagem (\"Todos os atrasos\" dá o mesmo atraso a todas). Duração total = número de camadas x atraso. Exemplo: 7 imagens x 250 ms = 1,75 s."
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "As camadas chegam e movem-se ao longo de várias imagens. Define-se o número total de imagens, o atraso de cada imagem e, para cada camada, a sua imagem inicial e o número de imagens do seu percurso. Duração total = total de imagens x atraso. Exemplo: 120 imagens x 250 ms = 30 s."
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "Uma camada pode ter um atraso próprio. Onde várias camadas se movem em simultâneo, a imagem usa o atraso mais curto, para que o movimento mais rápido continue fluido. As imagens em que nenhuma camada se move mantêm o atraso geral."
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "Alterar o total só acrescenta ou retira uma margem após a última camada: as camadas não se movem, a não ser que o novo total as corte."
+
+msgid "Ad formats"
+msgstr "Formatos publicitários"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "Um formato só define valores. Uma camada por imagem: define o atraso, e o número de imagens é o número de camadas. As camadas ficam: define o atraso e o total, e as camadas distribuem-se proporcionalmente ao longo dessa duração. Se alterar depois um destes valores, o formato volta a Livre."
+
+msgid "//Animation Help ..."
+msgstr "//Ajuda da animação ..."
+
+msgid "Help on the Animation window"
+msgstr "Ajuda sobre a janela de animação"
+
+msgid "Ordered (Bayer)"
+msgstr "Ordenado (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson (pode cintilar)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes (pode cintilar)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite (pode cintilar)"
+
+msgid "All visible layers"
+msgstr "Todas as camadas visíveis"
+
+msgid "Selected layers"
+msgstr "Camadas selecionadas"
+
+msgid "//Undo Batch"
+msgstr "//Anular lote"
+
+msgid "//Redo Batch"
+msgstr "//Refazer lote"
+
+msgid "Convert To RGB"
+msgstr "Converter para RGB"
+
+msgid "Convert to RGB"
+msgstr "Converter para RGB"
+
+msgid "Common palette"
+msgstr "Paleta comum"
+
+msgid "Individual palette"
+msgstr "Paleta individual"
+
+msgid "Palette of selected layers"
+msgstr "Paleta das camadas selecionadas"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "Algumas camadas visíveis foram ignoradas: a operação não se aplica ao seu tipo."
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "Não é possível criar uma paleta comum: demasiadas cores para uma conversão exata."
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "A fonte do modo de mistura tem de ser Normal para preencher todas as camadas."
+
+msgid "Show the image of this row in the viewer"
+msgstr "Mostrar no visualizador a imagem desta linha"
+
+msgid "Sound"
+msgstr "Som"
+
+msgid "Sound track"
+msgstr "Faixa de som"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "Som adicionado ao vídeo (mp3, ogg, wav, flac, m4a ...); por predefinição a faixa de áudio da montagem, se existir"
+
+msgid "No sound"
+msgstr "Sem som"
+
+msgid "Offset (ms)"
+msgstr "Desfasamento (ms)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "Positivo: o som começa mais tarde do que o vídeo. Negativo: o início do som é ignorado"
+
+msgid "Fade-out (ms)"
+msgstr "Desvanecimento final (ms)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "O som desvanece no fim do vídeo"
+
+msgid "Loop the sound"
+msgstr "Repetir o som"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "Se o som for mais curto do que o vídeo, recomeça. Caso contrário, segue-se o silêncio; um som mais longo é sempre cortado"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "São necessários o ffmpeg e o ffprobe para abrir um vídeo"
+
+msgid "Cannot read this video"
+msgstr "Não é possível ler este vídeo"
+
+msgid "Open a video"
+msgstr "Abrir um vídeo"
+
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i x %i, %.2f imagens/s, %.2f s"
+
+msgid "Start (s)"
+msgstr "Início (s)"
+
+msgid "End (s)"
+msgstr "Fim (s)"
+
+msgid "Maximum width (0 = original)"
+msgstr "Largura máxima (0 = original)"
+
+msgid "One image out of"
+msgstr "Uma imagem em cada"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "Largura máxima das imagens. Se o limite de memória for atingido, o número de imagens é reduzido"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "Manter uma imagem em cada este número. O mínimo é fixado pelo limite de camadas e pela memória"
+
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "Excerto: %.2f s a %.2f imagens/s = %i imagens. Mantém-se uma imagem em cada %i: %i camadas, atraso de %i ms por camada"
+
+msgid "The end must be after the start"
+msgstr "O fim tem de ser posterior ao início"
+
+msgid "ffmpeg could not extract the images"
+msgstr "O ffmpeg não conseguiu extrair as imagens"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "Com \"Apenas a camada selecionada\" ativo, arraste a camada para aqui quando a imagem mostrada for uma linha da tabela (início, pontos, chegada)"
+
+msgid "Show the others, faded"
+msgstr "Mostrar as outras, atenuadas"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "Mostra as outras camadas, atenuadas, para ajudar a posicionar a camada selecionada. Aqui não podem ser selecionadas nem movidas"
+
+msgid "Proportional (sizes and positions)"
+msgstr "Proporcional (tamanhos e posições)"
+
+msgid "Disappears after image"
+msgstr "Desaparece após a imagem"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "Última imagem em que a camada é mostrada; depois desaparece de repente; 0 = fica até ao fim. Não pode ser anterior ao fim do seu movimento"
+
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "Camada %i%s  -  imagem %i: desaparecida"
+
+msgid "Short 3 s (10 fps)"
+msgstr "Curta 3 s (10 imagens/s)"
+
+msgid "Light (12 fps)"
+msgstr "Leve (12 imagens/s)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "Apresentação (1 s por imagem)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "Cada camada chega e depois fica no ecrã até ao fim da animação. Com \"Desaparece após a imagem\" definido, é mostrada até essa imagem inclusive e desaparece de repente; não pode desaparecer antes do fim do seu movimento. 0 significa que fica até ao fim."
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "Cada camada tem um zoom no início do movimento e um zoom à chegada (percentagem, em torno do centro da camada), e dois pontos intermédios opcionais. O zoom de \"Uma camada por imagem\" e o de \"As camadas ficam\" são independentes: cada modo mantém os seus valores quando se muda."
+
+msgid "Space starts or stops the playback."
+msgstr "A barra de espaços inicia ou pára a reprodução."
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "O botão + junto à lista guarda o atraso e a duração atuais (o atraso só em Uma camada por imagem) com o nome escolhido; o formato aparece depois na lista. O botão - elimina o formato próprio selecionado."
+
+msgid "Heavy animations"
+msgstr "Animações pesadas"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "Depois de descodificada, cada imagem ocupa largura x altura x 4 bytes de memória no visualizador que a reproduz. Uma animação grande (por exemplo 1500 x 833 píxeis em 125 imagens, cerca de 600 MB) pode demorar a carregar ou bloquear alguns visualizadores. Reduzir o tamanho da imagem (Imagem > Redimensionar tela, com Proporcional ativo) torna-a muito mais leve."
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "Guardar o atraso e a duração atuais como formato próprio, acrescentado à lista"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "Eliminar o formato próprio selecionado (os integrados não podem ser eliminados)"
+
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "Pode guardar até %i formatos próprios: elimine primeiro um"
+
+msgid "%i images x %i ms"
+msgstr "%i imagens x %i ms"
+
+msgid "%i ms per image"
+msgstr "%i ms por imagem"
+
+msgid "Save as format"
+msgstr "Guardar como formato"
+
+msgid "Name of the format"
+msgstr "Nome do formato"
+
+msgid "This name is already used by a built-in format"
+msgstr "Este nome já é usado por um formato integrado"
+
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "Esta animação é pesada: %i imagens de %i x %i px ocupam cerca de %i MB depois de descodificadas. Alguns visualizadores ficarão lentos ou bloquearão. Reduzir primeiro o tamanho da imagem (Imagem > Redimensionar tela, Proporcional) torna-a muito mais leve. Exportar mesmo assim?"
+
+msgid "Colour A: click to edit"
+msgstr "Cor A: clique para editar"
+
+msgid "Colour B: click to edit"
+msgstr "Cor B: clique para editar"
+
+msgid "Previous layer"
+msgstr "Camada anterior"
+
+msgid "Next layer"
+msgstr "Camada seguinte"
+
+msgid "Exporting the video ..."
+msgstr "A exportar o vídeo ..."
+
+msgid "Finishing the video ..."
+msgstr "A finalizar o vídeo ..."
+
+msgid "Export cancelled"
+msgstr "Exportação cancelada"
+
+msgid "Colours and patterns common to all layers"
+msgstr "Cores e padrões comuns a todas as camadas"
+
+msgid "Do you really want to delete these %i layers ?"
+msgstr "Tem a certeza de que quer eliminar estas %i camadas?"
+
+msgid "Sepia"
+msgstr "Sépia"
+
+msgid "Warm"
+msgstr "Quente"
+
+msgid "Cold"
+msgstr "Frio"
+
+msgid "Teal and orange"
+msgstr "Verde-azulado e laranja"
+
+msgid "Black and white (contrast)"
+msgstr "Preto e branco (contraste)"
+
+msgid "Faded"
+msgstr "Esbatido"
+
+msgid "Old film"
+msgstr "Filme antigo"
+
+msgid "Pop colours"
+msgstr "Cores pop"
+
+msgid "Look (LUT)"
+msgstr "Aspeto (LUT)"
+
+msgid "Intensity"
+msgstr "Intensidade"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "Aspetos (LUT): pasta de ficheiros .cube"
+
+msgid "Select LUT Folder"
+msgstr "Selecionar a pasta de LUT"
+
+msgid "Golden hour"
+msgstr "Hora dourada"
+
+msgid "Day for night"
+msgstr "Noite americana"
+
+msgid "Cross process"
+msgstr "Processamento cruzado"
+
+msgid "Bleach bypass"
+msgstr "Bleach bypass"
+
+msgid "Cyanotype"
+msgstr "Cianótipo"
+
+msgid "Soft black and white"
+msgstr "Preto e branco suave"
+
+msgid "Idx"
+msgstr "Idx"
+
+msgid "Indexed"
+msgstr "Indexada"
+
+msgid "%s : %s, %i x %i"
+msgstr "%s : %s, %i x %i"
+
+msgid "Show Selected Layers"
+msgstr "Mostrar as camadas selecionadas"
+
+msgid "Hide Selected Layers"
+msgstr "Ocultar as camadas selecionadas"
+
+msgid "Show Only Selected Layers"
+msgstr "Mostrar apenas as camadas selecionadas"
+
+msgid "Select All Layers"
+msgstr "Selecionar todas as camadas"
+
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+msgid "%i MB"
+msgstr "%i MB"
+
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "Memória: cerca de %s de %s (%i camadas de %i x %i px)"
+
+msgid "Saving layers"
+msgstr "A guardar camadas"
+
+msgid "Saving layers: %i / %i"
+msgstr "A guardar camadas: %i / %i"
+
+msgid "Writing the file"
+msgstr "A escrever o ficheiro"
+
+msgid "Opening layers"
+msgstr "A abrir camadas"
+
+msgid "Opening layers: %i / %i"
+msgstr "A abrir camadas: %i / %i"
+
+msgid "Extracting images"
+msgstr "A extrair imagens"
+
+msgid "Extracting images: %i / %i"
+msgstr "A extrair imagens: %i / %i"
+
+msgid "Rotation °"
+msgstr "Rotação °"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "Camada %i%s  -  imagem %i: X %i, Y %i, opacidade %i %%, zoom %i %%, rotação %i °  -  %.1f imagens/s"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "Rotação no início do movimento, em graus no sentido horário, em torno do centro da camada (360 = uma volta)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "Rotação à chegada, em graus no sentido horário, em torno do centro da camada; a camada mantém depois este ângulo"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "Remover a posição inicial e os pontos intermédios, centrar a camada na camada 0, repor a opacidade e o zoom em 100 e a rotação em 0"
+
+msgid "Curves"
+msgstr "Curvas"
+
+msgid "Save as LUT"
+msgstr "Guardar como LUT"
+
+msgid "Save as LUT ..."
+msgstr "Guardar como LUT ..."
+
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "A guardar camadas: %i / %i (%i inalteradas)"
+
+msgid "Approximate settings"
+msgstr "Ajustes aproximados"
+
+msgid "Affected channels"
+msgstr "Canais afetados"
+
+msgid "Channel off"
+msgstr "Canal desativado"
+
+msgid "Palette range"
+msgstr "Intervalo da paleta"
+
+msgid "Levels"
+msgstr "Níveis"
+
+msgid "Output"
+msgstr "Saída"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Pick the black point in the image"
+msgstr "Escolher o ponto preto na imagem"
+
+msgid "Pick the white point in the image"
+msgstr "Escolher o ponto branco na imagem"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "Adicionar um ponto de curva a partir de um píxel da imagem"
+
+msgid "Print proof"
+msgstr "Prova de impressão"
+
+msgid "Relative"
+msgstr "Relativo"
+
+msgid "Perceptual"
+msgstr "Percetual"
+
+msgid "Gamut warning"
+msgstr "Aviso de gama"
+
+msgid "Grayscale"
+msgstr "Escala de cinzentos"
+
+msgid "Paint colour"
+msgstr "Cor de pintura"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "De onde vem a tinta. Cor de pintura: cor A (ou cor B com o botão direito); o modo combina-a com a imagem. Uma camada: os píxeis dessa camada no mesmo local."
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "A cor de pintura (ou os píxeis tirados da fonte) passa pelos ajustes de cor antes de ser misturada. Com a fonte Imagem, o pincel retoca as cores do que pinta."
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "Mantém estes ajustes e ativa o modo de mistura: pode agora pintar, preencher retângulos e elipses, ou desenhar linhas com ele."
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "Mostra toda a imagem pintada com a cor A neste modo de mistura, apenas no ecrã: a imagem não é alterada. Não é mostrada com uma fonte diferente de Normal, nem para Transformar a cor."
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "Simulação apenas no ecrã: mostra como ficaria a imagem impressa. A imagem em si não é alterada."
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "Altera realmente as cores da imagem ao clicar em Aplicar: as cores que a impressora não consegue reproduzir são levadas para a sua gama. Use a prova de impressão (Aviso de gama) para verificar o resultado."
+
+msgid "The grayscale ICC profile is not configured.\nSet it in Preferences, under the \"Paths\" tab."
+msgstr "O perfil ICC de escala de cinzentos não está configurado.\nDefina-o em Preferências, no separador \"Caminhos\"."
+
+msgid "The ICC profiles cannot be used.\nCheck them in Preferences, under the \"Paths\" tab."
+msgstr "Não é possível usar os perfis ICC.\nVerifique-os em Preferências, no separador \"Caminhos\"."
+
+msgid "Bring into gamut"
+msgstr "Levar para a gama"
+
+msgid "Soft portrait"
+msgstr "Retrato suave"
+
+msgid "Vivid landscape"
+msgstr "Paisagem vívida"
+
+msgid "Matte"
+msgstr "Mate"
+
+msgid "Forest"
+msgstr "Floresta"
+
+msgid "Seventies"
+msgstr "Anos setenta"
+
+msgid "High key"
+msgstr "Tom alto"
+
+msgid "Photo Effects"
+msgstr "Efeitos fotográficos"
+
+msgid "Photo Effects ..."
+msgstr "Efeitos fotográficos ..."
+
+msgid "Vignette"
+msgstr "Vinheta"
+
+msgid "Softness"
+msgstr "Suavidade"
+
+msgid "Roundness"
+msgstr "Arredondamento"
+
+msgid "Glow"
+msgstr "Brilho difuso"
+
+msgid "Strength"
+msgstr "Intensidade"
+
+msgid "Mode"
+msgstr "Modo"
+
+msgid "Artistic Effects"
+msgstr "Efeitos artísticos"
+
+msgid "Pencil Sketch ..."
+msgstr "Esboço a lápis ..."
+
+msgid "Watercolour ..."
+msgstr "Aguarela ..."
+
+msgid "Halftone ..."
+msgstr "Meios-tons ..."
+
+msgid "Duotone ..."
+msgstr "Duotone ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "Aberração cromática ..."
+
+msgid "Pencil Sketch"
+msgstr "Esboço a lápis"
+
+msgid "Watercolour"
+msgstr "Aguarela"
+
+msgid "Halftone"
+msgstr "Meios-tons"
+
+msgid "Duotone"
+msgstr "Duotone"
+
+msgid "Chromatic Aberration"
+msgstr "Aberração cromática"
+
+msgid "Edges"
+msgstr "Contornos"
+
+msgid "Paper"
+msgstr "Papel"
+
+msgid "Balance"
+msgstr "Equilíbrio"
+
+msgid "Clear centre"
+msgstr "Centro claro"
+
+msgid "Black dots"
+msgstr "Pontos pretos"
+
+msgid "Colour dots"
+msgstr "Pontos de cor"
+
+msgid "Pixels"
+msgstr "Píxeis"
+
+msgid "Blue and gold"
+msgstr "Azul e dourado"
+
+msgid "Purple and yellow"
+msgstr "Roxo e amarelo"
+
+msgid "Red and cream"
+msgstr "Vermelho e creme"
+
+msgid "Green and pink"
+msgstr "Verde e rosa"
+
+msgid "Colours A and B"
+msgstr "Cores A e B"
+
+msgid "Ink A, paper B"
+msgstr "Tinta A, papel B"
+
+msgid "Grey pencil"
+msgstr "Lápis cinzento"
+
+msgid "Image colours"
+msgstr "Cores da imagem"
+
+msgid "Outlines in A"
+msgstr "Contornos em A"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "Oil Painting ..."
+msgstr "Óleo ..."
+
+msgid "Pointillism ..."
+msgstr "Pontilhismo ..."
+
+msgid "Frosted Glass ..."
+msgstr "Vidro fosco ..."
+
+msgid "Comic ..."
+msgstr "Banda desenhada ..."
+
+msgid "Oil Painting"
+msgstr "Óleo"
+
+msgid "Pointillism"
+msgstr "Pontilhismo"
+
+msgid "Frosted Glass"
+msgstr "Vidro fosco"
+
+msgid "Comic"
+msgstr "Banda desenhada"
+
+msgid "Relief"
+msgstr "Relevo"
+
+msgid "Coverage"
+msgstr "Cobertura"
+
+msgid "Variation"
+msgstr "Variação"
+
+msgid "Grain"
+msgstr "Grão"
+
+msgid "Outlines"
+msgstr "Contornos"
+
+msgid "Smoothing"
+msgstr "Alisamento"
+
+msgid "White paper"
+msgstr "Papel branco"
+
+msgid "Black paper"
+msgstr "Papel preto"
+
+msgid "Cream paper"
+msgstr "Papel creme"
+
+msgid "//Artistic Effects"
+msgstr "//Efeitos artísticos"
+
+msgid "///Pencil Sketch ..."
+msgstr "///Esboço a lápis ..."
+
+msgid "///Watercolour ..."
+msgstr "///Aguarela ..."
+
+msgid "///Halftone ..."
+msgstr "///Meios-tons ..."
+
+msgid "///Duotone ..."
+msgstr "///Duotone ..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///Aberração cromática ..."
+
+msgid "///Oil Painting ..."
+msgstr "///Óleo ..."
+
+msgid "///Pointillism ..."
+msgstr "///Pontilhismo ..."
+
+msgid "///Frosted Glass ..."
+msgstr "///Vidro fosco ..."
+
+msgid "///Comic ..."
+msgstr "///Banda desenhada ..."
+
+msgid "///Poster ..."
+msgstr "///Póster ..."
+
+msgid "Poster"
+msgstr "Póster"
+
+msgid "Tones"
+msgstr "Tons"
+
+msgid "Red, cream and blue"
+msgstr "Vermelho, creme e azul"
+
+msgid "Black, red and cream"
+msgstr "Preto, vermelho e creme"
+
+msgid "Pop yellow and violet"
+msgstr "Amarelo pop e violeta"
+
+msgid "Green and sand"
+msgstr "Verde e areia"
+
+msgid "Shades of blue"
+msgstr "Tons de azul"
+
+msgid "Black and white"
+msgstr "Preto e branco"
+
+msgid "///Photo Effects ..."
+msgstr "///Efeitos fotográficos ..."
+
+msgid "The CMYK export uses the saved file, and this image has changes that have not been saved.\nSave the RGB image first?"
+msgstr "A exportação CMYK usa o ficheiro guardado, e esta imagem tem alterações por guardar.\nGuardar primeiro a imagem RGB?"
+
+msgid "Save and export"
+msgstr "Guardar e exportar"
+
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "Limite de memória: %i MB. A largura e o número de imagens ajustam-se mutuamente."
+
+msgid "Video import memory (MB)"
+msgstr "Memória para importação de vídeo (MB)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "As camadas têm a sua própria temporização na animação, que agora pode ter uma lacuna. Use o botão de reposição da janela de animação para pôr as imagens de novo em sequência"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "Pôr o editor de animação numa janela própria"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "Acoplar o editor de animação na janela principal, ao lado da imagem"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "Mover um lugar para trás as imagens selecionadas. Ctrl + clique ou Shift + clique nas miniaturas seleciona várias"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "Mover um lugar para a frente as imagens selecionadas"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "Eliminar as imagens selecionadas, que são camadas: é pedida confirmação"
+
+msgid "Select Sound File"
+msgstr "Selecionar ficheiro de som"
+
+msgid "Fade-in (ms)"
+msgstr "Aparecimento gradual (ms)"
+
+msgid "Fade-out"
+msgstr "Desvanecimento final"
+
+msgid "The sound fades in at the start of the video"
+msgstr "O som aparece gradualmente no início do vídeo"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "Curva: tensão em %, 0 para uma linha reta"
+
+msgid "Smooth outline"
+msgstr "Contorno suave"
+
+msgid "Tension (%)"
+msgstr "Tensão (%)"
+
+msgid "Show the curve as outline"
+msgstr "Mostrar a curva como contorno"
+
+msgid "Curve"
+msgstr "Curva"
+
+msgid "//Show Painting Tools"
+msgstr "//Mostrar ferramentas de pintura"
+
+msgid "Send to the Animation editor"
+msgstr "Enviar para o editor de animação"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "Nada para enviar: dê a pelo menos uma linha um início diferente do seu fim."
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "O ciclo é mais longo do que o editor aceita: é cortado em 2000 imagens."
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "Não há espaço suficiente para as imagens do ciclo (camadas ou memória)."
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "O ciclo é demasiado longo para os limites de camadas e memória: mantém-se uma posição em cada várias, e cada imagem dura mais."
+
+msgid "Number of images x duration"
+msgstr "Número de imagens x duração"
+
+msgid "Total duration (ms)"
+msgstr "Duração total (ms)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "Duração de toda a animação: o atraso de cada imagem deduz-se dela. Alterar o total de imagens distribui as camadas pelo novo comprimento e mantém esta duração"
+
+msgid "Start index"
+msgstr "Índice inicial"
+
+msgid "Finish index"
+msgstr "Índice final"
+
+msgid "Delay (frames)"
+msgstr "Atraso (fotogramas)"
+
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "Ciclo completo = %i fotogramas  -  DEMASIADOS (máx. %i): mantém-se 1 em cada %i"
+
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "Ciclo completo = %i fotogramas  -  JÁ NÃO HÁ ESPAÇO no editor"
+
+msgid "//Show Selected Layers"
+msgstr "//Mostrar as camadas selecionadas"
+
+msgid "//Hide Selected Layers"
+msgstr "//Ocultar as camadas selecionadas"
+
+msgid "//Show Only Selected Layers"
+msgstr "//Mostrar apenas as camadas selecionadas"
+
+msgid "Clear rows"
+msgstr "Esvaziar linhas"
+
+msgid "Set every row of the table back to zero"
+msgstr "Repor a zero todas as linhas da tabela"
+
+msgid "Keep this position"
+msgstr "Manter esta posição"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "A paleta mostrada na posição do cursor passa a ser a paleta da imagem (pode ser anulado)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "É criada uma camada por posição do ciclo a partir desta camada, e o editor de animação abre-se sobre elas"
+
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "Ciclo completo = %i fotogramas (as linhas voltam a coincidir: %s)"
+
+msgid "Full cycle = %i frames"
+msgstr "Ciclo completo = %i fotogramas"
+
+msgid "Frames per row"
+msgstr "Fotogramas por linha"
+
+msgid "No cycle yet: fill in a row"
+msgstr "Ainda não há ciclo: preencha uma linha"
+
+msgid "//Open Several Images ..."
+msgstr "//Abrir várias imagens ..."
+
+msgid "Open Several Images"
+msgstr "Abrir várias imagens"
+
+msgid "%i file(s) could not be opened"
+msgstr "Não foi possível abrir %i ficheiro(s)"
+
+msgid "Angle (degrees)"
+msgstr "Ângulo (graus)"
+
+msgid "Grid"
+msgstr "Grelha"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "Cantos transparentes (canal alfa)"
+
+msgid "Horizontal angle"
+msgstr "Ângulo horizontal"
+
+msgid "Vertical angle"
+msgstr "Ângulo vertical"
+
+msgid "The image is too large for this skew."
+msgstr "A imagem é demasiado grande para esta inclinação."
+
+msgid "Keep proportions"
+msgstr "Manter proporções"
+
+msgid "Fill with colour A"
+msgstr "Preencher com a cor A"
+
+msgid "Tiles"
+msgstr "Mosaico"
+
+msgid "Mirrored tiles"
+msgstr "Mosaico espelhado"
+
+msgid "Transparent (alpha channel)"
+msgstr "Transparente (canal alfa)"
+
+msgid "Proportion"
+msgstr "Proporção"
+
+msgid "//Rotate ..."
+msgstr "//Rodar ..."
+
+msgid "Isometric"
+msgstr "Isométrico"
+
+msgid "Left side down"
+msgstr "Lado esquerdo para baixo"
+
+msgid "Right side down"
+msgstr "Lado direito para baixo"
+
+msgid "Top side right"
+msgstr "Lado superior para a direita"
+
+msgid "Bottom side right"
+msgstr "Lado inferior para a direita"
+
+msgid "Normalized scale"
+msgstr "Escala normalizada"
+
+msgid "Mode and channels"
+msgstr "Modo e canais"
+
+msgid "Transparency"
+msgstr "Transparência"
+
+msgid "Levels and brightness"
+msgstr "Níveis e luminosidade"
+
+msgid "Indexed, %d colours"
+msgstr "Indexada, %d cores"
+
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "opaco %.1f%%, transparente %.1f%%, semitransparente %.1f%%"
+
+msgid "mean brightness"
+msgstr "luminosidade média"
+
+msgid "Dimensions"
+msgstr "Dimensões"
+
+msgid "//Black and White Threshold ..."
+msgstr "//Limiar preto e branco ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//Recolorir com mapa ..."
+
+msgid "Colour of new images"
+msgstr "Cor das imagens novas"
+
+msgid "Position of the top-left corner"
+msgstr "Posição do canto superior esquerdo"
+
+msgid "X (centre)"
+msgstr "X (centro)"
+
+msgid "Y (centre)"
+msgstr "Y (centro)"
+
+msgid "Layer centre"
+msgstr "Centro da camada"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//Mostrar botões de canais (RGB/Alfa/Máscara)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "Suavidade da borda do pincel redondo: 0 = borda dura, como em pixel art. Disponível apenas com o pincel redondo"
+
+msgid "Brush softness"
+msgstr "Suavidade do pincel"
+
+msgid "Pattern size"
+msgstr "Tamanho do padrão"
+
+msgid "Pattern starts with the stroke"
+msgstr "O padrão começa com o traço"
+
+msgid "Pattern offset"
+msgstr "Deslocamento do padrão"
+
+msgid "Pattern generator..."
+msgstr "Gerador de padrões..."
+
+msgid "Pattern generator"
+msgstr "Gerador de padrões"
+
+msgid "Ordered dither (Bayer)"
+msgstr "Pontilhado ordenado (Bayer)"
+
+msgid "Halftone dots"
+msgstr "Pontos de meio-tom"
+
+msgid "Lines"
+msgstr "Linhas"
+
+msgid "Random noise"
+msgstr "Ruído aleatório"
+
+msgid "2 pixels"
+msgstr "2 píxeis"
+
+msgid "4 pixels"
+msgstr "4 píxeis"
+
+msgid "8 pixels"
+msgstr "8 píxeis"
+
+msgid "Diagonal /"
+msgstr "Diagonal /"
+
+msgid "Diagonal \\"
+msgstr "Diagonal \\"
+
+msgid "Family"
+msgstr "Família"
+
+msgid "Density of colour A (%)"
+msgstr "Densidade da cor A (%)"
+
+msgid "Structure size"
+msgstr "Tamanho da estrutura"
+
+msgid "Line direction"
+msgstr "Direção das linhas"
+
+msgid "Dispersion (%)"
+msgstr "Dispersão (%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "Opacidade da cor A (%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "Opacidade da cor B (%)"
+
+msgid "Random opacity variation (%)"
+msgstr "Variação aleatória da opacidade (%)"
+
+msgid "Random draw"
+msgstr "Sorteio aleatório"
+
+msgid "Generate"
+msgstr "Gerar"
+
+msgid "Pattern offset X"
+msgstr "Deslocamento X do padrão"
+
+msgid "Pattern offset Y"
+msgstr "Deslocamento Y do padrão"
+
+msgid "Choose pattern A..."
+msgstr "Escolher o padrão A..."
+
+msgid "Choose pattern B..."
+msgstr "Escolher o padrão B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "Padrão A ativo: clique para o desativar"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "Padrão A inativo: clique para o ativar"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "Padrão B ativo: clique para o desativar"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "Padrão B inativo: clique para o ativar"
+
+msgid "No pattern (plain colours)"
+msgstr "Sem padrão (cores lisas)"
+
+msgid "Audio ..."
+msgstr "Áudio ..."
+
+msgid "Audio track"
+msgstr "Faixa de áudio"
+
+msgid "No audio"
+msgstr "Sem áudio"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "Ficheiros de áudio (WAV, MP3, FLAC, OGG)"
+
+msgid "This audio file cannot be played"
+msgstr "Não é possível reproduzir este ficheiro de áudio"
+
+msgid "Audio track for the preview: none"
+msgstr "Faixa de áudio da pré-visualização: nenhuma"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "Faixa de áudio reproduzida com a pré-visualização (WAV, MP3, FLAC ou OGG); a pré-visualização inicia-a sempre com a primeira imagem"
+
+msgid "///Halftone Gradient ..."
+msgstr "///Gradiente de meios-tons ..."
+
+msgid "Halftone Gradient"
+msgstr "Gradiente de meios-tons"
+
+msgid "Light to dark, left to right"
+msgstr "De claro para escuro, da esquerda para a direita"
+
+msgid "Light to dark, right to left"
+msgstr "De claro para escuro, da direita para a esquerda"
+
+msgid "Light to dark, top to bottom"
+msgstr "De claro para escuro, de cima para baixo"
+
+msgid "Light to dark, bottom to top"
+msgstr "De claro para escuro, de baixo para cima"
+
+msgid "Light to dark, diagonal"
+msgstr "De claro para escuro, na diagonal"
+
+msgid "Dark in the centre"
+msgstr "Escuro no centro"
+
+msgid "Light in the centre"
+msgstr "Claro no centro"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "Desmarcado: o gradiente segue o traço que pinta. O centro da imagem só serve para a pré-visualização."
+
+msgid "Save pattern"
+msgstr "Guardar padrão"
+
+msgid "Delete pattern"
+msgstr "Eliminar padrão"
+
+msgid "The pattern library is full."
+msgstr "A biblioteca de padrões está cheia."
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "Não há mais espaço na grelha de padrões: o padrão é guardado mas não é mostrado."
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "O padrão A não é um dos seus padrões guardados."
+
+msgid "//Pattern Generator ..."
+msgstr "//Gerador de padrões ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//Gerador de gradientes ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "Ctrl + clique ou Shift + clique nas miniaturas seleciona várias imagens; arraste-as para as mover; a tecla Delete elimina-as (é pedida confirmação)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "Clique: escolher um padrão. Para criar um: Editar > Gerador de padrões (F2)"
+
+msgid "Presets"
+msgstr "Predefinições"
+
+msgid "The list of presets is full."
+msgstr "A lista de predefinições está cheia."
+
+msgid "Choose a preset first."
+msgstr "Escolha primeiro uma predefinição."
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "Desmarcado: o padrão fica fixo à imagem, para que os traços encaixem. Marcado: o padrão recomeça no início de cada traço. Só se nota ao pintar."
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "Gradiente. Clique esquerdo: modo gradiente ativado / desativado. Clique direito: definições do gradiente"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "Cores, pincel e padrão. Em baixo (padrão): clique esquerdo = modo padrão ativado / desativado, clique direito = gerador de padrões"
+
+msgid "Open image"
+msgstr "Abrir imagem"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "Já está aberta uma imagem. O que fazer com a nova?"
+
+msgid "Add as layer"
+msgstr "Adicionar como camada"
+
+msgid "Too many layers"
+msgstr "Demasiadas camadas"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "Posição da camada de origem (move-se mesmo, também nas camadas); Cancelar volta a pô-la no sítio."
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "Opacidade da ferramenta: a mesma definição da barra de ferramentas."
+
+msgid "Replace"
+msgstr "Substituir"
+
+msgid "Checkerboard"
+msgstr "Xadrez"
+
+msgid "Bricks"
+msgstr "Tijolos"
+
+msgid "Diamonds and squares"
+msgstr "Losangos e quadrados"
+
+msgid "Zigzag"
+msgstr "Ziguezague"
+
+msgid "Direction"
+msgstr "Direção"
+
+msgid "Slope 1:2 /"
+msgstr "Inclinação 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "Inclinação 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "Inclinação 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "Inclinação 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "Escolher padrão..."
+
+msgid "Replace the current image"
+msgstr "Substituir a imagem atual"
+
+msgid "Replace (lose changes)"
+msgstr "Substituir (perder alterações)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "A imagem atual NÃO está guardada: ao substituí-la perdem-se as suas alterações."
+
+msgid "The current image is already saved."
+msgstr "A imagem atual já está guardada."
+
+msgid "Gradient mode"
+msgstr "Modo gradiente"
+
+msgid "Pattern mode"
+msgstr "Modo padrão"
+
+msgid "Colour mode"
+msgstr "Modo cor"
+
+msgid "Blend"
+msgstr "Mistura"
+
+msgid "Shadow"
+msgstr "Sombra"
+
+msgid "Black"
+msgstr "Preto"
+
+msgid "Colour A"
+msgstr "Cor A"
+
+msgid "Colour B"
+msgstr "Cor B"
+
+msgid "White"
+msgstr "Branco"
+
+msgid "Blur"
+msgstr "Desfocagem"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "Editor de cor: a cor A é a do texto"
+
+msgid "Dark preview"
+msgstr "Pré-visualização escura"
+
+msgid "Outline"
+msgstr "Contorno"
+
+msgid "Offset X, Y"
+msgstr "Deslocamento X, Y"
+
+msgid "Blur / Thickness"
+msgstr "Desfocagem / Espessura"
+
+msgid "Stored"
+msgstr "Guardado"
+
+msgid "Bitmap size"
+msgstr "Tamanho do bitmap"
+
+msgid "Insert Text"
+msgstr "Inserir texto"
+
+msgid "Pixmap size"
+msgstr "Tamanho do pixmap"
+
+msgid "Bitmap geometry"
+msgstr "Geometria do bitmap"
+
+msgid "Text colour"
+msgstr "Cor do texto"
+
+msgid "Click to choose a colour"
+msgstr "Clique para escolher uma cor"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - Programador principal e responsável do AndyPop desde a versão 4.0."
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - Assistente de programação com IA, em colaboração com V. Copovi durante cerca de 800 a 1000 iterações sucessivas."
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "Camada 0 (fundo): o seu tamanho fixa o tamanho da composição final. Não pode ser eliminada."
+
+msgid "Hide the font \"%s\""
+msgstr "Ocultar o tipo de letra \"%s\""
+
+msgid "Show hidden fonts (%d)"
+msgstr "Mostrar os tipos de letra ocultos (%d)"
+
+msgid "Arabic"
+msgstr "Árabe"
+
+msgid "Layered file"
+msgstr "Ficheiro com camadas"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "Este é um ficheiro %s com camadas."
+
+msgid "Load Flattened Image"
+msgstr "Carregar a imagem achatada"
+
+msgid "Add its layers"
+msgstr "Adicionar as suas camadas"
+
+msgid "Replace with flattened image"
+msgstr "Substituir pela imagem achatada"
+
+msgid "Replace with its layers"
+msgstr "Substituir pelas suas camadas"
+
+msgid "Corner radius"
+msgstr "Raio dos cantos"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "Raio dos cantos dos retângulos, em píxeis: 0 = cantos retos. Não se aplica às elipses"
+
+msgid "Replace the current layer"
+msgstr "Substituir a camada atual"
+
+msgid "Replace the whole composition"
+msgstr "Substituir toda a composição"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "Substituir toda a composição pela imagem achatada"
+
+msgid "Replace the whole composition with its layers"
+msgstr "Substituir toda a composição pelas suas camadas"
+
+msgid "//Distort ..."
+msgstr "//Deformar ..."
+
+msgid "Distort"
+msgstr "Deformar"
+
+msgid "Perspective"
+msgstr "Perspetiva"
+
+msgid "Arc"
+msgstr "Arco"
+
+msgid "Supersampling"
+msgstr "Sobreamostragem"
+
+msgid "Horizontal perspective (%)"
+msgstr "Perspetiva horizontal (%)"
+
+msgid "Vertical perspective (%)"
+msgstr "Perspetiva vertical (%)"
+
+msgid "Arc angle (degrees)"
+msgstr "Ângulo do arco (graus)"
+
+msgid "Arc direction"
+msgstr "Direção do arco"
+
+msgid "The image is too large for this distortion."
+msgstr "A imagem é demasiado grande para esta deformação."
+
+msgid "PDF Resolution (dpi)"
+msgstr "Resolução do PDF (ppp)"
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr "Qualidade JPEG do PDF (0=sem perdas)"
+
+msgid "//Export to PDF ..."
+msgstr "//Exportar para PDF ..."
+
+msgid "Export to PDF"
+msgstr "Exportar para PDF"
+
+msgid "PDF type"
+msgstr "Tipo de PDF"
+
+msgid "Screen (RGB)"
+msgstr "Ecrã (RGB)"
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr "PDF/X-4 (impressão, perfis ICC)"
+
+msgid "PDF intent"
+msgstr "Intenção do PDF"
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr "PDF/X-1a (impressão, CMYK)"
+
+msgid "%s - output intent: %s"
+msgstr "%s - intenção de saída: %s"
+
+msgid "Intent"
+msgstr "Intenção"
+
+msgid "Resol. (dpi)"
+msgstr "Resol. (ppp)"
+
+msgid "JPEG quality (0=lossless)"
+msgstr "Qualidade JPEG (0=sem perdas)"
+
+msgid "Pages"
+msgstr "Páginas"
+
+msgid "Current image"
+msgstr "Imagem atual"
+
+msgid "One page per layer"
+msgstr "Uma página por camada"
+
+msgid "No visible layer to export."
+msgstr "Nenhuma camada visível para exportar."
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr "Animação guardada  -  %s"
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""

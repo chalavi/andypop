@@ -1,0 +1,6448 @@
+# Tagalog translation for mtpaint
+# Copyright (c) 2009 Rosetta Contributors and Canonical Ltd 2009
+# This file is distributed under the same license as the mtpaint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2009.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2016-05-23 19:03+0000\n"
+"Last-Translator: yavinfour <anjelo.passionist@gmail.com>\n"
+"Language-Team: Tagalog <tl@li.org>\n"
+"Language: tl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2020-04-05 23:36+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "Silipin ang Animation"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "Paganahin"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "Ayusin"
+
+#: src/ani.c:655 src/ani.c:1005 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "Isara"
+
+#: src/ani.c:709 src/ani.c:812 src/ani.c:1022 src/ani.c:1028 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3797 src/mainwindow.c:4045 src/otherwindow.c:931
+#: src/otherwindow.c:980 src/otherwindow.c:982 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "Error"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "Hindi makagawa ng output directory"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "Gumagawa na ng Animation Frames"
+
+#: src/ani.c:812
+msgid "Unable to save image"
+msgstr "Hindi Mai-save ang Imahe"
+
+#: src/ani.c:840 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:8794 src/prefs.c:464
+msgid "Warning"
+msgstr "Babala"
+
+#: src/ani.c:840
+msgid "Do you really want to clear all of the position and cycle data for all of the layers?"
+msgstr "Gusto mo ba talagang burahin ang lahat ng datos para sa posisyon at cycle ng layers?"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "Hindi"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "Oo"
+
+#: src/ani.c:954
+msgid "Set Key Frame"
+msgstr "Mag-set ng Key Frame"
+
+#: src/ani.c:961
+msgid "Configure Animation"
+msgstr "Isaayos ang Animation"
+
+#: src/ani.c:964
+msgid "Output Files"
+msgstr "Output Files"
+
+#: src/ani.c:967
+msgid "Start frame"
+msgstr "Panimulang frame"
+
+#: src/ani.c:969
+msgid "End frame"
+msgstr "Katapusang Frame"
+
+#: src/ani.c:971 src/shifter.c:267
+msgid "Delay"
+msgstr "Pabagal"
+
+#: src/ani.c:973
+msgid "Output path"
+msgstr "Output path"
+
+#: src/ani.c:973 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "Piliin ang Directory"
+
+#: src/ani.c:976
+msgid "File prefix"
+msgstr "Prefix ng file"
+
+#: src/ani.c:978 src/canvas.c:2096
+msgid "File Format"
+msgstr "Format ng File"
+
+#: src/ani.c:982
+msgid "Positions"
+msgstr "Mga Posisyon"
+
+#: src/ani.c:997
+msgid "Cycling"
+msgstr "Pag-ikot"
+
+#: src/ani.c:1006
+msgid "Save"
+msgstr "I-save"
+
+#: src/ani.c:1007 src/font.c:1577 src/otherwindow.c:868 src/otherwindow.c:1615
+#: src/otherwindow.c:1728 src/otherwindow.c:2938 src/otherwindow.c:3071
+#: src/otherwindow.c:3170
+msgid "Preview"
+msgstr "Tignan"
+
+#: src/ani.c:1008 src/shifter.c:285
+msgid "Create Frames"
+msgstr "Gumawa ng Frames"
+
+#: src/ani.c:1022
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Dapat ay meron kang 2 layers kahit papaano para makabuo ng animation"
+
+#: src/ani.c:1028
+msgid "You must save your layers file before creating an animation"
+msgstr "Dapay ma-save ang mga layers file mo bago bumuo ng animation"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "Masyadong malaki ang imahe para ma-transform."
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1613
+#: src/otherwindow.c:2524 src/otherwindow.c:2583 src/otherwindow.c:3179
+msgid "Gradient"
+msgstr "Gradient"
+
+#: src/canvas.c:393 src/otherwindow.c:840 src/otherwindow.c:842
+#: src/otherwindow.c:2074 src/otherwindow.c:3180
+msgid "Palette"
+msgstr "Palette"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:847 src/otherwindow.c:2757
+#: src/otherwindow.c:3180 src/png.c:781 src/png.c:995
+msgid "Clipboard"
+msgstr "Clipboard"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "Halaga"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:575 src/otherwindow.c:859
+#: src/otherwindow.c:3053 src/toolbar.c:318
+msgid "Red"
+msgstr "Pula"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:575 src/otherwindow.c:860
+#: src/otherwindow.c:3053 src/toolbar.c:319
+msgid "Green"
+msgstr "Berde"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:575 src/otherwindow.c:861
+#: src/otherwindow.c:3053 src/toolbar.c:320
+msgid "Blue"
+msgstr "Asul"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr "Mula "
+
+#: src/canvas.c:403
+msgid "To "
+msgstr "Hanggang "
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr "Mapa"
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "Morphological"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "Edge Detect"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "Palinawin ang mga Singit"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "Palambutin ang Edge"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "Magkaibang X/Y"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1037 src/otherwindow.c:2685
+msgid "Gamma corrected"
+msgstr "Inayos ng Gama"
+
+#: src/canvas.c:530 src/memory.c:8219
+msgid "Gaussian Blur"
+msgstr "Blur na Gaussian"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "Radius"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "Dami"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "Threshold "
+
+#: src/canvas.c:570 src/memory.c:8360
+msgid "Unsharp Mask"
+msgstr "Unsharp Mask"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "Panlabas na Radius"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "Panloob na Radius"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "Gawing normal"
+
+#: src/canvas.c:611 src/memory.c:8512
+msgid "Difference of Gaussians"
+msgstr "Pagkakaiba ng mga Gaussians"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr "Protektahan ang mga detalye"
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Kuwahara-Nagao Blur"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "Masyadong malaki ang imahe para sa pag-ikot na ito"
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "Malambot"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "Ikutin"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "Hindi sapat ang memory para makabuo ng clipboard"
+
+#: src/canvas.c:1172
+msgid "You have not allocated enough memory in the Preferences window to undo this action."
+msgstr "Hindi ka naglaan ng sapat na memorya sa window ng Mga Kagustuhan para i-undo ang aksyong ito."
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr "Maling palette file"
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "Maling channel file"
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr "Mga raw na frame"
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr "Mga composited na frame"
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr "Mga composited na frame na may delay na hindi zero"
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr "I-load ang mga Frame"
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr "Ikarga sa mga Layers"
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr "I-load ang Unang Frame"
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr "Hatiin ang mga Frame"
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "Ipakita ang Animasyon"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Ito ay isang gumagalaw na %s file."
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Ito ay multipage na %s file."
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Masyadong malaki ang file, dapat ay <= %i na haba at %i na taas"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr "Hindi mahati ang mga frame"
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "Hindi maikarga ang file"
+
+#: src/canvas.c:1465
+msgid "The file import library had to terminate due to a problem with the file (possibly corrupt image data or a truncated file). I have managed to load some data as the header seemed fine, but I would suggest you save this image to a new file to ensure this does not happen again."
+msgstr "Kinailangang tumigil ng file import library dahil sa problema sa file (posibleng sira ang data ng imahe o putol ang file). Nakapag-load ako ng ilang data dahil mukhang maayos ang header, ngunit iminumungkahi kong i-save mo ang imaheng ito sa bagong file para hindi na ito maulit."
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr "Masyadong malaki ang animation para iload ang kabuuan nito sa mga layers"
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr "Hindi nahati ang lahat ng frame ng animation."
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2765
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "Sukat"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "Lapad"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "Taas"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3990 src/otherwindow.c:255
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:867
+#: src/otherwindow.c:1058 src/otherwindow.c:1727 src/otherwindow.c:2101
+#: src/otherwindow.c:2336 src/otherwindow.c:2538 src/otherwindow.c:2691
+#: src/otherwindow.c:2776 src/otherwindow.c:2937 src/otherwindow.c:3070
+#: src/otherwindow.c:3169 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "Huwag Ituloy"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3992 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:591 src/otherwindow.c:871 src/otherwindow.c:1058
+#: src/otherwindow.c:1729 src/otherwindow.c:2101 src/otherwindow.c:2336
+#: src/otherwindow.c:2538 src/otherwindow.c:2691 src/otherwindow.c:2776
+#: src/otherwindow.c:3072 src/otherwindow.c:3171 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "OK"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Ito ay scalable na %s file."
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "Hindi mabuksan ang file"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "Hindi suportadong file format"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Meron nang file na: %s gusto mo ba siyang mapalitan?"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "Nakita ang file"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "HINDI"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "OO"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "Hindi mai-export ang mga undo image"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "Hindi mai-export ang ASCII file"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Hindi mai-save ang file: %s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "Index sa transparency"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr "TIFF Compression"
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "Save Quality para sa JPEG (100=mataas)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr "ZIP Compression (0=Wala)"
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "Kompresiyon ng PNG (0=Kung Wala)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr "LZMA2 Compression (0=Wala)"
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr "ZSTD Compression Level"
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "Kompresiyon ng TGA RLE"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr "LBM PackBits Compression"
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "Kompresiyon ng JPEG2000 (0=Lossless)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr "WebP Compression"
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr "Kalidad ng Pag-save ng WebP (100=Mataas)"
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr "Kalidad ng Pag-save ng V8 (100=Mataas)"
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr "V8L Compression (0=Wala)"
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "Hotspot sa X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "Delay sa Animation"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "Hindi Maa-undo"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr "Ilapat ang colour profile"
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "Ikarga ang Image File"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "I-save ang Image File"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "Ikarga ng Palette File"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "I-save ang Palette File"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "I-export"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "I-export ang mga Undo Image (nakabaligtad)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "Dapat 16 o mas kakaunti pa dito ang bilang ng mga kulay mo sa palette para maiexort ito bilang ASCII art."
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "I-export ang ASCII Art"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "I-save ang mga Layer Files"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "Pumili ng frames directory"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "Dapat ay meron kang kahit isang frame para makagawa ng GIF na animated (gumagalaw)."
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "I-export ang GIF animation"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "Ikarga ang Tsanel"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "I-save ang Tsanel"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "I-save ang Composite na Imahe"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "Gumawa ng Tsanel"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "Uri ng Tsanel"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "Paunang Estado ng Channel"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "Binaligtad"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "Nilinis"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "Itakda"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "Itakda ang kulay A radius B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "Itakta ang blend A hanggang B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "Pulang Imahe"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "Berdeng Imahe"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "Asul na Imahe"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1679
+msgid "Alpha"
+msgstr "Alpa"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1683
+msgid "Selection"
+msgstr "Seleksyon"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1687
+msgid "Mask"
+msgstr "Maskara"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "Burahin ang mga Tsanel"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "Threshold Channel"
+
+#: src/cpick.c:823 src/otherwindow.c:573 src/otherwindow.c:820
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "Hue"
+
+#: src/cpick.c:827 src/otherwindow.c:573 src/otherwindow.c:818
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "Tinkad"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr ""
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2530 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "Opacity"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "Gumagawa ng Font Index"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "Dapat ay pumili ka ng kahit isang directory mara makahanap ng mga font."
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "Idikit ang Teksto"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3578
+msgid "Text"
+msgstr "Teksto"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "Font"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "Istilo"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "Pangalan ng file"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "Harap"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "Antialias"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "Baliktarin"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "Kulay ng Likuran ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr ""
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "Tabinge"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "Anggulo ng pag-ikot"
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr "Ihanay"
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr "Espasyo"
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "Directory ng Font"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "Directory"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "Bagong directory"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "Magdagdag"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "Alisin"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "Gumawa ng Index"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "Ilagay ang Teksto Dito"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Hindi mapasok ang direktori na %s"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "Alisin"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "Palitan ng pangalan"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1666
+msgid "Create"
+msgstr "Lumikha"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "Ilagay ang bagong pangalan ng file"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "Gumawa ng Direktori"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "Ilagay ang pangalan ng bagong directory"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Gusto mo ba talagang burahin ang \"%s\" ?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "Hindi mabura"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "Hindi mabago ang pangalan"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "Hindi makagawa ng directory"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "Umakyat"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "Tahanan"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "Gumawa ng bagong directory"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "Ipakita ang mga nakatagong Files"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "Case Insensitive na Pag-uuri"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "Pangalan"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "Tipo"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "Huling nabago"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "Pangkalahatan"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "Shortcut sa kibord"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "Shortcut sa Mouse"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "Mga Pagkilala"
+
+#: src/help.c:32
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (fork ng mtPaint 3.51) - Copyright (C) 2004-2026 Ang mga May-akda\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Tingnan ang seksyong 'Credits' para sa listahan ng mga may-akda.\n"
+
+#: src/help.c:34
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "Ang AndyPop ay isang libreng software; pwede mo siyang ipakalat at/o kaya baguhin ayon sa mga tuntunin ng GNU General Public License na inilimbag ng Free Software Foundation;  either version 3 of the License, or (at your option) any later version.\n"
+
+#: src/help.c:35
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "Ipinamamahagi ang AndyPop sa pag-asang magiging kapaki-pakinabang ito, ngunit WALANG ANUMANG GARANTIYA; kahit ang ipinahihiwatig na garantiya ng KAKAYAHANG IBENTA o KAANGKUPAN PARA SA ISANG PARTIKULAR NA LAYUNIN. Tingnan ang GNU General Public License para sa karagdagang detalye.\n"
+
+#: src/help.c:36
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "Ang AndyPop ay isang GTK3 na painting program na idinisenyo para sa paglikha ng mga icon at pixel-based na likhang-sining. Kaya nitong mag-edit ng mga imaheng indexed palette o 24 bit RGB at nag-aalok ng mga pangunahing tool sa pagpinta at pag-manipula ng palette. Mayroon din itong iba pang mas makapangyarihang tampok tulad ng mga channel, layer at animation, pati mga graphic effect na walang panlabas na dependency at integrasyon sa \"Print\" workflow na may CMYK export. Dahil sa pagiging simple nito, mahusay itong tumatakbo sa GNU/Linux, Windows at mas lumang PC hardware.\n"
+
+#: src/help.c:37
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "Merong kumpetong dokyumentasyon ng lahat ng pwedeng magawa ng AndyPop at ito ay nasa handbook. Kung wala ka pa nito, pwede mo siyang ma-download mula sa websayt ng AndyPop\n"
+
+#: src/help.c:38
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "Kung gusto mo ang AndyPop at nais mong makasunod sa mga bagong release, o magbigay ng feedback, maaaring interesado ka sa mga mailing list:\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Gumawa ng bagong imahe"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Magbukas ng Image"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            I-Save ang Imahe"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      I-save ang layers file"
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Umalis sa Program\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            I-select ang buong imahe"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            Walang piliin, kanselahin ang paste box"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Lasso selection\n"
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Kopyahin ang seleksyon patungo sa clipboard"
+
+#: src/help.c:51
+msgid "  Ctrl-X            Copy selection to clipboard, and then paint current pattern to selection area"
+msgstr "  Ctrl-X            Kopyahin ang seleksyon sa clipboard, pagkatapos ay ipinta ang kasalukuyang pattern sa lugar ng seleksyon"
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Idikit ang clipboard sa gitna ng kasalukuyang tanaw"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            Idikit ang clipboard sa lugar na pinagkopyahan nito"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Idikit ang clipboard sa bagong layer"
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Kumpirmahin ang pagdikit sa canvas"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  Kumpirmahin ang pagdikit at ipagpalit ang canvas sa clipboard\n"
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Arrow keys        Paint Mode - Ilipat ang mouse pointer"
+
+#: src/help.c:58
+msgid "  Arrow keys        Selection Mode - Nudge selection box or paste box by one pixel"
+msgstr "  Arrow keys        Selection Mode - Itulak ang selection box o paste box nang isang pixel"
+
+#: src/help.c:59
+msgid "  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x pixels - x is defined by the Preferences window"
+msgstr "  Shift+Arrow keys  Itulak ang mouse pointer, selection box o paste box nang x pixel - itinatakda ang x sa window ng Mga Kagustuhan"
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+Arrows       Ilipat ang layer o baguhin ang laki ng selection box"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Arrows  Ilipat ang layer o baguhin ang laki ng selection box nang x pixel\n"
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      Paint Mode - Gayahin ang left click"
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         Paint Mode - Gayahin ang right click\n"
+
+#: src/help.c:64
+msgid "  [ or ]            Change colour A to the next or previous palette item"
+msgstr "  [ or ]            Gawing susunod o naunang item ng palette ang kulay A"
+
+#: src/help.c:65
+msgid "  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr "  Shift+[ or ]      Gawing susunod o naunang item ng palette ang kulay B\n"
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            I-crop ang imahe sa seleksyon"
+
+#: src/help.c:67
+msgid "  Insert            Transform colours - i.e. Brightness, Contrast, Saturation, Posterize, Gamma"
+msgstr "  Insert            I-transform ang mga kulay - hal. Brightness, Contrast, Saturation, Posterize, Gamma"
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Gawing grayscale ang imahe"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G      Gawing grayscale ang imahe (may gamma correction)"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            I-mirror ang imahe"
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      Baligtarin ang mga kulay ng imahe\n"
+
+#: src/help.c:72
+msgid "  Ctrl-T            Draw a rectangle around the selection area with the current fill"
+msgstr "  Ctrl-T            Gumuhit ng parihaba sa paligid ng lugar ng seleksyon gamit ang kasalukuyang fill"
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      Punan ang lugar ng seleksyon gamit ang kasalukuyang fill"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            Gumuhit ng ellipse na sumasaklaw sa lugar ng seleksyon"
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      Gumuhit ng puno na ellipse na sumasaklaw sa lugar ng seleksyon\n"
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            I-edit ang mga RGB value ng mga kulay A at B"
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            I-edit ang lahat ng kulay ng palette\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Mga Kagustuhan"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Impormasyon\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            I-undo ang huling aksyon"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            I-redo ang na-undo na aksyon\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Text Tool (GTK+)"
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Text Tool (FreeType)\n"
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V                 View Window"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Layers Window\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            I-toggle ang Hide Image mode"
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 I-toggle ang Snap to Tile Grid mode\n"
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Ipagpalit ang mga Kulay A at B"
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Pumili ng Kulay\n"
+
+#: src/help.c:90
+msgid "  A                 Draw open arrow head when using the line tool (size set by flow setting)"
+msgstr "  A                 Gumuhit ng bukas na ulo ng palaso gamit ang line tool (ang laki ay itinatakda ng flow setting)"
+
+#: src/help.c:91
+msgid "  S                 Draw closed arrow head when using the line tool (size set by flow setting)\n"
+msgstr "  S                 Gumuhit ng saradong ulo ng palaso gamit ang line tool (ang laki ay itinatakda ng flow setting)\n"
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr "  D                 Line Tool"
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Flood Fill Tool\n"
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Pangunahing edit window - Mag-zoom in"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Pangunahing edit window - Mag-zoom out"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         View window - Mag-zoom in"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           View window - Mag-zoom out\n"
+
+#: src/help.c:98
+#, c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 10% zoom"
+
+#: src/help.c:99
+#, c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 25% zoom"
+
+#: src/help.c:100
+#, c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 50% zoom"
+
+#: src/help.c:101
+#, c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 100% zoom"
+
+#: src/help.c:102
+#, c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 400% zoom"
+
+#: src/help.c:103
+#, c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 800% zoom"
+
+#: src/help.c:104
+#, c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 1200% zoom"
+
+#: src/help.c:105
+#, c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 1600% zoom"
+
+#: src/help.c:106
+#, c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 2000% zoom\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         I-edit ang image channel"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         I-edit ang alpha channel"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         I-edit ang selection channel"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         I-edit ang mask channel\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1                Tulong"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2                Pumili ng Pattern"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3                Pumili ng Brush"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4                Paint Tool"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                I-toggle ang Pangunahing Toolbar"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                I-toggle ang Toolbar ng mga Tool"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                I-toggle ang Toolbar ng mga Setting"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                I-toggle ang Palette"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9                Selection Tool"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               I-toggle ang Dock Area\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   I-save ang kasalukuyang clipboard sa file 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  I-load ang clipboard mula sa file 1-12\n"
+
+#: src/help.c:123
+msgid "  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad numbers)"
+msgstr "  Ctrl + 1, 2, ... , 0  Itakda ang opacity sa 10%, 20%, ... , 100% (mga numero sa main o keypad)"
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =     Dagdagan ang opacity ng 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Bawasan ang opacity ng 1\n"
+
+#: src/help.c:126
+msgid "  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr "  Home              Ipakita o itago ang menu/toolbar/status bar/palette ng pangunahing window"
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           I-scale ang Imahe"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Baguhin ang laki ng canvas ng Imahe"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               Pan Window"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Left button          Magpinta sa canvas gamit ang kasalukuyang tool"
+
+#: src/help.c:133
+msgid "  Middle button        Selects the point which will be the centre of the image after the next zoom"
+msgstr "  Middle button        Pinipili ang punto na magiging gitna ng imahe pagkatapos ng susunod na zoom"
+
+#: src/help.c:134
+msgid "  Right button         Commit paste to canvas / Stop drawing current line / Cancel selection\n"
+msgstr "  Right button         Kumpirmahin ang pagdikit sa canvas / Ihinto ang pagguhit ng kasalukuyang linya / Kanselahin ang seleksyon\n"
+
+#: src/help.c:135
+msgid "  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in or out via the Preferences window\n"
+msgstr "  Scroll Wheel         Sa GTK+2/3, maaaring gawing zoom in o out ng user ang scroll wheel sa window ng Mga Kagustuhan\n"
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Left button     Piliin ang kulay A mula sa ilalim ng mouse pointer"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Left button     Clone tool - Piliin ang pinagmulan"
+
+#: src/help.c:138
+msgid "  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour in A (RGB images only)"
+msgstr "  Ctrl+Middle button   Lumikha ng kulay A/B at pattern batay sa RGB na kulay sa A (RGB na imahe lang)"
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Right button    Piliin ang kulay B mula sa ilalim ng mouse pointer"
+
+#: src/help.c:140
+msgid "  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest point"
+msgstr "  Ctrl+Right button    Polygon tool - Burahin ang huling punto / Burahin ang pinakamalapit na punto"
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Scroll Wheel    I-scroll pakaliwa o pakanan ang pangunahing edit window\n"
+
+#: src/help.c:142
+msgid "  Ctrl+Double click    Set colour A or B to average colour under brush square or selection marquee (RGB only)\n"
+msgstr "  Ctrl+Double click    Itakda ang kulay A o B sa katamtamang kulay sa ilalim ng brush square o selection marquee (RGB lang)\n"
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the image after the next zoom\n"
+"\n"
+msgstr ""
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Maaari mong i-fixate ang mga coordinate na X/Y habang ginagalaw ang mouse:\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Limitahan ang galaw ng mouse sa patayong linya"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Limitahan ang galaw ng mouse sa pahalang na linya"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "Ang mtPaint ay pinapanatili ni Dmitry Groshev.\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to the project, and are therefore worthy of gracious thanks for their generosity and hard work:\n"
+"\n"
+msgstr ""
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "Mga May-Akda\n"
+
+#: src/help.c:154
+msgid "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+msgstr "Dmitry Groshev - Contributing developer para sa bersyon 2.30. Lead developer at maintainer mula bersyon 3.00 hanggang ngayon."
+
+#: src/help.c:155
+msgid "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+msgstr "Mark Tyler - Orihinal na awtor at tagapamahala hanggang sa version 3.00, kasalukuyang kontributor pa rin."
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n"
+"\n"
+msgstr ""
+
+#: src/help.c:157
+msgid "General Contributions (Feedback and Ideas for improvements unless otherwise stated)\n"
+msgstr "Mga Pangkalahatang Kontribusyon (Feedback at mga Ideya para sa pagpapabuti maliban kung may ibang nakasaad)\n"
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - Muling disenyo ng website, Abril 2005"
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr ""
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr ""
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+#: src/help.c:166
+msgid "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr "Eddie Kohler - Ang gumawa ng Gifsicle na kailangan para makabuo at makatingin ng mga animated GIF files http://www.lcdf.org/gifsicle/"
+
+#: src/help.c:167
+msgid "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+msgstr "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr ""
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr ""
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr ""
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+"William Kern\n"
+"\n"
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "Mga Pag-sasalin ng Wika\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr ""
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Dutch - Hans Strijards, Pjotr"
+
+#: src/help.c:181
+msgid "French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+msgstr ""
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Galician - Miguel Anxo Bouzada"
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Aleman - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr ""
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr ""
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Hapon - Norihiro YONEDA"
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr ""
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Polish - Bartosz Kaszubowski, LucaS"
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Portuges - Israel G. Lugo, Tiago Silva"
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Ruso - Sergey Irupin, Dmitry Groshev"
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr ""
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr "Slovak - Jozef Riha"
+
+#: src/help.c:193
+msgid "Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr ""
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr ""
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr ""
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Taiwanese Chinese - Wei-Lun Chao"
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Turko - Muhammet Kara, Tutku Dalmaz"
+
+#: src/info.c:258
+msgid "Information"
+msgstr "Impormasyon"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "Memory"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "Kabuuang memory para sa main + mga undo na imahe"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "Undo / Redo / Pinakamataas na level na nagamit"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "Hindi nagamit"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "Magkaibang RGB pixels"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "Mga Layer"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "Kabuuang gamit ng memorya ng layer"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "Histogram sa Kulay"
+
+#: src/info.c:289 src/otherwindow.c:1614
+msgid "Index"
+msgstr "Index"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr "Mga pixel ng canvas"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Clipboard = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Clipboard = %i x %i x RGB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr "Mga Ampon"
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Kabuuang index ng kulay - %i ng %i ang nagagamit"
+
+#: src/inifile.c:966
+msgid "Could not find home directory. Using current directory as home directory."
+msgstr "Hindi mahanap ang home directory. Gagamitin ang kasalukuyang directory bilang home directory."
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "Likuran"
+
+#: src/layer.c:122 src/mainwindow.c:5931
+msgid "(Modified)"
+msgstr "(Binago)"
+
+#: src/layer.c:123 src/mainwindow.c:5932
+msgid "Untitled"
+msgstr "Walang Pamagat"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Gusto mo bang murahin ang layer na %i (%s) ?"
+
+#: src/layer.c:380
+msgid "One or more of the layers contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "May isa o higit pang layer na may mga pagbabagong hindi pa na-save. Gusto mo ba talagang mawala ang mga pagbabagong ito?"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "Kanselahin ang operasyon."
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "Mawala ang mga Pagbabago"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "Nabigong i-load ang %d layer"
+
+#: src/layer.c:826
+msgid "One or more of the image layers has not been saved.  You must save each image individually before saving the layers text file in order to load this composite image in the future."
+msgstr "May isa o higit pang layer ng imahe na hindi pa na-save. Dapat mong i-save nang isa-isa ang bawat imahe bago i-save ang layers text file para ma-load mo ang composite na imaheng ito sa hinaharap."
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "Gusto mo ba talagang burahin ang lahat ng mga leyer?"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "Hindi ka na pwedeng magdadag pa ng mga layer"
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "Bagong Layer"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "Itaas"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "Ibaba"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "I-duplicate ang Layer"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "I-center ang Layer"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "Burahin ang Layer"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "Isara ang Layers Window"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "Pangalan ng Layer"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "Posisyon"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "Transparent na Kulay"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "Ipakita lahat ng mga layer sa main window"
+
+#: src/mainwindow.c:67 src/otherwindow.c:844 src/otherwindow.c:2756
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "Imahe"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1613
+#: src/otherwindow.c:2302
+msgid "RGB"
+msgstr "RGB"
+
+#: src/mainwindow.c:69 src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "sRGB"
+msgstr ""
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "Walang hindi ginagamit na kulay na maaaring alisin!"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Walang 2 kulay sa palette na may magkaparehong RGB value"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid "The palette contains %i colours that have identical RGB values.  Do you really want to merge them into one index and realign the canvas?"
+msgstr "May %i kulay ang palette na may magkaparehong RGB value. Gusto mo ba talagang pagsamahin ang mga ito sa isang index at i-realign ang canvas?"
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "naka-index"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid "You are trying to save an %s image to an %s file which is not possible.  I would suggest you save with a PNG extension."
+msgstr "Sinusubukan mong mag-save ng %s na imahe sa %s na file na hindi posible. Iminumungkahi kong mag-save ka gamit ang PNG extension."
+
+#: src/mainwindow.c:500
+#, c-format
+msgid "You are trying to save an %s file with a palette of more than %d colours.  Either use another format or reduce the palette to %d colours."
+msgstr "Sinusubukan mong mag-save ng %s na file na may palette na higit sa %d kulay. Gumamit ng ibang format o bawasan ang palette sa %d kulay."
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "Hindi mai-karga ang clipboard"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "Hindi mai-save ang clipboard"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr "Mag-zoom in"
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr "Mag-zoom out"
+
+#: src/mainwindow.c:779
+#, c-format
+msgid "10% zoom"
+msgstr "10% zoom"
+
+#: src/mainwindow.c:781
+#, c-format
+msgid "25% zoom"
+msgstr "25% zoom"
+
+#: src/mainwindow.c:783
+#, c-format
+msgid "50% zoom"
+msgstr "50% zoom"
+
+#: src/mainwindow.c:785
+#, c-format
+msgid "100% zoom"
+msgstr "100% zoom"
+
+#: src/mainwindow.c:787
+#, c-format
+msgid "400% zoom"
+msgstr "400% zoom"
+
+#: src/mainwindow.c:789
+#, c-format
+msgid "600% zoom"
+msgstr "600% zoom"
+
+#: src/mainwindow.c:791
+#, c-format
+msgid "800% zoom"
+msgstr "800% zoom"
+
+#: src/mainwindow.c:793
+#, c-format
+msgid "1000% zoom"
+msgstr "1000% zoom"
+
+#: src/mainwindow.c:795
+#, c-format
+msgid "1200% zoom"
+msgstr "1200% zoom"
+
+#: src/mainwindow.c:797
+#, c-format
+msgid "1600% zoom"
+msgstr "1600% zoom"
+
+#: src/mainwindow.c:799
+#, c-format
+msgid "2000% zoom"
+msgstr "2000% zoom"
+
+#: src/mainwindow.c:801
+#, c-format
+msgid "4000% zoom"
+msgstr "4000% zoom"
+
+#: src/mainwindow.c:803
+#, c-format
+msgid "8000% zoom"
+msgstr "8000% zoom"
+
+#: src/mainwindow.c:805
+#, c-format
+msgid "10% opacity"
+msgstr "10% opacity"
+
+#: src/mainwindow.c:807
+#, c-format
+msgid "20% opacity"
+msgstr "20% opacity"
+
+#: src/mainwindow.c:809
+#, c-format
+msgid "30% opacity"
+msgstr "30% opacity"
+
+#: src/mainwindow.c:811
+#, c-format
+msgid "40% opacity"
+msgstr "40% opacity"
+
+#: src/mainwindow.c:813
+#, c-format
+msgid "50% opacity"
+msgstr "50% opacity"
+
+#: src/mainwindow.c:815
+#, c-format
+msgid "60% opacity"
+msgstr "60% opacity"
+
+#: src/mainwindow.c:817
+#, c-format
+msgid "70% opacity"
+msgstr "70% opacity"
+
+#: src/mainwindow.c:819
+#, c-format
+msgid "80% opacity"
+msgstr "80% opacity"
+
+#: src/mainwindow.c:821
+#, c-format
+msgid "90% opacity"
+msgstr "90% opacity"
+
+#: src/mainwindow.c:823
+#, c-format
+msgid "100% opacity"
+msgstr "100% opacity"
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr "Dagdagan ang opacity"
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr "Bawasan ang opacity"
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr "Gumuhit ng bukas na ulo ng palaso"
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr "Gumuhit ng saradong ulo ng palaso"
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr "Naunang kulay A"
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr "Susunod na kulay A"
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr "Naunang kulay B"
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr "Susunod na kulay B"
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr "Naunang pattern"
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr "Susunod na pattern"
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr "Mas malaking brush"
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr "Mas maliit na brush"
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr "View window - Mag-zoom in"
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr "View window - Mag-zoom out"
+
+#: src/mainwindow.c:1027
+msgid "This canvas/palette contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Ang kanbas/paleyt na ito ay may mga nabago at hindi pa nai-sasave. Gusto mo bang bali-walain ang mga nabago?"
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "Gusto mo ba talagang umalis?"
+
+#: src/mainwindow.c:3754
+msgid "Empty string or broken quoting"
+msgstr "Walang laman na string o sirang quotation"
+
+#: src/mainwindow.c:3755
+msgid "Script must begin with a command"
+msgstr "Dapat magsimula sa command ang script"
+
+#: src/mainwindow.c:3756
+msgid "Script nesting limit exceeded"
+msgstr "Nalampasan ang limitasyon ng nesting ng script"
+
+#: src/mainwindow.c:3765
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "Walang tugmang item para sa '%s'"
+
+#: src/mainwindow.c:3767
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "Ang '%s' ay tumutugma sa item na hindi kayang i-script"
+
+#: src/mainwindow.c:3769
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "Ang '%s' ay tumutugma sa naka-disable na item"
+
+#: src/mainwindow.c:3788
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "Hindi akma sa item ang halaga ng '%s'"
+
+#: src/mainwindow.c:3969
+msgid "Script"
+msgstr "Script"
+
+#: src/mainwindow.c:3982 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "Aksyon"
+
+#: src/mainwindow.c:3991 src/spawn.c:666
+msgid "Execute"
+msgstr "Isagawa"
+
+#: src/mainwindow.c:4045
+msgid "Unable to load script"
+msgstr "Hindi ma-load ang script"
+
+#: src/mainwindow.c:5182
+msgid "/_File"
+msgstr "/_File"
+
+#: src/mainwindow.c:5184
+msgid "//New"
+msgstr "//Bago"
+
+#: src/mainwindow.c:5186
+msgid "//Open ..."
+msgstr "//Buksan ..."
+
+#: src/mainwindow.c:5188 src/mainwindow.c:5669
+msgid "//Save"
+msgstr "//I-save"
+
+#: src/mainwindow.c:5190 src/mainwindow.c:5549 src/mainwindow.c:5627
+#: src/mainwindow.c:5671
+msgid "//Save As ..."
+msgstr "//I-save Bilang ..."
+
+#: src/mainwindow.c:5192
+msgid "//Export Undo Images ..."
+msgstr "//I-export ang mga Undo Image ..."
+
+#: src/mainwindow.c:5194
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//I-export ang mga Undo Image (reversed) ..."
+
+#: src/mainwindow.c:5196
+msgid "//Export ASCII Art ..."
+msgstr "//I-export ang ASCII Art ..."
+
+#: src/mainwindow.c:5198
+msgid "//Export Animated GIF ..."
+msgstr "//I-export ang Animated GIF ..."
+
+#: src/mainwindow.c:5201
+msgid "//Actions"
+msgstr "//Mga Aksyon"
+
+#: src/mainwindow.c:5235 src/mainwindow.c:5488
+msgid "///Configure"
+msgstr "///I-configure"
+
+#: src/mainwindow.c:5290
+msgid "//Quit"
+msgstr "//Lumabas"
+
+#: src/mainwindow.c:5293
+msgid "/_Edit"
+msgstr "/_I-edit"
+
+#: src/mainwindow.c:5295
+msgid "//Undo"
+msgstr "//I-undo"
+
+#: src/mainwindow.c:5297
+msgid "//Redo"
+msgstr "//I-redo"
+
+#: src/mainwindow.c:5300
+msgid "//Cut"
+msgstr "//Putulin"
+
+#: src/mainwindow.c:5302
+msgid "//Copy"
+msgstr "//Kopyahin"
+
+#: src/mainwindow.c:5304
+msgid "//Copy To Palette"
+msgstr "//Kopyahin sa Palette"
+
+#: src/mainwindow.c:5306
+msgid "//Paste To Centre"
+msgstr "//Idikit sa Gitna"
+
+#: src/mainwindow.c:5308
+msgid "//Paste To New Layer"
+msgstr "//Idikit sa Bagong Layer"
+
+#: src/mainwindow.c:5310
+msgid "//Paste"
+msgstr "//Idikit"
+
+#: src/mainwindow.c:5312
+msgid "//Paste Text"
+msgstr "//Idikit ang Teksto"
+
+#: src/mainwindow.c:5318
+msgid "//Paste Text (FreeType)"
+msgstr "//Idikit ang Teksto (FreeType)"
+
+#: src/mainwindow.c:5321
+msgid "//Paste Palette"
+msgstr "//Idikit ang Palette"
+
+#: src/mainwindow.c:5323
+msgid "//Load Clipboard"
+msgstr "//Ikarga ang Clipbord"
+
+#: src/mainwindow.c:5350
+msgid "//Save Clipboard"
+msgstr "//I-save ang Clipboard"
+
+#: src/mainwindow.c:5377
+msgid "//Import Clipboard from System"
+msgstr "//I-import ang Clipboard mula sa System"
+
+#: src/mainwindow.c:5378
+msgid "//Export Clipboard to System"
+msgstr "//I-export ang Clipboard sa System"
+
+#: src/mainwindow.c:5381
+msgid "//Choose Pattern ..."
+msgstr "//Pumili ng Pattern ..."
+
+#: src/mainwindow.c:5383
+msgid "//Choose Brush ..."
+msgstr "//Pumili ng Brush ..."
+
+#: src/mainwindow.c:5385
+msgid "//Choose Colour ..."
+msgstr "//Pumili ng Kulay ..."
+
+#: src/mainwindow.c:5392
+msgid "/_View"
+msgstr "/_Tignan"
+
+#: src/mainwindow.c:5394
+msgid "//Show Main Toolbar"
+msgstr "//Ipakita ang Main Toolbar"
+
+#: src/mainwindow.c:5396
+msgid "//Show Tools Toolbar"
+msgstr "//Ipakita ang Tools Toolbar"
+
+#: src/mainwindow.c:5399
+msgid "//Show Settings Toolbar"
+msgstr "//Ipakita ang Settings Toolbar"
+
+#: src/mainwindow.c:5402
+msgid "//Show Dock"
+msgstr "//Ipakita ang Dock"
+
+#: src/mainwindow.c:5404
+msgid "//Show Palette"
+msgstr "//Ipakita ang Palette"
+
+#: src/mainwindow.c:5406
+msgid "//Show Status Bar"
+msgstr "//Ipakita ang Istatus Bar"
+
+#: src/mainwindow.c:5409
+msgid "//Toggle Image View"
+msgstr "//I-toggle ang Image View"
+
+#: src/mainwindow.c:5413
+msgid "//Centralize Image"
+msgstr "//Igitna ang Imahe"
+
+#: src/mainwindow.c:5414
+msgid "//Show Zoom Grid"
+msgstr "//Ipakita ang Zoom Grid"
+
+#: src/mainwindow.c:5415
+msgid "//Snap To Tile Grid"
+msgstr "//Snap To Tile Grid"
+
+#: src/mainwindow.c:5417
+msgid "//Configure Grid ..."
+msgstr "//I-configure ang Grid ..."
+
+#: src/mainwindow.c:5418
+msgid "//Tracing Image ..."
+msgstr "//Tracing Image ..."
+
+#: src/mainwindow.c:5421
+msgid "//View Window"
+msgstr "//View Window"
+
+#: src/mainwindow.c:5423
+msgid "//Horizontal Split"
+msgstr "//Pahalang na hati"
+
+#: src/mainwindow.c:5425
+msgid "//Focus View Window"
+msgstr "//Ipokus ang View Window"
+
+#: src/mainwindow.c:5427
+msgid "//Pan Window"
+msgstr "//Pan Window"
+
+#: src/mainwindow.c:5430
+msgid "//Layers Window"
+msgstr "//Layers Window"
+
+#: src/mainwindow.c:5433
+msgid "/_Image"
+msgstr "/_Imahe"
+
+#: src/mainwindow.c:5436
+msgid "//Convert To RGB"
+msgstr "//I-convert sa RGB"
+
+#: src/mainwindow.c:5438
+msgid "//Convert To Indexed ..."
+msgstr "//I-convert sa Indexed ..."
+
+#: src/mainwindow.c:5441
+msgid "//Scale Canvas ..."
+msgstr "//I-scale ang Canvas ..."
+
+#: src/mainwindow.c:5443
+msgid "//Resize Canvas ..."
+msgstr "//Baguhin ang Laki ng Canvas ..."
+
+#: src/mainwindow.c:5445
+msgid "//Crop"
+msgstr "//I-crop"
+
+#: src/mainwindow.c:5448 src/mainwindow.c:5517
+msgid "//Flip Vertically"
+msgstr "//I-flip nang Patayo"
+
+#: src/mainwindow.c:5449 src/mainwindow.c:5519
+msgid "//Flip Horizontally"
+msgstr "//I-flip nang Pahalang"
+
+#: src/mainwindow.c:5452 src/mainwindow.c:5521
+msgid "//Rotate Clockwise"
+msgstr "//I-rotate Pakanan"
+
+#: src/mainwindow.c:5453 src/mainwindow.c:5523
+msgid "//Rotate Anti-Clockwise"
+msgstr "//I-rotate Pakaliwa"
+
+#: src/mainwindow.c:5454
+msgid "//Free Rotate ..."
+msgstr "//Free Rotate ..."
+
+#: src/mainwindow.c:5455
+msgid "//Skew ..."
+msgstr "//Skew ..."
+
+#: src/mainwindow.c:5458
+msgid "//Segment ..."
+msgstr "//Segment ..."
+
+#: src/mainwindow.c:5462
+msgid "//Script ..."
+msgstr "//Script ..."
+
+#: src/mainwindow.c:5464
+msgid "//Scripts"
+msgstr "//Mga Script"
+
+#: src/mainwindow.c:5491
+msgid "//Information ..."
+msgstr "//Impormasyon ..."
+
+#: src/mainwindow.c:5494
+msgid "//Preferences ..."
+msgstr "//Mga Kagustuhan ..."
+
+#: src/mainwindow.c:5497
+msgid "/_Selection"
+msgstr "/_Seleksyon"
+
+#: src/mainwindow.c:5499
+msgid "//Select All"
+msgstr "//Piliin Lahat"
+
+#: src/mainwindow.c:5501
+msgid "//Select None (Esc)"
+msgstr "//Walang Piliin (Esc)"
+
+#: src/mainwindow.c:5503
+msgid "//Lasso Selection"
+msgstr "//Lasso Selection"
+
+#: src/mainwindow.c:5505
+msgid "//Lasso Selection Cut"
+msgstr "//I-cut ang Lasso Selection"
+
+#: src/mainwindow.c:5508
+msgid "//Outline Selection"
+msgstr "//Balangkasin ang Seleksyon"
+
+#: src/mainwindow.c:5510
+msgid "//Fill Selection"
+msgstr "//Punan ang Seleksyon"
+
+#: src/mainwindow.c:5512
+msgid "//Outline Ellipse"
+msgstr "//Balangkas ng Ellipse"
+
+#: src/mainwindow.c:5514
+msgid "//Fill Ellipse"
+msgstr "//Puno na Ellipse"
+
+#: src/mainwindow.c:5526
+msgid "//Horizontal Ramp"
+msgstr "//Pahalang na Ramp"
+
+#: src/mainwindow.c:5528
+msgid "//Vertical Ramp"
+msgstr "//Patayong Ramp"
+
+#: src/mainwindow.c:5531
+msgid "//Alpha Blend A,B"
+msgstr "//Alpha Blend A,B"
+
+#: src/mainwindow.c:5533
+msgid "//Move Alpha to Mask"
+msgstr "//Ilipat ang Alpha sa Maskara"
+
+#: src/mainwindow.c:5535
+msgid "//Mask Colour A,B"
+msgstr "//I-mask ang Kulay A,B"
+
+#: src/mainwindow.c:5537
+msgid "//Unmask Colour A,B"
+msgstr "//I-unmask ang Kulay A,B"
+
+#: src/mainwindow.c:5539
+msgid "//Mask All Colours"
+msgstr "//I-mask ang Lahat ng Kulay"
+
+#: src/mainwindow.c:5541
+msgid "//Clear Mask"
+msgstr "//Linisin ang Maskara"
+
+#: src/mainwindow.c:5544
+msgid "/_Palette"
+msgstr "/_Palette"
+
+#: src/mainwindow.c:5548 src/mainwindow.c:5626
+msgid "//Load ..."
+msgstr "//I-load ..."
+
+#: src/mainwindow.c:5550
+msgid "//Load Default"
+msgstr "//I-load ang Default"
+
+#: src/mainwindow.c:5552
+msgid "//Mask All"
+msgstr "//I-mask Lahat"
+
+#: src/mainwindow.c:5553
+msgid "//Mask None"
+msgstr "//Walang I-mask"
+
+#: src/mainwindow.c:5555
+msgid "//Swap A & B"
+msgstr "//Ipagpalit ang A & B"
+
+#: src/mainwindow.c:5557
+msgid "//Edit Colour A & B ..."
+msgstr "//I-edit ang Kulay A & B ..."
+
+#: src/mainwindow.c:5559
+msgid "//Dither A"
+msgstr "//Dither A"
+
+#: src/mainwindow.c:5561
+msgid "//Palette Editor ..."
+msgstr "//Palette Editor ..."
+
+#: src/mainwindow.c:5563
+msgid "//Set Palette Size ..."
+msgstr "//Itakda ang Laki ng Palette ..."
+
+#: src/mainwindow.c:5564
+msgid "//Merge Duplicate Colours"
+msgstr "//Pagsamahin ang mga Duplicate na Kulay"
+
+#: src/mainwindow.c:5566
+msgid "//Remove Unused Colours"
+msgstr "//Alisin ang mga Hindi Ginagamit na Kulay"
+
+#: src/mainwindow.c:5569
+msgid "//Create Quantized ..."
+msgstr "//Lumikha ng Quantized ..."
+
+#: src/mainwindow.c:5572
+msgid "//Sort Colours ..."
+msgstr "//I-sort ang mga Kulay ..."
+
+#: src/mainwindow.c:5573
+msgid "//Palette Shifter ..."
+msgstr "//Palette Shifter ..."
+
+#: src/mainwindow.c:5574
+msgid "//Pick Gradient ..."
+msgstr "//Pumili ng Gradient ..."
+
+#: src/mainwindow.c:5576
+msgid "/Effe_cts"
+msgstr "/Mga _Epekto"
+
+#: src/mainwindow.c:5578
+msgid "//Transform Colour ..."
+msgstr "//I-transform ang Kulay ..."
+
+#: src/mainwindow.c:5580
+msgid "//Invert"
+msgstr "//Baligtarin"
+
+#: src/mainwindow.c:5582
+msgid "//Greyscale"
+msgstr "//Grayscale"
+
+#: src/mainwindow.c:5584
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Grayscale (may gamma correction)"
+
+#: src/mainwindow.c:5586
+msgid "//Normalize"
+msgstr "//I-normalize"
+
+#: src/mainwindow.c:5587 src/mainwindow.c:5658
+msgid "//Threshold ..."
+msgstr "//Threshold ..."
+
+#: src/mainwindow.c:5588
+msgid "//Map ..."
+msgstr "//Mapa ..."
+
+#: src/mainwindow.c:5590
+msgid "//Isometric Transformation"
+msgstr "//Isometric Transformation"
+
+#: src/mainwindow.c:5592
+msgid "///Left Side Down"
+msgstr "///Kaliwang Gilid Pababa"
+
+#: src/mainwindow.c:5593
+msgid "///Right Side Down"
+msgstr "///Kanang Gilid Pababa"
+
+#: src/mainwindow.c:5594
+msgid "///Top Side Right"
+msgstr "///Itaas na Gilid Pakanan"
+
+#: src/mainwindow.c:5595
+msgid "///Bottom Side Right"
+msgstr "///Ibabang Gilid Pakanan"
+
+#: src/mainwindow.c:5598
+msgid "//Edge Detect ..."
+msgstr "//Edge Detect ..."
+
+#: src/mainwindow.c:5600
+msgid "//Difference of Gaussians ..."
+msgstr "//Difference of Gaussians ..."
+
+#: src/mainwindow.c:5602
+msgid "//Sharpen ..."
+msgstr "//Sharpen ..."
+
+#: src/mainwindow.c:5604
+msgid "//Unsharp Mask ..."
+msgstr "//Unsharp Mask ..."
+
+#: src/mainwindow.c:5606
+msgid "//Soften ..."
+msgstr "//Soften ..."
+
+#: src/mainwindow.c:5608
+msgid "//Gaussian Blur ..."
+msgstr "//Gaussian Blur ..."
+
+#: src/mainwindow.c:5610
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Kuwahara-Nagao Blur ..."
+
+#: src/mainwindow.c:5612
+msgid "//Emboss"
+msgstr "//Emboss"
+
+#: src/mainwindow.c:5614
+msgid "//Dilate"
+msgstr "//Dilate"
+
+#: src/mainwindow.c:5616
+msgid "//Erode"
+msgstr "//Erode"
+
+#: src/mainwindow.c:5619
+msgid "///Solid Noise ..."
+msgstr "///Solid Noise ..."
+
+#: src/mainwindow.c:5620
+msgid "///Bacteria ..."
+msgstr "///Bacteria ..."
+
+#: src/mainwindow.c:5623
+msgid "/Cha_nnels"
+msgstr "/Mga _Channel"
+
+#: src/mainwindow.c:5625
+msgid "//New ..."
+msgstr "//Bago ..."
+
+#: src/mainwindow.c:5628
+msgid "//Delete ..."
+msgstr "//Burahin ..."
+
+#: src/mainwindow.c:5632
+msgid "//Edit Image"
+msgstr "//I-edit ang Imahe"
+
+#: src/mainwindow.c:5635
+msgid "//Edit Alpha"
+msgstr "//I-edit ang Alpha"
+
+#: src/mainwindow.c:5638
+msgid "//Edit Selection"
+msgstr "//I-edit ang Seleksyon"
+
+#: src/mainwindow.c:5641
+msgid "//Edit Mask"
+msgstr "//I-edit ang Maskara"
+
+#: src/mainwindow.c:5645
+msgid "//Hide Image"
+msgstr "//Itago ang Imahe"
+
+#: src/mainwindow.c:5648
+msgid "//Disable Alpha"
+msgstr "//I-disable ang Alpha"
+
+#: src/mainwindow.c:5651
+msgid "//Disable Selection"
+msgstr "//I-disable ang Seleksyon"
+
+#: src/mainwindow.c:5654
+msgid "//Disable Mask"
+msgstr "//I-disable ang Maskara"
+
+#: src/mainwindow.c:5657
+msgid "//Couple RGBA Operations"
+msgstr "//Pagsamahin ang mga RGBA Operation"
+
+#: src/mainwindow.c:5659
+msgid "//Unassociate Alpha"
+msgstr "//I-unassociate ang Alpha"
+
+#: src/mainwindow.c:5663
+msgid "//View Alpha as an Overlay"
+msgstr "//Tingnan ang Alpha bilang Overlay"
+
+#: src/mainwindow.c:5664
+msgid "//Configure Overlays ..."
+msgstr "//I-configure ang mga Overlay ..."
+
+#: src/mainwindow.c:5666
+msgid "/_Layers"
+msgstr "/Mga _Layer"
+
+#: src/mainwindow.c:5668
+msgid "//New Layer"
+msgstr "//Bagong Layer"
+
+#: src/mainwindow.c:5672
+msgid "//Save Composite Image ..."
+msgstr "//I-save ang Composite na Imahe ..."
+
+#: src/mainwindow.c:5673
+msgid "//Composite to New Layer"
+msgstr "//I-composite sa Bagong Layer"
+
+#: src/mainwindow.c:5674
+msgid "//Remove All Layers"
+msgstr "//Alisin ang Lahat ng Layer"
+
+#: src/mainwindow.c:5676
+msgid "//Configure Animation ..."
+msgstr "//I-configure ang Animation ..."
+
+#: src/mainwindow.c:5677
+msgid "//Preview Animation ..."
+msgstr "//I-preview ang Animation ..."
+
+#: src/mainwindow.c:5678
+msgid "//Set Key Frame ..."
+msgstr "//Magtakda ng Key Frame ..."
+
+#: src/mainwindow.c:5679
+msgid "//Remove All Key Frames ..."
+msgstr "//Alisin ang Lahat ng Key Frame ..."
+
+#: src/mainwindow.c:5681
+msgid "/More..."
+msgstr "/Higit pa..."
+
+#: src/mainwindow.c:5683
+msgid "/_Help"
+msgstr "/_Tulong"
+
+#: src/mainwindow.c:5684
+msgid "//Documentation"
+msgstr "//Dokumentasyon"
+
+#: src/mainwindow.c:5686
+msgid "//About"
+msgstr "//Tungkol"
+
+#: src/mainwindow.c:5689
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Mga Keyboard Shortcut ..."
+
+#: src/mainwindow.c:5690
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//I-rebind ang mga Shortcut Keycode"
+
+#: src/memory.c:2800
+msgid "Quantize Pass 1"
+msgstr "Quantize Pass 1"
+
+#: src/memory.c:2854
+msgid "Quantize Pass 2"
+msgstr "Quantize Pass 2"
+
+#: src/memory.c:3073 src/memory.c:3458
+msgid "Converting to Indexed Palette"
+msgstr "Kino-convert sa Indexed Palette"
+
+#: src/memory.c:5135 src/otherwindow.c:540
+msgid "Bacteria Effect"
+msgstr "Epektong Mala-Bakterya"
+
+#: src/memory.c:5170
+msgid "Rotating"
+msgstr "Iniikot"
+
+#: src/memory.c:5511
+msgid "Free Rotation"
+msgstr "Libreng Pag-iikot"
+
+#: src/memory.c:6096
+msgid "Scaling Image"
+msgstr "Sine-scale ang Imahe"
+
+#: src/memory.c:7560
+msgid "Counting Unique RGB Pixels"
+msgstr "Binibilang ang mga Natatanging RGB Pixel"
+
+#: src/memory.c:7608
+msgid "Applying Effect"
+msgstr "Ginagawa ang Effect"
+
+#: src/memory.c:8792
+msgid "Kuwahara-Nagao Filter"
+msgstr "Kuwahara-Nagao Filter"
+
+#: src/memory.c:10456 src/otherwindow.c:2665
+msgid "Skew"
+msgstr "Skew"
+
+#: src/memory.c:10630
+msgid "Segmentation Pass 1"
+msgstr "Segmentation Pass 1"
+
+#: src/memory.c:10757
+msgid "Segmentation Pass 2"
+msgstr "Segmentation Pass 2"
+
+#: src/memory.c:11019 src/otherwindow.c:3156
+msgid "Solid Noise"
+msgstr "Solid Noise"
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "Maghintay lang po ..."
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "ITIGIL"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr "Naka-disable"
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "Screen"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr "Window"
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr "Input"
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr "Device:"
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr "Mode:"
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr "Mga axis"
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr ""
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr ""
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr "Pressure:"
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr "X tilt:"
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr "Y tilt:"
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr "Wheel:"
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr "wala"
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "24 bit na RGB"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3179
+msgid "Greyscale"
+msgstr "Greyscale"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "Indexed Palette"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "Mula sa Klipbord"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "Dumukot ng Iskrinshat"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "Bagong Imahe"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3164
+msgid "Colours"
+msgstr "Mga Kulay"
+
+#: src/otherwindow.c:409
+msgid "Pattern Chooser"
+msgstr "Pattern Chooser"
+
+#: src/otherwindow.c:497
+msgid "Set Palette Size"
+msgstr "Itakda ang Laki ng Palette"
+
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:870
+#: src/otherwindow.c:2538 src/otherwindow.c:2776 src/otherwindow.c:2939
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "I-apply"
+
+#: src/otherwindow.c:573
+msgid "Luminance"
+msgstr "Pagka-liwanag"
+
+#: src/otherwindow.c:573 src/otherwindow.c:814
+msgid "Brightness"
+msgstr "Pagka-liwanag"
+
+#: src/otherwindow.c:574
+msgid "Distance to A"
+msgstr "Layo patungo sa A"
+
+#: src/otherwindow.c:575
+msgid "Projection to A->B"
+msgstr "Projection sa A->B"
+
+#: src/otherwindow.c:576
+msgid "Frequency"
+msgstr "Frequency"
+
+#: src/otherwindow.c:580
+msgid "Sort Palette Colours"
+msgstr "I-sort ang mga Kulay ng Palette"
+
+#: src/otherwindow.c:582
+msgid "Start Index"
+msgstr "Simulan ang Indes"
+
+#: src/otherwindow.c:583
+msgid "End Index"
+msgstr "Tapusin ang Index"
+
+#: src/otherwindow.c:589
+msgid "Reverse Order"
+msgstr "Baligtarin ang Pagkakasunod-sunod"
+
+#: src/otherwindow.c:805
+msgid "Bitwise"
+msgstr "Bitwise"
+
+#: src/otherwindow.c:805
+msgid "Truncated"
+msgstr "Truncated"
+
+#: src/otherwindow.c:805
+msgid "Rounded"
+msgstr "Rounded"
+
+#: src/otherwindow.c:809 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "I-transform ang Kulay"
+
+#: src/otherwindow.c:812
+msgid "Gamma"
+msgstr "Gama"
+
+#: src/otherwindow.c:816
+msgid "Contrast"
+msgstr "Contrast"
+
+#: src/otherwindow.c:822 src/otherwindow.c:1674
+msgid "Posterize"
+msgstr "Posterize"
+
+#: src/otherwindow.c:831
+msgid "Show Detail"
+msgstr "Ipakita ang Detalye"
+
+#: src/otherwindow.c:836
+msgid "Posterize type"
+msgstr "Uri ng posterize"
+
+#: src/otherwindow.c:857
+msgid "Auto-Preview"
+msgstr "Auto-Preview"
+
+#: src/otherwindow.c:869
+msgid "Reset"
+msgstr "Ibalik sa Dati"
+
+#: src/otherwindow.c:931
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Kapareho na ng kasalukuyan ang bagong geometry - walang gagawin."
+
+#: src/otherwindow.c:980
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Hindi makapaglaan ng memorya ang operating system para sa operasyong ito."
+
+#: src/otherwindow.c:982
+msgid "You have not allocated enough memory in the Preferences window for this operation."
+msgstr "Hindi ka naglaan ng sapat na memorya sa window ng Mga Kagustuhan para sa operasyong ito."
+
+#: src/otherwindow.c:993 src/otherwindow.c:2495
+msgid "Mirror"
+msgstr "Salamin"
+
+#: src/otherwindow.c:993 src/otherwindow.c:994
+msgid "Tile"
+msgstr "Tile"
+
+#: src/otherwindow.c:993
+msgid "Void"
+msgstr "Void"
+
+#: src/otherwindow.c:994 src/shifter.c:283
+msgid "Clear"
+msgstr "Burahin"
+
+#: src/otherwindow.c:994
+msgid "Mirror tile"
+msgstr "Mirror tile"
+
+#: src/otherwindow.c:996
+msgid "Nearest Neighbour"
+msgstr "Pinakamalapit na Kapitbahay"
+
+#: src/otherwindow.c:997
+msgid "Bilinear / Area Mapping"
+msgstr "Bilinear / Area Mapping"
+
+#: src/otherwindow.c:998
+msgid "Bicubic"
+msgstr "Bicubic"
+
+#: src/otherwindow.c:999
+msgid "Bicubic edged"
+msgstr "Bicubic edged"
+
+#: src/otherwindow.c:1000
+msgid "Bicubic better"
+msgstr "Bicubic better"
+
+#: src/otherwindow.c:1001
+msgid "Bicubic sharper"
+msgstr "Bicubic sharper"
+
+#: src/otherwindow.c:1002
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+#: src/otherwindow.c:1008
+msgid "Scale Canvas"
+msgstr "I-scale ang Canvas"
+
+#: src/otherwindow.c:1009
+msgid "Resize Canvas"
+msgstr "Ibahin ang Size ng Kanbas"
+
+#: src/otherwindow.c:1012
+msgid "Original      "
+msgstr "Orihinal      "
+
+#: src/otherwindow.c:1013
+msgid "New"
+msgstr "Panibago"
+
+#: src/otherwindow.c:1014
+msgid "Width     "
+msgstr "Lapad     "
+
+#: src/otherwindow.c:1018
+msgid "Height    "
+msgstr "Taas    "
+
+#: src/otherwindow.c:1023 src/otherwindow.c:2514 src/otherwindow.c:2672
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr "Offset"
+
+#: src/otherwindow.c:1026 src/otherwindow.c:1615 src/viewer.c:1209
+msgid "Centre"
+msgstr "Gitna"
+
+#: src/otherwindow.c:1033 src/otherwindow.c:1052
+msgid "Fix Aspect Ratio"
+msgstr "Ayusin ang Aspect Ratio"
+
+#: src/otherwindow.c:1039 src/otherwindow.c:2070 src/toolbar.c:312
+msgid "Settings"
+msgstr "Mga Kaayusan"
+
+#: src/otherwindow.c:1046
+msgid "Sharper image reduction"
+msgstr "Mas matalas na pagpapaliit ng imahe"
+
+#: src/otherwindow.c:1047
+msgid "Boundary extension"
+msgstr "Boundary extension"
+
+#: src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "HSV"
+msgstr "HSV"
+
+#: src/otherwindow.c:1614
+msgid "Highlight"
+msgstr "Highlight"
+
+#: src/otherwindow.c:1615
+msgid "Limit"
+msgstr "Hangganan"
+
+#: src/otherwindow.c:1616
+msgid "Sphere"
+msgstr "Bola"
+
+#: src/otherwindow.c:1616 src/otherwindow.c:2670
+msgid "Angle"
+msgstr "Anggulo"
+
+#: src/otherwindow.c:1616
+msgid "Cube"
+msgstr "Cube"
+
+#: src/otherwindow.c:1617
+msgid "Opaque"
+msgstr "Opaque"
+
+#: src/otherwindow.c:1617
+msgid "Border"
+msgstr "Gilid"
+
+#: src/otherwindow.c:1618
+msgid "Transparent"
+msgstr "Transparent"
+
+#: src/otherwindow.c:1618
+msgid "Tile "
+msgstr "Tile "
+
+#: src/otherwindow.c:1618
+msgid "Segment"
+msgstr "Segment"
+
+#: src/otherwindow.c:1656
+msgid "Scale"
+msgstr "Baguhin ang Laki"
+
+#: src/otherwindow.c:1657 src/otherwindow.c:3059
+msgid "From"
+msgstr "Mula sa"
+
+#: src/otherwindow.c:1659 src/otherwindow.c:3061
+msgid "To"
+msgstr "Hanggang"
+
+#: src/otherwindow.c:1699
+msgid "Range"
+msgstr "Saklaw"
+
+#: src/otherwindow.c:1702
+msgid "Inverse"
+msgstr "Baligtad"
+
+#: src/otherwindow.c:1710
+msgid "Smart grid"
+msgstr "Matalinong grid"
+
+#: src/otherwindow.c:1712
+msgid "Tile grid"
+msgstr "Tile grid"
+
+#: src/otherwindow.c:1714
+msgid "Minimum grid zoom"
+msgstr "Pinakamababang zoom ng grid"
+
+#: src/otherwindow.c:1717
+msgid "Tile width"
+msgstr "Lapad ng Tile"
+
+#: src/otherwindow.c:1720
+msgid "Tile height"
+msgstr "Taas ng Tile"
+
+#: src/otherwindow.c:1744
+msgid "Palette Editor"
+msgstr "Editor ng Palette"
+
+#: src/otherwindow.c:1763
+msgid "Configure Overlays"
+msgstr "I-configure ang mga Overlay"
+
+#: src/otherwindow.c:1782
+msgid "Colour Editor"
+msgstr "Editor ng Kulay"
+
+#: src/otherwindow.c:1818 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "Colour-Selective Mode"
+
+#: src/otherwindow.c:1843
+msgid "Configure Grid"
+msgstr "I-configure ang Grid"
+
+#: src/otherwindow.c:2045
+msgid "Exact Conversion"
+msgstr "Saktong Konbersyon"
+
+#: src/otherwindow.c:2045
+msgid "Use Current Palette"
+msgstr "Gamitin ang Kasalukuyang Palette"
+
+#: src/otherwindow.c:2046
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN Quantize (mabagal, mas mahusay na kalidad)"
+
+#: src/otherwindow.c:2047
+msgid "Wu Quantize (fast)"
+msgstr "Wu Quantize (mabilis)"
+
+#: src/otherwindow.c:2048
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Max-Min Quantize (pinakamahusay para sa maliliit na palette at dithering)"
+
+#: src/otherwindow.c:2049 src/otherwindow.c:2495 src/otherwindow.c:2756
+#: src/png.c:2794 src/prefs.c:377
+msgid "None"
+msgstr "Wala"
+
+#: src/otherwindow.c:2049
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+#: src/otherwindow.c:2049
+msgid "Stucki"
+msgstr "Stucki"
+
+#: src/otherwindow.c:2052
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (madalian)"
+
+#: src/otherwindow.c:2052
+msgid "Dithered (effect)"
+msgstr "Dithered (effect)"
+
+#: src/otherwindow.c:2053
+msgid "Scattered (effect)"
+msgstr "Pakalat (effect)"
+
+#: src/otherwindow.c:2054
+msgid "Gamut"
+msgstr "Gamut"
+
+#: src/otherwindow.c:2054
+msgid "Weakly"
+msgstr "Mahina"
+
+#: src/otherwindow.c:2054
+msgid "Strongly"
+msgstr "Malakas"
+
+#: src/otherwindow.c:2055
+msgid "Off"
+msgstr "Off"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Sum"
+msgstr "Separate/Sum"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Split"
+msgstr "Separate/Split"
+
+#: src/otherwindow.c:2056
+msgid "Length/Sum"
+msgstr "Length/Sum"
+
+#: src/otherwindow.c:2056
+msgid "Length/Split"
+msgstr "Length/Split"
+
+#: src/otherwindow.c:2057
+msgid "Largest (Linf)"
+msgstr "Pinakamalaki (Linf)"
+
+#: src/otherwindow.c:2057
+msgid "Sum (L1)"
+msgstr "Kabuuan (L1)"
+
+#: src/otherwindow.c:2057
+msgid "Euclidean (L2)"
+msgstr "Euclidean (L2)"
+
+#: src/otherwindow.c:2061
+msgid "Create Quantized"
+msgstr "Lumikha ng Quantized"
+
+#: src/otherwindow.c:2062
+msgid "Convert To Indexed"
+msgstr "I-convert sa Indexed"
+
+#: src/otherwindow.c:2065
+msgid "Indexed Colours To Use"
+msgstr "Mga Indexed na Kulay na Gagamitin"
+
+#: src/otherwindow.c:2078
+msgid "Truncate palette"
+msgstr "Putulin ang paleyt"
+
+#: src/otherwindow.c:2079
+msgid "Diameter based weighting"
+msgstr "Weighting batay sa diameter"
+
+#: src/otherwindow.c:2084
+msgid "Dither"
+msgstr "Dither"
+
+#: src/otherwindow.c:2087 src/otherwindow.c:2584 src/otherwindow.c:2928
+msgid "Colour space"
+msgstr "Colour space"
+
+#: src/otherwindow.c:2088 src/otherwindow.c:2929
+msgid "Difference measure"
+msgstr "Panukat ng pagkakaiba"
+
+#: src/otherwindow.c:2089
+msgid "Reduce colour bleed"
+msgstr "Bawasan ang colour bleed"
+
+#: src/otherwindow.c:2090
+msgid "Serpentine scan"
+msgstr "Serpentine scan"
+
+#: src/otherwindow.c:2092
+msgid "Error propagation, %"
+msgstr "Error propagation, %"
+
+#: src/otherwindow.c:2093
+msgid "Selective error propagation"
+msgstr "Selective error propagation"
+
+#: src/otherwindow.c:2097
+msgid "Full error precision"
+msgstr "Buong error precision"
+
+#: src/otherwindow.c:2302
+msgid "Backward HSV"
+msgstr "Backward HSV"
+
+#: src/otherwindow.c:2303 src/otherwindow.c:2326
+msgid "Constant"
+msgstr "Pare-pareho"
+
+#: src/otherwindow.c:2307
+msgid "Edit Gradient"
+msgstr "I-edit ang Gradient"
+
+#: src/otherwindow.c:2329
+msgid "Points:"
+msgstr "Mga Punto:"
+
+#: src/otherwindow.c:2493
+msgid "Linear"
+msgstr "Linear"
+
+#: src/otherwindow.c:2493 src/otherwindow.c:2703
+msgid "Bilinear"
+msgstr "Bilinear"
+
+#: src/otherwindow.c:2493
+msgid "Radial"
+msgstr "Radial"
+
+#: src/otherwindow.c:2494
+msgid "Square"
+msgstr "Parisukat"
+
+#: src/otherwindow.c:2494
+msgid "Angular"
+msgstr "Angular"
+
+#: src/otherwindow.c:2494
+msgid "Conical"
+msgstr "Conical"
+
+#: src/otherwindow.c:2495
+msgid "Level "
+msgstr "Level "
+
+#: src/otherwindow.c:2495
+msgid "Repeat"
+msgstr "Ulitin"
+
+#: src/otherwindow.c:2496
+msgid "A to B"
+msgstr "Mula A hanggang B"
+
+#: src/otherwindow.c:2496
+msgid "A to B (RGB)"
+msgstr "Mula A hanggang B (RGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (sRGB)"
+msgstr "A hanggang B (sRGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (HSV)"
+msgstr "Mula A hanggang B (HSV)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (backward HSV)"
+msgstr "Mula A hanggang B (pabaligtad na HSV)"
+
+#: src/otherwindow.c:2498
+msgid "A only"
+msgstr "A lang"
+
+#: src/otherwindow.c:2498 src/otherwindow.c:2500
+msgid "Custom"
+msgstr "Custom"
+
+#: src/otherwindow.c:2499
+msgid "Current to 0"
+msgstr "Kasalukuyan sa 0"
+
+#: src/otherwindow.c:2499
+msgid "Current only"
+msgstr "Kasalukuyan lang"
+
+#: src/otherwindow.c:2504
+msgid "Configure Gradient"
+msgstr "I-configure ang Gradient"
+
+#: src/otherwindow.c:2507 src/png.c:1001
+msgid "Channel"
+msgstr "Channel"
+
+#: src/otherwindow.c:2512
+msgid "Length"
+msgstr "Haba"
+
+#: src/otherwindow.c:2513
+msgid "Repeat length"
+msgstr "Ulitin ang haba"
+
+#: src/otherwindow.c:2515
+msgid "Gradient type"
+msgstr "Uri ng gradient"
+
+#: src/otherwindow.c:2516
+msgid "Extension type"
+msgstr "Uri ng extension"
+
+#: src/otherwindow.c:2517
+msgid "Distance type"
+msgstr "Uri ng distansya"
+
+#: src/otherwindow.c:2518
+msgid "Preview opacity"
+msgstr "Preview opacity"
+
+#: src/otherwindow.c:2527 src/otherwindow.c:2533 src/toolbar.c:309
+msgid "Reverse"
+msgstr "Baligtarin"
+
+#: src/otherwindow.c:2528 src/otherwindow.c:2534
+msgid "Edit Custom"
+msgstr "I-edit ang Custom"
+
+#: src/otherwindow.c:2592
+msgid "Pick Gradient"
+msgstr "Pumili ng Gradient"
+
+#: src/otherwindow.c:2668
+msgid "Horizontal "
+msgstr "Pahalang "
+
+#: src/otherwindow.c:2674
+msgid "At distance"
+msgstr "Sa layo"
+
+#: src/otherwindow.c:2675
+msgid "Vertical"
+msgstr "Patindig"
+
+#: src/otherwindow.c:2756
+msgid "Unchanged"
+msgstr "Hindi nagbago"
+
+#: src/otherwindow.c:2761
+msgid "Tracing Image"
+msgstr "Tracing Image"
+
+#: src/otherwindow.c:2763 src/toolbar.c:315
+msgid "Source"
+msgstr "Pinanggalingan"
+
+#: src/otherwindow.c:2768
+msgid "Origin"
+msgstr "Pinagmulan"
+
+#: src/otherwindow.c:2771
+msgid "Relative scale"
+msgstr "Relative scale"
+
+#: src/otherwindow.c:2774
+msgid "Display"
+msgstr "Display"
+
+#: src/otherwindow.c:2926
+msgid "Segment Image"
+msgstr "I-segment ang Imahe"
+
+#: src/otherwindow.c:2931 src/toolbar.c:304
+msgid "Threshold"
+msgstr "Threshold"
+
+#: src/otherwindow.c:2933
+msgid "Level"
+msgstr "Level"
+
+#: src/otherwindow.c:2934
+msgid "Minimum size"
+msgstr "Pinakamababang laki"
+
+#: src/otherwindow.c:3053
+msgid "Max"
+msgstr "Max"
+
+#: src/otherwindow.c:3053
+msgid "Min"
+msgstr "Min"
+
+#: src/otherwindow.c:3057
+msgid "Threshold Image"
+msgstr "I-threshold ang Imahe"
+
+#: src/otherwindow.c:3158
+msgid "Seed"
+msgstr "Seed"
+
+#: src/otherwindow.c:3160
+msgid "X span"
+msgstr "X span"
+
+#: src/otherwindow.c:3161
+msgid "Y span"
+msgstr "Y span"
+
+#: src/otherwindow.c:3162
+msgid "Octaves"
+msgstr "Octaves"
+
+#: src/png.c:620
+#, c-format
+msgid "Saving %s image"
+msgstr "Sinasave na ang imaheng %s"
+
+#: src/png.c:620
+#, c-format
+msgid "Loading %s image"
+msgstr "Kinakarga na ang imaheng %s"
+
+#: src/png.c:998
+msgid "Layer"
+msgstr "Leyer"
+
+#: src/png.c:3577
+msgid "Lossless"
+msgstr "Lossless"
+
+#: src/png.c:3577
+msgid "Default"
+msgstr "Default"
+
+#: src/png.c:3577
+msgid "Picture"
+msgstr "Larawan"
+
+#: src/png.c:3577
+msgid "Photo"
+msgstr "Litrato"
+
+#: src/png.c:3578
+msgid "Drawing"
+msgstr "Guhit"
+
+#: src/png.c:3578
+msgid "Icon"
+msgstr "Icon"
+
+#: src/png.c:8370
+msgid "Applying colour profile"
+msgstr "Inilalapat ang colour profile"
+
+#: src/png.c:8792
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d sa %d na frame ang hindi na-save bilang %s - na-save bilang PNG sa halip"
+
+#: src/png.c:8809
+msgid "Explode frames"
+msgstr "Hatiin ang mga frame"
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "Default na Wika ng System"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "Intsik (Simple)"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "Intsik (Taiwanese)"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "Czech"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "Dutch"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "Ingles (UK)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "Pranses"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "Galisyiano"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "Aleman"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr "Hungarian"
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "Italian"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "Hapones"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr "Kabyle"
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "Polish"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "Portuges"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "Portuges (Pam-Brazil)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "Ruso"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "Islovak"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "Kastila"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "Swedish"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr "Tagalog"
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "Turko"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "Kasalukuyang Device"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "Presyur"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "Mga kagustuhan"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr "Max na thread (0 para sa auto-detect)"
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr "Min na kpixel bawat render thread"
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "Pinakamataas na memorya para sa undo (MB)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "Pinakamataas na undo level"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr "Karaniwang undo space ng layer (%)"
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr "Bayer master pattern"
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "Gumamit ng gamma correction bilang default"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr "Gumamit ng gamma correction kapag nagpipinta"
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr "Magkahiwalay na pattern para sa A at B"
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr "I-optimize ang alpha chequer"
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "I-disable ang mga transparency ng view window"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr "I-enable ang mga overlay kada layer"
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "Wika/Lenguahe"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Pumili ng gustong lenguahe\n"
+"\n"
+"Dapat i-restart mo ang mtPaint\n"
+"para gumana ito"
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "Interpeys"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "Greyscale na bakdrop"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "Mga pixel ng selection nudge"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "Pinakamataas na Laki ng Pan Window"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "Ipakita ang klipbord habang nagdidikit"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "Mouse cursor = Tool"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "Kumpirmahin ang Paglabas"
+
+#: src/prefs.c:207
+msgid "Q key quits AndyPop"
+msgstr "Ang Q key ay lumalabas sa AndyPop"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr "Ini-scroll ng mga arrow key ang canvas"
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "Ang pagpalit ng tool ay nagko-commit ng paste"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "I-center ang mga dialog ng setting ng tool"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "Ang bagong imahe ay nagtatakda ng zoom sa 100%"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr "Mag-zoom sa posisyon ng cursor"
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Mouse Scroll Wheel = Zoom"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "Gumamit ng menu icons"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "Mga Files"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr "XBM X na hotspot"
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr "XBM Y na hotspot"
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "Mga Files na Kasalukuyang Ginamit"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr "Limitasyon ng katahimikan ng progress bar"
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Basahin ang 16-bit na TGA bilang 5:6:5 BGR"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "Isulat ang mga TGA sa pagkakasunod-sunod ng hanay mula ibaba pataas"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr "Undoable na pag-load ng imahe"
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr "Compression (RGB)"
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr "Compression (indexed)"
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr "Compression (monochrome)"
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr "I-enable ang predictor"
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr "Compression mode"
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr "Channel para sa Mask Plane"
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr "Huwag pansinin ang Transparent na Kulay"
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr "PackBits Compression"
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Isulat ang Indexed bilang Planar Bitmap (PBM)"
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "Mga Path"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "Mga Clipboard File"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "Pumili ng Clipboard File"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "Browser Program sa HTML"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "Pumili ng Browser Program"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "Lokasyon ng Handbook index"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "Pumili ng Handbook Index File"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "Default na Palette"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "Pumili ng Default na Palette"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "Default na mga Pattern"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "Pumili ng Default na Pattern File"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr "Default na CSS"
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr "Pumili ng Default na CSS File"
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr "Default na Theme"
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr "Pumili ng Default na Theme File"
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "Istatus Bar"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "Geometry ng Kanbas"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "Cursor X,Y"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr "Pixel [I] {RGB}"
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "Selection Geometry"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "Undo / Redo"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "Tabletas"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "Device Settings"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "I-configure ang Device"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "Tool Variable"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "Daloy"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "Test Area"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "Paktor"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr "Built-in ang key na ito"
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr "I-remap"
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr "Mga Keyboard Shortcut"
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "Mga Preym"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "Palette Shifter"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "Simulan"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "Wakas"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "Ayusin ang Palette"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "I-configure ang mga File Action"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "Command"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Error %i ang iniulat nang subukang patakbuhin ang %s"
+
+#: src/spawn.c:979
+msgid "I am unable to find the documentation.  Either you need to download the mtPaint Handbook from the web site and install it, or you need to set the correct location in the Preferences window."
+msgstr "Hindi ko mahanap ang dokumentasyon. Kailangan mong i-download ang mtPaint Handbook mula sa website at i-install ito, o itakda ang tamang lokasyon sa window ng Mga Kagustuhan."
+
+#: src/spawn.c:1018
+msgid "There was a problem running the HTML browser.  You need to set the correct program name in the Preferences window."
+msgstr "May problema sa pagpapatakbo ng HTML browser. Kailangan mong itakda ang tamang pangalan ng programa sa window ng Mga Kagustuhan."
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "Hindi tumutugon ang helper thread. I-save ang iyong gawa at lumabas sa programa."
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "RGB Cube"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "Ayon sa image channel"
+
+#: src/toolbar.c:149
+msgid "Progressive tolerance"
+msgstr "Progresibong tolerance"
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "Mga setting ng fill"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr "Igalang ang opacity mode"
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "Mga setting ng smudge"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr "Aligned"
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr "Mga setting ng clone"
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr "Ayon sa selection channel"
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr "Mga setting ng lasso"
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr "Espasyo ng brush"
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr "Normal"
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "Kulay"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr "Mas Saturated"
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "Multiply"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "Hatiin"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "Dodge"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "Sungin"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "Malakas na Ilaw"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "Mahinang Ilaw"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "Pagkakaiba"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "Padilimin"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "Lighten"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "Grain Extract"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "Grain Merge"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "Blend mode"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "Continuous Mode"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "Opacity Mode"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "Tint Mode"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "Tint +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "Blend Mode"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "I-disable ang Lahat ng Maskara"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "Gradient Mode"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "Toolbar ng mga Setting"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "Putulin"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "Kopyahin"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "Idikit"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "Ibalik"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "Gawin muli"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "Pan Window"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr "Iba pa..."
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "I-pinta"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "Balasahin"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr "Flood Fill"
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "Deretsong linya"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "Punasan"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "Gayahin"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "Bumuo ng Seleksyon"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "Polygon na Seleksyon"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "Ilagay ang Gradient"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "Seleksyong Lasso"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "Ellipse na Outliine"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "Ellipse na may Laman"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "Selekyiong Outline"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "Punan ang Seleksyon"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "Baligtarin ang Seleksyon ng Patayo"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "Baligtarin ang Seleksyon ng Palihis"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "Iikot ang Seleksyon ng Pa-clockwise"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Iikot ang Seleksyon ng Pa-counterclockwise"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "Magtingin-tingin"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr "Bagong key ..."
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "Walang tugmang widget para sa '%s'"
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "Hindi akma sa widget na '%s' ang halaga ng '%s'"
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "Tungkol dito"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr "Walang napiling font"
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr "Kaliwa"
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr "Kanan"
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "Kalidad ng Pag-save ng AVIF (100=Mataas)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "Bilis ng AVIF (0=Mabagal/Pinakamahusay)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "Kalidad ng Pag-save ng JPEG XL (100=Mataas)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "Pagsisikap ng JPEG XL (1=Mabilis, 9=Pinakamahusay)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "Awtomatikong Pag-ayos (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "Burahin ang mga Layer"
+
+msgid "Composite to New Layer"
+msgstr "I-composite sa Bagong Layer"
+
+msgid "Save Composite Image ..."
+msgstr "I-save ang Composite na Imahe ..."
+
+msgid "Remove All Layers"
+msgstr "Alisin ang Lahat ng Layer"
+
+msgid "Please save the image to a file first"
+msgstr "Mangyaring i-save muna ang imahe sa isang file"
+
+msgid ""
+"CMYK profile paths are not configured.\n"
+"Set them in Preferences, under the \"Paths\" tab."
+msgstr ""
+"Hindi naka-configure ang mga path ng CMYK profile.\n"
+"Itakda ang mga ito sa Mga Kagustuhan, sa tab na \"Mga Path\"."
+
+msgid "CMYK export failed: %s"
+msgstr "Nabigo ang pag-export ng CMYK: %s"
+
+msgid "unknown error"
+msgstr "hindi kilalang error"
+
+msgid "Exported to: %s"
+msgstr "Na-export sa: %s"
+
+msgid "Success"
+msgstr "Matagumpay"
+
+msgid "//Export CMYK"
+msgstr "//I-export ang CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///Perceptual ..."
+
+msgid "///Relative ..."
+msgstr "///Relative ..."
+
+msgid "///Grayscale ..."
+msgstr "///Grayscale ..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//Ipakita ang Toolbar ng mga Mode"
+
+msgid "//Show Effects Bar"
+msgstr "//Ipakita ang Bar ng mga Epekto"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//Ipakita ang mga Button ng Flip/Rotate"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//Ipakita ang mga Button ng Channel (RGB/Alpha)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//Ipakita ang mga Button ng Channel (Seleksyon/Maskara)"
+
+msgid "//Show Settings && Layers"
+msgstr "//Ipakita ang Mga Setting && mga Layer"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//Awtomatikong Pag-ayos (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "Mga Setting && mga Layer"
+
+msgid "Show tile grid"
+msgstr "Ipakita ang tile grid"
+
+msgid "Max (L∞)"
+msgstr "Max (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "Eucl. (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "Seleksyon lang (nananatiling RGB ang imahe)"
+
+msgid "Gradient shape"
+msgstr "Hugis ng gradient"
+
+msgid "Gradient fill"
+msgstr "Punan ng gradient"
+
+msgid "Gradient length"
+msgstr "Haba ng gradient"
+
+msgid "Fixed position"
+msgstr "Nakapirming posisyon"
+
+msgid "Gradient colours"
+msgstr "Mga kulay ng gradient"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "Patag na sona ng gradient"
+
+msgid "Gradient band width"
+msgstr "Lapad ng banda ng gradient"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "Haba ng gradient (degree para sa mga hugis na angular)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "Lapad ng bandang inuulit, kapag inuulit o sinasalamin ang pagpuno"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "Haba ng payak na kulay A bago magsimula ang gradient"
+
+msgid "Opacity start"
+msgstr "Simula ng opacity"
+
+msgid "Opacity end"
+msgstr "Dulo ng opacity"
+
+msgid "Adapt"
+msgstr "Iakma"
+
+msgid "Latvian"
+msgstr "Latvian"
+
+msgid "Save Quality (100=High)"
+msgstr "Kalidad ng Pag-save (100=Mataas)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "Bilis ng Encoder (0=Mabagal/Pinakamahusay, 10=Mabilis)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "Pagsisikap ng Encoder (1=Mabilis, 9=Mabagal/Pinakamahusay)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "Pag-export ng CMYK: Pinagmulang ICC Profile"
+
+msgid "Select Source ICC Profile"
+msgstr "Pumili ng Pinagmulang ICC Profile"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "Pag-export ng CMYK: CMYK ICC Profile"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "Pumili ng Destinasyong CMYK ICC Profile"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "Pag-export ng CMYK: Grayscale ICC Profile"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "Pumili ng Destinasyong Grayscale ICC Profile"
+
+msgid "View: %d%%"
+msgstr "Tanaw: %d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "Halaga ng Channel"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "Gradient Mode: gumagamit ng gradient ang mga tool sa pagpinta at pagpuno (right-click: mga setting)"
+
+msgid "Edit Image"
+msgstr "I-edit ang Imahe"
+
+msgid "Hide Image"
+msgstr "Itago ang Imahe"
+
+msgid "Edit Alpha"
+msgstr "I-edit ang Alpha"
+
+msgid "Disable Alpha"
+msgstr "I-disable ang Alpha"
+
+msgid "Edit Selection"
+msgstr "I-edit ang Seleksyon"
+
+msgid "Disable Selection"
+msgstr "I-disable ang Seleksyon"
+
+msgid "Edit Mask"
+msgstr "I-edit ang Maskara"
+
+msgid "Disable Mask"
+msgstr "I-disable ang Maskara"
+
+msgid "Layer opacity"
+msgstr "Opacity ng layer"
+
+msgid "Tool size"
+msgstr "Laki ng tool"
+
+msgid "Tool flow"
+msgstr "Daloy ng tool"
+
+msgid "Tool opacity"
+msgstr "Opacity ng tool"
+
+msgid "Alpha channel transparency"
+msgstr "Transparency ng alpha channel"
+
+msgid "Selection channel transparency"
+msgstr "Transparency ng selection channel"
+
+msgid "Protection channel transparency"
+msgstr "Transparency ng protection channel"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "Nalikha na ang mga frame sa kasaysayan ng Undo (hindi ipinapakita sa screen). Para i-save ang mga ito bilang mga image file, gamitin ang File -> I-export ang mga Undo Image ..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "Ilagay o kanselahin muna ang idinikit na bahagi"
+
+msgid "//Polygon from Channel"
+msgstr "//Polygon mula sa Channel"
+
+msgid "///Selection"
+msgstr "///Seleksyon"
+
+msgid "///Alpha"
+msgstr "///Alpha"
+
+msgid "///Mask"
+msgstr "///Maskara"
+
+msgid "There is no %s channel"
+msgstr "Walang %s na channel"
+
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "Walang sapat na laking bahagi ang %s na channel para makabuo ng polygon"
+
+msgid "The %s channel is empty"
+msgstr "Walang laman ang %s na channel"
+
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "Ang pinakamalaking bahagi lang ng %s na channel ang na-convert: hindi pinansin ang iba pang bahagi"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "Grayscale (may gamma correction)"
+
+msgid "Unsharp Mask ..."
+msgstr "Unsharp Mask ..."
+
+msgid "Gaussian Blur ..."
+msgstr "Gaussian Blur ..."
+
+msgid "Dilate"
+msgstr "Dilate"
+
+msgid "Erode"
+msgstr "Erode"
+
+msgid "//Save Current Image"
+msgstr "//I-save ang Kasalukuyang Imahe"
+
+msgid "//Save Current Image As ..."
+msgstr "//I-save ang Kasalukuyang Imahe Bilang ..."
+
+msgid "//Save Current Composition"
+msgstr "//I-save ang Kasalukuyang Komposisyon"
+
+msgid "//Save Current Composition As ..."
+msgstr "//I-save ang Kasalukuyang Komposisyon Bilang ..."
+
+msgid "Save Current Image"
+msgstr "I-save ang Kasalukuyang Imahe"
+
+msgid "Save Composition"
+msgstr "I-save ang Komposisyon"
+
+msgid "Square brush"
+msgstr "Parisukat na brush"
+
+msgid "Round brush"
+msgstr "Bilog na brush"
+
+msgid "Spray brush"
+msgstr "Spray brush"
+
+msgid "Diagonal lines brush"
+msgstr "Brush na may pahilis na guhit"
+
+msgid "Arrow head size"
+msgstr "Laki ng ulo ng palaso"
+
+msgid "Tolerance"
+msgstr "Tolerance"
+
+msgid "//Show Tile Grid"
+msgstr "//Ipakita ang Tile Grid"
+
+msgid "Backward diagonal lines brush"
+msgstr "Brush na may pabaliktad na pahilis na guhit"
+
+msgid "Horizontal lines brush"
+msgstr "Brush na may pahalang na guhit"
+
+msgid "Vertical lines brush"
+msgstr "Brush na may patayong guhit"
+
+msgid "Right-click for other directions"
+msgstr "Right-click para sa ibang direksyon"
+
+msgid "Pattern A"
+msgstr "Pattern A"
+
+msgid "Pattern B"
+msgstr "Pattern B"
+
+msgid "//Animation Editor ..."
+msgstr "//Animation Editor ..."
+
+msgid "Animation"
+msgstr "Animation"
+
+msgid "Frame %i / %i  -  %i ms"
+msgstr "Frame %i / %i  -  %i ms"
+
+msgid "%i frames, %.2f s"
+msgstr "%i frame, %.2f s"
+
+msgid "Delay (ms)"
+msgstr "Delay (ms)"
+
+msgid "Include background"
+msgstr "Isama ang background"
+
+msgid "Loop"
+msgstr "Ulitin"
+
+msgid "All delays (ms)"
+msgstr "Lahat ng delay (ms)"
+
+msgid "Export animated WebP ..."
+msgstr "I-export ang animated WebP ..."
+
+msgid "Export animated WebP"
+msgstr "I-export ang animated WebP"
+
+msgid "Play / Pause"
+msgstr "Play / Pause"
+
+msgid "Previous frame"
+msgstr "Naunang frame"
+
+msgid "Next frame"
+msgstr "Susunod na frame"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "Kailangan ng hindi bababa sa 2 layer para makabuo ng animation"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "Walang suporta sa animated WebP ang build na ito (nawawala ang libwebpmux)"
+
+msgid "Exporting frame %i / %i"
+msgstr "Ine-export ang frame %i / %i"
+
+msgid "Animation saved"
+msgstr "Na-save ang animation"
+
+msgid "Export ..."
+msgstr "I-export ..."
+
+msgid "Export animation"
+msgstr "I-export ang animation"
+
+msgid "Unable to save file"
+msgstr "Hindi ma-save ang file"
+
+msgid "Transition after frame %i:"
+msgstr "Transition pagkatapos ng frame %i:"
+
+msgid "Cross-fade"
+msgstr "Cross-fade"
+
+msgid "Move"
+msgstr "Ilipat"
+
+msgid "Move + fade"
+msgstr "Ilipat + fade"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "Fade: nawawala ang frame na ito habang lumilitaw ang susunod. Ilipat: pumupunta ang frame na ito sa posisyon at opacity ng susunod"
+
+msgid "Number of in-between images"
+msgstr "Bilang ng mga in-between na imahe"
+
+msgid "images"
+msgstr "mga imahe"
+
+msgid "Apply to all"
+msgstr "Ilapat sa lahat"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "Frame %i / %i (+%i/%i)  -  %i ms"
+
+msgid "One layer per image"
+msgstr "Isang layer bawat imahe"
+
+msgid "Layers stay"
+msgstr "Nananatili ang mga layer"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "Isang layer bawat imahe: bawat layer ay isang imahe ng animation. Nananatili ang mga layer: dumarating ang mga layer nang isa-isa o sabay-sabay, at nananatili sa kanilang puwesto"
+
+msgid "Image %i / %i  -  %i ms"
+msgstr "Imahe %i / %i  -  %i ms"
+
+msgid "Layer %i:"
+msgstr "Layer %i:"
+
+msgid "Starts at image"
+msgstr "Nagsisimula sa imahe"
+
+msgid "Image where this layer starts to move"
+msgstr "Imaheng kung saan nagsisimulang gumalaw ang layer na ito"
+
+msgid "No. of images"
+msgstr "Bilang ng mga imahe"
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "Bilang ng mga imaheng tumatagal ang galaw; 0 = lumilitaw nang sabay-sabay"
+
+msgid "Comes from"
+msgstr "Galing sa"
+
+msgid "From the left, outside the picture"
+msgstr "Mula sa kaliwa, labas ng larawan"
+
+msgid "From the right, outside the picture"
+msgstr "Mula sa kanan, labas ng larawan"
+
+msgid "From the top, outside the picture"
+msgstr "Mula sa itaas, labas ng larawan"
+
+msgid "From the bottom, outside the picture"
+msgstr "Mula sa ibaba, labas ng larawan"
+
+msgid "Start position"
+msgstr "Panimulang posisyon"
+
+msgid "Opacity %"
+msgstr "Opacity %"
+
+msgid "Opacity at the start"
+msgstr "Opacity sa simula"
+
+msgid "No movement"
+msgstr "Walang galaw"
+
+msgid "Total images"
+msgstr "Kabuuang mga imahe"
+
+msgid "Length of the animation"
+msgstr "Haba ng animation"
+
+msgid "Delay of each image (ms)"
+msgstr "Delay ng bawat imahe (ms)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "Opacity sa simula; ang kapareho ng sariling opacity ng layer ay nangangahulugang walang fade"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "Alisin ang panimulang posisyon; nananatili ang setting ng opacity"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "Opacity sa pagdating: ang sariling opacity ng layer, na makikita rin sa window ng mga layer"
+
+msgid "Arrival"
+msgstr "Pagdating"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "Tagal ng bawat imahe, sa millisecond"
+
+msgid "Enters from"
+msgstr "Pumapasok mula sa"
+
+msgid "Opacity at the start of the movement"
+msgstr "Opacity sa simula ng galaw"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "Posisyon sa pagdating: ang sariling posisyon ng layer, na makikita rin sa window ng mga layer"
+
+msgid "Play this layer"
+msgstr "I-play ang layer na ito"
+
+msgid "Play this frame"
+msgstr "I-play ang frame na ito"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "I-play lang ang galaw ng napiling layer, sa mga imaheng nakatalaga rito"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "I-play lang ang napiling frame at ang transition nito, sa sarili nitong tagal"
+
+msgid "Selected layer only"
+msgstr "Napiling layer lang"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "Preview lang: itago ang ibang layer (nalalapat pa rin ang opsyon ng background). Hindi apektado ang mga export"
+
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "Imahe %i / %i  -  %i ms  -  kabuuang %.2f s"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "Frame %i / %i (+%i/%i)  -  %i ms  -  %i imahe, %.2f s"
+
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "Frame %i / %i  -  %i ms  -  %i imahe, %.2f s"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "ON: i-play lang ang galaw ng napiling layer, sa mga imaheng nakatalaga rito (inuulit kung may check ang Ulitin). OFF: ihinto"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "ON: i-play lang ang napiling frame at ang transition nito, sa sarili nitong tagal (inuulit kung may check ang Ulitin). OFF: ihinto"
+
+msgid "Animation (%i x %i px)"
+msgstr "Animation (%i x %i px)"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "Layer %i  -  imahe %i: X %i, Y %i, opacity %i %%"
+
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "Layer %i%s  -  imahe %i: wala pa roon"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "simulan ang simulation, ang kulay kahel na frame ay ang animation"
+
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i x %i px"
+
+msgid "Point %i"
+msgstr "Punto %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "Pansamantalang punto: dumadaan dito ang layer sa ibinigay na imahe"
+
+msgid "Image where the layer is on this point"
+msgstr "Imaheng kung saan nasa puntong ito ang layer"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "Alisin ang panimulang posisyon at ang mga pansamantalang punto, i-center ang layer sa layer 0 at ibalik ang opacity at zoom sa 100"
+
+msgid "Quality"
+msgstr "Kalidad"
+
+msgid "Colours (4 to 256)"
+msgstr "Mga kulay (4 hanggang 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "Mga kulay (0 = lahat, kung hindi ay 4 hanggang 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "Perpektong imahe, mas mabigat na file. Walang check: mas maliit na file, may kaunting pagkawala"
+
+msgid "Fewer colours give a smaller file"
+msgstr "Mas kaunting kulay, mas maliit na file"
+
+msgid "Dithering"
+msgstr "Dithering"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "Pinapakinis ang mga gradient gamit ang nakapirming pattern; bahagyang mas mabigat ang file"
+
+msgid "Zoom %"
+msgstr "Zoom %"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "Layer %i  -  imahe %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "Zoom sa simula ng galaw, sa paligid ng gitna ng layer (100 = orihinal na laki)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "Zoom sa pagdating, sa paligid ng gitna ng layer; pagkatapos ay nananatili ang laking ito (100 = orihinal na laki)"
+
+msgid "Start position (centre of the layer)"
+msgstr "Panimulang posisyon (gitna ng layer)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "Posisyon sa pagdating (gitna ng layer): ito ang sariling posisyon ng layer, ang window ng mga layer ay nagpapakita ng kaliwang itaas na sulok nito"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "Preview lang: itago ang ibang layer maliban sa background. Hindi apektado ang mga export"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "Layer 0  -  ang background ng animation: walang ia-animate rito"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "Ang frame 1 ay ang layer 0, ang sanggunian ng animation: walang itatakda rito"
+
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "Frame %i  -  posisyon, opacity at zoom ng layer nito"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "Posisyon (gitna ng layer); ang window ng mga layer ay nagpapakita ng kaliwang itaas na sulok nito"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "Opacity ng layer, na makikita rin sa window ng mga layer"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "Zoom sa paligid ng gitna ng layer (100 = orihinal na laki)"
+
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Imahe %i / %i  -  %i ms (%.1f fps)  -  kabuuang %.2f s"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "Layer %i%s  -  imahe %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+
+msgid "Colours (0 = all)"
+msgstr "Mga kulay (0 = lahat)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "Algorithm ng palette. Wu: mabilis. PNN: mabagal, mas mahusay ang kalidad. Max-Min: pinakamahusay para sa maliliit na palette at dithering"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//Animation Editor: Nananatili ang mga Layer ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//Animation Editor: Isang Layer Bawat Imahe ..."
+
+msgid "Play from the start"
+msgstr "I-play mula sa simula"
+
+msgid "Fixed background"
+msgstr "Nakapirming background"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "Nananatili ang layer 0 sa ilalim ng bawat imahe, sa buong animation. Magsisimula na ang animation sa layer 1"
+
+msgid "Centre the layer on layer 0"
+msgstr "I-center ang layer sa layer 0"
+
+msgid "Initial"
+msgstr "Paunang"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "Ibalik ang layer sa kinaroroonan nito nang unang buksan ang editor"
+
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "Frame %i  -  transition na imahe %i / %i (mga halaga ng imaheng ito)"
+
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Layer %i / %i (+%i/%i, %i %%)  -  imahe %i / %i  -  %i ms (%.1f fps)  -  kabuuang %.2f s"
+
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Layer %i / %i  -  imahe %i / %i  -  %i ms (%.1f fps)  -  kabuuang %.2f s"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "Ibalik ang bawat layer sa panimulang halaga (naka-center, opacity 100, zoom 100, walang transition)?"
+
+msgid "Reset all"
+msgstr "I-reset lahat"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "Ibinabalik ang bawat layer sa panimulang halaga: naka-center, opacity 100, zoom 100, walang transition"
+
+msgid "Give this delay to every frame"
+msgstr "Ibigay ang delay na ito sa bawat frame"
+
+msgid "Transition"
+msgstr "Transition"
+
+msgid "after frame %i:"
+msgstr "pagkatapos ng frame %i:"
+
+msgid "Save animation"
+msgstr "I-save ang animation"
+
+msgid "Higher quality gives a heavier file"
+msgstr "Mas mataas na kalidad, mas mabigat na file"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "Hindi inuulit ng video ang sarili nito: inuulit ang animation nang ganito karaming beses"
+
+msgid "White background"
+msgstr "Puting background"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0: buong kulay. Kung hindi, isang palette na ibinabahagi ng lahat ng imahe (graphic na itsura; hindi gumagaan ang file)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "Hinahalo ang mga kulay ng palette para gayahin ang iba, kapalit ng nakikitang pattern at video na halos tatlong beses na mas mabigat"
+
+msgid "Free"
+msgstr "Malaya"
+
+msgid "Google Ads GIF"
+msgstr "GIF para sa Google Ads"
+
+msgid "IAB 15 s max"
+msgstr "IAB hanggang 15 s"
+
+msgid "Smooth (25 fps)"
+msgstr "Maayos (25 imahe/s)"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "Delay at haba ng animation para sa karaniwang format ng ad. Nagbababala ang linya ng impormasyon kapag mas mahaba ang animation kaysa sa pinapayagan ng format"
+
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  higit sa %i s ng format"
+
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "Na-save ang animation  -  %i KB: lampas sa 150 KB na karaniwang hinihingi para sa mga ad banner"
+
+msgid "Play from the first image / Pause"
+msgstr "I-play mula sa unang frame / Pause"
+
+msgid "Ordered (stable)"
+msgstr "Ordered (matatag)"
+
+msgid "Print effect (stable)"
+msgstr "Emboss (matatag)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg (maaaring kumurap)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki (maaaring kumurap)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "Ginagaya ng dithering ang mga nawawalang kulay gamit ang mga tuldok. Pinapanatili ng ordered at emboss ang nakapirming pattern. Ikinakalat ng Floyd-Steinberg, Stucki, Atkinson, Burkes at Sierra Lite ang error: kung saan nagbabago ang imahe, gumagalaw ang mga tuldok at maaaring kumurap ang animation. Pinabibigat ng dithering ang mga file, hanggang tatlong beses para sa video"
+
+msgid "//Show Animation Buttons"
+msgstr "//Ipakita ang mga Button ng Animation"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "Animation editor: isang layer bawat imahe"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "Animation editor: nananatili ang mga layer"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "Ibalik ang bawat layer sa panimulang halaga (walang galaw, tig-isang imahe, naka-center, opacity 100, zoom 100)?"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "Bumabalik ang bawat layer sa panimulang halaga: walang galaw, tig-isang imahe, naka-center, opacity 100, zoom 100. Bumabalik ang format sa Malaya"
+
+msgid "ms"
+msgstr "ms"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "Parehong landas sa millisecond (mga imahe x delay); iniikot sa buong bilang ng imahe"
+
+msgid "Image delay"
+msgstr "Delay ng imahe"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "Delay ng bawat imahe sa landas na ito, sa millisecond. Kung nagpapatong ang ilang landas, ang pinakamaikling delay ang ginagamit"
+
+msgid "How the durations are calculated"
+msgstr "Paano kinakalkula ang mga haba"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "Ang animation ay serye ng mga imahe. Ang bawat imahe ay nananatili sa screen nang ilang sandali, ang delay nito. Ang kabuuang haba ay ang kabuuan ng mga delay na ito."
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "Ang bawat layer ay isang imahe. Itinatakda mo ang delay ng bawat imahe (ang \"Lahat ng delay\" ay nagbibigay ng parehong delay sa lahat). Kabuuang haba = bilang ng layer x delay. Halimbawa: 7 imahe x 250 ms = 1.75 s."
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "Pumapasok ang mga layer at gumagalaw sa maraming imahe. Itinatakda mo ang kabuuang bilang ng imahe, ang delay ng bawat imahe at, para sa bawat layer, ang panimulang imahe at bilang ng imahe ng landas nito. Kabuuang haba = kabuuang bilang ng imahe x delay. Halimbawa: 120 imahe x 250 ms = 30 s."
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "Maaaring magkaroon ng sariling delay ang isang layer. Kung maraming layer ang sabay na gumagalaw, ang pinakamaikling delay ang kinukuha ng imahe, para manatiling maayos ang pinakamabilis na galaw. Ang mga imaheng walang gumagalaw na layer ay nagpapanatili ng pangkalahatang delay."
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "Ang pagbabago sa kabuuan ay nagdaragdag o nag-aalis lang ng margin pagkatapos ng huling layer: hindi gumagalaw ang mga layer, maliban kung puputulin sila ng bagong kabuuan."
+
+msgid "Ad formats"
+msgstr "Format ng ad"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "Nagtatakda lang ng mga halaga ang format. Isang layer bawat imahe: itinatakda ang delay, at ang bilang ng imahe ay ang bilang ng layer. Nananatili ang mga layer: itinatakda ang delay at ang kabuuan, at ipinamamahagi nang proporsyonal ang mga layer sa haba na ito. Kapag binago mo ang alinman sa mga halagang ito, bumabalik ang format sa Malaya."
+
+msgid "//Animation Help ..."
+msgstr "//Tulong sa Animation ..."
+
+msgid "Help on the Animation window"
+msgstr "Tulong tungkol sa window ng animation"
+
+msgid "Ordered (Bayer)"
+msgstr "Ordered (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson (maaaring kumurap)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes (maaaring kumurap)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite (maaaring kumurap)"
+
+msgid "All visible layers"
+msgstr "Lahat ng nakikitang layer"
+
+msgid "Selected layers"
+msgstr "Mga napiling layer"
+
+msgid "//Undo Batch"
+msgstr "//I-undo ang Batch"
+
+msgid "//Redo Batch"
+msgstr "//I-redo ang Batch"
+
+msgid "Convert To RGB"
+msgstr "I-convert sa RGB"
+
+msgid "Convert to RGB"
+msgstr "I-convert sa RGB"
+
+msgid "Common palette"
+msgstr "Karaniwang palette"
+
+msgid "Individual palette"
+msgstr "Indibidwal na palette"
+
+msgid "Palette of selected layers"
+msgstr "Palette ng mga napiling layer"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "May nilaktawang ilang nakikitang layer: hindi nalalapat ang operasyon sa kanilang uri."
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "Hindi makalikha ng karaniwang palette: masyadong maraming kulay para sa eksaktong conversion."
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "Dapat Normal ang pinagmulan ng blend mode para mapunan ang lahat ng layer."
+
+msgid "Show the image of this row in the viewer"
+msgstr "Ipakita sa viewer ang imahe ng hanay na ito"
+
+msgid "Sound"
+msgstr "Tunog"
+
+msgid "Sound track"
+msgstr "Audio track"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "Tunog na idinaragdag sa video (mp3, ogg, wav, flac, m4a ...); bilang default, ang audio track ng montage, kung mayroon"
+
+msgid "No sound"
+msgstr "Walang tunog"
+
+msgid "Offset (ms)"
+msgstr "Offset (ms)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "Positibo: mas huli magsisimula ang tunog kaysa sa video. Negatibo: nilalaktawan ang simula ng tunog"
+
+msgid "Fade-out (ms)"
+msgstr "Fade out sa dulo (ms)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "Unti-unting humihina ang tunog sa dulo ng video"
+
+msgid "Loop the sound"
+msgstr "Ulitin ang tunog"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "Kung mas maikli ang tunog kaysa sa video, nagsisimula itong muli. Kung hindi, katahimikan ang kasunod; ang mas mahabang tunog ay laging pinuputol"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "Kailangan ang ffmpeg at ffprobe para magbukas ng video"
+
+msgid "Cannot read this video"
+msgstr "Hindi mabasa ang video na ito"
+
+msgid "Open a video"
+msgstr "Magbukas ng video"
+
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i x %i, %.2f imahe/s, %.2f s"
+
+msgid "Start (s)"
+msgstr "Simula (s)"
+
+msgid "End (s)"
+msgstr "Wakas (s)"
+
+msgid "Maximum width (0 = original)"
+msgstr "Pinakamataas na lapad (0 = orihinal)"
+
+msgid "One image out of"
+msgstr "Isang imahe sa bawat"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "Pinakamataas na lapad ng mga imahe. Kapag naabot ang limitasyon ng memorya, binabawasan ang bilang ng imahe"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "Panatilihin ang isang imahe sa bawat ganito karami. Ang pinakamababa ay itinatakda ng limitasyon ng layer at ng memorya"
+
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "Sipi: %.2f s sa %.2f imahe/s = %i imahe. Isang imahe sa bawat %i ang pinananatili: %i layer, delay na %i ms bawat layer"
+
+msgid "The end must be after the start"
+msgstr "Dapat nasa pagkatapos ng simula ang wakas"
+
+msgid "ffmpeg could not extract the images"
+msgstr "Hindi nakuha ng ffmpeg ang mga imahe"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "Kapag may check ang \"Napiling layer lang\", i-drag ang layer dito kapag ang ipinapakitang imahe ay hanay ng talahanayan (simula, mga punto, pagdating)"
+
+msgid "Show the others, faded"
+msgstr "Ipakita ang iba, dimmed"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "Ipinapakita ang ibang layer na dimmed, para makatulong sa paglalagay ng napiling layer. Dito, hindi sila mapipili o mailipat"
+
+msgid "Proportional (sizes and positions)"
+msgstr "Proporsyonal (mga laki at posisyon)"
+
+msgid "Disappears after image"
+msgstr "Naglalaho pagkatapos ng imahe"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "Huling imaheng nakikita ang layer; pagkatapos ay bigla itong naglalaho; 0 = nananatili hanggang sa dulo. Hindi maaaring mauna sa wakas ng galaw nito"
+
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "Layer %i%s  -  imahe %i: naglaho"
+
+msgid "Short 3 s (10 fps)"
+msgstr "Maikli 3 s (10 imahe/s)"
+
+msgid "Light (12 fps)"
+msgstr "Magaan (12 imahe/s)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "Slideshow (1 s bawat imahe)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "Ang bawat layer ay pumapasok at pagkatapos ay nananatili sa screen hanggang sa dulo ng animation. Kapag nakatakda ang \"Naglalaho pagkatapos ng imahe\", makikita ito hanggang sa imaheng iyon at bigla na lang maglalaho; hindi ito maaaring maglaho bago matapos ang galaw nito. Ang 0 ay nangangahulugang nananatili hanggang sa dulo."
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "May zoom ang bawat layer sa simula ng galaw at zoom sa pagdating (porsiyento, sa paligid ng gitna ng layer), at dalawang opsyonal na pansamantalang punto. Magkahiwalay ang zoom ng \"Isang layer bawat imahe\" at ng \"Nananatili ang mga layer\": pinapanatili ng bawat mode ang sarili nitong mga halaga kapag lumilipat."
+
+msgid "Space starts or stops the playback."
+msgstr "Sinisimulan o ihihinto ng space bar ang pag-play."
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "Ang button na + sa tabi ng listahan ay nagse-save ng kasalukuyang delay at haba (ang delay ay sa Isang layer bawat imahe lang) sa pangalang pipiliin mo; lilitaw ang format sa listahan. Ang button na - ay nag-aalis ng napiling custom na format."
+
+msgid "Heavy animations"
+msgstr "Mabibigat na animation"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "Kapag na-decode, ang bawat imahe ay kumukuha ng lapad x taas x 4 na byte ng memorya sa viewer na nagpe-play nito. Ang malaking animation (halimbawa 1500 x 833 pixel sa 125 imahe, humigit-kumulang 600 MB) ay maaaring matagal i-load o makapag-hang ng ilang viewer. Ang pagpapaliit ng imahe (Imahe > I-scale ang Canvas, na may check ang Proporsyonal) ay gagawin itong mas magaan."
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "Panatilihin ang kasalukuyang delay at haba bilang custom na format, na idaragdag sa listahan"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "Alisin ang napiling custom na format (hindi maaaring alisin ang mga built-in)"
+
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "Maaari kang magtago ng hanggang %i custom na format: mag-alis muna ng isa"
+
+msgid "%i images x %i ms"
+msgstr "%i imahe x %i ms"
+
+msgid "%i ms per image"
+msgstr "%i ms bawat imahe"
+
+msgid "Save as format"
+msgstr "I-save bilang format"
+
+msgid "Name of the format"
+msgstr "Pangalan ng format"
+
+msgid "This name is already used by a built-in format"
+msgstr "Ginagamit na ng built-in na format ang pangalang ito"
+
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "Mabigat ang animation na ito: ang %i imahe na %i x %i px ay kumukuha ng humigit-kumulang %i MB kapag na-decode. Babagal o mag-hang ang ilang viewer. Ang pagpapaliit muna ng imahe (Imahe > I-scale ang Canvas, Proporsyonal) ay gagawin itong mas magaan. I-export pa rin?"
+
+msgid "Colour A: click to edit"
+msgstr "Kulay A: i-click para i-edit"
+
+msgid "Colour B: click to edit"
+msgstr "Kulay B: i-click para i-edit"
+
+msgid "Previous layer"
+msgstr "Naunang layer"
+
+msgid "Next layer"
+msgstr "Susunod na layer"
+
+msgid "Exporting the video ..."
+msgstr "Ine-export ang video ..."
+
+msgid "Finishing the video ..."
+msgstr "Tinatapos ang video ..."
+
+msgid "Export cancelled"
+msgstr "Kinansela ang pag-export"
+
+msgid "Colours and patterns common to all layers"
+msgstr "Mga kulay at pattern na karaniwan sa lahat ng layer"
+
+msgid "Do you really want to delete these %i layers ?"
+msgstr "Sigurado ka bang buburahin ang %i layer na ito?"
+
+msgid "Sepia"
+msgstr "Sepia"
+
+msgid "Warm"
+msgstr "Mainit"
+
+msgid "Cold"
+msgstr "Malamig"
+
+msgid "Teal and orange"
+msgstr "Teal at orange"
+
+msgid "Black and white (contrast)"
+msgstr "Itim at puti (contrast)"
+
+msgid "Faded"
+msgstr "Kupas"
+
+msgid "Old film"
+msgstr "Lumang pelikula"
+
+msgid "Pop colours"
+msgstr "Mga kulay pop"
+
+msgid "Look (LUT)"
+msgstr "Look (LUT)"
+
+msgid "Intensity"
+msgstr "Intensity"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "Mga Look (LUT): folder na may mga .cube file"
+
+msgid "Select LUT Folder"
+msgstr "Pumili ng LUT folder"
+
+msgid "Golden hour"
+msgstr "Golden hour"
+
+msgid "Day for night"
+msgstr "Day for night"
+
+msgid "Cross process"
+msgstr "Cross processing"
+
+msgid "Bleach bypass"
+msgstr "Bleach bypass"
+
+msgid "Cyanotype"
+msgstr "Cyanotype"
+
+msgid "Soft black and white"
+msgstr "Malambot na itim at puti"
+
+msgid "Idx"
+msgstr "Idx"
+
+msgid "Indexed"
+msgstr "Indexed"
+
+msgid "%s : %s, %i x %i"
+msgstr "%s : %s, %i x %i"
+
+msgid "Show Selected Layers"
+msgstr "Ipakita ang mga napiling layer"
+
+msgid "Hide Selected Layers"
+msgstr "Itago ang mga napiling layer"
+
+msgid "Show Only Selected Layers"
+msgstr "Ipakita lang ang mga napiling layer"
+
+msgid "Select All Layers"
+msgstr "Piliin ang lahat ng layer"
+
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+msgid "%i MB"
+msgstr "%i MB"
+
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "Memorya: humigit-kumulang %s ng %s (%i layer na %i x %i px)"
+
+msgid "Saving layers"
+msgstr "Sine-save ang mga layer"
+
+msgid "Saving layers: %i / %i"
+msgstr "Sine-save ang mga layer: %i / %i"
+
+msgid "Writing the file"
+msgstr "Isinusulat ang file"
+
+msgid "Opening layers"
+msgstr "Binubuksan ang mga layer"
+
+msgid "Opening layers: %i / %i"
+msgstr "Binubuksan ang mga layer: %i / %i"
+
+msgid "Extracting images"
+msgstr "Kinukuha ang mga imahe"
+
+msgid "Extracting images: %i / %i"
+msgstr "Kinukuha ang mga imahe: %i / %i"
+
+msgid "Rotation °"
+msgstr "Rotation °"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "Layer %i%s  -  imahe %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "Rotation sa simula ng galaw, sa degree na pakanan, sa paligid ng gitna ng layer (360 = isang buong ikot)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "Rotation sa pagdating, sa degree na pakanan, sa paligid ng gitna ng layer; pagkatapos ay pinananatili ng layer ang anggulong ito"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "Alisin ang panimulang posisyon at ang mga pansamantalang punto, i-center ang layer sa layer 0 at ibalik ang opacity at zoom sa 100 at ang rotation sa 0"
+
+msgid "Curves"
+msgstr "Mga Curve"
+
+msgid "Save as LUT"
+msgstr "I-save bilang LUT"
+
+msgid "Save as LUT ..."
+msgstr "I-save bilang LUT ..."
+
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "Sine-save ang mga layer: %i / %i (%i hindi nagbago)"
+
+msgid "Approximate settings"
+msgstr "Magaspang na mga pagsasaayos"
+
+msgid "Affected channels"
+msgstr "Mga apektadong channel"
+
+msgid "Channel off"
+msgstr "Naka-disable ang channel"
+
+msgid "Palette range"
+msgstr "Saklaw ng palette"
+
+msgid "Levels"
+msgstr "Mga Level"
+
+msgid "Output"
+msgstr "Output"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Pick the black point in the image"
+msgstr "Piliin ang itim na punto sa imahe"
+
+msgid "Pick the white point in the image"
+msgstr "Piliin ang puting punto sa imahe"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "Magdagdag ng curve point mula sa isang pixel ng imahe"
+
+msgid "Print proof"
+msgstr "Proof"
+
+msgid "Relative"
+msgstr "Relative"
+
+msgid "Perceptual"
+msgstr "Perceptual"
+
+msgid "Gamut warning"
+msgstr "Babala sa gamut"
+
+msgid "Grayscale"
+msgstr "Grayscale"
+
+msgid "Paint colour"
+msgstr "Kulay ng pintura"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "Kung saan nanggagaling ang kulay. Kulay ng pintura: kulay A (o kulay B gamit ang right button); pinagsasama ito ng mode sa imahe. Layer: ang mga pixel ng layer na iyon sa parehong lugar."
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "Ang kulay ng pintura (o ang mga pixel na kinuha mula sa pinagmulan) ay dumadaan sa mga pagsasaayos ng kulay bago hinahalo. Sa pinagmulang Imahe, ni-re-retouch ng brush ang mga kulay ng pinipintahan nito."
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "Pinapanatili ang mga setting na ito at ina-activate ang blend mode: maaari ka nang magpinta, magpuno ng mga parihaba at ellipse, o gumuhit ng mga linya gamit ito."
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "Ipinapakita ang buong imahe na pininturahan ng kulay A sa blend mode na ito, sa screen lang: hindi binabago ang imahe. Hindi ipinapakita kapag ang pinagmulan ay hindi Normal, at hindi rin para sa Transform Colour."
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "Simulation sa screen lang: ipinapakita kung paano magmumukha ang imahe kapag naimprenta. Hindi binabago ang mismong imahe."
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "Talagang binabago ang mga kulay ng imahe kapag nag-click ka sa I-apply: ang mga kulay na hindi kayang i-reproduce ng printer ay dinadala sa gamut nito. Gamitin ang proof (Babala sa gamut) para suriin ang resulta."
+
+msgid ""
+"The grayscale ICC profile is not configured.\n"
+"Set it in Preferences, under the \"Paths\" tab."
+msgstr ""
+"Hindi nakatakda ang ICC profile para sa grayscale.\n"
+"Itakda ito sa Mga Kagustuhan, sa tab na \"Mga Path\"."
+
+msgid ""
+"The ICC profiles cannot be used.\n"
+"Check them in Preferences, under the \"Paths\" tab."
+msgstr ""
+"Hindi magamit ang mga ICC profile.\n"
+"Suriin ang mga ito sa Mga Kagustuhan, sa tab na \"Mga Path\"."
+
+msgid "Bring into gamut"
+msgstr "Dalhin sa gamut"
+
+msgid "Soft portrait"
+msgstr "Malambot na portrait"
+
+msgid "Vivid landscape"
+msgstr "Matingkad na tanawin"
+
+msgid "Matte"
+msgstr "Matte"
+
+msgid "Forest"
+msgstr "Gubat"
+
+msgid "Seventies"
+msgstr "Dekada sitenta"
+
+msgid "High key"
+msgstr "High key"
+
+msgid "Photo Effects"
+msgstr "Mga epektong pang-larawan"
+
+msgid "Photo Effects ..."
+msgstr "Mga Epektong Pang-larawan ..."
+
+msgid "Vignette"
+msgstr "Vignette"
+
+msgid "Softness"
+msgstr "Lambot"
+
+msgid "Roundness"
+msgstr "Kabilugan"
+
+msgid "Glow"
+msgstr "Glow"
+
+msgid "Strength"
+msgstr "Intensity"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "Artistic Effects"
+msgstr "Mga epektong artistiko"
+
+msgid "Pencil Sketch ..."
+msgstr "Sketch na Lapis ..."
+
+msgid "Watercolour ..."
+msgstr "Watercolor ..."
+
+msgid "Halftone ..."
+msgstr "Halftone ..."
+
+msgid "Duotone ..."
+msgstr "Duotone ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "Chromatic Aberration ..."
+
+msgid "Pencil Sketch"
+msgstr "Sketch na Lapis"
+
+msgid "Watercolour"
+msgstr "Watercolor"
+
+msgid "Halftone"
+msgstr "Halftone"
+
+msgid "Duotone"
+msgstr "Duotone"
+
+msgid "Chromatic Aberration"
+msgstr "Chromatic Aberration"
+
+msgid "Edges"
+msgstr "Mga gilid"
+
+msgid "Paper"
+msgstr "Papel"
+
+msgid "Balance"
+msgstr "Balanse"
+
+msgid "Clear centre"
+msgstr "Maliwanag na gitna"
+
+msgid "Black dots"
+msgstr "Mga itim na tuldok"
+
+msgid "Colour dots"
+msgstr "Mga kulay na tuldok"
+
+msgid "Pixels"
+msgstr "Mga pixel"
+
+msgid "Blue and gold"
+msgstr "Asul at ginto"
+
+msgid "Purple and yellow"
+msgstr "Lila at dilaw"
+
+msgid "Red and cream"
+msgstr "Pula at cream"
+
+msgid "Green and pink"
+msgstr "Berde at rosas"
+
+msgid "Colours A and B"
+msgstr "Mga kulay A at B"
+
+msgid "Ink A, paper B"
+msgstr "Tinta A, papel B"
+
+msgid "Grey pencil"
+msgstr "Gray na lapis"
+
+msgid "Image colours"
+msgstr "Mga kulay ng imahe"
+
+msgid "Outlines in A"
+msgstr "Mga balangkas sa A"
+
+msgid "Horizontal"
+msgstr "Pahalang"
+
+msgid "Oil Painting ..."
+msgstr "Oil ..."
+
+msgid "Pointillism ..."
+msgstr "Pointillism ..."
+
+msgid "Frosted Glass ..."
+msgstr "Frosted Glass ..."
+
+msgid "Comic ..."
+msgstr "Serye ..."
+
+msgid "Oil Painting"
+msgstr "Oil"
+
+msgid "Pointillism"
+msgstr "Pointillism"
+
+msgid "Frosted Glass"
+msgstr "Frosted Glass"
+
+msgid "Comic"
+msgstr "Serye"
+
+msgid "Relief"
+msgstr "Relief"
+
+msgid "Coverage"
+msgstr "Saklaw"
+
+msgid "Variation"
+msgstr "Pagkakaiba-iba"
+
+msgid "Grain"
+msgstr "Grain"
+
+msgid "Outlines"
+msgstr "Mga balangkas"
+
+msgid "Smoothing"
+msgstr "Pagpapakinis"
+
+msgid "White paper"
+msgstr "Puting papel"
+
+msgid "Black paper"
+msgstr "Itim na papel"
+
+msgid "Cream paper"
+msgstr "Cream na papel"
+
+msgid "//Artistic Effects"
+msgstr "//Mga Epektong Artistiko"
+
+msgid "///Pencil Sketch ..."
+msgstr "///Sketch na Lapis ..."
+
+msgid "///Watercolour ..."
+msgstr "///Watercolor ..."
+
+msgid "///Halftone ..."
+msgstr "///Halftone ..."
+
+msgid "///Duotone ..."
+msgstr "///Duotone ..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///Chromatic Aberration ..."
+
+msgid "///Oil Painting ..."
+msgstr "///Oil ..."
+
+msgid "///Pointillism ..."
+msgstr "///Pointillism ..."
+
+msgid "///Frosted Glass ..."
+msgstr "///Frosted Glass ..."
+
+msgid "///Comic ..."
+msgstr "///Serye ..."
+
+msgid "///Poster ..."
+msgstr "///Poster ..."
+
+msgid "Poster"
+msgstr "Poster"
+
+msgid "Tones"
+msgstr "Mga tono"
+
+msgid "Red, cream and blue"
+msgstr "Pula, cream at asul"
+
+msgid "Black, red and cream"
+msgstr "Itim, pula at cream"
+
+msgid "Pop yellow and violet"
+msgstr "Pop na dilaw at violet"
+
+msgid "Green and sand"
+msgstr "Berde at buhangin"
+
+msgid "Shades of blue"
+msgstr "Mga asul na tono"
+
+msgid "Black and white"
+msgstr "Itim at puti"
+
+msgid "///Photo Effects ..."
+msgstr "///Mga Epektong Pang-larawan ..."
+
+msgid ""
+"The CMYK export uses the saved file, and this image has changes that have not been saved.\n"
+"Save the RGB image first?"
+msgstr ""
+"Ginagamit ng pag-export ng CMYK ang naka-save na file, at may mga hindi pa na-save na pagbabago ang imaheng ito.\n"
+"I-save muna ang RGB na imahe?"
+
+msgid "Save and export"
+msgstr "I-save at i-export"
+
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "Limitasyon ng memorya: %i MB. Nag-aangkop ang lapad at bilang ng imahe sa isa't isa."
+
+msgid "Video import memory (MB)"
+msgstr "Memorya para sa pag-import ng video (MB)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "May sariling timing sa animation ang mga layer, na maaari nang magkaroon ng puwang. Gamitin ang reset button sa window ng animation para maibalik ang mga imahe sa pagkakasunod-sunod"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "Ilagay ang animation editor sa sarili nitong window"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "I-dock ang animation editor sa pangunahing window, sa tabi ng imahe"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "Ilipat nang isang hakbang pabalik ang mga napiling imahe. Ctrl + click o Shift + click sa mga thumbnail para pumili ng marami"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "Ilipat nang isang hakbang pasulong ang mga napiling imahe"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "Burahin ang mga napiling imahe, na mga layer: tatanungin ka muna"
+
+msgid "Select Sound File"
+msgstr "Pumili ng audio file"
+
+msgid "Fade-in (ms)"
+msgstr "Fade in (ms)"
+
+msgid "Fade-out"
+msgstr "Fade out sa dulo"
+
+msgid "The sound fades in at the start of the video"
+msgstr "Unti-unting lumalakas ang tunog sa simula ng video"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "Curve: tension sa %, 0 para sa tuwid na linya"
+
+msgid "Smooth outline"
+msgstr "Makinis na balangkas"
+
+msgid "Tension (%)"
+msgstr "Tension (%)"
+
+msgid "Show the curve as outline"
+msgstr "Ipakita ang curve bilang balangkas"
+
+msgid "Curve"
+msgstr "Curve"
+
+msgid "//Show Painting Tools"
+msgstr "//Ipakita ang mga Tool sa Pagpinta"
+
+msgid "Send to the Animation editor"
+msgstr "Ipadala sa animation editor"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "Walang ipapadala: bigyan ang kahit isang hanay ng simula na iba sa wakas nito."
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "Mas mahaba ang cycle kaysa sa tinatanggap ng editor: pinuputol ito sa 2000 imahe."
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "Walang puwang para sa mga imahe ng cycle (mga layer o memorya)."
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "Masyadong mahaba ang cycle para sa mga limitasyon ng layer at memorya: isang posisyon sa ilan ang pinananatili, at mas matagal ang bawat imahe."
+
+msgid "Number of images x duration"
+msgstr "Mga imahe x haba"
+
+msgid "Total duration (ms)"
+msgstr "Kabuuang haba (ms)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "Haba ng buong animation: ang delay ng bawat imahe ay hinahango mula rito. Ang pagbabago sa kabuuang bilang ng imahe ay nagpapamahagi ng mga layer sa bagong haba at pinananatili ang haba na ito"
+
+msgid "Start index"
+msgstr "Panimulang index"
+
+msgid "Finish index"
+msgstr "Pangwakas na index"
+
+msgid "Delay (frames)"
+msgstr "Delay (mga frame)"
+
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "Buong cycle = %i frame  -  MASYADONG MARAMI (max %i): 1 sa bawat %i ang pinananatili"
+
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "Buong cycle = %i frame  -  WALA NANG PUWANG sa editor"
+
+msgid "//Show Selected Layers"
+msgstr "//Ipakita ang mga Napiling Layer"
+
+msgid "//Hide Selected Layers"
+msgstr "//Itago ang mga Napiling Layer"
+
+msgid "//Show Only Selected Layers"
+msgstr "//Ipakita Lang ang mga Napiling Layer"
+
+msgid "Clear rows"
+msgstr "Linisin ang mga hanay"
+
+msgid "Set every row of the table back to zero"
+msgstr "I-zero ang lahat ng hanay ng talahanayan"
+
+msgid "Keep this position"
+msgstr "Panatilihin ang posisyong ito"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "Ang palette na ipinapakita sa posisyon ng slider ay nagiging palette ng imahe (maaaring i-undo)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "Lilikha ng layer para sa bawat posisyon ng cycle mula sa layer na ito, at bubuksan ang animation editor sa ibabaw nila"
+
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "Buong cycle = %i frame (nagtatagpo muli ang mga hanay: %s)"
+
+msgid "Full cycle = %i frames"
+msgstr "Buong cycle = %i frame"
+
+msgid "Frames per row"
+msgstr "Mga frame bawat hanay"
+
+msgid "No cycle yet: fill in a row"
+msgstr "Wala pang cycle: punan ang isang hanay"
+
+msgid "//Open Several Images ..."
+msgstr "//Magbukas ng Maraming Imahe ..."
+
+msgid "Open Several Images"
+msgstr "Magbukas ng maraming imahe"
+
+msgid "%i file(s) could not be opened"
+msgstr "Hindi mabuksan ang %i file"
+
+msgid "Angle (degrees)"
+msgstr "Anggulo (degree)"
+
+msgid "Grid"
+msgstr "Grid"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "Mga transparent na sulok (alpha channel)"
+
+msgid "Horizontal angle"
+msgstr "Pahalang na anggulo"
+
+msgid "Vertical angle"
+msgstr "Patayong anggulo"
+
+msgid "The image is too large for this skew."
+msgstr "Masyadong malaki ang imahe para sa pagkiling na ito."
+
+msgid "Keep proportions"
+msgstr "Panatilihin ang mga proporsyon"
+
+msgid "Fill with colour A"
+msgstr "Punan ng kulay A"
+
+msgid "Tiles"
+msgstr "Tile"
+
+msgid "Mirrored tiles"
+msgstr "Mirrored tile"
+
+msgid "Transparent (alpha channel)"
+msgstr "Transparent (alpha channel)"
+
+msgid "Proportion"
+msgstr "Proporsyon"
+
+msgid "//Rotate ..."
+msgstr "//I-rotate ..."
+
+msgid "Isometric"
+msgstr "Isometric"
+
+msgid "Left side down"
+msgstr "Kaliwang gilid pababa"
+
+msgid "Right side down"
+msgstr "Kanang gilid pababa"
+
+msgid "Top side right"
+msgstr "Itaas na gilid pakanan"
+
+msgid "Bottom side right"
+msgstr "Ibabang gilid pakanan"
+
+msgid "Normalized scale"
+msgstr "Normalized na scale"
+
+msgid "Mode and channels"
+msgstr "Mode at mga channel"
+
+msgid "Transparency"
+msgstr "Transparency"
+
+msgid "Levels and brightness"
+msgstr "Mga level at liwanag"
+
+msgid "Indexed, %d colours"
+msgstr "Indexed, %d kulay"
+
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+
+msgid "mean brightness"
+msgstr "katamtamang liwanag"
+
+msgid "Dimensions"
+msgstr "Mga dimensyon"
+
+msgid "//Black and White Threshold ..."
+msgstr "//Itim at Puting Threshold ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//I-recolour gamit ang Mapa ..."
+
+msgid "Colour of new images"
+msgstr "Kulay ng mga bagong imahe"
+
+msgid "Position of the top-left corner"
+msgstr "Posisyon ng kaliwang itaas na sulok"
+
+msgid "X (centre)"
+msgstr "X (gitna)"
+
+msgid "Y (centre)"
+msgstr "Y (gitna)"
+
+msgid "Layer centre"
+msgstr "Gitna ng layer"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//Ipakita ang mga Button ng Channel (RGB/Alpha/Maskara)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "Lambot ng gilid ng bilog na brush: 0 = matigas na gilid, tulad ng sa pixel art. Magagamit lang sa bilog na brush"
+
+msgid "Brush softness"
+msgstr "Lambot ng brush"
+
+msgid "Pattern size"
+msgstr "Laki ng pattern"
+
+msgid "Pattern starts with the stroke"
+msgstr "Nagsisimula ang pattern sa stroke"
+
+msgid "Pattern offset"
+msgstr "Offset ng pattern"
+
+msgid "Pattern generator..."
+msgstr "Pattern Generator..."
+
+msgid "Pattern generator"
+msgstr "Pattern Generator"
+
+msgid "Ordered dither (Bayer)"
+msgstr "Ordered dithering (Bayer)"
+
+msgid "Halftone dots"
+msgstr "Mga halftone dot"
+
+msgid "Lines"
+msgstr "Mga linya"
+
+msgid "Random noise"
+msgstr "Random na ingay"
+
+msgid "2 pixels"
+msgstr "2 pixel"
+
+msgid "4 pixels"
+msgstr "4 na pixel"
+
+msgid "8 pixels"
+msgstr "8 pixel"
+
+msgid "Diagonal /"
+msgstr "Pahilis /"
+
+msgid "Diagonal \\"
+msgstr "Pahilis \\"
+
+msgid "Family"
+msgstr "Pamilya"
+
+msgid "Density of colour A (%)"
+msgstr "Densidad ng kulay A (%)"
+
+msgid "Structure size"
+msgstr "Laki ng texture"
+
+msgid "Line direction"
+msgstr "Direksyon ng mga linya"
+
+msgid "Dispersion (%)"
+msgstr "Pagkalat (%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "Opacity ng kulay A (%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "Opacity ng kulay B (%)"
+
+msgid "Random opacity variation (%)"
+msgstr "Random na pagkakaiba ng opacity (%)"
+
+msgid "Random draw"
+msgstr "Seed"
+
+msgid "Generate"
+msgstr "Lumikha"
+
+msgid "Pattern offset X"
+msgstr "X offset ng pattern"
+
+msgid "Pattern offset Y"
+msgstr "Y offset ng pattern"
+
+msgid "Choose pattern A..."
+msgstr "Pumili ng pattern A..."
+
+msgid "Choose pattern B..."
+msgstr "Pumili ng pattern B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "Aktibo ang pattern A: i-click para i-disable"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "Hindi aktibo ang pattern A: i-click para i-enable"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "Aktibo ang pattern B: i-click para i-disable"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "Hindi aktibo ang pattern B: i-click para i-enable"
+
+msgid "No pattern (plain colours)"
+msgstr "Walang pattern (solid na kulay)"
+
+msgid "Audio ..."
+msgstr "Tunog ..."
+
+msgid "Audio track"
+msgstr "Audio track"
+
+msgid "No audio"
+msgstr "Walang tunog"
+
+msgid "Open"
+msgstr "Buksan"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "Mga audio file (WAV, MP3, FLAC, OGG)"
+
+msgid "This audio file cannot be played"
+msgstr "Hindi mapatugtog ang audio file na ito"
+
+msgid "Audio track for the preview: none"
+msgstr "Audio track ng preview: wala"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "Audio track na pinapatugtog kasama ng preview (WAV, MP3, FLAC o OGG); laging sinisimulan ito ng preview sa unang frame"
+
+msgid "///Halftone Gradient ..."
+msgstr "///Halftone Gradient ..."
+
+msgid "Halftone Gradient"
+msgstr "Halftone gradient"
+
+msgid "Light to dark, left to right"
+msgstr "Mula maliwanag hanggang madilim, kaliwa pakanan"
+
+msgid "Light to dark, right to left"
+msgstr "Mula maliwanag hanggang madilim, kanan pakaliwa"
+
+msgid "Light to dark, top to bottom"
+msgstr "Mula maliwanag hanggang madilim, itaas pababa"
+
+msgid "Light to dark, bottom to top"
+msgstr "Mula maliwanag hanggang madilim, ibaba pataas"
+
+msgid "Light to dark, diagonal"
+msgstr "Mula maliwanag hanggang madilim, pahilis"
+
+msgid "Dark in the centre"
+msgstr "Madilim sa gitna"
+
+msgid "Light in the centre"
+msgstr "Maliwanag sa gitna"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "Walang check: sinusundan ng gradient ang stroke na pinipinta mo. Ang gitna ng imahe ay para lang sa preview."
+
+msgid "Save pattern"
+msgstr "I-save ang pattern"
+
+msgid "Delete pattern"
+msgstr "Burahin ang pattern"
+
+msgid "The pattern library is full."
+msgstr "Puno na ang aklatan ng mga pattern."
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "Wala nang puwang sa grid ng mga pattern: nase-save ang pattern ngunit hindi ipinapakita."
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "Ang pattern A ay hindi isa sa mga naka-save mong pattern."
+
+msgid "//Pattern Generator ..."
+msgstr "//Pattern Generator ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//Gradient Generator ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "Ctrl + click o Shift + click sa mga thumbnail para pumili ng maraming imahe; i-drag para ilipat; buburahin sila ng Delete key (tatanungin ka muna)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "I-click: pumili ng pattern. Para lumikha ng bago: I-edit > Pattern Generator (F2)"
+
+msgid "Presets"
+msgstr "Mga preset"
+
+msgid "The list of presets is full."
+msgstr "Puno na ang listahan ng mga preset."
+
+msgid "Choose a preset first."
+msgstr "Pumili muna ng preset."
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "Walang check: nakakabit ang pattern sa imahe, kaya nagkakatugma ang mga stroke. May check: nagsisimula muli ang pattern sa simula ng bawat stroke. Makikita lang kapag nagpipinta."
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "Gradient. Left-click: gradient mode on / off. Right-click: mga setting ng gradient"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "Mga kulay, brush at pattern. Sa ibaba (mga pattern): left-click = pattern mode on / off, right-click = pattern generator"
+
+msgid "Open image"
+msgstr "Buksan ang imahe"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "May bukas nang imahe. Ano ang gusto mong gawin sa bago?"
+
+msgid "Add as layer"
+msgstr "Idagdag bilang layer"
+
+msgid "Too many layers"
+msgstr "Masyadong maraming layer"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "Posisyon ng source layer (talagang inililipat, pati sa mga layer); ibinabalik ito ng Kanselahin sa dating puwesto."
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "Opacity ng tool: parehong setting sa toolbar."
+
+msgid "Replace"
+msgstr "Palitan"
+
+msgid "Checkerboard"
+msgstr "Checkerboard"
+
+msgid "Bricks"
+msgstr "Brick"
+
+msgid "Diamonds and squares"
+msgstr "Mga diamond at parisukat"
+
+msgid "Zigzag"
+msgstr "Zigzag"
+
+msgid "Direction"
+msgstr "Direksyon"
+
+msgid "Slope 1:2 /"
+msgstr "Slope 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "Slope 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "Slope 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "Slope 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "Pumili ng pattern..."
+
+msgid "Replace the current image"
+msgstr "Palitan ang kasalukuyang imahe"
+
+msgid "Replace (lose changes)"
+msgstr "Palitan (mawawala ang mga pagbabago)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "HINDI pa na-save ang kasalukuyang imahe: kapag pinalitan, mawawala ang mga pagbabago nito."
+
+msgid "The current image is already saved."
+msgstr "Na-save na ang kasalukuyang imahe."
+
+msgid "Gradient mode"
+msgstr "Gradient mode"
+
+msgid "Pattern mode"
+msgstr "Pattern mode"
+
+msgid "Colour mode"
+msgstr "Colour mode"
+
+msgid "Blend"
+msgstr "Blend"
+
+msgid "Shadow"
+msgstr "Anino"
+
+msgid "Black"
+msgstr "Itim"
+
+msgid "Colour A"
+msgstr "Kulay A"
+
+msgid "Colour B"
+msgstr "Kulay B"
+
+msgid "White"
+msgstr "Puti"
+
+msgid "Blur"
+msgstr "Blur"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "Colour editor: ang kulay A ay ang kulay ng teksto"
+
+msgid "Dark preview"
+msgstr "Madilim na preview"
+
+msgid "Outline"
+msgstr "Balangkas"
+
+msgid "Offset X, Y"
+msgstr "Offset X, Y"
+
+msgid "Blur / Thickness"
+msgstr "Blur / Kapal"
+
+msgid "Stored"
+msgstr "Na-save"
+
+msgid "Bitmap size"
+msgstr "Laki ng bitmap"
+
+msgid "Insert Text"
+msgstr "Magpasok ng teksto"
+
+msgid "Pixmap size"
+msgstr "Laki ng pixmap"
+
+msgid "Bitmap geometry"
+msgstr "Geometry ng bitmap"
+
+msgid "Text colour"
+msgstr "Kulay ng teksto"
+
+msgid "Click to choose a colour"
+msgstr "I-click para pumili ng kulay"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - Pangunahing developer at responsable sa AndyPop mula sa bersyon 4.0."
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - AI na katulong sa programming, katuwang ni V. Copovi sa humigit-kumulang 800 hanggang 1000 magkakasunod na iteration."
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "Layer 0 (background): ang laki nito ang nagtatakda ng laki ng huling komposisyon. Hindi ito maaaring burahin."
+
+msgid "Hide the font \"%s\""
+msgstr "Itago ang font na \"%s\""
+
+msgid "Show hidden fonts (%d)"
+msgstr "Ipakita ang mga nakatagong font (%d)"
+
+#~ msgid "Create GIF frames"
+#~ msgstr "Gumawa ng GIF frames"
+
+#~ msgid "Distance to A+B"
+#~ msgstr "Layo patungo sa A+B"
+
+msgid "Arabic"
+msgstr "Arabe"
+
+msgid "Layered file"
+msgstr "File na may mga layer"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "Ito ay isang %s file na may mga layer."
+
+msgid "Load Flattened Image"
+msgstr "I-load ang pinatag na larawan"
+
+msgid "Add its layers"
+msgstr "Idagdag ang mga layer nito"
+
+msgid "Replace with flattened image"
+msgstr "Palitan ng pinatag na larawan"
+
+msgid "Replace with its layers"
+msgstr "Palitan ng mga layer nito"
+
+msgid "Corner radius"
+msgstr "Radius ng mga sulok"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "Radius ng mga sulok ng parihaba, sa pixel: 0 = parisukat na sulok. Hindi para sa mga ellipse"
+
+msgid "Replace the current layer"
+msgstr "Palitan ang kasalukuyang layer"
+
+msgid "Replace the whole composition"
+msgstr "Palitan ang buong komposisyon"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "Palitan ang buong komposisyon ng pinatag na larawan"
+
+msgid "Replace the whole composition with its layers"
+msgstr "Palitan ang buong komposisyon ng mga layer nito"
+
+msgid "//Distort ..."
+msgstr "//Baluktutin ..."
+
+msgid "Distort"
+msgstr "Baluktutin"
+
+msgid "Perspective"
+msgstr "Perspektiba"
+
+msgid "Arc"
+msgstr "Arko"
+
+msgid "Supersampling"
+msgstr "Supersampling"
+
+msgid "Horizontal perspective (%)"
+msgstr "Pahalang na perspektiba (%)"
+
+msgid "Vertical perspective (%)"
+msgstr "Patayong perspektiba (%)"
+
+msgid "Arc angle (degrees)"
+msgstr "Anggulo ng arko (digri)"
+
+msgid "Arc direction"
+msgstr "Direksyon ng arko"
+
+msgid "The image is too large for this distortion."
+msgstr "Masyadong malaki ang larawan para sa pagbaluktot na ito."
+
+msgid "PDF Resolution (dpi)"
+msgstr "Resolusyon ng PDF (dpi)"
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr "Kalidad ng JPEG sa PDF (0=walang pagkawala)"
+
+msgid "//Export to PDF ..."
+msgstr "//I-export sa PDF ..."
+
+msgid "Export to PDF"
+msgstr "I-export sa PDF"
+
+msgid "PDF type"
+msgstr "Uri ng PDF"
+
+msgid "Screen (RGB)"
+msgstr "Screen (RGB)"
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr "PDF/X-4 (pag-print, mga ICC profile)"
+
+msgid "PDF intent"
+msgstr "Layunin ng PDF"
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr "PDF/X-1a (pag-print, CMYK)"
+
+msgid "%s - output intent: %s"
+msgstr "%s - layunin ng output: %s"
+
+msgid "Intent"
+msgstr "Layunin"
+
+msgid "Resol. (dpi)"
+msgstr "Resol. (dpi)"
+
+msgid "JPEG quality (0=lossless)"
+msgstr "Kalidad ng JPEG (0=walang pagkawala)"
+
+msgid "Pages"
+msgstr "Mga pahina"
+
+msgid "Current image"
+msgstr "Kasalukuyang larawan"
+
+msgid "One page per layer"
+msgstr "Isang pahina bawat layer"
+
+msgid "No visible layer to export."
+msgstr "Walang nakikitang layer na ie-export."
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr "Na-save ang animation  -  %s"
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""

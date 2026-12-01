@@ -1,0 +1,6451 @@
+# kabyle translation for mtpaint
+# Copyright (c) 2020 Rosetta Contributors and Canonical Ltd 2020
+# This file is distributed under the same license as the mtpaint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2020.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2020-11-06 10:11+0000\n"
+"Last-Translator: Yacine Bouklif <yacinebouklif@gmail.com>\n"
+"Language-Team: Kabyle <kab@li.org>\n"
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2021-01-04 08:36+0000\n"
+"X-Generator: Launchpad (build 34b3ffd45c9543b7f7aa5aa313925241e9e7ca3f)\n"
+
+#: src/ani.c:647
+msgid "Animation Preview"
+msgstr "Tamuɣli n usmussu"
+
+#: src/ani.c:650 src/shifter.c:275
+msgid "Play"
+msgstr "Urar"
+
+#: src/ani.c:654
+msgid "Fix"
+msgstr "Seggem"
+
+#: src/ani.c:655 src/ani.c:1005 src/font.c:1624 src/font.c:1643
+#: src/shifter.c:286 src/viewer.c:97
+msgid "Close"
+msgstr "Mdel"
+
+#: src/ani.c:709 src/ani.c:812 src/ani.c:1022 src/ani.c:1028 src/canvas.c:356
+#: src/canvas.c:708 src/canvas.c:989 src/canvas.c:1353 src/canvas.c:1383
+#: src/canvas.c:1470 src/canvas.c:1545 src/canvas.c:1988 src/canvas.c:1994
+#: src/canvas.c:2077 src/canvas.c:2217 src/canvas.c:2240 src/font.c:1352
+#: src/fpick.c:636 src/fpick.c:754 src/layer.c:524 src/layer.c:815
+#: src/layer.c:970 src/mainwindow.c:341 src/mainwindow.c:370
+#: src/mainwindow.c:534 src/mainwindow.c:578 src/mainwindow.c:604
+#: src/mainwindow.c:3797 src/mainwindow.c:4045 src/otherwindow.c:931
+#: src/otherwindow.c:980 src/otherwindow.c:982 src/prefs.c:459 src/spawn.c:924
+#: src/spawn.c:978 src/spawn.c:1017 src/thread.c:360 src/vcode.c:9912
+#: src/viewer.c:1161 src/viewer.c:1179
+msgid "Error"
+msgstr "Tuccḍa"
+
+#: src/ani.c:709
+msgid "Unable to create output directory"
+msgstr "D awezɣi asnulfu n ukaram n tuffɣa"
+
+#: src/ani.c:759
+msgid "Creating Animation Frames"
+msgstr "Asnulfu n yikataren n usmussu"
+
+#: src/ani.c:812
+msgid "Unable to save image"
+msgstr "D awezɣi asekles n tugna"
+
+#: src/ani.c:840 src/canvas.c:1171 src/fpick.c:731 src/layer.c:311
+#: src/layer.c:379 src/layer.c:826 src/layer.c:840 src/mainwindow.c:375
+#: src/mainwindow.c:1026 src/png.c:8794 src/prefs.c:464
+msgid "Warning"
+msgstr "Alɣu"
+
+#: src/ani.c:840
+msgid "Do you really want to clear all of the position and cycle data for all of the layers?"
+msgstr "D tidet tebɣiḍ ad tsefḍeḍ akk isefka n usmusu n tissiyin meṛṛ ?"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "No"
+msgstr "Ala"
+
+#: src/ani.c:841 src/fpick.c:731 src/layer.c:311 src/layer.c:842
+#: src/mainwindow.c:375
+msgid "Yes"
+msgstr "Ih"
+
+#: src/ani.c:954
+msgid "Set Key Frame"
+msgstr "Sbadu uḍḍun n ukatar"
+
+#: src/ani.c:961
+msgid "Configure Animation"
+msgstr "Swel asmussu"
+
+#: src/ani.c:964
+msgid "Output Files"
+msgstr "Ifuyla n tuffɣa"
+
+#: src/ani.c:967
+msgid "Start frame"
+msgstr "Akatar n tazwara"
+
+#: src/ani.c:969
+msgid "End frame"
+msgstr "Akatar n taggara"
+
+#: src/ani.c:971 src/shifter.c:267
+msgid "Delay"
+msgstr "Amenḍar"
+
+#: src/ani.c:973
+msgid "Output path"
+msgstr "Abrid n tuffɣa"
+
+#: src/ani.c:973 src/font.c:1637 src/spawn.c:664
+msgid "Select Directory"
+msgstr "Fren akaram"
+
+#: src/ani.c:976
+msgid "File prefix"
+msgstr "Azwir n yifuyla"
+
+#: src/ani.c:978 src/canvas.c:2096
+msgid "File Format"
+msgstr "Amasal n ufylu"
+
+#: src/ani.c:982
+msgid "Positions"
+msgstr "Idegan"
+
+#: src/ani.c:997
+msgid "Cycling"
+msgstr "Allus"
+
+#: src/ani.c:1006
+msgid "Save"
+msgstr "Sekles"
+
+#: src/ani.c:1007 src/font.c:1577 src/otherwindow.c:868 src/otherwindow.c:1615
+#: src/otherwindow.c:1728 src/otherwindow.c:2938 src/otherwindow.c:3071
+#: src/otherwindow.c:3170
+msgid "Preview"
+msgstr "Tamuɣli"
+
+#: src/ani.c:1008 src/shifter.c:285
+msgid "Create Frames"
+msgstr "Snulfu-d ikataren"
+
+#: src/ani.c:1022
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Isefk ad ilin ma drus snat n tissiyin akken ad d-tesnulfuḍ asmussu"
+
+#: src/ani.c:1028
+msgid "You must save your layers file before creating an animation"
+msgstr "Isefk ad teskelseḍ qbel tissiyin akken ad d-tesnulfuḍ asmussu"
+
+#: src/canvas.c:357
+msgid "The image is too large to transform."
+msgstr "Tugna temqqer aṭas akken ad tettwabedel."
+
+#: src/canvas.c:393 src/canvas.c:430 src/otherwindow.c:1613
+#: src/otherwindow.c:2524 src/otherwindow.c:2583 src/otherwindow.c:3179
+msgid "Gradient"
+msgstr "Afesnaw"
+
+#: src/canvas.c:393 src/otherwindow.c:840 src/otherwindow.c:842
+#: src/otherwindow.c:2074 src/otherwindow.c:3180
+msgid "Palette"
+msgstr "Tapaliḍt"
+
+#: src/canvas.c:393 src/info.c:265 src/otherwindow.c:847 src/otherwindow.c:2757
+#: src/otherwindow.c:3180 src/png.c:781 src/png.c:995
+msgid "Clipboard"
+msgstr "Tacfawit"
+
+#: src/canvas.c:394 src/cpick.c:831 src/toolbar.c:299
+msgid "Value"
+msgstr "Azal"
+
+#: src/canvas.c:394 src/cpick.c:811 src/otherwindow.c:575 src/otherwindow.c:859
+#: src/otherwindow.c:3053 src/toolbar.c:318
+msgid "Red"
+msgstr "Azeggaɣ"
+
+#: src/canvas.c:394 src/cpick.c:815 src/otherwindow.c:575 src/otherwindow.c:860
+#: src/otherwindow.c:3053 src/toolbar.c:319
+msgid "Green"
+msgstr "Azegzaw"
+
+#: src/canvas.c:394 src/cpick.c:819 src/otherwindow.c:575 src/otherwindow.c:861
+#: src/otherwindow.c:3053 src/toolbar.c:320
+msgid "Blue"
+msgstr "Anili"
+
+#: src/canvas.c:399
+msgid "From "
+msgstr "Seg "
+
+#: src/canvas.c:403
+msgid "To "
+msgstr "ɣer "
+
+#: src/canvas.c:410
+msgid "Map"
+msgstr "Takarḍa"
+
+#: src/canvas.c:429
+msgid "MT"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Sobel"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Prewitt"
+msgstr ""
+
+#: src/canvas.c:429
+msgid "Kirsch"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Roberts"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Laplace"
+msgstr ""
+
+#: src/canvas.c:430
+msgid "Morphological"
+msgstr "Morphologique"
+
+#: src/canvas.c:442
+msgid "Edge Detect"
+msgstr "Tifin n yiran"
+
+#: src/canvas.c:464
+msgid "Edge Sharpen"
+msgstr "Asemsed n yiran"
+
+#: src/canvas.c:472
+msgid "Edge Soften"
+msgstr "Silwiɣ iran"
+
+#: src/canvas.c:521
+msgid "Different X/Y"
+msgstr "X/Y yemgaraden"
+
+#: src/canvas.c:522 src/canvas.c:562 src/canvas.c:603 src/canvas.c:637
+#: src/canvas.c:722 src/otherwindow.c:1037 src/otherwindow.c:2685
+msgid "Gamma corrected"
+msgstr "Aseɣti gama"
+
+#: src/canvas.c:530 src/memory.c:8219
+msgid "Gaussian Blur"
+msgstr "Aluɣu n Gauss"
+
+#: src/canvas.c:558
+msgid "Radius"
+msgstr "Aqqar"
+
+#: src/canvas.c:559
+msgid "Amount"
+msgstr "Tasmekta"
+
+#: src/canvas.c:560
+msgid "Threshold "
+msgstr "Amnar: "
+
+#: src/canvas.c:570 src/memory.c:8360
+msgid "Unsharp Mask"
+msgstr "Tagelmust tarmidt"
+
+#: src/canvas.c:599
+msgid "Outer radius"
+msgstr "Aqqar n beṛṛa"
+
+#: src/canvas.c:600
+msgid "Inner radius"
+msgstr "Aqqar n daxel"
+
+#: src/canvas.c:602 src/info.c:280
+msgid "Normalize"
+msgstr "Normaliser"
+
+#: src/canvas.c:611 src/memory.c:8512
+msgid "Difference of Gaussians"
+msgstr "Amgirred n Gauss"
+
+#: src/canvas.c:636
+msgid "Protect details"
+msgstr "Talqayt n umesten"
+
+#: src/canvas.c:645
+msgid "Kuwahara-Nagao Blur"
+msgstr "Aluɣu n Kuwahara-Nagao"
+
+#: src/canvas.c:709
+msgid "The image is too large for this rotation."
+msgstr "Tugna temeqqer aṭas i tuzzya-agi."
+
+#: src/canvas.c:723
+msgid "Smooth"
+msgstr "Silwiɣ"
+
+#: src/canvas.c:732
+msgid "Free Rotate"
+msgstr "Tuzzya tilellit"
+
+#: src/canvas.c:989 src/viewer.c:1161
+msgid "Not enough memory to create clipboard"
+msgstr "Ulac ddeqs n tkatut i wesnulfu n tecfawit"
+
+#: src/canvas.c:1172
+msgid "You have not allocated enough memory in the Preferences window to undo this action."
+msgstr "Ur tefkiḍ ara akka tkatut deg usfaylu n Isemenyifen akken ad tesfesxeḍ tamhilt-agi."
+
+#: src/canvas.c:1353
+msgid "Invalid palette file"
+msgstr "Afaylu n tpaliḍt armeɣtu"
+
+#: src/canvas.c:1383
+msgid "Invalid channel file."
+msgstr "Afaylu n ubadu d armeɣtu."
+
+#: src/canvas.c:1401
+msgid "Raw frames"
+msgstr "Ikataren n wadur"
+
+#: src/canvas.c:1401
+msgid "Composited frames"
+msgstr "Ikataren yettwasdukklen"
+
+#: src/canvas.c:1402
+msgid "Composited frames with nonzero delay"
+msgstr "Ikataren yettwasdukklen s umenḍar ur nelli d zero"
+
+#: src/canvas.c:1406
+msgid "Load Frames"
+msgstr "Sali-d ikataren"
+
+#: src/canvas.c:1409
+msgid "Load into Layers"
+msgstr "Sali-d daxel n tissiyin"
+
+#: src/canvas.c:1415
+msgid "Load First Frame"
+msgstr "Sali-d akatar amezwaru"
+
+#: src/canvas.c:1416
+msgid "Explode Frames"
+msgstr "Fk ikataren"
+
+#: src/canvas.c:1418
+msgid "View Animation"
+msgstr "Tamuɣli n usmussu"
+
+#: src/canvas.c:1434
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Tagi d tugna %s tasmussant."
+
+#: src/canvas.c:1435
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Wa d afaylu %s s waṭas n isebtar."
+
+#: src/canvas.c:1459
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Afaylu meqqr aṭas, isefk ad yili <= largeur=%i hauteur=%i"
+
+#: src/canvas.c:1461
+msgid "Unable to explode frames"
+msgstr "D awezɣi afkak n ikataren"
+
+#: src/canvas.c:1463
+msgid "Unable to load file"
+msgstr "D awezɣi asali n ufaylu"
+
+#: src/canvas.c:1465
+msgid "The file import library had to terminate due to a problem with the file (possibly corrupt image data or a truncated file). I have managed to load some data as the header seemed fine, but I would suggest you save this image to a new file to ensure this does not happen again."
+msgstr "Tamkarḍit n unekcum n ufaylu ilaq ad tḥbes ɣef wacu n ugur deg ufaylu (ahat isefka n tugna yeṭṭfen neɣ afaylu yettwaɣfelen). Ṭṭfeɣ kra n yisefka acku aqerru yella yelha, maca ssumreɣ ad teskelseḍ tugna-agi deg ufaylu amaynut akken ur d-yettales ara wugur-agi."
+
+#: src/canvas.c:1467
+msgid "The animation is too long to load all of it into layers."
+msgstr "Asmussu meqqeṛ aṭas akken ad d-yali akk di tissiyin."
+
+#: src/canvas.c:1469
+msgid "Could not explode all the frames in the animation."
+msgstr "D awezɣi afkak n yikataren meṛṛa n usmussu."
+
+#: src/canvas.c:1481 src/font.c:1556 src/fpick.c:937 src/otherwindow.c:2765
+#: src/prefs.c:321 src/toolbar.c:451
+msgid "Size"
+msgstr "Tiddi"
+
+#: src/canvas.c:1484 src/otherwindow.c:244
+msgid "Width"
+msgstr "Tehri"
+
+#: src/canvas.c:1485 src/otherwindow.c:245
+msgid "Height"
+msgstr "Teɣzi"
+
+#: src/canvas.c:1489 src/channels.c:253 src/channels.c:317 src/fpick.c:666
+#: src/fpick.c:957 src/mainwindow.c:3990 src/otherwindow.c:255
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:867
+#: src/otherwindow.c:1058 src/otherwindow.c:1727 src/otherwindow.c:2101
+#: src/otherwindow.c:2336 src/otherwindow.c:2538 src/otherwindow.c:2691
+#: src/otherwindow.c:2776 src/otherwindow.c:2937 src/otherwindow.c:3070
+#: src/otherwindow.c:3169 src/prefs.c:338 src/prefs.c:464 src/prefs.c:538
+#: src/spawn.c:666 src/viewer.c:1258
+msgid "Cancel"
+msgstr "Sefsex"
+
+#: src/canvas.c:1490 src/channels.c:253 src/channels.c:317 src/fpick.c:956
+#: src/info.c:297 src/mainwindow.c:3992 src/mygtk.c:233 src/mygtk.c:535
+#: src/otherwindow.c:591 src/otherwindow.c:871 src/otherwindow.c:1058
+#: src/otherwindow.c:1729 src/otherwindow.c:2101 src/otherwindow.c:2336
+#: src/otherwindow.c:2538 src/otherwindow.c:2691 src/otherwindow.c:2776
+#: src/otherwindow.c:3072 src/otherwindow.c:3171 src/prefs.c:338
+#: src/prefs.c:538 src/spawn.c:666
+msgid "OK"
+msgstr "Ih"
+
+#: src/canvas.c:1504
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Wa d afaylu %s yezmer ad yettwaskala."
+
+#: src/canvas.c:1545
+msgid "Cannot open file"
+msgstr "Ulamek aldau n ufaylu"
+
+#: src/canvas.c:1546
+msgid "Unsupported file format"
+msgstr "Amasal n ufaylu ur yettwadhel ara"
+
+#: src/canvas.c:1673
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Afaylu %s yella yakan. Tebɣiḍ ad t-tesemselsiḍ ?"
+
+#: src/canvas.c:1674
+msgid "File Found"
+msgstr "Afaylu yettwaf"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "NO"
+msgstr "ALA"
+
+#: src/canvas.c:1674 src/mainwindow.c:1095
+msgid "YES"
+msgstr "IH"
+
+#: src/canvas.c:1988
+msgid "Unable to export undo images"
+msgstr "D awezɣi asifeḍ n tugniwin n usefsex"
+
+#: src/canvas.c:1994
+msgid "Unable to export ASCII file"
+msgstr "Tuccḍa deg usifeḍ n ufaylu ASCII"
+
+#: src/canvas.c:2076 src/layer.c:814 src/mainwindow.c:529
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "D awezɣi asekles n ufaylu: %s"
+
+#: src/canvas.c:2101 src/prefs.c:222
+msgid "Transparency index"
+msgstr "Amatar n tefrawant"
+
+#: src/canvas.c:2103
+msgid "TIFF Compression"
+msgstr "Tussda TIFF"
+
+#: src/canvas.c:2105 src/prefs.c:225
+msgid "JPEG Save Quality (100=High)"
+msgstr "Taɣara n tugna JPEG (100=Afellay)"
+
+#: src/canvas.c:2107
+msgid "ZIP Compression (0=None)"
+msgstr "Tussda ZIP (0=ulac)"
+
+#: src/canvas.c:2108 src/prefs.c:227
+msgid "PNG Compression (0=None)"
+msgstr "Asekkusem PNG (0=Ulac)"
+
+#: src/canvas.c:2111 src/prefs.c:249
+msgid "LZMA2 Compression (0=None)"
+msgstr "Tussda LZMA2 (0=ulac)"
+
+#: src/canvas.c:2113 src/prefs.c:252
+msgid "ZSTD Compression Level"
+msgstr "Aswir n tussda ZSTD"
+
+#: src/canvas.c:2115 src/prefs.c:231
+msgid "TGA RLE Compression"
+msgstr "Asekkussem TGA RLE"
+
+#: src/canvas.c:2117
+msgid "LBM PackBits Compression"
+msgstr "Tussda LBM PackBits"
+
+#: src/canvas.c:2118 src/prefs.c:226
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "Asekkussem JPEG2000 (0= war asṛuḥu)"
+
+#: src/canvas.c:2120
+msgid "WebP Compression"
+msgstr "Tussda WebP"
+
+#: src/canvas.c:2122
+msgid "WebP Save Quality (100=High)"
+msgstr "Taɣara n usekles WebP (100=tameqqrant)"
+
+#: src/canvas.c:2123 src/prefs.c:263
+msgid "V8 Save Quality (100=High)"
+msgstr "Taɣara n usekles V8 (100=tameqqrant)"
+
+#: src/canvas.c:2125 src/prefs.c:264
+msgid "V8L Compression (0=None)"
+msgstr "Tussda V8L (0=ulac)"
+
+#: src/canvas.c:2127
+msgid "Hotspot at X ="
+msgstr "Adig aḥeddan X ="
+
+#: src/canvas.c:2129
+msgid "Y ="
+msgstr "Y ="
+
+#: src/canvas.c:2133
+msgid "Animation delay"
+msgstr "Amenḍar n usmussu"
+
+#: src/canvas.c:2136 src/otherwindow.c:253
+msgid "Undoable"
+msgstr "Yezmer ad yettwasefsex"
+
+#: src/canvas.c:2138 src/prefs.c:236
+msgid "Apply colour profile"
+msgstr "Snes amaɣnu n yini"
+
+#: src/canvas.c:2176 src/toolbar.c:543
+msgid "Load Image File"
+msgstr "Sali-d afaylu n tugna"
+
+#: src/canvas.c:2191 src/toolbar.c:544
+msgid "Save Image File"
+msgstr "Sekles afaylu n tugna"
+
+#: src/canvas.c:2196
+msgid "Load Palette File"
+msgstr "Sali-d afaylu n tpaliḍt"
+
+#: src/canvas.c:2202
+msgid "Save Palette File"
+msgstr "Sekles afaylu n tpaliḍt"
+
+#: src/canvas.c:2207
+msgid "Export Undo Images"
+msgstr "Sifeḍ tugniwin n usefsex"
+
+#: src/canvas.c:2212
+msgid "Export Undo Images (reversed)"
+msgstr "Sifeḍ tugniwin n usefsex (s tuɣalin)"
+
+#: src/canvas.c:2217
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "Isefk ad tesɛuḍ 16 n yinitenn tpaliḍt neɣ drus akken ad tsifḍeḍ taẓuri ASCII."
+
+#: src/canvas.c:2220
+msgid "Export ASCII Art"
+msgstr "Sifeḍ s umasal n tẓuri ASCII"
+
+#: src/canvas.c:2224
+msgid "Save Layer Files"
+msgstr "Sekles ifuyla n tissi"
+
+#: src/canvas.c:2234
+msgid "Choose frames directory"
+msgstr "Fren akaram n yikataren"
+
+#: src/canvas.c:2240
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "Akken ad d-tesnulfuḍ asmussu n GIF isefk ad teskelseḍ ma drus yiwen n ukatar."
+
+#: src/canvas.c:2243
+msgid "Export GIF animation"
+msgstr "Sifeḍ asmussu GIF"
+
+#: src/canvas.c:2247
+msgid "Load Channel"
+msgstr "Sali-d abadu"
+
+#: src/canvas.c:2255
+msgid "Save Channel"
+msgstr "Sekles abadu"
+
+#: src/canvas.c:2260
+msgid "Save Composite Image"
+msgstr "Sekles tugna tuddist"
+
+#: src/channels.c:243
+msgid "Create Channel"
+msgstr "Snulfu-d abadu"
+
+#: src/channels.c:244
+msgid "Channel Type"
+msgstr "Anaw b ubadu"
+
+#: src/channels.c:247
+msgid "Initial Channel State"
+msgstr "Addad n tazwara n ubadu"
+
+#: src/channels.c:251
+msgid "Inverted"
+msgstr "Yetti"
+
+#: src/channels.c:265
+msgid "Cleared"
+msgstr "Yettwasfeḍ"
+
+#: src/channels.c:266
+msgid "Set"
+msgstr "Wennez"
+
+#: src/channels.c:267
+msgid "Set colour A radius B"
+msgstr "Sbadu ini A aqqar B"
+
+#: src/channels.c:268
+msgid "Set blend A to B"
+msgstr "Sbadu amyezdi n A akked B"
+
+#: src/channels.c:269
+msgid "Image Red"
+msgstr "Azeggaɣ"
+
+#: src/channels.c:270
+msgid "Image Green"
+msgstr "Azegzaw"
+
+#: src/channels.c:271
+msgid "Image Blue"
+msgstr "Anili"
+
+#: src/channels.c:273 src/channels.c:313 src/mainwindow.c:67
+#: src/otherwindow.c:1679
+msgid "Alpha"
+msgstr "Alfa"
+
+#: src/channels.c:274 src/channels.c:314 src/mainwindow.c:67
+#: src/otherwindow.c:1683
+msgid "Selection"
+msgstr "Tafrayt"
+
+#: src/channels.c:275 src/channels.c:315 src/mainwindow.c:67
+#: src/otherwindow.c:1687
+msgid "Mask"
+msgstr "Tagelmust"
+
+#: src/channels.c:312
+msgid "Delete Channels"
+msgstr "Kkes ibuda"
+
+#: src/channels.c:367
+msgid "Threshold Channel"
+msgstr "Amnaṛ n ubadu"
+
+#: src/cpick.c:823 src/otherwindow.c:573 src/otherwindow.c:820
+#: src/toolbar.c:299
+msgid "Hue"
+msgstr "Tiɣmi"
+
+#: src/cpick.c:827 src/otherwindow.c:573 src/otherwindow.c:818
+#: src/toolbar.c:299
+msgid "Saturation"
+msgstr "Tawant"
+
+#: src/cpick.c:835
+msgid "Hex"
+msgstr ""
+
+#: src/cpick.c:840 src/layer.c:1109 src/otherwindow.c:2530 src/prefs.c:323
+#: src/toolbar.c:457
+msgid "Opacity"
+msgstr "Tiḍullest"
+
+#: src/font.c:982
+msgid "Creating Font Index"
+msgstr "Asnulfu n umatar n tsefsit"
+
+#: src/font.c:1353
+msgid "You must select at least one directory to search for fonts."
+msgstr "Isefk ad tferneḍ xerṣum yiwen n ukaram anida ara tnadiḍ tisefsa."
+
+#: src/font.c:1529 src/font.c:1624 src/toolbar.c:609 src/viewer.c:1213
+#: src/viewer.c:1258
+msgid "Paste Text"
+msgstr "Senṭeḍ aḍris"
+
+#: src/font.c:1533 src/font.c:1572 src/png.c:3578
+msgid "Text"
+msgstr "Aḍris"
+
+#: src/font.c:1540
+msgid "Font"
+msgstr "Tasefsit"
+
+#: src/font.c:1548
+msgid "Style"
+msgstr "Aɣanib"
+
+#: src/font.c:1566
+msgid "Filename"
+msgstr "Isem n ufaylu"
+
+#: src/font.c:1567
+msgid "Face"
+msgstr "Tasefsit"
+
+#: src/font.c:1587 src/viewer.c:1222
+msgid "Antialias"
+msgstr "Amzay"
+
+#: src/font.c:1590 src/viewer.c:1224
+msgid "Invert"
+msgstr "Tti"
+
+#: src/font.c:1593 src/viewer.c:1226
+msgid "Background colour ="
+msgstr "Ini n ugilal ="
+
+#: src/font.c:1601 src/viewer.c:1233
+msgid "DPI ="
+msgstr ""
+
+#: src/font.c:1610
+msgid "Oblique"
+msgstr "Yekna"
+
+#: src/font.c:1612 src/viewer.c:1244
+msgid "Angle of rotation ="
+msgstr "Tiɣmert n tuzzya ="
+
+#: src/font.c:1617 src/viewer.c:1248
+msgid "Align"
+msgstr "Alignement"
+
+#: src/font.c:1620 src/viewer.c:1253
+msgid "Spacing"
+msgstr "Tallunt"
+
+#: src/font.c:1629
+msgid "Font Directories"
+msgstr "Ikaramen n tsefsa"
+
+#: src/font.c:1634 src/spawn.c:664
+msgid "Directory"
+msgstr "Akaram"
+
+#: src/font.c:1637
+msgid "New Directory"
+msgstr "Akaram amaynut"
+
+#: src/font.c:1644 src/prefs.c:532
+msgid "Add"
+msgstr "Rnu"
+
+#: src/font.c:1645 src/prefs.c:533
+msgid "Remove"
+msgstr "Kkes"
+
+#: src/font.c:1646
+msgid "Create Index"
+msgstr "Snulfu-d amatar"
+
+#: src/font.c:1660 src/viewer.c:1267
+msgid "Enter Text Here"
+msgstr "Aru aḍris dagi"
+
+#: src/fpick.c:635
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Ur yezmir ara ad yaddef ɣer ukaram %s"
+
+#: src/fpick.c:668 src/fpick.c:698
+msgid "Delete"
+msgstr "Kkes"
+
+#: src/fpick.c:669 src/fpick.c:698
+msgid "Rename"
+msgstr "Beddel isem"
+
+#: src/fpick.c:672 src/otherwindow.c:255 src/otherwindow.c:1666
+msgid "Create"
+msgstr "Snulfu-d"
+
+#: src/fpick.c:699
+msgid "Enter the new filename"
+msgstr "Sekcem isem amaynut n ufaylu"
+
+#: src/fpick.c:704
+msgid "Create Directory"
+msgstr "Snulfu-d akaram"
+
+#: src/fpick.c:705
+msgid "Enter the name of the new directory"
+msgstr "Sekcem isem amaynut n ukaram"
+
+#: src/fpick.c:729
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "D tidet tebɣiḍ ad tekkseḍ \"%s\" ?"
+
+#: src/fpick.c:735
+msgid "Unable to delete"
+msgstr "D awezɣi tukksa"
+
+#: src/fpick.c:741
+msgid "Unable to rename"
+msgstr "D awezɣi abeddel n yisem"
+
+#: src/fpick.c:750
+msgid "Unable to create directory"
+msgstr "D awezɣi asnulfu n ukaram"
+
+#: src/fpick.c:924
+msgid "Up"
+msgstr "Uksawen"
+
+#: src/fpick.c:925
+msgid "Home"
+msgstr "Asebter agejdan"
+
+#: src/fpick.c:926
+msgid "Create New Directory"
+msgstr "Snulfu-d akaram amaynut"
+
+#: src/fpick.c:927
+msgid "Show Hidden Files"
+msgstr "Beqqeḍ ifuyla uffiren"
+
+#: src/fpick.c:929
+msgid "Case Insensitive Sort"
+msgstr "Afran ur nettḥulfu ara i tejṛut n usekkil"
+
+#: src/fpick.c:936
+msgid "Name"
+msgstr "Isem"
+
+#: src/fpick.c:938
+msgid "Type"
+msgstr "Anaw"
+
+#: src/fpick.c:939
+msgid "Modified"
+msgstr "Yettwabeddel"
+
+#: src/help.c:25 src/prefs.c:160
+msgid "General"
+msgstr "Amatu"
+
+#: src/help.c:26
+msgid "Keyboard shortcuts"
+msgstr "Inegzumen n unasiw"
+
+#: src/help.c:27
+msgid "Mouse shortcuts"
+msgstr "Inegzumen n umumed"
+
+#: src/help.c:28
+msgid "Credits"
+msgstr "Imttekkiyen"
+
+#: src/help.c:32
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (mtPaint 3.51) - Copyright (C) 2004-2026 Imeskaren\n"
+
+#: src/help.c:33
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Wali aḥric 'Tanemmirt' i tebdart n yimeskaren.\n"
+
+#: src/help.c:34
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "AndyPop d aseɣzan ilelli; tzemreḍ ad t-tesbeḍḍuḍ u/neɣ ad t-tbeddleḍ s tewtilin n GNU General Public License am akken tt-id-yessufeɣ Free Software Foundation; neɣ lqem 3 n turagt, neɣ (s ufran-ik) lqem ara d-yeḍfern.\n"
+
+#: src/help.c:35
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "AndyPop yettwabeḍḍa s tirga ara yilin yelhan, maca ULAC TIDET: ula tamanegt n TAZDAYT neɣ TAƔUNEST i yiwen n useqdec. Wali GNU General Public License i wugar n lxuṣus.\n"
+
+#: src/help.c:36
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "AndyPop d ahil n usuɣ GTK3 i usnulfu n yiccaren d tugniwin n ipiksilen. Yezmer ad yeẓreg tugniwin s tpaliḍt asmatar neɣ RGB 24 bit, u yettak ifecka igejdanen i usuɣ d usenfaṛ n tpaliḍt. Yesɛa daɣen timahilin-nniḍen tizemmaranin am ibuda, tissiyin d usmussu, ula d isemmaren n tẓuri war ttkaltin tinaddaw d usdukkel deg usirem \"Asuffeɣ\" s usifeḍ CMYK. Imi yelha s tneɣrit-is, iteddu yelhan deg GNU/Linux, Windows d yiselkimen iqburen.\n"
+
+#: src/help.c:37
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "Yella usebter yeccuṛen n timahilin n AndyPop deg ugzul. Ma ur t-tesɛiḍ ara, tzemreḍ ad t-d-tsaliḍ seg usmel web n AndyPop.\n"
+
+#: src/help.c:38
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "Ma tḥemmleḍ AndyPop u tebɣiḍ ad tḥerzeḍ lqem imaynuten, neɣ ad d-tefkeḍ tamawt-ik, tisuyas n tuggna d tin ara k-yelhun:\n"
+
+#: src/help.c:39
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+#: src/help.c:42
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N         Snulfu-d tugna tamaynutt"
+
+#: src/help.c:43
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O         Ldi tugna"
+
+#: src/help.c:44
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S         Sekles tugna"
+
+#: src/help.c:45
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S     Sekles afaylu n tissiyin"
+
+#: src/help.c:46
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q         Ffeɣ seg wahil\n"
+
+#: src/help.c:47
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A         Fren akk tugna"
+
+#: src/help.c:48
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape         Ur ferren ara, sefsex taɣzut n usenṭeḍ"
+
+#: src/help.c:49
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Tafrayt s lasso\n"
+
+#: src/help.c:50
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C         Nɣel tafrayt ɣer tecfawit"
+
+#: src/help.c:51
+msgid "  Ctrl-X            Copy selection to clipboard, and then paint current pattern to selection area"
+msgstr "  Ctrl-X         Nɣel tafrayt ɣer tacfawit, sakin aččar tafrayt s wudlif"
+
+#: src/help.c:52
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V         Senṭeḍ tacfawit di tlemmast n tmuɣli tamirant"
+
+#: src/help.c:53
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K         Senṭeḍ tacfawit deg umḍiq ansi d-tettwanɣel"
+
+#: src/help.c:54
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Senṭeḍ tacfawit di tissi tamaynutt"
+
+#: src/help.c:55
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Sentem asenṭeḍ ɣef tcebbaḍt"
+
+#: src/help.c:56
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  Sentem asenṭeḍ u beddel tacebbaḍt d tecfawit\n"
+
+#: src/help.c:57
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Tineccabin        Smutti unuɣ - Smutti taḥnacaḍt n umumed"
+
+#: src/help.c:58
+msgid "  Arrow keys        Selection Mode - Nudge selection box or paste box by one pixel"
+msgstr "  Arrow keys        Askar n tefrayt - Smutti tanaka n tefrayt neɣ n usenṭeḍ s yiwen n upiksil"
+
+#: src/help.c:59
+msgid "  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x pixels - x is defined by the Preferences window"
+msgstr "  Shift+Arrow keys  Smutti taḥnaccaḍt, tanaka n tefrayt neɣ n usenṭeḍ s x n yipiksilen - x yettusbadu deg usfaylu n Isemenyifen"
+
+#: src/help.c:60
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+Tineccabin       Smutti tissi neɣ ales tiddi n tenkult n tefrayt"
+
+#: src/help.c:61
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Arrows  Smutti tissi neɣ beddel tiddi n tfrayt s x n yipiksilen\n"
+
+#: src/help.c:62
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      Askar n usuɣu - Ddu amzun ssiḍen s ukeččam azelmaḍ"
+
+#: src/help.c:63
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         Askar n usuɣu - Ddu amzun ssiḍen s ukeččam ayeffus\n"
+
+#: src/help.c:64
+msgid "  [ or ]            Change colour A to the next or previous palette item"
+msgstr "  [ neɣ ]         Beddel ini A ɣer uferdis uzwir neɣ uḍfir n tpaliḍt"
+
+#: src/help.c:65
+msgid "  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr "  Shift+[ neɣ ]   Semselsi ini B s yini uzwir neɣ uḍfir n tpaliḍt\n"
+
+#: src/help.c:66
+msgid "  Delete            Crop image to selection"
+msgstr "  Kkes          Ɣeẓ tugna alama tafrayt"
+
+#: src/help.c:67
+msgid "  Insert            Transform colours - i.e. Brightness, Contrast, Saturation, Posterize, Gamma"
+msgstr "  Insert            Beddel initen - amedya Tafat, Amgirad, Taččart, Posterize, Gamma"
+
+#: src/help.c:68
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G         Err tugna ɣer yiswiren n umelliɣdi"
+
+#: src/help.c:69
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G   Err tugna s yiswiren n umelliɣdi (aseɣti n gama)"
+
+#: src/help.c:70
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            Err tugna deg usmenyif"
+
+#: src/help.c:71
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      Tti tugna\n"
+
+#: src/help.c:72
+msgid "  Ctrl-T            Draw a rectangle around the selection area with the current fill"
+msgstr "  Ctrl-T         Suneɣ asrem yezzin i teɣzut n tefrayt s wudlif amiran"
+
+#: src/help.c:73
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T   Aččar taɣzut n tefrayt s wudlif amiran"
+
+#: src/help.c:74
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L         Suneɣ taglayt di teɣzut n tefrayt"
+
+#: src/help.c:75
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L   Suneɣ taglayt yeččuren di teɣzut n tefrayt\n"
+
+#: src/help.c:76
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E         Ẓreg azalen RVB n yiniten A & B"
+
+#: src/help.c:77
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W         Ẓreg tapaliḍt n yiniten\n"
+
+#: src/help.c:78
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P         Ismenyifen"
+
+#: src/help.c:79
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I         Talɣut\n"
+
+#: src/help.c:80
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z         Sefsex tigawt taneggarut"
+
+#: src/help.c:81
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R         Err-d tigawt yettwasfesxen\n"
+
+#: src/help.c:82
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Afrcku Aḍris (GTK+)"
+
+#: src/help.c:83
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Afecku Aḍris (FreeType)\n"
+
+#: src/help.c:84
+msgid "  V                 View Window"
+msgstr "  V              Asfaylu n tmuɣli"
+
+#: src/help.c:85
+msgid "  L                 Layers Window\n"
+msgstr "  L              Asfaylu n tissiyin\n"
+
+#: src/help.c:86
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            Rmed/sens askar Ffer tugna"
+
+#: src/help.c:87
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 Rmed/sens askar Ṭṭef ɣer tegrumma n tcebbaḍin\n"
+
+#: src/help.c:88
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Semselsi initen A & B"
+
+#: src/help.c:89
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Fren ini\n"
+
+#: src/help.c:90
+msgid "  A                 Draw open arrow head when using the line tool (size set by flow setting)"
+msgstr "  A              Suneɣ taqamumt yeldin n tneccabt mi ara yettwaseqdec ufecku izirig (tiddi yesbadu-tt \"flow setting\")"
+
+#: src/help.c:91
+msgid "  S                 Draw closed arrow head when using the line tool (size set by flow setting)\n"
+msgstr "  S              Suneɣ taqamumt imedlen n tneccabt mi ara yettwaseqdec ufecku izirig (tiddi yesbadu-tt \"flow setting\")\n"
+
+#: src/help.c:92
+msgid "  D                 Line Tool"
+msgstr "  D                 Afecku Izirig"
+
+#: src/help.c:93
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Afecku n uččar\n"
+
+#: src/help.c:94
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=            Asfaylu n usiẓreg agejdan - Zoom +"
+
+#: src/help.c:95
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -              Asfaylu n usiẓreg agejdan - Zoom -"
+
+#: src/help.c:96
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=      Asfaylu n tmuɣli - Zoom +"
+
+#: src/help.c:97
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -        Asfaylu n tmuɣli - Zoom -\n"
+
+#: src/help.c:98
+#, c-format
+msgid "  1                 10% zoom"
+msgstr "  1              10% zoom"
+
+#: src/help.c:99
+#, c-format
+msgid "  2                 25% zoom"
+msgstr "  2              25% zoom"
+
+#: src/help.c:100
+#, c-format
+msgid "  3                 50% zoom"
+msgstr "  3              50% zoom"
+
+#: src/help.c:101
+#, c-format
+msgid "  4                 100% zoom"
+msgstr "  4              100% zoom"
+
+#: src/help.c:102
+#, c-format
+msgid "  5                 400% zoom"
+msgstr "  5              400% zoom"
+
+#: src/help.c:103
+#, c-format
+msgid "  6                 800% zoom"
+msgstr "  6              800% zoom"
+
+#: src/help.c:104
+#, c-format
+msgid "  7                 1200% zoom"
+msgstr "  7              1200% zoom"
+
+#: src/help.c:105
+#, c-format
+msgid "  8                 1600% zoom"
+msgstr "  8              1600% zoom"
+
+#: src/help.c:106
+#, c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9              2000% zoom\n"
+
+#: src/help.c:107
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1      Ẓreg abadu n tugna"
+
+#: src/help.c:108
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2      Ẓreg abadu alfa"
+
+#: src/help.c:109
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3      Ẓreg tafrayt"
+
+#: src/help.c:110
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4      Ẓreg abadu n teglmust\n"
+
+#: src/help.c:111
+msgid "  F1                Help"
+msgstr "  F1             Tallelt"
+
+#: src/help.c:112
+msgid "  F2                Choose Pattern"
+msgstr "  F2             Fren udlif"
+
+#: src/help.c:113
+msgid "  F3                Choose Brush"
+msgstr "  F3             Fren amfezzu"
+
+#: src/help.c:114
+msgid "  F4                Paint Tool"
+msgstr "  F4             Allal n teklut"
+
+#: src/help.c:115
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                Rmed/sens afeggag agejdan"
+
+#: src/help.c:116
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                Rmed/sens afeggag n yifecku"
+
+#: src/help.c:117
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                Rmed/sens afeggag n yiɣewwaren"
+
+#: src/help.c:118
+msgid "  F8                Toggle Palette"
+msgstr "  F8                Rmed/sens tapaliḍt"
+
+#: src/help.c:119
+msgid "  F9                Selection Tool"
+msgstr "  F9             Afecku Tafrayt"
+
+#: src/help.c:120
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Rmed/sens tamnaḍt n usdukkel\n"
+
+#: src/help.c:121
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Sekles tacfawit tamirant deg ufaylu 1-12"
+
+#: src/help.c:122
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Sali-d tacfawit seg ufaylu 1-12\n"
+
+#: src/help.c:123
+msgid "  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad numbers)"
+msgstr "  Ctrl + 1, 2, ... , 0  Ctrl + 1, 2, ... , 0  Sbadu tiḍullest ɣer 10%, 20%, ... , 100% (tineccabin n tfelwit neɣ n yimḍanen)"
+
+#: src/help.c:124
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =  Sali tiḍullest s 1"
+
+#: src/help.c:125
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -       Sader tiḍullest s1\n"
+
+#: src/help.c:126
+msgid "  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr "  Home              Sken neɣ ffer umuɣ/afeggag/afeggag n waddad/tapaliḍt n usfaylu agejdan"
+
+#: src/help.c:127
+msgid "  Page Up           Scale Image"
+msgstr "  Asebter d asawen     Beddel taskala n tugna"
+
+#: src/help.c:128
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Beddel tiddi n tcebbaḍt n tugna"
+
+#: src/help.c:129
+msgid "  End               Pan Window"
+msgstr "  End               Asfaylu n usmutti"
+
+#: src/help.c:132
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Taqeffalt tazelmaḍt        Klu di teɣzut n usuneɣ s ufecku amiran"
+
+#: src/help.c:133
+msgid "  Middle button        Selects the point which will be the centre of the image after the next zoom"
+msgstr "  Middle button        Tangalt n tlemmast       Tfren tizi ara yilin d tlemmast n tugna deffir zoom i d-yeḍfran"
+
+#: src/help.c:134
+msgid "  Right button         Commit paste to canvas / Stop drawing current line / Cancel selection\n"
+msgstr "  Taqeffalt tayfust         Sentem tamhelt / Seḥbes asuneɣ amiranl / Sefsex tafrayt\n"
+
+#: src/help.c:135
+msgid "  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in or out via the Preferences window\n"
+msgstr "  Scroll Wheel         Tamacint        Deg GTK+2/3 aseqdac izmer ad yesemɣer neɣ ad yesemẓi s tmacint seg usfaylu n Isemenyifen\n"
+
+#: src/help.c:136
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Left button     Ctrl+Taqeffalt tazelmaḍt     Fren ini A seg uddaw n taḥnaccaḍt n umumed"
+
+#: src/help.c:137
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Left button     Afecku n usemmiḍ - Fren aɣbalu"
+
+#: src/help.c:138
+msgid "  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour in A (RGB images only)"
+msgstr "  Ctrl+Taqeffalt talemmast   Snulfu-d ini A/B yebnan ɣef yini RGB di A (tugniwin n RGB kan)"
+
+#: src/help.c:139
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Right button    Ctrl+Taqeffalt tayeffust    Fren ini B seg uddaw n taḥnaccaḍt n umumed"
+
+#: src/help.c:140
+msgid "  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest point"
+msgstr "  Ctrl+Right button    Ctrl+Taqeffalt tayeffust    Afecku n uɣanib - Kkes tizi taneggarut / Kkes tizi tuzzigt"
+
+#: src/help.c:141
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Ṛṛuda n udrurem         Smutti asfaylu n usiẓreg ɣer zelmaḍ neɣ ɣer yefus\n"
+
+#: src/help.c:142
+msgid "  Ctrl+Double click    Set colour A or B to average colour under brush square or selection marquee (RGB only)\n"
+msgstr "  Ctrl+Double click    Ctrl+Ssit snat n tikkal    Sbadu ini A neɣ B ɣer tmedyazt n tmeẓlit n usmiḍ neɣ n tfrayt (RGB kan)\n"
+
+#: src/help.c:143
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the image after the next zoom\n"
+"\n"
+msgstr ""
+
+#: src/help.c:144
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Tzemreḍ ad tesweḥleḍ amutti X/Y mi ara yettmutti umumed:\n"
+
+#: src/help.c:145
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Ḥettem amutti n umumed ɣer yizirig ubdid"
+
+#: src/help.c:146
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Ḥettem amutti n umumed ɣer yizirig aglawan"
+
+#: src/help.c:149
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint yettusnerni sɣur Dmitry Groshev.\n"
+
+#: src/help.c:150
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+#: src/help.c:151
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+#: src/help.c:152
+msgid ""
+"The following people (in alphabetical order) have contributed directly to the project, and are therefore worthy of gracious thanks for their generosity and hard work:\n"
+"\n"
+msgstr ""
+
+#: src/help.c:153
+msgid "Authors\n"
+msgstr "Imeskaren\n"
+
+#: src/help.c:154
+msgid "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+msgstr "Dmitry Groshev - Ineflay ameskar i lqem 2.30. Ineflay agejdan d unabaḍ seg lqem 3.00 alamma ɣer tura."
+
+#: src/help.c:155
+msgid "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+msgstr "Mark Tyler - Amsekles aneẓli d unabaḍ alamma d lqem 3.00, ameskar n yiberdan deffir-nni."
+
+#: src/help.c:156
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n"
+"\n"
+msgstr ""
+
+#: src/help.c:157
+msgid "General Contributions (Feedback and Ideas for improvements unless otherwise stated)\n"
+msgstr "Tikkin yettwabḍan (Tadhelt d tikti i usnerni ma ur d-yettwabder ara)\n"
+
+#: src/help.c:158
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - Allunen n usmel web, Avril 2005"
+
+#: src/help.c:159
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+#: src/help.c:160
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+#: src/help.c:161
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+#: src/help.c:162
+msgid "Charlie Ledocq"
+msgstr ""
+
+#: src/help.c:163
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+#: src/help.c:164
+msgid "Donald White"
+msgstr ""
+
+#: src/help.c:165
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+#: src/help.c:166
+msgid "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr "Eddie Kohler - Yesnulfa-d Gifsicle ilaqen i usnulfu d tmuɣli n yifuyla GIF yettwasmussun http://www.lcdf.org/gifsicle/"
+
+#: src/help.c:167
+msgid "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+msgstr "Tarbaɛt n Guadalinex (Junta de Andalucia) - asebter man, aklas Launchpad/Rosetta"
+
+#: src/help.c:168
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+#: src/help.c:169
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+#: src/help.c:170
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+#: src/help.c:171
+msgid "Pasi Kallinen"
+msgstr ""
+
+#: src/help.c:172
+msgid "Pavel Ruzicka"
+msgstr "Pavel Ruzicka"
+
+#: src/help.c:173
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+#: src/help.c:174
+msgid "Victor Copovi"
+msgstr ""
+
+#: src/help.c:175
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+#: src/help.c:176
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+"William Kern\n"
+"\n"
+
+#: src/help.c:177
+msgid "Translations\n"
+msgstr "Tisuqilin\n"
+
+#: src/help.c:178
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Tapurtugalit n Brizil - Paulo Trevizan, Valter Nazianzeno"
+
+#: src/help.c:179
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "Tačikit - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+#: src/help.c:180
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Tahulandit - Hans Strijards, Pjotr"
+
+#: src/help.c:181
+msgid "French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+msgstr "Tafransist - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+
+#: src/help.c:182
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Tagalikant - Miguel Anxo Bouzada"
+
+#: src/help.c:183
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Talmanit - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+#: src/help.c:184
+msgid "Hungarian - Ur Balazs"
+msgstr "Tahungarit - Ur Balazs"
+
+#: src/help.c:185
+msgid "Italian - Angelo Gemmi"
+msgstr "Taṭelyanit - Angelo Gemmi"
+
+#: src/help.c:186
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Tajapunit - Norihiro YONEDA"
+
+#: src/help.c:187
+msgid "Kabyle - Yacine Bouklif"
+msgstr ""
+
+#: src/help.c:188
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Tapulunit - Bartosz Kaszubowski, LucaS"
+
+#: src/help.c:189
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Tapurtugalit - Israel G. Lugo, Tiago Silva"
+
+#: src/help.c:190
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Tarusit - Sergey Irupin, Dmitry Groshev"
+
+#: src/help.c:191
+msgid "Simplified Chinese - Cecc"
+msgstr "Tacinwat taḥerfit - Cecc"
+
+#: src/help.c:192
+msgid "Slovak - Jozef Riha"
+msgstr "Tasluvakit - Jozef Riha"
+
+#: src/help.c:193
+msgid "Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr "Taspenyulit - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+#: src/help.c:194
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "Taswidit - Daniel Nylander, Daniel Eriksson"
+
+#: src/help.c:195
+msgid "Tagalog - Anjelo delCarmen"
+msgstr "Taṭagalugt - Anjelo delCarmen"
+
+#: src/help.c:196
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Tacinwat n Ṭaywan - Wei-Lun Chao"
+
+#: src/help.c:197
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Taṭurkit - Muhammet Kara, Tutku Dalmaz"
+
+#: src/info.c:258
+msgid "Information"
+msgstr "Talɣut"
+
+#: src/info.c:260
+msgid "Memory"
+msgstr "Takatut"
+
+#: src/info.c:261
+msgid "Total memory for main + undo images"
+msgstr "Tkatut tamatut i tugna tagejdant + i tugniwin n usefsex"
+
+#: src/info.c:263
+msgid "Undo / Redo / Max levels used"
+msgstr "Asefsex / Ales / Aswir afellay yettwaseqdacen"
+
+#: src/info.c:265
+msgid "Unused"
+msgstr "Ur yettwaseqdec ar"
+
+#: src/info.c:269
+msgid "Unique RGB pixels"
+msgstr "Ipikselen RVB isufen"
+
+#: src/info.c:272 src/layer.c:121
+msgid "Layers"
+msgstr "Tissiyin"
+
+#: src/info.c:273
+msgid "Total layer memory usage"
+msgstr "Aseqdec n tkatut n tissi"
+
+#: src/info.c:277
+msgid "Colour Histogram"
+msgstr "Amazray n yiniten"
+
+#: src/info.c:289 src/otherwindow.c:1614
+msgid "Index"
+msgstr "Amatar"
+
+#: src/info.c:290
+msgid "Canvas pixels"
+msgstr "Ipikslen n teɣzut n usuneɣ"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Tacfawit = %i x %i"
+
+#: src/info.c:328
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Tacfawit = %i x %i x RVB"
+
+#: src/info.c:377
+msgid "Orphans"
+msgstr "Orphans"
+
+#: src/info.c:383
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Amḍan n yimatar n yiniten - %i seg %i yettwaseqdacen"
+
+#: src/inifile.c:966
+msgid "Could not find home directory. Using current directory as home directory."
+msgstr "Akaram n useqdac ur yettwaf ara. Aseqdec n ukaram amiran am ukaram n useqdac."
+
+#: src/layer.c:63
+msgid "Background"
+msgstr "Agilal"
+
+#: src/layer.c:122 src/mainwindow.c:5931
+msgid "(Modified)"
+msgstr "(Yettwabeddel)"
+
+#: src/layer.c:123 src/mainwindow.c:5932
+msgid "Untitled"
+msgstr "War azwel"
+
+#: src/layer.c:308
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "D tidet tebɣiḍ ad tekkseḍ tissi %i (%s) ?"
+
+#: src/layer.c:380
+msgid "One or more of the layers contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Yiwet neɣ ugar n tissiyin yesɛan ibeddilen ur ttwaskelsent ara. D tidet tebɣiḍ ad tesṛuḥeḍ ibeddilen-agi ?"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Cancel Operation"
+msgstr "Sefsex tamhelt"
+
+#: src/layer.c:381 src/mainwindow.c:1028
+msgid "Lose Changes"
+msgstr "Eǧǧ ibeddilen"
+
+#: src/layer.c:523
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d n tissiyin ggumant ad ldint"
+
+#: src/layer.c:826
+msgid "One or more of the image layers has not been saved.  You must save each image individually before saving the layers text file in order to load this composite image in the future."
+msgstr "Yiwet neɣ ugar n tissiyin n tugna ur ttwaskelsent ara. Yessefk ad teskelseḍ yal tugna weḥd-s send asekles n ufaylu n uḍris n tissiyin, akken ad tessalayeḍ tugna-agi tamsdukkelt di tazwara."
+
+#: src/layer.c:841
+msgid "Do you really want to delete all of the layers?"
+msgstr "D tidet tebɣiḍ ad tekkseḍ akk tisiyin ?"
+
+#: src/layer.c:970
+msgid "You cannot add any more layers."
+msgstr "Ur tezmireḍ ara ad ternuḍ ugar n tissiyin."
+
+#: src/layer.c:1083 src/otherwindow.c:241
+msgid "New Layer"
+msgstr "Tissi tamaynutt"
+
+#: src/layer.c:1085
+msgid "Raise"
+msgstr "Sali"
+
+#: src/layer.c:1087
+msgid "Lower"
+msgstr "Sider"
+
+#: src/layer.c:1089
+msgid "Duplicate Layer"
+msgstr "Sisleg tissi"
+
+#: src/layer.c:1091
+msgid "Centralise Layer"
+msgstr "Err tissi deg tlemmast"
+
+#: src/layer.c:1093
+msgid "Delete Layer"
+msgstr "Kkes Tissi"
+
+#: src/layer.c:1095
+msgid "Close Layers Window"
+msgstr "Mdel asfaylu n tissiyin"
+
+#: src/layer.c:1101
+msgid "Layer Name"
+msgstr "Isem n tissi"
+
+#: src/layer.c:1104 src/toolbar.c:209
+msgid "Position"
+msgstr "Adig"
+
+#: src/layer.c:1112
+msgid "Transparent Colour"
+msgstr "Ini afrawan"
+
+#: src/layer.c:1117
+msgid "Show all layers in main window"
+msgstr "Beqqeḍ akk tissiyin deg usfaylu agejdan"
+
+#: src/mainwindow.c:67 src/otherwindow.c:844 src/otherwindow.c:2756
+#: src/toolbar.c:342
+msgid "Image"
+msgstr "Tugna"
+
+#: src/mainwindow.c:69 src/mainwindow.c:489 src/otherwindow.c:1613
+#: src/otherwindow.c:2302
+msgid "RGB"
+msgstr "RGB"
+
+#: src/mainwindow.c:69 src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/mainwindow.c:342
+msgid "There were no unused colours to remove!"
+msgstr "Ulac initen ur nettwaseqdec ara ara tekkseḍ !"
+
+#: src/mainwindow.c:371
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Tapaliḍt ur tesɛi ara 2 n yiniten s yizalen RGB yemṣadan"
+
+#: src/mainwindow.c:374
+#, c-format
+msgid "The palette contains %i colours that have identical RGB values.  Do you really want to merge them into one index and realign the canvas?"
+msgstr "Tapaliḍt tesɛa %i n yiniten s yizalen RGB yemṣadan. Tebɣiḍ s tidet ad ten-tsdukkleḍ ɣer yiwen n umatar u ad tesɛeddiḍ tugna?"
+
+#: src/mainwindow.c:492
+msgid "indexed"
+msgstr "asmatar"
+
+#: src/mainwindow.c:498
+#, c-format
+msgid "You are trying to save an %s image to an %s file which is not possible.  I would suggest you save with a PNG extension."
+msgstr "Ala tettaɛraḍeḍ ad teskelseḍ tugna %s deg ufaylu %s, maca ulamk. Ad k-semtereɣ ad tt-teskelseḍ s usiɣzef PNG."
+
+#: src/mainwindow.c:500
+#, c-format
+msgid "You are trying to save an %s file with a palette of more than %d colours.  Either use another format or reduce the palette to %d colours."
+msgstr "Ala tettaɛraḍeḍ ad teskelseḍ afaylu %s s tpaliḍt yesɛan ugar n %d n yiniten. Seqdec amasal-nniḍen neɣ sader tapaliḍt ɣer %d n yiniten."
+
+#: src/mainwindow.c:578
+msgid "Unable to load clipboard"
+msgstr "Ulamek asali n tecfawit"
+
+#: src/mainwindow.c:604
+msgid "Unable to save clipboard"
+msgstr "Ulamek asekles n tecfawit"
+
+#: src/mainwindow.c:775
+msgid "Zoom in"
+msgstr "Semɣer"
+
+#: src/mainwindow.c:777
+msgid "Zoom out"
+msgstr "Semẓi"
+
+#: src/mainwindow.c:779
+#, no-c-format
+msgid "10% zoom"
+msgstr "Zoom 10%"
+
+#: src/mainwindow.c:781
+#, no-c-format
+msgid "25% zoom"
+msgstr "Zoom 25%"
+
+#: src/mainwindow.c:783
+#, no-c-format
+msgid "50% zoom"
+msgstr "Zoom 50%"
+
+#: src/mainwindow.c:785
+#, no-c-format
+msgid "100% zoom"
+msgstr "Zoom 100%"
+
+#: src/mainwindow.c:787
+#, no-c-format
+msgid "400% zoom"
+msgstr "Zoom 400%"
+
+#: src/mainwindow.c:789
+#, no-c-format
+msgid "600% zoom"
+msgstr "Zoom 600%"
+
+#: src/mainwindow.c:791
+#, no-c-format
+msgid "800% zoom"
+msgstr "Zoom 800%"
+
+#: src/mainwindow.c:793
+#, no-c-format
+msgid "1000% zoom"
+msgstr "Zoom 1000%"
+
+#: src/mainwindow.c:795
+#, no-c-format
+msgid "1200% zoom"
+msgstr "Zoom 1200%"
+
+#: src/mainwindow.c:797
+#, no-c-format
+msgid "1600% zoom"
+msgstr "Zoom 1600%"
+
+#: src/mainwindow.c:799
+#, no-c-format
+msgid "2000% zoom"
+msgstr "Zoom 2000%"
+
+#: src/mainwindow.c:801
+#, no-c-format
+msgid "4000% zoom"
+msgstr "Zoom 4000%"
+
+#: src/mainwindow.c:803
+#, no-c-format
+msgid "8000% zoom"
+msgstr "Zoom 8000%"
+
+#: src/mainwindow.c:805
+#, no-c-format
+msgid "10% opacity"
+msgstr "Tiḍullest 10%"
+
+#: src/mainwindow.c:807
+#, no-c-format
+msgid "20% opacity"
+msgstr "Tiḍullest 20%"
+
+#: src/mainwindow.c:809
+#, no-c-format
+msgid "30% opacity"
+msgstr "Tiḍullest 30%"
+
+#: src/mainwindow.c:811
+#, no-c-format
+msgid "40% opacity"
+msgstr "Tiḍullest 40%"
+
+#: src/mainwindow.c:813
+#, no-c-format
+msgid "50% opacity"
+msgstr "Tiḍullest 50%"
+
+#: src/mainwindow.c:815
+#, no-c-format
+msgid "60% opacity"
+msgstr "Tiḍullest 60%"
+
+#: src/mainwindow.c:817
+#, no-c-format
+msgid "70% opacity"
+msgstr "Tiḍullest 70%"
+
+#: src/mainwindow.c:819
+#, no-c-format
+msgid "80% opacity"
+msgstr "Tiḍullest 80%"
+
+#: src/mainwindow.c:821
+#, no-c-format
+msgid "90% opacity"
+msgstr "Tiḍullest 90%"
+
+#: src/mainwindow.c:823
+#, no-c-format
+msgid "100% opacity"
+msgstr "Tiḍullest 100%"
+
+#: src/mainwindow.c:825
+msgid "Increase opacity"
+msgstr "Rnu tiḍullest"
+
+#: src/mainwindow.c:827
+msgid "Decrease opacity"
+msgstr "Senqes tiḍullest"
+
+#: src/mainwindow.c:829
+msgid "Draw open arrow head"
+msgstr "Zzi aqerru n flèche yeldin"
+
+#: src/mainwindow.c:831
+msgid "Draw closed arrow head"
+msgstr "Zzi aqerru n flèche yemdel"
+
+#: src/mainwindow.c:833
+msgid "Previous colour A"
+msgstr "Ini A yezrin"
+
+#: src/mainwindow.c:835
+msgid "Next colour A"
+msgstr "Ini A uḍfir"
+
+#: src/mainwindow.c:837
+msgid "Previous colour B"
+msgstr "Ini B yezrin"
+
+#: src/mainwindow.c:839
+msgid "Next colour B"
+msgstr "Ini B uḍfir"
+
+#: src/mainwindow.c:841
+msgid "Previous pattern"
+msgstr "Tamɣarit tezrin"
+
+#: src/mainwindow.c:843
+msgid "Next pattern"
+msgstr "Tamɣarit tuḍfirt"
+
+#: src/mainwindow.c:845
+msgid "Larger brush"
+msgstr "Amfezzu ameqqran"
+
+#: src/mainwindow.c:847
+msgid "Smaller brush"
+msgstr "Amfezzu ameẓẓyan"
+
+#: src/mainwindow.c:849
+msgid "View window - Zoom in"
+msgstr "Asfaylu n tmuɣli - Semɣer"
+
+#: src/mainwindow.c:851
+msgid "View window - Zoom out"
+msgstr "Asfaylu n tmuɣli - Semẓi"
+
+#: src/mainwindow.c:1027
+msgid "This canvas/palette contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Tugna/tapaliḍt-agi tesɛa ibeddilen ur ttwaskelsen ara. Tebɣiḍ s tidet ad tesṛuḥeḍ ibeddilen-agi?"
+
+#: src/mainwindow.c:1094
+msgid "Do you really want to quit?"
+msgstr "D tidet tebɣiḍ ad teffɣeḍ ?"
+
+#: src/mainwindow.c:3754
+msgid "Empty string or broken quoting"
+msgstr "Azrar ilem neɣ tazmilt tuccḍa"
+
+#: src/mainwindow.c:3755
+msgid "Script must begin with a command"
+msgstr "Askript ilaq ad ibdu s taladna"
+
+#: src/mainwindow.c:3756
+msgid "Script nesting limit exceeded"
+msgstr "Talast n usenṭeḍ n uskript tettuɛeddi"
+
+#: src/mainwindow.c:3765
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' ur yemṣada ara d yiwen n wuferdis"
+
+#: src/mainwindow.c:3767
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' yemṣada d uferdis ur yettwaseqdac ara s uskript"
+
+#: src/mainwindow.c:3769
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' yemṣada d uferdis yettwasensen"
+
+#: src/mainwindow.c:3788
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "Azal n '%s' ur yemṣada ara d uferdis"
+
+#: src/mainwindow.c:3969
+msgid "Script"
+msgstr "Askript"
+
+#: src/mainwindow.c:3982 src/spawn.c:656 src/spawn.c:662
+msgid "Action"
+msgstr "Tigawt"
+
+#: src/mainwindow.c:3991 src/spawn.c:666
+msgid "Execute"
+msgstr "Selkem"
+
+#: src/mainwindow.c:4045
+msgid "Unable to load script"
+msgstr "D awezɣi asali n uskript"
+
+#: src/mainwindow.c:5182
+msgid "/_File"
+msgstr "/Afaylu"
+
+#: src/mainwindow.c:5184
+msgid "//New"
+msgstr "//Amaynut"
+
+#: src/mainwindow.c:5186
+msgid "//Open ..."
+msgstr "//Ldi ..."
+
+#: src/mainwindow.c:5188 src/mainwindow.c:5669
+msgid "//Save"
+msgstr "//Sekles"
+
+#: src/mainwindow.c:5190 src/mainwindow.c:5549 src/mainwindow.c:5627
+#: src/mainwindow.c:5671
+msgid "//Save As ..."
+msgstr "//Sekles am ..."
+
+#: src/mainwindow.c:5192
+msgid "//Export Undo Images ..."
+msgstr "//Sifeḍ tugniwin n usefsex ..."
+
+#: src/mainwindow.c:5194
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Sifeḍ tugniwin n usefsex (s tuɣalin) ..."
+
+#: src/mainwindow.c:5196
+msgid "//Export ASCII Art ..."
+msgstr "//Sifeḍ s umasal n tẓuri ASCII ..."
+
+#: src/mainwindow.c:5198
+msgid "//Export Animated GIF ..."
+msgstr "//Sifeḍ asmussu n GIF ..."
+
+#: src/mainwindow.c:5201
+msgid "//Actions"
+msgstr "//Tigawin"
+
+#: src/mainwindow.c:5235 src/mainwindow.c:5488
+msgid "///Configure"
+msgstr "///Swel"
+
+#: src/mainwindow.c:5290
+msgid "//Quit"
+msgstr "//Ffeɣ"
+
+#: src/mainwindow.c:5293
+msgid "/_Edit"
+msgstr "//Ẓreg"
+
+#: src/mainwindow.c:5295
+msgid "//Undo"
+msgstr "//Sefsex"
+
+#: src/mainwindow.c:5297
+msgid "//Redo"
+msgstr "//Err-d"
+
+#: src/mainwindow.c:5300
+msgid "//Cut"
+msgstr "//Gzem"
+
+#: src/mainwindow.c:5302
+msgid "//Copy"
+msgstr "//Nɣel"
+
+#: src/mainwindow.c:5304
+msgid "//Copy To Palette"
+msgstr "//Nɣel ɣer tpaliḍt"
+
+#: src/mainwindow.c:5306
+msgid "//Paste To Centre"
+msgstr "//Senṭeḍ di tlemmast"
+
+#: src/mainwindow.c:5308
+msgid "//Paste To New Layer"
+msgstr "//Senṭeḍ am tissi tamaynutt"
+
+#: src/mainwindow.c:5310
+msgid "//Paste"
+msgstr "//Senṭeḍ"
+
+#: src/mainwindow.c:5312
+msgid "//Paste Text"
+msgstr "//Senṭeḍ aḍris"
+
+#: src/mainwindow.c:5318
+msgid "//Paste Text (FreeType)"
+msgstr "//Senṭeḍ aḍris (FreeType)"
+
+#: src/mainwindow.c:5321
+msgid "//Paste Palette"
+msgstr "//Senṭeḍ tapaliḍt"
+
+#: src/mainwindow.c:5323
+msgid "//Load Clipboard"
+msgstr "//Sali-d tacfawit"
+
+#: src/mainwindow.c:5350
+msgid "//Save Clipboard"
+msgstr "//Sekles tacfawit"
+
+#: src/mainwindow.c:5377
+msgid "//Import Clipboard from System"
+msgstr "//Kter tacfawit seg unagraw"
+
+#: src/mainwindow.c:5378
+msgid "//Export Clipboard to System"
+msgstr "//Sifeḍ tacfawit s anagraw"
+
+#: src/mainwindow.c:5381
+msgid "//Choose Pattern ..."
+msgstr "//Fren udlif ..."
+
+#: src/mainwindow.c:5383
+msgid "//Choose Brush ..."
+msgstr "//Fren amfezzu ..."
+
+#: src/mainwindow.c:5385
+msgid "//Choose Colour ..."
+msgstr "//Fren ini ..."
+
+#: src/mainwindow.c:5392
+msgid "/_View"
+msgstr "//Tamuɣli"
+
+#: src/mainwindow.c:5394
+msgid "//Show Main Toolbar"
+msgstr "//Beqqeḍ afeggag n yifedka agejdan"
+
+#: src/mainwindow.c:5396
+msgid "//Show Tools Toolbar"
+msgstr "//Beqqeḍ afeggag n yifecka"
+
+#: src/mainwindow.c:5399
+msgid "//Show Settings Toolbar"
+msgstr "//Beqqeḍ afeggag n yiɣewwaren"
+
+#: src/mainwindow.c:5402
+msgid "//Show Dock"
+msgstr "//Sken tamnaḍt n usdukkel"
+
+#: src/mainwindow.c:5404
+msgid "//Show Palette"
+msgstr "//Beqqeḍ tapaliḍt"
+
+#: src/mainwindow.c:5406
+msgid "//Show Status Bar"
+msgstr "//Beqqeḍ afeggag n waddad"
+
+#: src/mainwindow.c:5409
+msgid "//Toggle Image View"
+msgstr "//Rmed/sens tamuɣli n tugna"
+
+#: src/mainwindow.c:5413
+msgid "//Centralize Image"
+msgstr "//Selmes tugna"
+
+#: src/mainwindow.c:5414
+msgid "//Show Zoom Grid"
+msgstr "//Sken tagrumma n zoom"
+
+#: src/mainwindow.c:5415
+msgid "//Snap To Tile Grid"
+msgstr "//Ṭṭef ɣer tegrumma n tcebbaḍin"
+
+#: src/mainwindow.c:5417
+msgid "//Configure Grid ..."
+msgstr "//Swel aferrug ..."
+
+#: src/mainwindow.c:5418
+msgid "//Tracing Image ..."
+msgstr "//Tugna n usuɣel ..."
+
+#: src/mainwindow.c:5421
+msgid "//View Window"
+msgstr "//Asfaylu n tmuɣli"
+
+#: src/mainwindow.c:5423
+msgid "//Horizontal Split"
+msgstr "//Aḥder aglawan"
+
+#: src/mainwindow.c:5425
+msgid "//Focus View Window"
+msgstr "//Fren asfaylu n tmuɣli"
+
+#: src/mainwindow.c:5427
+msgid "//Pan Window"
+msgstr "//Asfaylu n usmutti"
+
+#: src/mainwindow.c:5430
+msgid "//Layers Window"
+msgstr "//Asfaylu n tissiyin"
+
+#: src/mainwindow.c:5433
+msgid "/_Image"
+msgstr "/Tugna"
+
+#: src/mainwindow.c:5436
+msgid "//Convert To RGB"
+msgstr "//Selket ɣer RVB"
+
+#: src/mainwindow.c:5438
+msgid "//Convert To Indexed ..."
+msgstr "//Rray ɣer usmatar ..."
+
+#: src/mainwindow.c:5441
+msgid "//Scale Canvas ..."
+msgstr "//Beddel taskala n teɣzut n usuneɣ ..."
+
+#: src/mainwindow.c:5443
+msgid "//Resize Canvas ..."
+msgstr "//Tiddi n tugna ..."
+
+#: src/mainwindow.c:5445
+msgid "//Crop"
+msgstr "//Ɣeẓ"
+
+#: src/mainwindow.c:5448 src/mainwindow.c:5517
+msgid "//Flip Vertically"
+msgstr "Tuzzya taratakt"
+
+#: src/mainwindow.c:5449 src/mainwindow.c:5519
+msgid "//Flip Horizontally"
+msgstr "Tuzttya taglawant"
+
+#: src/mainwindow.c:5452 src/mainwindow.c:5521
+msgid "//Rotate Clockwise"
+msgstr "Tuzzya yugdan tamrilt"
+
+#: src/mainwindow.c:5453 src/mainwindow.c:5523
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Tuzzya mgal tamrilt"
+
+#: src/mainwindow.c:5454
+msgid "//Free Rotate ..."
+msgstr "//Tuzzya ..."
+
+#: src/mainwindow.c:5455
+msgid "//Skew ..."
+msgstr "//Seknu ..."
+
+#: src/mainwindow.c:5458
+msgid "//Segment ..."
+msgstr "//Iɣil..."
+
+#: src/mainwindow.c:5462
+msgid "//Script ..."
+msgstr "//Askript ..."
+
+#: src/mainwindow.c:5464
+msgid "//Scripts"
+msgstr "//Iskripten"
+
+#: src/mainwindow.c:5491
+msgid "//Information ..."
+msgstr "//Talɣut..."
+
+#: src/mainwindow.c:5494
+msgid "//Preferences ..."
+msgstr "//Ismenyifen..."
+
+#: src/mainwindow.c:5497
+msgid "/_Selection"
+msgstr "/Tafrayt"
+
+#: src/mainwindow.c:5499
+msgid "//Select All"
+msgstr "//Fren akk"
+
+#: src/mainwindow.c:5501
+msgid "//Select None (Esc)"
+msgstr "//Ur fren acemma (Esc)"
+
+#: src/mainwindow.c:5503
+msgid "//Lasso Selection"
+msgstr "//Tafrayt s lasso"
+
+#: src/mainwindow.c:5505
+msgid "//Lasso Selection Cut"
+msgstr "//Gzem tafrayt s lasso"
+
+#: src/mainwindow.c:5508
+msgid "//Outline Selection"
+msgstr "//Suneɣ azizdew n tefrayt"
+
+#: src/mainwindow.c:5510
+msgid "//Fill Selection"
+msgstr "//Aččar tafrayt"
+
+#: src/mainwindow.c:5512
+msgid "//Outline Ellipse"
+msgstr "//Suneɣ taglayt"
+
+#: src/mainwindow.c:5514
+msgid "//Fill Ellipse"
+msgstr "//Taglayt yeččuren"
+
+#: src/mainwindow.c:5526
+msgid "//Horizontal Ramp"
+msgstr "//Tarampa taglawant"
+
+#: src/mainwindow.c:5528
+msgid "//Vertical Ramp"
+msgstr "//Tarampa tagnawant"
+
+#: src/mainwindow.c:5531
+msgid "//Alpha Blend A,B"
+msgstr "//Amsemlil alfa A,B"
+
+#: src/mainwindow.c:5533
+msgid "//Move Alpha to Mask"
+msgstr "//Smutti alfa ɣer tegelmust"
+
+#: src/mainwindow.c:5535
+msgid "//Mask Colour A,B"
+msgstr "//Ffer ini A,B"
+
+#: src/mainwindow.c:5537
+msgid "//Unmask Colour A,B"
+msgstr "//Sken ini A,B"
+
+#: src/mainwindow.c:5539
+msgid "//Mask All Colours"
+msgstr "//Ferr akk initen"
+
+#: src/mainwindow.c:5541
+msgid "//Clear Mask"
+msgstr "//Sfeḍ tagelmust"
+
+#: src/mainwindow.c:5544
+msgid "/_Palette"
+msgstr "/Ta_paliḍt"
+
+#: src/mainwindow.c:5548 src/mainwindow.c:5626
+msgid "//Load ..."
+msgstr "//Sali-d ..."
+
+#: src/mainwindow.c:5550
+msgid "//Load Default"
+msgstr "//Sali-d lexṣas"
+
+#: src/mainwindow.c:5552
+msgid "//Mask All"
+msgstr "//Ffer akk"
+
+#: src/mainwindow.c:5553
+msgid "//Mask None"
+msgstr "//Ulac tagelmust"
+
+#: src/mainwindow.c:5555
+msgid "//Swap A & B"
+msgstr "//Semmeskel A & B"
+
+#: src/mainwindow.c:5557
+msgid "//Edit Colour A & B ..."
+msgstr "//Ẓreg ini A & B ..."
+
+#: src/mainwindow.c:5559
+msgid "//Dither A"
+msgstr "//Asemmiḍ A"
+
+#: src/mainwindow.c:5561
+msgid "//Palette Editor ..."
+msgstr "//Amaẓrag n tpaliḍt ..."
+
+#: src/mainwindow.c:5563
+msgid "//Set Palette Size ..."
+msgstr "//Sbadu tiddi n tpaliḍt ..."
+
+#: src/mainwindow.c:5564
+msgid "//Merge Duplicate Colours"
+msgstr "//Smezdi initen usligen"
+
+#: src/mainwindow.c:5566
+msgid "//Remove Unused Colours"
+msgstr "//Kkes initen ur nettwaseqdec ara"
+
+#: src/mainwindow.c:5569
+msgid "//Create Quantized ..."
+msgstr "//Snulfu-d quantifié ..."
+
+#: src/mainwindow.c:5572
+msgid "//Sort Colours ..."
+msgstr "//Fren initen ..."
+
+#: src/mainwindow.c:5573
+msgid "//Palette Shifter ..."
+msgstr "//Amnaw n tpaliḍt ..."
+
+#: src/mainwindow.c:5574
+msgid "//Pick Gradient ..."
+msgstr "//Fren afesnaw..."
+
+#: src/mainwindow.c:5576
+msgid "/Effe_cts"
+msgstr "/Ise_mda"
+
+#: src/mainwindow.c:5578
+msgid "//Transform Colour ..."
+msgstr "//Beddel initen ..."
+
+#: src/mainwindow.c:5580
+msgid "//Invert"
+msgstr "//Tti"
+
+#: src/mainwindow.c:5582
+msgid "//Greyscale"
+msgstr "//Iswiren n umelliɣdi"
+
+#: src/mainwindow.c:5584
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Iswiren n umelliɣdi (aseɣti n gama)"
+
+#: src/mainwindow.c:5586
+msgid "//Normalize"
+msgstr "//Normaliser"
+
+#: src/mainwindow.c:5587 src/mainwindow.c:5658
+msgid "//Threshold ..."
+msgstr "//Amnar ..."
+
+#: src/mainwindow.c:5588
+msgid "//Map ..."
+msgstr "//Takarḍa ..."
+
+#: src/mainwindow.c:5590
+msgid "//Isometric Transformation"
+msgstr "//Abeddel n isometric"
+
+#: src/mainwindow.c:5592
+msgid "///Left Side Down"
+msgstr "///Tama tazelmaḍt ɣer uddaw"
+
+#: src/mainwindow.c:5593
+msgid "///Right Side Down"
+msgstr "///Tama tayeffust ɣer uddaw"
+
+#: src/mainwindow.c:5594
+msgid "///Top Side Right"
+msgstr "///Tama n ufella ɣer uyeffus"
+
+#: src/mainwindow.c:5595
+msgid "///Bottom Side Right"
+msgstr "///Tama n uddaw ɣer uyeffus"
+
+#: src/mainwindow.c:5598
+msgid "//Edge Detect ..."
+msgstr "//Tifin n yiran ..."
+
+#: src/mainwindow.c:5600
+msgid "//Difference of Gaussians ..."
+msgstr "//Amgirred n Gauss ..."
+
+#: src/mainwindow.c:5602
+msgid "//Sharpen ..."
+msgstr "//Asemsed ..."
+
+#: src/mainwindow.c:5604
+msgid "//Unsharp Mask ..."
+msgstr "//Tagelmust tarmidt ..."
+
+#: src/mainwindow.c:5606
+msgid "//Soften ..."
+msgstr "//Silweɣ ..."
+
+#: src/mainwindow.c:5608
+msgid "//Gaussian Blur ..."
+msgstr "//Aluɣu n Gauss ..."
+
+#: src/mainwindow.c:5610
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Aluɣu n Kuwahara-Nagao ..."
+
+#: src/mainwindow.c:5612
+msgid "//Emboss"
+msgstr "//Eg tiɛnurin"
+
+#: src/mainwindow.c:5614
+msgid "//Dilate"
+msgstr "//Ḍleq"
+
+#: src/mainwindow.c:5616
+msgid "//Erode"
+msgstr "//Sseɣwen"
+
+#: src/mainwindow.c:5619
+msgid "///Solid Noise ..."
+msgstr "///Aḍruy aẓidan ..."
+
+#: src/mainwindow.c:5620
+msgid "///Bacteria ..."
+msgstr "///Tibaktiriyin ..."
+
+#: src/mainwindow.c:5623
+msgid "/Cha_nnels"
+msgstr "/Ibuda"
+
+#: src/mainwindow.c:5625
+msgid "//New ..."
+msgstr "//Amaynut..."
+
+#: src/mainwindow.c:5628
+msgid "//Delete ..."
+msgstr "//Kkes..."
+
+#: src/mainwindow.c:5632
+msgid "//Edit Image"
+msgstr "//Ẓreg tugna"
+
+#: src/mainwindow.c:5635
+msgid "//Edit Alpha"
+msgstr "//Ẓreg alfa"
+
+#: src/mainwindow.c:5638
+msgid "//Edit Selection"
+msgstr "//Ẓreg tafrayt"
+
+#: src/mainwindow.c:5641
+msgid "//Edit Mask"
+msgstr "//Ẓreg tagelmust"
+
+#: src/mainwindow.c:5645
+msgid "//Hide Image"
+msgstr "//Ffer tugna"
+
+#: src/mainwindow.c:5648
+msgid "//Disable Alpha"
+msgstr "//Sens alfa"
+
+#: src/mainwindow.c:5651
+msgid "//Disable Selection"
+msgstr "//Sens tafrayt"
+
+#: src/mainwindow.c:5654
+msgid "//Disable Mask"
+msgstr "//Sens tafrayt"
+
+#: src/mainwindow.c:5657
+msgid "//Couple RGBA Operations"
+msgstr "//Qqen tamhilin RGBA"
+
+#: src/mainwindow.c:5659
+msgid "//Unassociate Alpha"
+msgstr "//Kkes tuddsa n alfa"
+
+#: src/mainwindow.c:5663
+msgid "//View Alpha as an Overlay"
+msgstr "//Wali alfa am uḍfar"
+
+#: src/mainwindow.c:5664
+msgid "//Configure Overlays ..."
+msgstr "//Swel iḍfaren ..."
+
+#: src/mainwindow.c:5666
+msgid "/_Layers"
+msgstr "/Tissiyin"
+
+#: src/mainwindow.c:5668
+msgid "//New Layer"
+msgstr "//Tissi tamaynutt"
+
+#: src/mainwindow.c:5672
+msgid "//Save Composite Image ..."
+msgstr "//Sekles tugna tuddist ..."
+
+#: src/mainwindow.c:5673
+msgid "//Composite to New Layer"
+msgstr "//Snulfu-d tissi tamaynutt seg umaḍal"
+
+#: src/mainwindow.c:5674
+msgid "//Remove All Layers"
+msgstr "//Kkes akk tissiyin"
+
+#: src/mainwindow.c:5676
+msgid "//Configure Animation ..."
+msgstr "//Swel asmussu..."
+
+#: src/mainwindow.c:5677
+msgid "//Preview Animation ..."
+msgstr "//Tamuɣli n usmusu ..."
+
+#: src/mainwindow.c:5678
+msgid "//Set Key Frame ..."
+msgstr "//Sbadu tasarut n ukatar ..."
+
+#: src/mainwindow.c:5679
+msgid "//Remove All Key Frames ..."
+msgstr "//Kkes akk tisura n yikataren ..."
+
+#: src/mainwindow.c:5681
+msgid "/More..."
+msgstr "/Ugar..."
+
+#: src/mainwindow.c:5683
+msgid "/_Help"
+msgstr "/Tallelt"
+
+#: src/mainwindow.c:5684
+msgid "//Documentation"
+msgstr "//Tasemlit"
+
+#: src/mainwindow.c:5686
+msgid "//About"
+msgstr "//Ɣef"
+
+#: src/mainwindow.c:5689
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Inegzumen n unasiw ..."
+
+#: src/mainwindow.c:5690
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//Ales abeddel n tengiwin n yinegzumen"
+
+#: src/memory.c:2800
+msgid "Quantize Pass 1"
+msgstr "Quantification, passe 1"
+
+#: src/memory.c:2854
+msgid "Quantize Pass 2"
+msgstr "Quantification, passe 2"
+
+#: src/memory.c:3073 src/memory.c:3458
+msgid "Converting to Indexed Palette"
+msgstr "Asmatar n tpaliḍt"
+
+#: src/memory.c:5135 src/otherwindow.c:540
+msgid "Bacteria Effect"
+msgstr "Asemdu n tbaktiriyin"
+
+#: src/memory.c:5170
+msgid "Rotating"
+msgstr "Tuzzya"
+
+#: src/memory.c:5511
+msgid "Free Rotation"
+msgstr "Tuzzya tilellit"
+
+#: src/memory.c:6096
+msgid "Scaling Image"
+msgstr "Beddel taskala n tugna"
+
+#: src/memory.c:7560
+msgid "Counting Unique RGB Pixels"
+msgstr "Aḥseb n ipiksilen RGB imezzwiren"
+
+#: src/memory.c:7608
+msgid "Applying Effect"
+msgstr "Asnes n usemdu"
+
+#: src/memory.c:8792
+msgid "Kuwahara-Nagao Filter"
+msgstr "Tastayt Kuwahara-Nagao"
+
+#: src/memory.c:10456 src/otherwindow.c:2665
+msgid "Skew"
+msgstr "Seknu"
+
+#: src/memory.c:10630
+msgid "Segmentation Pass 1"
+msgstr "Segmentation, passe 1"
+
+#: src/memory.c:10757
+msgid "Segmentation Pass 2"
+msgstr "Segmentation, passe 2"
+
+#: src/memory.c:11019 src/otherwindow.c:3156
+msgid "Solid Noise"
+msgstr "Aḍruy aẓidan"
+
+#: src/mygtk.c:134 src/mygtk.c:163
+msgid "Please Wait ..."
+msgstr "Ttxil-k m arǧu ..."
+
+#: src/mygtk.c:141
+msgid "STOP"
+msgstr "Ḥbes"
+
+#: src/mygtk.c:504
+msgid "Disabled"
+msgstr "Yettwasens"
+
+#: src/mygtk.c:504 src/toolbar.c:301
+msgid "Screen"
+msgstr "Agdil"
+
+#: src/mygtk.c:504
+msgid "Window"
+msgstr "Asfaylu"
+
+#: src/mygtk.c:508
+msgid "Input"
+msgstr "Anekcum"
+
+#: src/mygtk.c:512
+msgid "Device:"
+msgstr "Ibenk:"
+
+#: src/mygtk.c:514
+msgid "Mode:"
+msgstr "Askar:"
+
+#: src/mygtk.c:519
+msgid "Axes"
+msgstr "Iɣeẓẓaren"
+
+#: src/mygtk.c:524
+msgid "X:"
+msgstr ""
+
+#: src/mygtk.c:525
+msgid "Y:"
+msgstr ""
+
+#: src/mygtk.c:526
+msgid "Pressure:"
+msgstr "Tafsut:"
+
+#: src/mygtk.c:527
+msgid "X tilt:"
+msgstr "Tiɣmert n X:"
+
+#: src/mygtk.c:528
+msgid "Y tilt:"
+msgstr "Tiɣmert n Y:"
+
+#: src/mygtk.c:529
+msgid "Wheel:"
+msgstr "Tamacint:"
+
+#: src/mygtk.c:579
+msgid "none"
+msgstr "ulac"
+
+#: src/otherwindow.c:236
+msgid "24 bit RGB"
+msgstr "RGB 24 ibiten"
+
+#: src/otherwindow.c:236 src/otherwindow.c:3179
+msgid "Greyscale"
+msgstr "Iswiren n umelliɣdi"
+
+#: src/otherwindow.c:237
+msgid "Indexed Palette"
+msgstr "Tapaliḍt tasmatar"
+
+#: src/otherwindow.c:237
+msgid "From Clipboard"
+msgstr "Si tecfawit"
+
+#: src/otherwindow.c:237
+msgid "Grab Screenshot"
+msgstr "Awi tawlaft n ugdil"
+
+#: src/otherwindow.c:242 src/toolbar.c:542
+msgid "New Image"
+msgstr "Tugna tamaynutt"
+
+#: src/otherwindow.c:246 src/otherwindow.c:3164
+msgid "Colours"
+msgstr "Initen"
+
+#: src/otherwindow.c:409
+msgid "Pattern Chooser"
+msgstr "Amefran n wudlifen"
+
+#: src/otherwindow.c:497
+msgid "Set Palette Size"
+msgstr "Sbadu tiddi n tpaliḍt"
+
+#: src/otherwindow.c:517 src/otherwindow.c:591 src/otherwindow.c:870
+#: src/otherwindow.c:2538 src/otherwindow.c:2776 src/otherwindow.c:2939
+#: src/prefs.c:338 src/prefs.c:538
+msgid "Apply"
+msgstr "Snes"
+
+#: src/otherwindow.c:573
+msgid "Luminance"
+msgstr "Tifawit"
+
+#: src/otherwindow.c:573 src/otherwindow.c:814
+msgid "Brightness"
+msgstr "Tifawit"
+
+#: src/otherwindow.c:574
+msgid "Distance to A"
+msgstr "Ukalas ɣer A"
+
+#: src/otherwindow.c:575
+msgid "Projection to A->B"
+msgstr "Asenneɣ A->B"
+
+#: src/otherwindow.c:576
+msgid "Frequency"
+msgstr "Asnagar"
+
+#: src/otherwindow.c:580
+msgid "Sort Palette Colours"
+msgstr "Smizzwer initen n tpaliḍt"
+
+#: src/otherwindow.c:582
+msgid "Start Index"
+msgstr "Amatar n tazwara"
+
+#: src/otherwindow.c:583
+msgid "End Index"
+msgstr "Amatar n taggara"
+
+#: src/otherwindow.c:589
+msgid "Reverse Order"
+msgstr "Tti asmizzwer"
+
+#: src/otherwindow.c:805
+msgid "Bitwise"
+msgstr "Bit s bit"
+
+#: src/otherwindow.c:805
+msgid "Truncated"
+msgstr "Yettwaɣfel"
+
+#: src/otherwindow.c:805
+msgid "Rounded"
+msgstr "Imdewwer"
+
+#: src/otherwindow.c:809 src/toolbar.c:311 src/toolbar.c:558
+msgid "Transform Colour"
+msgstr "Beddel initen"
+
+#: src/otherwindow.c:812
+msgid "Gamma"
+msgstr "Gama"
+
+#: src/otherwindow.c:816
+msgid "Contrast"
+msgstr "Amyeẓli"
+
+#: src/otherwindow.c:822 src/otherwindow.c:1674
+msgid "Posterize"
+msgstr "Posterize"
+
+#: src/otherwindow.c:831
+msgid "Show Detail"
+msgstr "Beqqeḍ talqayt"
+
+#: src/otherwindow.c:836
+msgid "Posterize type"
+msgstr "Anaw n usemmiḍ"
+
+#: src/otherwindow.c:857
+msgid "Auto-Preview"
+msgstr "Tamuɣli tawurmant"
+
+#: src/otherwindow.c:869
+msgid "Reset"
+msgstr "Ales awennez"
+
+#: src/otherwindow.c:931
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Tamsakwin tamaynutt tga am tin n tura - ulac d acu ara yettwaxdem."
+
+#: src/otherwindow.c:980
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Anagraw n wammud ur yezmir ad iḥerri takatut i temhelt-agi."
+
+#: src/otherwindow.c:982
+msgid "You have not allocated enough memory in the Preferences window for this operation."
+msgstr "Ur tḥeṛṛaḍ ara ddeqs n tkatut i temhelt-agi deg usfaylu n yismenyifen."
+
+#: src/otherwindow.c:993 src/otherwindow.c:2495
+msgid "Mirror"
+msgstr "Miroir"
+
+#: src/otherwindow.c:993 src/otherwindow.c:994
+msgid "Tile"
+msgstr "Tacebbaḍt"
+
+#: src/otherwindow.c:993
+msgid "Void"
+msgstr "Ilem"
+
+#: src/otherwindow.c:994 src/shifter.c:283
+msgid "Clear"
+msgstr "Sfeḍ"
+
+#: src/otherwindow.c:994
+msgid "Mirror tile"
+msgstr "Tacebbaḍt n usmenyif"
+
+#: src/otherwindow.c:996
+msgid "Nearest Neighbour"
+msgstr "Anarag iqerben aṭas"
+
+#: src/otherwindow.c:997
+msgid "Bilinear / Area Mapping"
+msgstr "Bilinear / Tamsakwin n tmnaḍt"
+
+#: src/otherwindow.c:998
+msgid "Bicubic"
+msgstr "Bicubic"
+
+#: src/otherwindow.c:999
+msgid "Bicubic edged"
+msgstr "Bicubic s yiran"
+
+#: src/otherwindow.c:1000
+msgid "Bicubic better"
+msgstr "Bicubic ifazen"
+
+#: src/otherwindow.c:1001
+msgid "Bicubic sharper"
+msgstr "Bicubic ineqqen"
+
+#: src/otherwindow.c:1002
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+#: src/otherwindow.c:1008
+msgid "Scale Canvas"
+msgstr "Beddel taskala n teɣzut n usuneɣ"
+
+#: src/otherwindow.c:1009
+msgid "Resize Canvas"
+msgstr "Beddel tiddi n teɣzut n usuneɣ"
+
+#: src/otherwindow.c:1012
+msgid "Original      "
+msgstr "Tazwara      "
+
+#: src/otherwindow.c:1013
+msgid "New"
+msgstr "Amaynut"
+
+#: src/otherwindow.c:1014
+msgid "Width     "
+msgstr "Tehri     "
+
+#: src/otherwindow.c:1018
+msgid "Height    "
+msgstr "Teɣzi    "
+
+#: src/otherwindow.c:1023 src/otherwindow.c:2514 src/otherwindow.c:2672
+#: src/toolbar.c:212
+msgid "Offset"
+msgstr "Asnuzu"
+
+#: src/otherwindow.c:1026 src/otherwindow.c:1615 src/viewer.c:1209
+msgid "Centre"
+msgstr "Tlemmast"
+
+#: src/otherwindow.c:1033 src/otherwindow.c:1052
+msgid "Fix Aspect Ratio"
+msgstr "Ḥrez assaɣ n tmeẓri"
+
+#: src/otherwindow.c:1039 src/otherwindow.c:2070 src/toolbar.c:312
+msgid "Settings"
+msgstr "Iɣewwaren"
+
+#: src/otherwindow.c:1046
+msgid "Sharper image reduction"
+msgstr "Asenqes n tugna ineqqen"
+
+#: src/otherwindow.c:1047
+msgid "Boundary extension"
+msgstr "Aseddu n yiri"
+
+#: src/otherwindow.c:1613 src/otherwindow.c:2302
+msgid "HSV"
+msgstr "HSV"
+
+#: src/otherwindow.c:1614
+msgid "Highlight"
+msgstr "Beqqeṛ"
+
+#: src/otherwindow.c:1615
+msgid "Limit"
+msgstr "Talast"
+
+#: src/otherwindow.c:1616
+msgid "Sphere"
+msgstr "Takurt"
+
+#: src/otherwindow.c:1616 src/otherwindow.c:2670
+msgid "Angle"
+msgstr "Tiɣmert"
+
+#: src/otherwindow.c:1616
+msgid "Cube"
+msgstr "Agasas"
+
+#: src/otherwindow.c:1617
+msgid "Opaque"
+msgstr "Imḍulles"
+
+#: src/otherwindow.c:1617
+msgid "Border"
+msgstr "Iri"
+
+#: src/otherwindow.c:1618
+msgid "Transparent"
+msgstr "Afrawan"
+
+#: src/otherwindow.c:1618
+msgid "Tile "
+msgstr "Tacebbaḍt "
+
+#: src/otherwindow.c:1618
+msgid "Segment"
+msgstr "Iɣil"
+
+#: src/otherwindow.c:1656
+msgid "Scale"
+msgstr "Taskala"
+
+#: src/otherwindow.c:1657 src/otherwindow.c:3059
+msgid "From"
+msgstr "Seg"
+
+#: src/otherwindow.c:1659 src/otherwindow.c:3061
+msgid "To"
+msgstr "Ɣer"
+
+#: src/otherwindow.c:1699
+msgid "Range"
+msgstr "Tagrumma"
+
+#: src/otherwindow.c:1702
+msgid "Inverse"
+msgstr "Tti"
+
+#: src/otherwindow.c:1710
+msgid "Smart grid"
+msgstr "Tagrumma tazurant"
+
+#: src/otherwindow.c:1712
+msgid "Tile grid"
+msgstr "Tagrumma n tcebbaḍin"
+
+#: src/otherwindow.c:1714
+msgid "Minimum grid zoom"
+msgstr "Zoom adday n tgrumma"
+
+#: src/otherwindow.c:1717
+msgid "Tile width"
+msgstr "Tehri n tcebbaḍt"
+
+#: src/otherwindow.c:1720
+msgid "Tile height"
+msgstr "Teɣzi n tcebbaḍt"
+
+#: src/otherwindow.c:1744
+msgid "Palette Editor"
+msgstr "Amaẓrag n tpaliḍt"
+
+#: src/otherwindow.c:1763
+msgid "Configure Overlays"
+msgstr "Swel iḍfaren"
+
+#: src/otherwindow.c:1782
+msgid "Colour Editor"
+msgstr "Amaẓrag n yiniten"
+
+#: src/otherwindow.c:1818 src/toolbar.c:430
+msgid "Colour-Selective Mode"
+msgstr "Askar n ufran n yini"
+
+#: src/otherwindow.c:1843
+msgid "Configure Grid"
+msgstr "Swel taferrugt"
+
+#: src/otherwindow.c:2045
+msgid "Exact Conversion"
+msgstr "Asnirem aqbir"
+
+#: src/otherwindow.c:2045
+msgid "Use Current Palette"
+msgstr "Seqdec tapaliḍt tamirant"
+
+#: src/otherwindow.c:2046
+msgid "PNN Quantize (slow, better quality)"
+msgstr "Quantification PNN (aẓwiqt, taɣara igerrzen)"
+
+#: src/otherwindow.c:2047
+msgid "Wu Quantize (fast)"
+msgstr "Quantification Wu (arurad)"
+
+#: src/otherwindow.c:2048
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Quantification Max-Min (ifazen i tpaliḍin timeẓẓyanin d usemmiḍ)"
+
+#: src/otherwindow.c:2049 src/otherwindow.c:2495 src/otherwindow.c:2756
+#: src/png.c:2794 src/prefs.c:377
+msgid "None"
+msgstr "Ulac"
+
+#: src/otherwindow.c:2049
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+#: src/otherwindow.c:2049
+msgid "Stucki"
+msgstr "Stucki"
+
+#: src/otherwindow.c:2052
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (arurad)"
+
+#: src/otherwindow.c:2052
+msgid "Dithered (effect)"
+msgstr "Asemmiḍ (asemmar)"
+
+#: src/otherwindow.c:2053
+msgid "Scattered (effect)"
+msgstr "Abeḍḍu (asemmar)"
+
+#: src/otherwindow.c:2054
+msgid "Gamut"
+msgstr "Tagrumma n yiniten"
+
+#: src/otherwindow.c:2054
+msgid "Weakly"
+msgstr "Yeḍɛef"
+
+#: src/otherwindow.c:2054
+msgid "Strongly"
+msgstr "Yeqwa"
+
+#: src/otherwindow.c:2055
+msgid "Off"
+msgstr "Yensa"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Sum"
+msgstr "Yemgaraden/Aṭṭun"
+
+#: src/otherwindow.c:2055
+msgid "Separate/Split"
+msgstr "Yemgaraden/Beḍḍu"
+
+#: src/otherwindow.c:2056
+msgid "Length/Sum"
+msgstr "Teɣzi/Aṭṭun"
+
+#: src/otherwindow.c:2056
+msgid "Length/Split"
+msgstr "Teɣzi/Beḍḍu"
+
+#: src/otherwindow.c:2057
+msgid "Largest (Linf)"
+msgstr "Ahrawan maḍi (Linf)"
+
+#: src/otherwindow.c:2057
+msgid "Sum (L1)"
+msgstr "Aṭṭun (L1)"
+
+#: src/otherwindow.c:2057
+msgid "Euclidean (L2)"
+msgstr "Euclidien (L2)"
+
+#: src/otherwindow.c:2061
+msgid "Create Quantized"
+msgstr "Snulfu-d quantifié"
+
+#: src/otherwindow.c:2062
+msgid "Convert To Indexed"
+msgstr "Rray ɣer usmatar"
+
+#: src/otherwindow.c:2065
+msgid "Indexed Colours To Use"
+msgstr "Initen n usmatar ara yettwaseqdacen"
+
+#: src/otherwindow.c:2078
+msgid "Truncate palette"
+msgstr "Gzem tapaliḍt"
+
+#: src/otherwindow.c:2079
+msgid "Diameter based weighting"
+msgstr "Awezzil s yiqennuy"
+
+#: src/otherwindow.c:2084
+msgid "Dither"
+msgstr "Asemmiḍ"
+
+#: src/otherwindow.c:2087 src/otherwindow.c:2584 src/otherwindow.c:2928
+msgid "Colour space"
+msgstr "Tallunt n yiniten"
+
+#: src/otherwindow.c:2088 src/otherwindow.c:2929
+msgid "Difference measure"
+msgstr "Aɣbalu n umgirred"
+
+#: src/otherwindow.c:2089
+msgid "Reduce colour bleed"
+msgstr "Senqes taɣlayt n yiniten"
+
+#: src/otherwindow.c:2090
+msgid "Serpentine scan"
+msgstr "Tamiḍit n tsekkart"
+
+#: src/otherwindow.c:2092
+msgid "Error propagation, %"
+msgstr "Aselkem n tuccḍa, %"
+
+#: src/otherwindow.c:2093
+msgid "Selective error propagation"
+msgstr "Aselkem n tuccḍa ittwafernen"
+
+#: src/otherwindow.c:2097
+msgid "Full error precision"
+msgstr "Tamsalt tuccḍa tameqqrant"
+
+#: src/otherwindow.c:2302
+msgid "Backward HSV"
+msgstr "HSV s deffir"
+
+#: src/otherwindow.c:2303 src/otherwindow.c:2326
+msgid "Constant"
+msgstr "Timezgit"
+
+#: src/otherwindow.c:2307
+msgid "Edit Gradient"
+msgstr "Ẓreg afesnaw"
+
+#: src/otherwindow.c:2329
+msgid "Points:"
+msgstr "Tinqiḍin:"
+
+#: src/otherwindow.c:2493
+msgid "Linear"
+msgstr "Imzirig"
+
+#: src/otherwindow.c:2493 src/otherwindow.c:2703
+msgid "Bilinear"
+msgstr "Bilinear"
+
+#: src/otherwindow.c:2493
+msgid "Radial"
+msgstr "Aɣezzar"
+
+#: src/otherwindow.c:2494
+msgid "Square"
+msgstr "Amkuẓ"
+
+#: src/otherwindow.c:2494
+msgid "Angular"
+msgstr "Uɣmir"
+
+#: src/otherwindow.c:2494
+msgid "Conical"
+msgstr "Aɣuẓ"
+
+#: src/otherwindow.c:2495
+msgid "Level "
+msgstr "Aswir "
+
+#: src/otherwindow.c:2495
+msgid "Repeat"
+msgstr "Ales"
+
+#: src/otherwindow.c:2496
+msgid "A to B"
+msgstr "A ɣer B"
+
+#: src/otherwindow.c:2496
+msgid "A to B (RGB)"
+msgstr "A ɣer B (RGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (sRGB)"
+msgstr "A ɣer B (sRGB)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (HSV)"
+msgstr "A ɣer B (TSV)"
+
+#: src/otherwindow.c:2497
+msgid "A to B (backward HSV)"
+msgstr "A ɣer B (HSV s deffir)"
+
+#: src/otherwindow.c:2498
+msgid "A only"
+msgstr "A kan"
+
+#: src/otherwindow.c:2498 src/otherwindow.c:2500
+msgid "Custom"
+msgstr "Udmawan"
+
+#: src/otherwindow.c:2499
+msgid "Current to 0"
+msgstr "Tamirant ɣer 0"
+
+#: src/otherwindow.c:2499
+msgid "Current only"
+msgstr "Amiran kan"
+
+#: src/otherwindow.c:2504
+msgid "Configure Gradient"
+msgstr "Swel afesnaw"
+
+#: src/otherwindow.c:2507 src/png.c:1001
+msgid "Channel"
+msgstr "Abadu"
+
+#: src/otherwindow.c:2512
+msgid "Length"
+msgstr "Teɣzi"
+
+#: src/otherwindow.c:2513
+msgid "Repeat length"
+msgstr "Teɣzi n uales"
+
+#: src/otherwindow.c:2515
+msgid "Gradient type"
+msgstr "Anaw n ufesnaw"
+
+#: src/otherwindow.c:2516
+msgid "Extension type"
+msgstr "Anaw n ufesnaw"
+
+#: src/otherwindow.c:2517
+msgid "Distance type"
+msgstr "Anaw n ukalas"
+
+#: src/otherwindow.c:2518
+msgid "Preview opacity"
+msgstr "Tiḍullest n tmuɣli"
+
+#: src/otherwindow.c:2527 src/otherwindow.c:2533 src/toolbar.c:309
+msgid "Reverse"
+msgstr "Tti"
+
+#: src/otherwindow.c:2528 src/otherwindow.c:2534
+msgid "Edit Custom"
+msgstr "Asiẓreg yugnen"
+
+#: src/otherwindow.c:2592
+msgid "Pick Gradient"
+msgstr "Fren afesnaw"
+
+#: src/otherwindow.c:2668
+msgid "Horizontal "
+msgstr "Aglawan "
+
+#: src/otherwindow.c:2674
+msgid "At distance"
+msgstr "Deg ukalas"
+
+#: src/otherwindow.c:2675
+msgid "Vertical"
+msgstr "Ubdid"
+
+#: src/otherwindow.c:2756
+msgid "Unchanged"
+msgstr "Ur yettwabeddel ara"
+
+#: src/otherwindow.c:2761
+msgid "Tracing Image"
+msgstr "Tugna n usuɣel"
+
+#: src/otherwindow.c:2763 src/toolbar.c:315
+msgid "Source"
+msgstr "Aɣbalu"
+
+#: src/otherwindow.c:2768
+msgid "Origin"
+msgstr "Tazwara"
+
+#: src/otherwindow.c:2771
+msgid "Relative scale"
+msgstr "Taskala tamyiwent"
+
+#: src/otherwindow.c:2774
+msgid "Display"
+msgstr "Beqqeḍ"
+
+#: src/otherwindow.c:2926
+msgid "Segment Image"
+msgstr "Smerzeg tugna"
+
+#: src/otherwindow.c:2931 src/toolbar.c:304
+msgid "Threshold"
+msgstr "Amnar"
+
+#: src/otherwindow.c:2933
+msgid "Level"
+msgstr "Aswir"
+
+#: src/otherwindow.c:2934
+msgid "Minimum size"
+msgstr "Tiddi taddayt"
+
+#: src/otherwindow.c:3053
+msgid "Max"
+msgstr "Afellay"
+
+#: src/otherwindow.c:3053
+msgid "Min"
+msgstr "Adday"
+
+#: src/otherwindow.c:3057
+msgid "Threshold Image"
+msgstr "Amnaṛ n tugna"
+
+#: src/otherwindow.c:3158
+msgid "Seed"
+msgstr "Aẓaṛ"
+
+#: src/otherwindow.c:3160
+msgid "X span"
+msgstr "Ayuz X"
+
+#: src/otherwindow.c:3161
+msgid "Y span"
+msgstr "Ayuz Y"
+
+#: src/otherwindow.c:3162
+msgid "Octaves"
+msgstr "Tamwiwin"
+
+#: src/png.c:620
+#, c-format
+msgid "Saving %s image"
+msgstr "Asekles n tugna %s"
+
+#: src/png.c:620
+#, c-format
+msgid "Loading %s image"
+msgstr "Asali n tugna %s"
+
+#: src/png.c:998
+msgid "Layer"
+msgstr "Tissi"
+
+#: src/png.c:3577
+msgid "Lossless"
+msgstr "Ulac tuccḍa"
+
+#: src/png.c:3577
+msgid "Default"
+msgstr "Amezwer"
+
+#: src/png.c:3577
+msgid "Picture"
+msgstr "Tugna"
+
+#: src/png.c:3577
+msgid "Photo"
+msgstr "Tawlaft"
+
+#: src/png.c:3578
+msgid "Drawing"
+msgstr "Asaru"
+
+#: src/png.c:3578
+msgid "Icon"
+msgstr "Tignit"
+
+#: src/png.c:8370
+msgid "Applying colour profile"
+msgstr "Asnes n ulegdis n yini"
+
+#: src/png.c:8792
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d seg %d n yikataren ur zmiren ara ad ttwaskelsen am %s - ttwaskelsen am PNG deg umkan-nsen"
+
+#: src/png.c:8809
+msgid "Explode frames"
+msgstr "Fk ikataren"
+
+#: src/prefs.c:56
+msgid "Default System Language"
+msgstr "Tutlayt n lexṣas n unagraw"
+
+#: src/prefs.c:57
+msgid "Chinese (Simplified)"
+msgstr "Tacinwat (taḥerfit)"
+
+#: src/prefs.c:57
+msgid "Chinese (Taiwanese)"
+msgstr "Tacinwat (Taṭaywanit)"
+
+#: src/prefs.c:57
+msgid "Czech"
+msgstr "Tačikit"
+
+#: src/prefs.c:58
+msgid "Dutch"
+msgstr "Tahulandit"
+
+#: src/prefs.c:58
+msgid "English (UK)"
+msgstr "Taglizit (Tagelda yedduklen)"
+
+#: src/prefs.c:58
+msgid "French"
+msgstr "Tafransist"
+
+#: src/prefs.c:58
+msgid "Galician"
+msgstr "Tagalikant"
+
+#: src/prefs.c:58
+msgid "German"
+msgstr "Talmanit"
+
+#: src/prefs.c:59
+msgid "Hungarian"
+msgstr "Tahungarit"
+
+#: src/prefs.c:59
+msgid "Italian"
+msgstr "Taṭelyanit"
+
+#: src/prefs.c:59
+msgid "Japanese"
+msgstr "Tajapunit"
+
+#: src/prefs.c:59
+msgid "Kabyle"
+msgstr "Taqbaylit"
+
+#: src/prefs.c:59
+msgid "Polish"
+msgstr "Tapulunit"
+
+#: src/prefs.c:60
+msgid "Portuguese"
+msgstr "Tapurtugit"
+
+#: src/prefs.c:60
+msgid "Portuguese (Brazilian)"
+msgstr "Tapurtugalit (Brizil)"
+
+#: src/prefs.c:60
+msgid "Russian"
+msgstr "Tarusit"
+
+#: src/prefs.c:60
+msgid "Slovak"
+msgstr "Tasluvakit"
+
+#: src/prefs.c:61
+msgid "Spanish"
+msgstr "Taspenyulit"
+
+#: src/prefs.c:61
+msgid "Swedish"
+msgstr "Taswidit"
+
+#: src/prefs.c:61
+msgid "Tagalog"
+msgstr "Taṭagalugt"
+
+#: src/prefs.c:61
+msgid "Turkish"
+msgstr "Taṭurkit"
+
+#: src/prefs.c:81
+msgid "Current Device"
+msgstr "Ibenk amiran"
+
+#: src/prefs.c:135
+msgid "Pressure"
+msgstr "Tafsut"
+
+#: src/prefs.c:149
+msgid "Preferences"
+msgstr "Isemenyifen"
+
+#: src/prefs.c:163
+msgid "Max threads (0 to autodetect)"
+msgstr "Afellay n yithreads (0 i usnirem awurman)"
+
+#: src/prefs.c:164
+msgid "Min kpixels per render thread"
+msgstr "Adday n kpiksilen i yal thread n usuffeɣ"
+
+#: src/prefs.c:171
+msgid "Max memory used for undo (MB)"
+msgstr "Tkatut tafellayt i usefsex (MB)"
+
+#: src/prefs.c:172
+msgid "Max undo levels"
+msgstr "Aswir afellay n usefsex"
+
+#: src/prefs.c:173
+msgid "Communal layer undo space (%)"
+msgstr "Tallunt tamatut n usefsex n tissiyin (%)"
+
+#: src/prefs.c:175
+msgid "Bayer master pattern"
+msgstr "Tamɣarit tagejdant n Bayer"
+
+#: src/prefs.c:178
+msgid "Use gamma correction by default"
+msgstr "Seqdec tuɣalin n gama s wudem amezwer"
+
+#: src/prefs.c:179
+msgid "Use gamma correction when painting"
+msgstr "Seqdec tuɣalin n gama mi ara tsuɣeḍ"
+
+#: src/prefs.c:180
+msgid "Separate patterns for A & B"
+msgstr "Tilmɣarin yemgaraden i A & B"
+
+#: src/prefs.c:183
+msgid "Optimize alpha chequers"
+msgstr "Sbeddi tisekkinin alfa"
+
+#: src/prefs.c:184
+msgid "Disable view window transparencies"
+msgstr "Sens tafekkit n tmuɣli"
+
+#: src/prefs.c:185
+msgid "Enable overlays by layer"
+msgstr "Rmed iḍfaren s tissi"
+
+#: src/prefs.c:189
+msgid "Language"
+msgstr "Tutlayt"
+
+#: src/prefs.c:191
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Fren tutlayt n ugrudem\n"
+"\n"
+"Isefk ad talseḍ asekker n mtPaint\n"
+"akken ad yeddu wayagi"
+
+#: src/prefs.c:198
+msgid "Interface"
+msgstr "Agrudem"
+
+#: src/prefs.c:200
+msgid "Greyscale backdrop"
+msgstr "Iswiren n umelliɣdi"
+
+#: src/prefs.c:201
+msgid "Selection nudge pixels"
+msgstr "Ipiksilen n usmutti n tfrayt"
+
+#: src/prefs.c:202
+msgid "Max Pan Window Size"
+msgstr "Tiddi tafellayt n usfaylu n usmutti"
+
+#: src/prefs.c:204
+msgid "Display clipboard while pasting"
+msgstr "Beqqeḍ tacfawit deg usenṭeḍ"
+
+#: src/prefs.c:205
+msgid "Mouse cursor = Tool"
+msgstr "Taḥnaccaḍt n umumed = Afecku"
+
+#: src/prefs.c:206
+msgid "Confirm Exit"
+msgstr "Sentem tuffɣa"
+
+#: src/prefs.c:207
+msgid "Q key quits AndyPop"
+msgstr "Taqeffalt Q tessufuɣ si AndyPop"
+
+#: src/prefs.c:208
+msgid "Arrow keys scroll canvas"
+msgstr "Tineccabin ttdeyyiren tacebbaḍt"
+
+#: src/prefs.c:209
+msgid "Changing tool commits paste"
+msgstr "Abeddel n ufecku isentem asenṭeḍ"
+
+#: src/prefs.c:210
+msgid "Centre tool settings dialogs"
+msgstr "Err isfaylen n yiɣewwaren n yifecku deg tlemmast"
+
+#: src/prefs.c:211
+msgid "New image sets zoom to 100%"
+msgstr "Tugna tamaynutt tessbadu zoom ɣer 100%"
+
+#: src/prefs.c:212
+msgid "Zoom on cursor position"
+msgstr "Zoom deg wadig n taḥnaccaḍt"
+
+#: src/prefs.c:214
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Tamacint n umumed = Zoom"
+
+#: src/prefs.c:215
+msgid "Use menu icons"
+msgstr "Seqdec tignitin n wumuɣ"
+
+#: src/prefs.c:220
+msgid "Files"
+msgstr "Ifuyla"
+
+#: src/prefs.c:223
+msgid "XBM X hotspot"
+msgstr "Tamkarḍit X n XBM"
+
+#: src/prefs.c:224
+msgid "XBM Y hotspot"
+msgstr "Tamkarḍit Y n XBM"
+
+#: src/prefs.c:228
+msgid "Recently Used Files"
+msgstr "Ifuyla yettwasqedcen melmi kan"
+
+#: src/prefs.c:229
+msgid "Progress bar silence limit"
+msgstr "Talast n usgunfu n ufeggag n usnerni"
+
+#: src/prefs.c:232
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Ɣer TGA 16-bit am 5:6:5 BGR"
+
+#: src/prefs.c:233
+msgid "Write TGAs in bottom-up row order"
+msgstr "Aru TGA s uẓar seg uddaw ɣer ufella"
+
+#: src/prefs.c:234
+msgid "Undoable image loading"
+msgstr "Asali n tugna yettwasefsxen"
+
+#: src/prefs.c:245
+msgid "Compression (RGB)"
+msgstr "Tussda (RGB)"
+
+#: src/prefs.c:246
+msgid "Compression (indexed)"
+msgstr "Tussda (asmatar)"
+
+#: src/prefs.c:247
+msgid "Compression (monochrome)"
+msgstr "Tussda (aḥeddad)"
+
+#: src/prefs.c:255
+msgid "Enable predictor"
+msgstr "Rmed amnaḍfar"
+
+#: src/prefs.c:262
+msgid "Compression mode"
+msgstr "Askar n tussda"
+
+#: src/prefs.c:271
+msgid "Channel for Mask Plane"
+msgstr "Abadu i usawen n tegelmust"
+
+#: src/prefs.c:273
+msgid "Ignore Transparent Colour"
+msgstr "Eǧǧ ini yebbeqqeq"
+
+#: src/prefs.c:274
+msgid "PackBits Compression"
+msgstr "Tussda PackBits"
+
+#: src/prefs.c:275
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Aru asmatar am Bitmap Planar (PBM)"
+
+#: src/prefs.c:280
+msgid "Paths"
+msgstr "Iberdan"
+
+#: src/prefs.c:281
+msgid "Clipboard Files"
+msgstr "Ifuyla n tecfawit"
+
+#: src/prefs.c:281
+msgid "Select Clipboard File"
+msgstr "Fren afaylu n tecfawit"
+
+#: src/prefs.c:283
+msgid "HTML Browser Program"
+msgstr "Iminig HTML"
+
+#: src/prefs.c:283
+msgid "Select Browser Program"
+msgstr "Fren iminig"
+
+#: src/prefs.c:285
+msgid "Location of Handbook index"
+msgstr "Adig n tazwart n ugzul"
+
+#: src/prefs.c:285
+msgid "Select Handbook Index File"
+msgstr "Fren afaylu n tazwart n ugzul"
+
+#: src/prefs.c:287
+msgid "Default Palette"
+msgstr "Tapaliḍt n lexṣas"
+
+#: src/prefs.c:287
+msgid "Select Default Palette"
+msgstr "Fren tapaliḍt n lexṣas"
+
+#: src/prefs.c:289
+msgid "Default Patterns"
+msgstr "Udlifen n lexṣas"
+
+#: src/prefs.c:289
+msgid "Select Default Patterns File"
+msgstr "Fren afaylu n wudlifen n lexṣas"
+
+#: src/prefs.c:292
+msgid "Default CSS"
+msgstr "CSS amezwer"
+
+#: src/prefs.c:292
+msgid "Select Default CSS File"
+msgstr "Fren afaylu CSS amezwer"
+
+#: src/prefs.c:295
+msgid "Default Theme"
+msgstr "Asentel n lexṣas"
+
+#: src/prefs.c:295
+msgid "Select Default Theme File"
+msgstr "Fren afaylu n usentel n lexṣas"
+
+#: src/prefs.c:300
+msgid "Status Bar"
+msgstr "Afeggag n waddad"
+
+#: src/prefs.c:301
+msgid "Canvas Geometry"
+msgstr "Tamsakwin n tcebbaḍt"
+
+#: src/prefs.c:302
+msgid "Cursor X,Y"
+msgstr "Taḥnaccaḍt X,Y"
+
+#: src/prefs.c:303
+msgid "Pixel [I] {RGB}"
+msgstr "Apiksel [I] {RGB}"
+
+#: src/prefs.c:304
+msgid "Selection Geometry"
+msgstr "Tisekta n tefrayt"
+
+#: src/prefs.c:305
+msgid "Undo / Redo"
+msgstr "Sefsex / Err-d"
+
+#: src/prefs.c:308
+msgid "Tablet"
+msgstr "Tafelwit"
+
+#: src/prefs.c:309
+msgid "Device Settings"
+msgstr "Iɣewwaren n yibenk"
+
+#: src/prefs.c:313
+msgid "Configure Device"
+msgstr "Swel ibenk"
+
+#: src/prefs.c:319
+msgid "Tool Variable"
+msgstr "Asnifel n ufecku"
+
+#: src/prefs.c:322 src/toolbar.c:454
+msgid "Flow"
+msgstr "Asuddem"
+
+#: src/prefs.c:330
+msgid "Test Area"
+msgstr "Taɣzut n usekyed"
+
+#: src/prefs.c:373
+msgid "Factor"
+msgstr "Ameskar"
+
+#: src/prefs.c:459
+msgid "This key is builtin"
+msgstr "Tasarut-agi tga tin n unagraw"
+
+#: src/prefs.c:462
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr ""
+
+#: src/prefs.c:465
+msgid "Remap"
+msgstr "Ales aseɣwen"
+
+#: src/prefs.c:510
+msgid "Keyboard Shortcuts"
+msgstr "Inegzumen n unasiw"
+
+#: src/shifter.c:147
+msgid "Frames"
+msgstr "Ikataren"
+
+#: src/shifter.c:258
+msgid "Palette Shifter"
+msgstr "Amnaw n tpaliḍt"
+
+#: src/shifter.c:263
+msgid "Start"
+msgstr "Sekker"
+
+#: src/shifter.c:265
+msgid "Finish"
+msgstr "Fak"
+
+#: src/shifter.c:284
+msgid "Fix Palette"
+msgstr "Ḥrez tapaliḍt"
+
+#: src/spawn.c:651
+msgid "Configure File Actions"
+msgstr "Swel tigawin n ufaylu"
+
+#: src/spawn.c:657 src/spawn.c:663
+msgid "Command"
+msgstr "Taladna"
+
+#: src/spawn.c:922
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Tuccḍa %i deg uselkem n tladna %s"
+
+#: src/spawn.c:979
+msgid "I am unable to find the documentation.  Either you need to download the mtPaint Handbook from the web site and install it, or you need to set the correct location in the Preferences window."
+msgstr "Ur zmireɣ ara ad af-d usebter. Ilaq-ak ad d-tsaliḍ ugzul n mtPaint seg usmel web u ad t-tesbeddeḍ, neɣ ad tesbadeḍ adig ameɣtu deg usfaylu n Isemenyifen."
+
+#: src/spawn.c:1018
+msgid "There was a problem running the HTML browser.  You need to set the correct program name in the Preferences window."
+msgstr "Yeḍra-d wugur deg uelkem n yiminig HTML. Isefk ad tesbaduḍ isem n wahil ameɣtu deg usfaylu n yiɣewwaren."
+
+#: src/thread.c:361
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "Thread n tallalt ur d-yettarra ara. Sekles tamhilt-ik u ffeɣ seg usnas."
+
+#: src/toolbar.c:147
+msgid "RGB Cube"
+msgstr "Agasas RVB"
+
+#: src/toolbar.c:148
+msgid "By image channel"
+msgstr "S ubadu n tugna"
+
+#: src/toolbar.c:149
+msgid "Progressive tolerance"
+msgstr "Tafella yettarnun"
+
+#: src/toolbar.c:157
+msgid "Fill settings"
+msgstr "Iɣewwaren n taččart"
+
+#: src/toolbar.c:170
+msgid "Respect opacity mode"
+msgstr "Qader askar n tiḍullest"
+
+#: src/toolbar.c:176
+msgid "Smudge settings"
+msgstr "Iɣewwaren n usfeḍ"
+
+#: src/toolbar.c:215
+msgid "Aligned"
+msgstr "Yemṣada"
+
+#: src/toolbar.c:222
+msgid "Clone settings"
+msgstr "Iɣewwaren n usemmiḍ"
+
+#: src/toolbar.c:228
+msgid "By selection channel"
+msgstr "S ubadu n tfrayt"
+
+#: src/toolbar.c:234
+msgid "Lasso settings"
+msgstr "Iɣewwaren n lasso"
+
+#: src/toolbar.c:252
+msgid "Brush spacing"
+msgstr "Tallunt n umfezzu"
+
+#: src/toolbar.c:299 src/toolbar.c:341
+msgid "Normal"
+msgstr "Amagnu"
+
+#: src/toolbar.c:300
+msgid "Colour"
+msgstr "Ini"
+
+#: src/toolbar.c:300
+msgid "Saturate More"
+msgstr "Seṛwu ugar"
+
+#: src/toolbar.c:301
+msgid "Multiply"
+msgstr "Ssugget"
+
+#: src/toolbar.c:301
+msgid "Divide"
+msgstr "Bḍu"
+
+#: src/toolbar.c:301
+msgid "Dodge"
+msgstr "Dodge"
+
+#: src/toolbar.c:302
+msgid "Burn"
+msgstr "Burn"
+
+#: src/toolbar.c:302
+msgid "Hard Light"
+msgstr "Tafat iǧehdden"
+
+#: src/toolbar.c:302
+msgid "Soft Light"
+msgstr "Tafat tamelsa"
+
+#: src/toolbar.c:302
+msgid "Difference"
+msgstr "Amgarrad"
+
+#: src/toolbar.c:303
+msgid "Darken"
+msgstr "Sderɣel"
+
+#: src/toolbar.c:303
+msgid "Lighten"
+msgstr "Sfaw"
+
+#: src/toolbar.c:303
+msgid "Grain Extract"
+msgstr "Kkes aɣwil"
+
+#: src/toolbar.c:304
+msgid "Grain Merge"
+msgstr "Sdukkel aɣwil"
+
+#: src/toolbar.c:330
+msgid "Blend mode"
+msgstr "Askar n usmezdi"
+
+#: src/toolbar.c:417
+msgid "Continuous Mode"
+msgstr "Askar amaɣlal"
+
+#: src/toolbar.c:421
+msgid "Opacity Mode"
+msgstr "Askar n tiḍullest"
+
+#: src/toolbar.c:424
+msgid "Tint Mode"
+msgstr "Askar n tiɣmi"
+
+#: src/toolbar.c:427
+msgid "Tint +-"
+msgstr "Tiɣmi +-"
+
+#: src/toolbar.c:434
+msgid "Blend Mode"
+msgstr "Askar n usmezdi"
+
+#: src/toolbar.c:438
+msgid "Disable All Masks"
+msgstr "Sens akk tigelmusin"
+
+#: src/toolbar.c:441
+msgid "Gradient Mode"
+msgstr "Askar n ufesnaw"
+
+#: src/toolbar.c:486
+msgid "Settings Toolbar"
+msgstr "Afeggag n yiɣewwaren"
+
+#: src/toolbar.c:546
+msgid "Cut"
+msgstr "Gzem"
+
+#: src/toolbar.c:548
+msgid "Copy"
+msgstr "Tanɣelt"
+
+#: src/toolbar.c:550
+msgid "Paste"
+msgstr "Senṭeḍ"
+
+#: src/toolbar.c:553
+msgid "Undo"
+msgstr "Sefsex"
+
+#: src/toolbar.c:555
+msgid "Redo"
+msgstr "Err-d"
+
+#: src/toolbar.c:559 src/viewer.c:328
+msgid "Pan Window"
+msgstr "Asfaylu n usmutti"
+
+#: src/toolbar.c:560 src/toolbar.c:640
+msgid "More..."
+msgstr "Ugar..."
+
+#: src/toolbar.c:574
+msgid "Paint"
+msgstr "Klu"
+
+#: src/toolbar.c:580
+msgid "Shuffle"
+msgstr "Shuffle"
+
+#: src/toolbar.c:583
+msgid "Flood Fill"
+msgstr "Aččar"
+
+#: src/toolbar.c:587
+msgid "Straight Line"
+msgstr "Ajerriḍ usrid"
+
+#: src/toolbar.c:590
+msgid "Smudge"
+msgstr "Asfeḍ"
+
+#: src/toolbar.c:594
+msgid "Clone"
+msgstr "Sisleg"
+
+#: src/toolbar.c:597
+msgid "Make Selection"
+msgstr "Eg tafrayt"
+
+#: src/toolbar.c:600
+msgid "Polygon Selection"
+msgstr "Tafrayt s ugedis"
+
+#: src/toolbar.c:603
+msgid "Place Gradient"
+msgstr "Afesnaw"
+
+#: src/toolbar.c:606
+msgid "Lasso Selection"
+msgstr "Tafrayt s lasso"
+
+#: src/toolbar.c:614
+msgid "Ellipse Outline"
+msgstr "Azizdew n teglayt"
+
+#: src/toolbar.c:617
+msgid "Filled Ellipse"
+msgstr "Taglayt yeččuren"
+
+#: src/toolbar.c:620
+msgid "Outline Selection"
+msgstr "Suneɣ azizdew n tefrayt"
+
+#: src/toolbar.c:623
+msgid "Fill Selection"
+msgstr "Aččar tafrayt"
+
+#: src/toolbar.c:627
+msgid "Flip Selection Vertically"
+msgstr "Tuttya taratakt n tefrayt"
+
+#: src/toolbar.c:630
+msgid "Flip Selection Horizontally"
+msgstr "Tuttya taglawant n tefrayt"
+
+#: src/toolbar.c:633
+msgid "Rotate Selection Clockwise"
+msgstr "Tuzzya yugdan tamrilt n tefrayt"
+
+#: src/toolbar.c:636
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Tuzzya mgal tamrilt n tefrayt"
+
+#: src/vcode.c:5201
+msgid "Browse"
+msgstr "Snirem"
+
+#: src/vcode.c:7886
+msgid "New key ..."
+msgstr "Tasarut tamaynutt ..."
+
+#: src/vcode.c:9909
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' ur yemṣada ara d yiwen n yifecka"
+
+#: src/vcode.c:9910
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "Azal n '%s' ur yemṣada ara d tafecka '%s'"
+
+#: src/viewer.c:115
+msgid "About"
+msgstr "Ɣef"
+
+#: src/viewer.c:1179
+msgid "No font selected"
+msgstr "Ulac tasefsit yettwafernen"
+
+#: src/viewer.c:1209
+msgid "Left"
+msgstr "Azelmaḍ"
+
+#: src/viewer.c:1209
+msgid "Right"
+msgstr "Ayeffus"
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "Taɣara n usekles AVIF (100=tameqqrant)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "Taɣawsa AVIF (0=tazwiqt/ifazen)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "Taɣara n usekles JPEG XL (100=tameqqrant)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "Aɣiwel JPEG XL (1=arurad, 9=ifazen)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "Asewwi awurman (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "Kkes tissiyin"
+
+msgid "Composite to New Layer"
+msgstr "Snulfu-d tissi tamaynutt seg umaḍal"
+
+msgid "Save Composite Image ..."
+msgstr "Sekles tugna tamaḍalt ..."
+
+msgid "Remove All Layers"
+msgstr "Kkes akk tissiyin"
+
+msgid "Please save the image to a file first"
+msgstr "Sekles tugna deg ufaylu send"
+
+msgid ""
+"CMYK profile paths are not configured.\n"
+"Set them in Preferences, under the \"Paths\" tab."
+msgstr ""
+"Iberdan n yifuyla CMYK ur ttwasbadan ara.\n"
+"Sbadu-ten deg Isemenyifen, deg yiccer \"Iberdan\"."
+
+msgid "CMYK export failed: %s"
+msgstr "Tuffɣa CMYK ur teddi ara: %s"
+
+msgid "unknown error"
+msgstr "tuccḍa arussin"
+
+msgid "Exported to: %s"
+msgstr "Yettwasifeḍ ɣer: %s"
+
+msgid "Success"
+msgstr "Yedda"
+
+msgid "//Export CMYK"
+msgstr "//Sifeḍ CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///Anẓur ..."
+
+msgid "///Relative ..."
+msgstr "///Anmeggag ..."
+
+msgid "///Grayscale ..."
+msgstr "///Iswiren n umelliɣdi ..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//Sken afeggag n tmuɣliwin"
+
+msgid "//Show Effects Bar"
+msgstr "//Sken afeggag n yisekkilen"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//Sken tiktiwin n usemmiḍ/uzzya"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//Sken tiktiwin n ibuda (RGB/Alfa)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//Sken tiktiwin n ibuda (Tafrayt/Tagelmust)"
+
+msgid "//Show Settings && Layers"
+msgstr "//Sken Iɣewwaren && Tissiyin"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//Asewwi awurman (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "Iɣewwaren && Tissiyin"
+
+msgid "Show tile grid"
+msgstr "Sken tagrumma n tcebbaḍin"
+
+msgid "Max (L∞)"
+msgstr "Afellay (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "Eucl. (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "Tafrayt kan (tugna tqqim RGB)"
+
+msgid "Gradient shape"
+msgstr "Talɣa n ufesnaw"
+
+msgid "Gradient fill"
+msgstr "Askar s ufesnaw"
+
+msgid "Gradient length"
+msgstr "Teɣzi n ufesnaw"
+
+msgid "Fixed position"
+msgstr "Adig yettwasbadan"
+
+msgid "Gradient colours"
+msgstr "Initen n ufesnaw"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "Tamnaḍt tamsawit n ufesnaw"
+
+msgid "Gradient band width"
+msgstr "Tehri n tebrut n ufesnaw"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "Teɣzi n ufesnaw (deg tegrawin i tlɣiwin tiɣerẓanin)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "Tehri n tebrut i d-yettales, mi yettales neɣ yettemsawal uskar"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "Teɣzi n ini A tamsawit send ad yebdu ufesnaw"
+
+msgid "Opacity start"
+msgstr "Tiḍullest n tazwara"
+
+msgid "Opacity end"
+msgstr "Tiḍullest n taggara"
+
+msgid "Adapt"
+msgstr "Err yemṣada"
+
+msgid "Latvian"
+msgstr "Alaṭvi"
+
+msgid "Save Quality (100=High)"
+msgstr "Taɣara n usekles (100=tameqqrant)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "Taɣawsa n umsifeḍ (0=tazwiqt/ifazen, 10=arurad)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "Aɣiwel n umsifeḍ (1=arurad, 9=aẓwiqt/ifazen)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "Sifeḍ CMYK: amaɣnu ICC aɣbalu"
+
+msgid "Select Source ICC Profile"
+msgstr "Fren amaɣnu ICC aɣbalu"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "Sifeḍ CMYK: amaɣnu ICC CMYK"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "Fren amaɣnu ICC CMYK n tuɣalin"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "Sifeḍ CMYK: amaɣnu ICC n yiswiren n umelliɣdi"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "Fren amaɣnu ICC n yiswiren n umelliɣdi n tuɣalin"
+
+msgid "View: %d%%"
+msgstr "Tamuɣli: %d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "Azal n ubadu"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "Askar n ufesnaw: ifecka n usuɣu d uskar steqdacen afesnaw (anay ayeffus: iɣewwaren)"
+
+msgid "Edit Image"
+msgstr "Ẓreg tugna"
+
+msgid "Hide Image"
+msgstr "Ffer tugna"
+
+msgid "Edit Alpha"
+msgstr "Ẓreg alfa"
+
+msgid "Disable Alpha"
+msgstr "Sens alfa"
+
+msgid "Edit Selection"
+msgstr "Ẓreg tafrayt"
+
+msgid "Disable Selection"
+msgstr "Sens tafrayt"
+
+msgid "Edit Mask"
+msgstr "Ẓreg tagelmust"
+
+msgid "Disable Mask"
+msgstr "Sens tagelmust"
+
+msgid "Layer opacity"
+msgstr "Tiḍullest n tissi"
+
+msgid "Tool size"
+msgstr "Tiddi n ufecku"
+
+msgid "Tool flow"
+msgstr "Asuddem n ufecku"
+
+msgid "Tool opacity"
+msgstr "Tiḍullest n ufecku"
+
+msgid "Alpha channel transparency"
+msgstr "Tabeqqaqt n ubadu alfa"
+
+msgid "Selection channel transparency"
+msgstr "Tabeqqaqt n ubadu n tfrayt"
+
+msgid "Protection channel transparency"
+msgstr "Tabeqqaqt n ubadu n tmelsa"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "Ikataren ttwasnulfan deg umazray n usefsex (ur d-ttbanen ara deg ugdil). I wakken ad ten-teskelseḍ am yifuyla n tugniwin, seqdec Afaylu -> Sifeḍ tugniwin n usefsex ..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "Sbedd neɣ sefsex tamnaḍt yettwasenṭḍen send"
+
+msgid "//Polygon from Channel"
+msgstr "//Aɣanib seg ubadu"
+
+msgid "///Selection"
+msgstr "///Tafrayt"
+
+msgid "///Alpha"
+msgstr "///Alfa"
+
+msgid "///Mask"
+msgstr "///Tagelmust"
+
+msgid "There is no %s channel"
+msgstr "Ulac abadu %s"
+
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "Abadu %s ulac deg-s tamnaḍt tameqqrant ɣef wakken ad d-yesnulfu aɣanib"
+
+msgid "The %s channel is empty"
+msgstr "Abadu %s d ilem"
+
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "Tamnaḍt kan tameqqrant n ubadu %s i yettwasnetlen: tamnaḍin-nniḍen ttwanfen"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "Iswiren n umelliɣdi (aseɣti n gama)"
+
+msgid "Unsharp Mask ..."
+msgstr "Tagelmust tarmidt ..."
+
+msgid "Gaussian Blur ..."
+msgstr "Aluɣu n Gauss ..."
+
+msgid "Dilate"
+msgstr "Sɣiwel"
+
+msgid "Erode"
+msgstr "Sseɣwen"
+
+msgid "//Save Current Image"
+msgstr "//Sekles tugna tamirant"
+
+msgid "//Save Current Image As ..."
+msgstr "//Sekles tugna tamirant am ..."
+
+msgid "//Save Current Composition"
+msgstr "//Sekles tagrumma tamirant"
+
+msgid "//Save Current Composition As ..."
+msgstr "//Sekles tagrumma tamirant am ..."
+
+msgid "Save Current Image"
+msgstr "Sekles tugna tamirant"
+
+msgid "Save Composition"
+msgstr "Sekles tagrumma"
+
+msgid "Square brush"
+msgstr "Amfezzu amberkan"
+
+msgid "Round brush"
+msgstr "Amfezzu azayez"
+
+msgid "Spray brush"
+msgstr "Amfezzu n usemmiḍ"
+
+msgid "Diagonal lines brush"
+msgstr "Amfezzu n yizirigen uglawanen"
+
+msgid "Arrow head size"
+msgstr "Tiddi n uqerru n flèche"
+
+msgid "Tolerance"
+msgstr "Tafella"
+
+msgid "//Show Tile Grid"
+msgstr "//Sken tagrumma n tcebbaḍin"
+
+msgid "Backward diagonal lines brush"
+msgstr "Amfezzu n yizirigen uglawanen yettunefken"
+
+msgid "Horizontal lines brush"
+msgstr "Amfezzu n yizirigen yeffɣanen"
+
+msgid "Vertical lines brush"
+msgstr "Amfezzu n yizirigen yellan s tuyat"
+
+msgid "Right-click for other directions"
+msgstr "Anay ayeffus i yiwennaten-nniḍen"
+
+msgid "Pattern A"
+msgstr "Tamɣarit A"
+
+msgid "Pattern B"
+msgstr "Tamɣarit B"
+
+msgid "//Animation Editor ..."
+msgstr "//Amaẓrag n usmussu ..."
+
+msgid "Animation"
+msgstr "Asmussu"
+
+msgid "Frame %i / %i  -  %i ms"
+msgstr "Akatar %i / %i  -  %i ms"
+
+msgid "%i frames, %.2f s"
+msgstr "%i n yikataren, %.2f s"
+
+msgid "Delay (ms)"
+msgstr "Amenḍar (ms)"
+
+msgid "Include background"
+msgstr "Seddu agilal"
+
+msgid "Loop"
+msgstr "Ales"
+
+msgid "All delays (ms)"
+msgstr "Akk imenḍaren (ms)"
+
+msgid "Export animated WebP ..."
+msgstr "Sifeḍ WebP asmussu ..."
+
+msgid "Export animated WebP"
+msgstr "Sifeḍ WebP asmussu"
+
+msgid "Play / Pause"
+msgstr "Urar / Sgunfu"
+
+msgid "Previous frame"
+msgstr "Akatar yezrin"
+
+msgid "Next frame"
+msgstr "Akatar uḍfir"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "Teḥwaǧeḍ ma drus 2 n tissiyin akken ad d-tesnulfuḍ asmussu"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "Askar-agi ur yessefrek ara WebP asmussu (libwebpmux ulac-it)"
+
+msgid "Exporting frame %i / %i"
+msgstr "Asifeḍ n ukatar %i / %i"
+
+msgid "Animation saved"
+msgstr "Asmussu yettwasekles"
+
+msgid "Export ..."
+msgstr "Sifeḍ ..."
+
+msgid "Export animation"
+msgstr "Sifeḍ asmussu"
+
+msgid "Unable to save file"
+msgstr "D awezɣi asekles n ufaylu"
+
+msgid "Transition after frame %i:"
+msgstr "Tuɣalin deffir n ukatar %i:"
+
+msgid "Cross-fade"
+msgstr "Askar amlellay"
+
+msgid "Move"
+msgstr "Smutti"
+
+msgid "Move + fade"
+msgstr "Smutti + tuɣalin"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "Tuɣalin: akatar-agi ibaw mi yettban wayeḍ. Smutti: akatar-agi iteddu ɣer wadig d tiḍullest n wayeḍ"
+
+msgid "Number of in-between images"
+msgstr "Amḍan n tugniwin n tlemmast"
+
+msgid "images"
+msgstr "tugniwin"
+
+msgid "Apply to all"
+msgstr "Snes i yal yiwen"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "Akatar %i / %i (+%i/%i)  -  %i ms"
+
+msgid "One layer per image"
+msgstr "Yiwet n tissi i yal tugna"
+
+msgid "Layers stay"
+msgstr "Tissiyin qqimen"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "Yiwet n tissi i yal tugna: yal tissi d yiwet n tugna n usmussu. Tissiyin qqimen: tissiyin d-ttasent yiwet deffir tayeḍ, neɣ akken, rnant deg wadig-nsent"
+
+msgid "Image %i / %i  -  %i ms"
+msgstr "Tugna %i / %i  -  %i ms"
+
+msgid "Layer %i:"
+msgstr "Tissi %i:"
+
+msgid "Starts at image"
+msgstr "Tebda deg tugna"
+
+msgid "Image where this layer starts to move"
+msgstr "Tugna anda tebda tissi-agi asmutti"
+
+msgid "No. of images"
+msgstr "Amḍan n tugniwin"
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "Amḍan n tugniwin i yeṭṭef usmutti; 0 = tettban-d ɣef yiwet n tikkelt"
+
+msgid "Comes from"
+msgstr "D-tusa seg"
+
+msgid "From the left, outside the picture"
+msgstr "Seg uzelmaḍ, deg beṛṛa n tugna"
+
+msgid "From the right, outside the picture"
+msgstr "Seg uyeffus, deg beṛṛa n tugna"
+
+msgid "From the top, outside the picture"
+msgstr "Seg uksawen, deg beṛṛa n tugna"
+
+msgid "From the bottom, outside the picture"
+msgstr "Seg uddaw, deg beṛṛa n tugna"
+
+msgid "Start position"
+msgstr "Adig n tazwara"
+
+msgid "Opacity %"
+msgstr "Tiḍullest %"
+
+msgid "Opacity at the start"
+msgstr "Tiḍullest di tazwara"
+
+msgid "No movement"
+msgstr "Ulac asmutti"
+
+msgid "Total images"
+msgstr "Akk tugniwin"
+
+msgid "Length of the animation"
+msgstr "Teɣzi n usmussu"
+
+msgid "Delay of each image (ms)"
+msgstr "Amenḍar n yal tugna (ms)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "Tiḍullest di tazwara; ma tga am tiḍullest n tissi, ulac tuɣalin"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "Kkes adig n tazwara; asbadu n tiḍullest yeqqim"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "Tiḍullest deg tuɣalin: tiḍullest n tissi, d-tettban daɣen deg usfaylu n tissiyin"
+
+msgid "Arrival"
+msgstr "Tuɣalin"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "Tanzagt n yal tugna, s ms"
+
+msgid "Enters from"
+msgstr "Tkcem seg"
+
+msgid "Opacity at the start of the movement"
+msgstr "Tiḍullest deg tazwara n usmutti"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "Adig deg tuɣalin: adig n tissi, d-yettban daɣen deg usfaylu n tissiyin"
+
+msgid "Play this layer"
+msgstr "Urar tissi-agi"
+
+msgid "Play this frame"
+msgstr "Urar akatar-agi"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "Urar kan asmutti n tissi yettwafernen, ɣef tugniwin i s-yettunefken"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "Urar kan akatar yettwafernen d tuɣalin-is, deg tanzagt-is"
+
+msgid "Selected layer only"
+msgstr "Tissi yettwafernen kan"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "Tamuɣli kan: ffer tissiyin-nniḍen (afran n ugilal yettwasnes ɣer tura). Isifḍen ur ttwabeddlen ara"
+
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "Tugna %i / %i  -  %i ms  -  amatu %.2f s"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "Akatar %i / %i (+%i/%i)  -  %i ms  -  %i n tugniwin, %.2f s"
+
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "Akatar %i / %i  -  %i ms  -  %i n tugniwin, %.2f s"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "IDDA: urar kan asmutti n tissi yettwafernen, ɣef tugniwin i s-yettunefken (yettales ma yettwafren Ales). ZZAY: seḥbes"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "IDDA: urar kan akatar yettwafernen d tuɣalin-is, deg tanzagt-is (yettales ma yettwafren Ales). ZZAY: seḥbes"
+
+msgid "Animation (%i x %i px)"
+msgstr "Asmussu (%i x %i px)"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "Tissi %i  -  tugna %i: X %i, Y %i, tiḍullest %i %%"
+
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "Tissi %i%s  -  tugna %i: mazal ur tewwiḍ ara"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "bdu tasmenyift, afrayen aberkan d asmussu"
+
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i x %i px"
+
+msgid "Point %i"
+msgstr "Tizi %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "Tizi n tlemmast: tissi tezzi-yas deg tugna i d-yettwanefken"
+
+msgid "Image where the layer is on this point"
+msgstr "Tugna anda tella tissi deg tizi-agi"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "Kkes adig n tazwara d tizi n tlemmast, err tissi ɣer tlemmast n tissi 0 u err tiḍullest d usqim ɣer 100"
+
+msgid "Quality"
+msgstr "Taɣara"
+
+msgid "Colours (4 to 256)"
+msgstr "Initen (4 ɣer 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "Initen (0 = akk, neɣ 4 ɣer 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "Tugna tarant, afaylu ameqqran. Ma ur yettwafren ara: afaylu ameẓẓyan, s kra n tuccḍa"
+
+msgid "Fewer colours give a smaller file"
+msgstr "Drus n yiniten ttaken afaylu ameẓẓyan"
+
+msgid "Dithering"
+msgstr "Asemmiḍ"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "Yessenfaw ifesnawen s tmɣarit yettwasbadan; afaylu iwezzel imi"
+
+msgid "Zoom %"
+msgstr "Zoom %"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "Tissi %i  -  tugna %i: X %i, Y %i, tiḍullest %i %%, zoom %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "Zoom deg tazwara n usmutti, ɣef tlemmast n tissi (100 = tiddi-ines)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "Zoom deg tuɣalin, ɣef tlemmast n tissi; tissi teqqim s tiddi-agi (100 = tiddi-ines)"
+
+msgid "Start position (centre of the layer)"
+msgstr "Adig n tazwara (tlemmast n tissi)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "Adig deg tuɣalin (tlemmast n tissi): d adig n tissi, asfaylu n tissiyin yesken tiɣmert-is n uksawen azelmaḍ"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "Tamuɣli kan: ffer tissiyin-nniḍen, ɣef agilal. Isifḍen ur ttwabeddlen ara"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "Tissi 0  -  agilal n usmussu: ulac d acu ara yettwasmussu da"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "Akatar 1 d tissi 0, aɣbalu n usmussu: ulac d acu ara yettwasbadan da"
+
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "Akatar %i  -  adig, tiḍullest d zoom n tissi-s"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "Adig (tlemmast n tissi); asfaylu n tissiyin yesken tiɣmert-is n uksawen azelmaḍ"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "Tiḍullest n tissi, d-tettban daɣen deg usfaylu n tissiyin"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "Zoom ɣef tlemmast n tissi (100 = tiddi-ines)"
+
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Tugna %i / %i  -  %i ms (%.1f fps)  -  amatu %.2f s"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "Tissi %i%s  -  tugna %i: X %i, Y %i, tiḍullest %i %%, zoom %i %%  -  %.1f fps"
+
+msgid "Colours (0 = all)"
+msgstr "Initen (0 = akk)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "Alguritm n tpaliḍt. Wu: arurad. PNN: aẓwiqt, taɣara igerrzen. Max-Min: ifazen i tpaliḍin timeẓẓyanin d usemmiḍ"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//Amaẓrag n usmussu: tissiyin qqimen ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//Amaẓrag n usmussu: yiwet n tissi i yal tugna ..."
+
+msgid "Play from the start"
+msgstr "Urar seg tazwara"
+
+msgid "Fixed background"
+msgstr "Agilal yettwasbadan"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "Tissi 0 tqqim ddaw yal tugna, deg usmussu meṛṛa. Asmussu yebda s tissi 1"
+
+msgid "Centre the layer on layer 0"
+msgstr "Err tissi ɣer tlemmast n tissi 0"
+
+msgid "Initial"
+msgstr "Tazwara"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "Err tissi ɣer wadig anda tella mi yebda yeldi umaẓrag"
+
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "Akatar %i  -  tugna n tuɣalin %i / %i (azalen n tugna-agi)"
+
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Tissi %i / %i (+%i/%i, %i %%)  -  tugna %i / %i  -  %i ms (%.1f fps)  -  amatu %.2f s"
+
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Tissi %i / %i  -  tugna %i / %i  -  %i ms (%.1f fps)  -  amatu %.2f s"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "Err yal tissi ɣer yizalen-is n tazwara (deg tlemmast, tiḍullest 100, zoom 100, ulac tuɣalin)?"
+
+msgid "Reset all"
+msgstr "Ales akk awennez"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "Yal tissi tuɣal ɣer yizalen-is n tazwara: deg tlemmast, tiḍullest 100, zoom 100, ulac tuɣalin"
+
+msgid "Give this delay to every frame"
+msgstr "Efk amenḍar-agi i yal akatar"
+
+msgid "Transition"
+msgstr "Tuɣalin"
+
+msgid "after frame %i:"
+msgstr "deffir n ukatar %i:"
+
+msgid "Save animation"
+msgstr "Sekles asmussu"
+
+msgid "Higher quality gives a heavier file"
+msgstr "Taɣara tameqqrant ttaken afaylu ameqqran"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "Tavidyut ur d-tettales ara s timmad-is: asmussu ittales aṭas n tikkal-agi"
+
+msgid "White background"
+msgstr "Agilal amellal"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0: ini timellit. Ma ulac, tapaliḍt yettwabḍan gar tugniwin meṛṛa (udem anaẓur; afaylu ur yeḥfif ara)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "Yessemlil initen n tpaliḍt akken ad yessemgarad wiyaḍ, s tmɣarit tettwasken d tavidyut yewzen tlata n tikkal"
+
+msgid "Free"
+msgstr "Ilelli"
+
+msgid "Google Ads GIF"
+msgstr "GIF i Google Ads"
+
+msgid "IAB 15 s max"
+msgstr "IAB afellay 15 s"
+
+msgid "Smooth (25 fps)"
+msgstr "Yeḥfif (25 tugniwin/s)"
+
+msgid "Format"
+msgstr "Amasal"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "Amenḍar d teɣzi n usmussu i umasal n usnirem amagnu. Izirig n telɣut yettɛaṭṭal ma yella usmussu ɣezzif ɣef wayen yettaǧǧa umasal"
+
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  ugar n %i s n umasal"
+
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "Asmussu yettwasekles  -  %i KB: ugar n 150 KB i yettwasuter deg yiɣuliyen n usnirem"
+
+msgid "Play from the first image / Pause"
+msgstr "Urar seg ukatar amezwaru / Sgunfu"
+
+msgid "Ordered (stable)"
+msgstr "Yettwarnu (iweṭṭen)"
+
+msgid "Print effect (stable)"
+msgstr "Asnufel (iweṭṭen)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg (yezmer ad yeslalay)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki (yezmer ad yeslalay)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "Asemmiḍ yessemgarad initen i yettwakksen s tefkiwin. Yettwarnu d usnufel ṭṭfen tamɣarit yettwasbadan. Floyd-Steinberg, Stucki, Atkinson, Burkes d Sierra Lite beṭṭun tuccḍa: anda tettbeddil tugna tefkiwin ttemmutin u asmussu yezmer ad yeslalay. Asemmiḍ ittaf ifuyla ɣezzifen, ɣer tlata n tikkal i tvidyut"
+
+msgid "//Show Animation Buttons"
+msgstr "//Sken tiktiwin n usmussu"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "Amaẓrag n usmussu: yiwet n tissi i yal tugna"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "Amaẓrag n usmussu: tissiyin qqimen"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "Err yal tissi ɣer yizalen-is n tazwara (ulac asmutti, yiwet n tugna yal yiwen, deg tlemmast, tiḍullest 100, zoom 100)?"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "Yal tissi tuɣal ɣer yizalen-is n tazwara: ulac asmutti, yiwet n tugna yal yiwen, deg tlemmast, tiḍullest 100, zoom 100. Amasal yuɣal ɣer Ilelli"
+
+msgid "ms"
+msgstr "ms"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "Abrid-agi s ms (tugniwin x amenḍar); yettwakkes ɣer wamḍan ummid n tugniwin"
+
+msgid "Image delay"
+msgstr "Amenḍar n tugna"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "Amenḍar n yal tugna deg ubrid-agi, s ms. Anda ttemsalayen ibrida, amenḍar aḥdiqen i yettwaseqdacen"
+
+msgid "How the durations are calculated"
+msgstr "Amek ttwaḥsaben teɣzi"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "Asmussu d aséqqay n tugniwin. Yal tugna tqqim ɣef ugdil kra n wakud, d amenḍar-is. Teɣzi tamatut d amatu n yimenḍaren-agi."
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "Yal tissi d tugna. Tesbaduḍ amenḍar n yal tugna (\"Akk imenḍaren\" ittak amenḍar yiwen i wid meṛṛa). Teɣzi tamatut = amḍan n tissiyin x amenḍar. Amedya: 7 n tugniwin x 250 ms = 1,75 s."
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "Tissiyin kecmant-d u smuttint deg waṭas n tugniwin. Tesbaduḍ amḍan amatu n tugniwin, amenḍar n yal tugna, u i yal tissi, tugna-s n tazwara d wamḍan n tugniwin n ubrid-is. Teɣzi tamatut = amḍan amatu n tugniwin x amenḍar. Amedya: 120 n tugniwin x 250 ms = 30 s."
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "Tissi tezmer ad d-tesɛu amenḍar-is. Anda tissiyin aṭas ttsmuttint ɣef yiwen n wakud, tugna tettawi amenḍar aḥdiqen, akken asmutti arurad ad yeqqim yeḥfif. Tugniwin anda ulac tissi i yettsmutten ḥerzent amenḍar amatu."
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "Abeddel n umatu yerna neɣ yekkes kan tawant deffir tissi taneggarut: tissiyin ur ttsmuttint ara, ma yella amatu amaynut ur yeɣzif ara."
+
+msgid "Ad formats"
+msgstr "Amasal n usnirem"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "Amasal yessbadu kan izalen. Yiwet n tissi i yal tugna: yessbadu amenḍar, u amḍan n tugniwin d amḍan n tissiyin. Tissiyin qqimen: yessbadu amenḍar d umatu, u tissiyin ttbeḍḍun s tmendayt deg teɣzi-agi. Ma tbeddleḍ yiwen n wazal-agi, amasal yuɣal ɣer Ilelli."
+
+msgid "//Animation Help ..."
+msgstr "//Tallalt n usmussu ..."
+
+msgid "Help on the Animation window"
+msgstr "Tallalt ɣef usfaylu n usmussu"
+
+msgid "Ordered (Bayer)"
+msgstr "Yettwarnu (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson (yezmer ad yeslalay)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes (yezmer ad yeslalay)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite (yezmer ad yeslalay)"
+
+msgid "All visible layers"
+msgstr "Akk tissiyin ittbanen"
+
+msgid "Selected layers"
+msgstr "Tissiyin yettwafernen"
+
+msgid "//Undo Batch"
+msgstr "//Sefsex tagrumma"
+
+msgid "//Redo Batch"
+msgstr "//Err tagrumma"
+
+msgid "Convert To RGB"
+msgstr "Rray ɣer RGB"
+
+msgid "Convert to RGB"
+msgstr "Rray ɣer RGB"
+
+msgid "Common palette"
+msgstr "Tapaliḍt tamatut"
+
+msgid "Individual palette"
+msgstr "Tapaliḍt tuslig"
+
+msgid "Palette of selected layers"
+msgstr "Tapaliḍt n tissiyin yettwafernen"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "Kra n tissiyin ittbanen ttwaɣfelent: tamhilt ur tt-yeqqen ara i wanaw-nsent."
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "D awezɣi asnulfu n tpaliḍt tamatut: aṭas n yiniten i uṛuy ameẓẓuɣ."
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "Aɣbalu n uskar n umsemlil ilaq ad yili d Amagnu akken ad yettwaččar yal tissi."
+
+msgid "Show the image of this row in the viewer"
+msgstr "Sken tugna n yizirig-agi deg usfaylu n tmuɣli"
+
+msgid "Sound"
+msgstr "Imesli"
+
+msgid "Sound track"
+msgstr "Aẓar n yimesli"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "Imesli i yettwarnan ɣer tvidyut (mp3, ogg, wav, flac, m4a ...); s wudem amezwer aẓar n yimesli n umuntaj, ma yella"
+
+msgid "No sound"
+msgstr "Ulac imesli"
+
+msgid "Offset (ms)"
+msgstr "Asnuzu (ms)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "Ittwabeddal: imesli yebda ticki deffir tvidyut. Ittwakksen: tazwara n yimesli tettwaɣfel"
+
+msgid "Fade-out (ms)"
+msgstr "Tuffɣa tameqqrant (ms)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "Imesli yettɣaḍ ɣer taggara n tvidyut"
+
+msgid "Loop the sound"
+msgstr "Ales imesli"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "Ma yella imesli yewzel ugar n tvidyut, ad yebdu daɣen. Neɣ akken, ad yili usgunfu; imesli ɣezzif yettwaɣfel yal tikkelt"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "ffmpeg d ffprobe ilaq-d akken ad teldiḍ tavidyut"
+
+msgid "Cannot read this video"
+msgstr "D awezɣi taɣuri n tvidyut-a"
+
+msgid "Open a video"
+msgstr "Ldi tavidyut"
+
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i x %i, %.2f tugniwin/s, %.2f s"
+
+msgid "Start (s)"
+msgstr "Tazwara (s)"
+
+msgid "End (s)"
+msgstr "Taggara (s)"
+
+msgid "Maximum width (0 = original)"
+msgstr "Tehri tafellayt (0 = taneṣlit)"
+
+msgid "One image out of"
+msgstr "Yiwet n tugna seg"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "Tehri tafellayt n tugniwin. Ma yewweḍ talast n tkatut, amḍan n tugniwin yettnaqes"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "Eǧǧ yiwet n tugna seg waṭas-agi. Aḥdiqen yettusbadu s talast n tissiyin d tkatut"
+
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "Asemday: %.2f s s %.2f tugniwin/s = %i n tugniwin. Yiwet n tugna seg %i tettwaḥrez: %i n tissiyin, amenḍar n %i ms i yal tissi"
+
+msgid "The end must be after the start"
+msgstr "Taggara ilaq ad tili deffir tazwara"
+
+msgid "ffmpeg could not extract the images"
+msgstr "ffmpeg ur izmir ara ad d-yekkes tugniwin"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "Mi yettwafren \"Tissi yettwafernen kan\", zuɣer tissi ɣer da mi tella tugna yettwaskanen d izirig n teblaḍt (tazwara, tiziwin, tuɣalin)"
+
+msgid "Show the others, faded"
+msgstr "Sken wiyaḍ, ttwasnaqsen"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "Yesken tissiyin-nniḍen ttwasnaqsent, i wakken ad ɛawnent deg usbadu n tissi yettwafernen. Da ur zmirent ara ad ttwafernent neɣ ad ttwasmuttint"
+
+msgid "Proportional (sizes and positions)"
+msgstr "Almend (tiddi d yidgan)"
+
+msgid "Disappears after image"
+msgstr "Tettwakkes deffir tugna"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "Tugna taneggarut anda tettban tissi; sakin tettwakkes ɣef tikkelt; 0 = tqqim alamma d taggara. Ur tezmir ara ad tili send taggara n usmutti-ines"
+
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "Tissi %i%s  -  tugna %i: tettwakkes"
+
+msgid "Short 3 s (10 fps)"
+msgstr "Aberkan 3 s (10 tugniwin/s)"
+
+msgid "Light (12 fps)"
+msgstr "Ḥfif (12 tugniwin/s)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "Askan n tugniwin (1 s i yal tugna)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "Yal tissi tkcem-d, sakin tqqim ɣef ugdil alamma d taggara n usmussu. Mi yettwasbadu \"Tettwakkes deffir tugna\", ad d-tettban alamma d tugna-nni, sakin ad tettwakkes ɣef tikkelt; ur tezmir ara ad tettwakkes send taggara n usmutti-ines. 0 yeɛni tqqim alamma d taggara."
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "Yal tissi tesɛa zoom deg tazwara n usmutti d zoom deg tuɣalin (afrayen, ɣef tlemmast n tissi), d snat n tizi tifrayanin. Zoom n \"Yiwet n tissi i yal tugna\" d wa n \"Tissiyin qqimen\" ur ttemmeslayen ara: yal askar yeḥrez izalen-is mi ibeddel."
+
+msgid "Space starts or stops the playback."
+msgstr "Tasarut n umkan tebda neɣ tseḥbes taɣuri."
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "Taqeffalt + ɣer tama n tebdart tesklas amenḍar d teɣzi tamirant (amenḍar deg Yiwet n tissi i yal tugna kan) s yisem i tferneḍ; amasal ad d-yettban deg tebdart. Taqeffalt - tekkes amasal udmawan yettwafernen."
+
+msgid "Heavy animations"
+msgstr "Ismussuyen iẓẓayen"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "Mi d-yettwakkes uwgelhen, yal tugna teṭṭef tehri x teɣzi x 4 n yibayten n tkatut deg usnas n tmuɣli i t-yurar. Asmussu ameqqran (amedya 1500 x 833 n yipiksilen ɣef 125 n tugniwin, qrib 600 MB) yezmer ad yeṭṭef aṭas n wakud i usali neɣ ad yesseḥbes kra n yismal. Asenqes n tugna (Tugna > Askala n tcebbaḍt, s Almend yettwafernen) ad t-yeḥfef aṭas."
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "Eǧǧ amenḍar d teɣzi tamirant am umasal udmawan, ad yettwarnu ɣer tebdart"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "Kkes amasal udmawan yettwafernen (wid yettwarnan ur ttwakksen ara)"
+
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "Tzemreḍ ad teḥrzeḍ ɣer %i n yimasalen udmawanen: kkes yiwen send"
+
+msgid "%i images x %i ms"
+msgstr "%i n tugniwin x %i ms"
+
+msgid "%i ms per image"
+msgstr "%i ms i yal tugna"
+
+msgid "Save as format"
+msgstr "Sekles am umasal"
+
+msgid "Name of the format"
+msgstr "Isem n umasal"
+
+msgid "This name is already used by a built-in format"
+msgstr "Isem-agi yettwaseqdac yakan deg umasal yettwarnan"
+
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "Asmussu-agi iẓẓay: %i n tugniwin n %i x %i px teṭṭef qrib %i MB mi d-yettwakkes uwgelhen. Kra n yismal ad ḥeṭṭlen neɣ ad ṭṭfen. Asenqes n tugna send (Tugna > Askala n tcebbaḍt, Almend) ad t-yeḥfef aṭas. Ad tsifḍeḍ akken yebɣu yili?"
+
+msgid "Colour A: click to edit"
+msgstr "Ini A: ssit akken ad tẓergeḍ"
+
+msgid "Colour B: click to edit"
+msgstr "Ini B: ssit akken ad tẓergeḍ"
+
+msgid "Previous layer"
+msgstr "Tissi yezrin"
+
+msgid "Next layer"
+msgstr "Tissi uḍfir"
+
+msgid "Exporting the video ..."
+msgstr "Asifeḍ n tvidyut ..."
+
+msgid "Finishing the video ..."
+msgstr "Asemmed n tvidyut ..."
+
+msgid "Export cancelled"
+msgstr "Asifeḍ yettwasefsex"
+
+msgid "Colours and patterns common to all layers"
+msgstr "Initen d tmɣarin yettwabḍan i tissiyin meṛṛa"
+
+msgid "Do you really want to delete these %i layers ?"
+msgstr "Tebɣiḍ s tidet ad tekkseḍ tissiyin-agi %i?"
+
+msgid "Sepia"
+msgstr "Sepia"
+
+msgid "Warm"
+msgstr "Aḥemmu"
+
+msgid "Cold"
+msgstr "Aserdun"
+
+msgid "Teal and orange"
+msgstr "Aẓegzaw d tgamut"
+
+msgid "Black and white (contrast)"
+msgstr "Aberkan d umellal (amgirad)"
+
+msgid "Faded"
+msgstr "Yeffeɣ"
+
+msgid "Old film"
+msgstr "Asfaylu aqbur"
+
+msgid "Pop colours"
+msgstr "Initen pop"
+
+msgid "Look (LUT)"
+msgstr "Udem (LUT)"
+
+msgid "Intensity"
+msgstr "Taǧrut"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "Udmawen (LUT): akaram s yifuyla .cube"
+
+msgid "Select LUT Folder"
+msgstr "Fren akaram LUT"
+
+msgid "Golden hour"
+msgstr "Tamanaɣt n webrid"
+
+msgid "Day for night"
+msgstr "Ass i yiṭṭ"
+
+msgid "Cross process"
+msgstr "Taɣuri tamgirant"
+
+msgid "Bleach bypass"
+msgstr "Bleach bypass"
+
+msgid "Cyanotype"
+msgstr "Cyanotype"
+
+msgid "Soft black and white"
+msgstr "Aberkan d umellal ameẓẓuɣ"
+
+msgid "Idx"
+msgstr "Idx"
+
+msgid "Indexed"
+msgstr "Asmatar"
+
+msgid "%s : %s, %i x %i"
+msgstr "%s : %s, %i x %i"
+
+msgid "Show Selected Layers"
+msgstr "Sken tissiyin yettwafernen"
+
+msgid "Hide Selected Layers"
+msgstr "Ffer tissiyin yettwafernen"
+
+msgid "Show Only Selected Layers"
+msgstr "Sken kan tissiyin yettwafernen"
+
+msgid "Select All Layers"
+msgstr "Fren akk tissiyin"
+
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+msgid "%i MB"
+msgstr "%i MB"
+
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "Tkatut: qrib %s seg %s (%i n tissiyin n %i x %i px)"
+
+msgid "Saving layers"
+msgstr "Asekles n tissiyin"
+
+msgid "Saving layers: %i / %i"
+msgstr "Asekles n tissiyin: %i / %i"
+
+msgid "Writing the file"
+msgstr "Tira n ufaylu"
+
+msgid "Opening layers"
+msgstr "Aldi n tissiyin"
+
+msgid "Opening layers: %i / %i"
+msgstr "Aldi n tissiyin: %i / %i"
+
+msgid "Extracting images"
+msgstr "Tukksa n tugniwin"
+
+msgid "Extracting images: %i / %i"
+msgstr "Tukksa n tugniwin: %i / %i"
+
+msgid "Rotation °"
+msgstr "Tuzzya °"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "Tissi %i%s  -  tugna %i: X %i, Y %i, tiḍullest %i %%, zoom %i %%, tuzzya %i °  -  %.1f tugniwin/s"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "Tuzzya deg tazwara n usmutti, s tegrawin, s uẓẓal n tsaa, ɣef tlemmast n tissi (360 = yiwen n uzzya)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "Tuzzya deg tuɣalin, s tegrawin, s uẓẓal n tsaa, ɣef tlemmast n tissi; tissi teqqim s ugnu-agi"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "Kkes adig n tazwara d tizi n tlemmast, err tissi ɣer tlemmast n tissi 0 u err tiḍullest d usqim ɣer 100 u tuzzya ɣer 0"
+
+msgid "Curves"
+msgstr "Iɣenfasen"
+
+msgid "Save as LUT"
+msgstr "Sekles am LUT"
+
+msgid "Save as LUT ..."
+msgstr "Sekles am LUT ..."
+
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "Asekles n tissiyin: %i / %i (%i ur ttbeddilen ara)"
+
+msgid "Approximate settings"
+msgstr "Iɣewwaren imeqqranen"
+
+msgid "Affected channels"
+msgstr "Ibuda i yettwaḥuzan"
+
+msgid "Channel off"
+msgstr "Abadu yettwasensen"
+
+msgid "Palette range"
+msgstr "Tamnaḍt n tpaliḍt"
+
+msgid "Levels"
+msgstr "Isawen"
+
+msgid "Output"
+msgstr "Tuffɣa"
+
+msgid "Auto"
+msgstr "Awurman"
+
+msgid "Pick the black point in the image"
+msgstr "Fren tamkarḍit taberkant deg tugna"
+
+msgid "Pick the white point in the image"
+msgstr "Fren tamkarḍit tamellalt deg tugna"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "Rnu tizi n yiɣenfas seg upiksil n tugna"
+
+msgid "Print proof"
+msgstr "Aḍfar"
+
+msgid "Relative"
+msgstr "Anmeggag"
+
+msgid "Perceptual"
+msgstr "Anẓur"
+
+msgid "Gamut warning"
+msgstr "Asekḥel n umezruy"
+
+msgid "Grayscale"
+msgstr "Iswiren n umelliɣdi"
+
+msgid "Paint colour"
+msgstr "Ini n usuɣu"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "Anda d-yekka wini. Ini n usuɣu: ini A (neɣ ini B s tqeffalt tayeffust); askar yemlil-it d tugna. Tissi: ipiksilen n tissi-nni deg yiwen wadig."
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "Ini n usuɣu (neɣ ipiksilen i d-yettwaṭṭfen seg uɣbalu) ad ibru deg yisenfaren n yiniten send ad yemlil. S uɣbalu Tugna, tasarut tesbeddel initen n wayen ara tsuɣ."
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "Eǧǧ iɣewwaren-agi u rmed askar n umsemlil: tzemreḍ tura ad tsuɣeḍ, ad tcebbḍeḍ tisekkinin d tuzzalin neɣ ad tgreḍ izirigen yis-s."
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "Yesken tugna meṛṛa yettwasuɣen s ini A deg uskar-agi n umsemlil, ɣef ugdil kan: tugna ur tettubeddel ara. Ur d-yettban ara s uɣbalu ɣer Amagnu, ula i Beddel ini."
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "Tasmenyift ɣef ugdil kan: tesken amek ara d-tbanen tugna yettwasuffɣen. Tugna deg timmad-is ur tettubeddel ara."
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "Yettbeddil s tidet initen n tugna mi ara tsiḍeḍ ɣef Snes: initen ur yezmir ara uḍwaṛ ad ten-yerr ttwaglin ɣer tegrumma-ines. Seqdec aḍfar (Asekḥel n umezruy) akken ad teẓreḍ agmuḍ."
+
+msgid ""
+"The grayscale ICC profile is not configured.\n"
+"Set it in Preferences, under the \"Paths\" tab."
+msgstr ""
+"Amaɣnu ICC n yiswiren n umelliɣdi ur yettwasbadan ara.\n"
+"Sbadu-t deg Isemenyifen, deg yiccer \"Iberdan\"."
+
+msgid ""
+"The ICC profiles cannot be used.\n"
+"Check them in Preferences, under the \"Paths\" tab."
+msgstr ""
+"D awezɣi aseqdec n yimaɣnuten ICC.\n"
+"Wali-ten deg Isemenyifen, deg yiccer \"Iberdan\"."
+
+msgid "Bring into gamut"
+msgstr "Awi ɣer tegrumma"
+
+msgid "Soft portrait"
+msgstr "Askan aleqqaq"
+
+msgid "Vivid landscape"
+msgstr "Tamnaḍt tubiɣt"
+
+msgid "Matte"
+msgstr "Aberkan"
+
+msgid "Forest"
+msgstr "Taġaba"
+
+msgid "Seventies"
+msgstr "Iseggasen n wawalen"
+
+msgid "High key"
+msgstr "High key"
+
+msgid "Photo Effects"
+msgstr "Isemmaren n tewlaft"
+
+msgid "Photo Effects ..."
+msgstr "Isemmaren n tewlaft ..."
+
+msgid "Vignette"
+msgstr "Asenfaren"
+
+msgid "Softness"
+msgstr "Tilelli"
+
+msgid "Roundness"
+msgstr "Tuzzya"
+
+msgid "Glow"
+msgstr "Tafat"
+
+msgid "Strength"
+msgstr "Taǧrut"
+
+msgid "Mode"
+msgstr "Askar"
+
+msgid "Artistic Effects"
+msgstr "Isemmaren n tẓuri"
+
+msgid "Pencil Sketch ..."
+msgstr "Asaru s tkeṛṭuct ..."
+
+msgid "Watercolour ..."
+msgstr "Aquarelle ..."
+
+msgid "Halftone ..."
+msgstr "Ugar n yiswiren ..."
+
+msgid "Duotone ..."
+msgstr "Duotone ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "Taẓurt n yiniten ..."
+
+msgid "Pencil Sketch"
+msgstr "Asaru s tkeṛṭuct"
+
+msgid "Watercolour"
+msgstr "Aquarelle"
+
+msgid "Halftone"
+msgstr "Ugar n yiswiren"
+
+msgid "Duotone"
+msgstr "Duotone"
+
+msgid "Chromatic Aberration"
+msgstr "Taẓurt n yiniten"
+
+msgid "Edges"
+msgstr "Tiɣulin"
+
+msgid "Paper"
+msgstr "Tkaɣeṭ"
+
+msgid "Balance"
+msgstr "Aggar"
+
+msgid "Clear centre"
+msgstr "Tlemmast tamellalt"
+
+msgid "Black dots"
+msgstr "Tifkiwin tiberkanin"
+
+msgid "Colour dots"
+msgstr "Tifkiwin n yiniten"
+
+msgid "Pixels"
+msgstr "Ipiksilen"
+
+msgid "Blue and gold"
+msgstr "Azegzaw d wureɣ"
+
+msgid "Purple and yellow"
+msgstr "Awraɣ d useɣwen"
+
+msgid "Red and cream"
+msgstr "Azeggaɣ d tgamut"
+
+msgid "Green and pink"
+msgstr "Azegzaw d wazeggaɣ"
+
+msgid "Colours A and B"
+msgstr "Initen A d B"
+
+msgid "Ink A, paper B"
+msgstr "Aɣmis A, tkaɣeṭ B"
+
+msgid "Grey pencil"
+msgstr "Tkeṛṭuct tagrawt"
+
+msgid "Image colours"
+msgstr "Initen n tugna"
+
+msgid "Outlines in A"
+msgstr "Isurifen s A"
+
+msgid "Horizontal"
+msgstr "Aglawan"
+
+msgid "Oil Painting ..."
+msgstr "Zzit ..."
+
+msgid "Pointillism ..."
+msgstr "Pointillisme ..."
+
+msgid "Frosted Glass ..."
+msgstr "Aglim ittwaɣzen ..."
+
+msgid "Comic ..."
+msgstr "Taggara ..."
+
+msgid "Oil Painting"
+msgstr "Zzit"
+
+msgid "Pointillism"
+msgstr "Pointillisme"
+
+msgid "Frosted Glass"
+msgstr "Aglim ittwaɣzen"
+
+msgid "Comic"
+msgstr "Taggara"
+
+msgid "Relief"
+msgstr "Tarewla"
+
+msgid "Coverage"
+msgstr "Taggrawt"
+
+msgid "Variation"
+msgstr "Amgirred"
+
+msgid "Grain"
+msgstr "Aɣwil"
+
+msgid "Outlines"
+msgstr "Isurifen"
+
+msgid "Smoothing"
+msgstr "Asmelsi"
+
+msgid "White paper"
+msgstr "Tkaɣeṭ tamellalt"
+
+msgid "Black paper"
+msgstr "Tkaɣeṭ taberkant"
+
+msgid "Cream paper"
+msgstr "Tkaɣeṭ tazeggaɣt"
+
+msgid "//Artistic Effects"
+msgstr "//Isemmaren n tẓuri"
+
+msgid "///Pencil Sketch ..."
+msgstr "///Asaru s tkeṛṭuct ..."
+
+msgid "///Watercolour ..."
+msgstr "///Aquarelle ..."
+
+msgid "///Halftone ..."
+msgstr "///Ugar n yiswiren ..."
+
+msgid "///Duotone ..."
+msgstr "///Duotone ..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///Taẓurt n yiniten ..."
+
+msgid "///Oil Painting ..."
+msgstr "///Zzit ..."
+
+msgid "///Pointillism ..."
+msgstr "///Pointillisme ..."
+
+msgid "///Frosted Glass ..."
+msgstr "///Aglim ittwaɣzen ..."
+
+msgid "///Comic ..."
+msgstr "///Taggara ..."
+
+msgid "///Poster ..."
+msgstr "///Tamzumt ..."
+
+msgid "Poster"
+msgstr "Tamzumt"
+
+msgid "Tones"
+msgstr "Isawen"
+
+msgid "Red, cream and blue"
+msgstr "Azeggaɣ, tgamut d uzegzaw"
+
+msgid "Black, red and cream"
+msgstr "Aberkan, azeggaɣ d tgamut"
+
+msgid "Pop yellow and violet"
+msgstr "Awraɣ pop d useɣwen"
+
+msgid "Green and sand"
+msgstr "Azegzaw d tmeẓẓuɣt"
+
+msgid "Shades of blue"
+msgstr "Isawen izegzawen"
+
+msgid "Black and white"
+msgstr "Aberkan d umellal"
+
+msgid "///Photo Effects ..."
+msgstr "///Isemmaren n tewlaft ..."
+
+msgid ""
+"The CMYK export uses the saved file, and this image has changes that have not been saved.\n"
+"Save the RGB image first?"
+msgstr ""
+"Asifeḍ CMYK iseqdac afaylu yettwasekles, u tugna-agi tesɛa ibeddilen ur ttwaskelsen ara.\n"
+"Sekles tugna RGB send?"
+
+msgid "Save and export"
+msgstr "Sekles u sifeḍ"
+
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "Talast n tkatut: %i MB. Tehri d umḍan n tugniwin ttwaswen gar-asen."
+
+msgid "Video import memory (MB)"
+msgstr "Tkatut n unekcum n tvidyut (MB)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "Tissiyin tesɛant akud-nsent deg usmussu, ahat yella tuccuyt tura. Seqdec taqeffalt n wennez deg usfaylu n usmussu akken ad terreḍ tugniwin deg useggzi"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "Err amaẓrag n usmussu deg usfaylu uslig"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "Rzu amaẓrag n usmussu deg usfaylu agejdan, ɣer tama n tugna"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "Smutti tugniwin yettwafernen yiwen n uṭṭaḍ ɣer deffir. Ctrl + ssit neɣ Shift + ssit ɣef tmeẓẓuyin ifren aṭas"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "Smutti tugniwin yettwafernen yiwen n uṭṭaḍ ɣer sdat"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "Kkes tugniwin yettwafernen, d tissiyin: ad d-tsuter send"
+
+msgid "Select Sound File"
+msgstr "Fren afaylu n yimesli"
+
+msgid "Fade-in (ms)"
+msgstr "Tuffɣa (ms)"
+
+msgid "Fade-out"
+msgstr "Tuffɣa tameqqrant"
+
+msgid "The sound fades in at the start of the video"
+msgstr "Imesli ittali s wudem aman deg tazwara n tvidyut"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "Aɣenfas: tazzla s %, 0 i yizirig ameṣfa"
+
+msgid "Smooth outline"
+msgstr "Aserfu aleqqaq"
+
+msgid "Tension (%)"
+msgstr "Tazzla (%)"
+
+msgid "Show the curve as outline"
+msgstr "Sken aɣenfas am userfu"
+
+msgid "Curve"
+msgstr "Aɣenfas"
+
+msgid "//Show Painting Tools"
+msgstr "//Sken ifecka n usuɣu"
+
+msgid "Send to the Animation editor"
+msgstr "Azen ɣer umaẓrag n usmussu"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "Ulac d acu ara yettwazen: efk ma drus i yiwet n tcerkett tazwara yemgaraden seg taggara-s."
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "Aseggel icuɣer ugar n wayen yeqbel umaẓrag: yettwaɣfel ɣer 2000 n tugniwin."
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "Ulac amkan i tugniwin n useggel (tissiyin neɣ tkatut)."
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "Aseggel yewzel aṭas i tilisa n tissiyin d tkatut: yiwet n tɣerɣert seg waṭas ara tettwaḥrez, u yal tugna ad tgdel akteṛ."
+
+msgid "Number of images x duration"
+msgstr "Tugniwin x tanzagt"
+
+msgid "Total duration (ms)"
+msgstr "Tanzagt tamatut (ms)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "Tanzagt n usmussu meṛṛa: amenḍar n yal tugna yettwasuffeɣ seg-s. Abeddel n umatu n tugniwin ibeḍḍa tissiyin ɣef tanzagt tamaynutt u yeḥrez tanzagt-agi"
+
+msgid "Start index"
+msgstr "Amatar n tazwara"
+
+msgid "Finish index"
+msgstr "Amatar n taggara"
+
+msgid "Delay (frames)"
+msgstr "Amenḍar (tikatarin)"
+
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "Aseggel ummid = %i n yikataren  -  AṬAS (afellay %i): 1 seg %i yettwaḥrez"
+
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "Aseggel ummid = %i n yikataren  -  ULAC AMKAN deg umaẓrag"
+
+msgid "//Show Selected Layers"
+msgstr "//Sken tissiyin yettwafernen"
+
+msgid "//Hide Selected Layers"
+msgstr "//Ffer tissiyin yettwafernen"
+
+msgid "//Show Only Selected Layers"
+msgstr "//Sken kan tissiyin yettwafernen"
+
+msgid "Clear rows"
+msgstr "Sfeḍ tizirigin"
+
+msgid "Set every row of the table back to zero"
+msgstr "Err akk tizirigin n teblaḍt ɣer 0"
+
+msgid "Keep this position"
+msgstr "Eǧǧ adig-agi"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "Tapaliḍt i d-yettwaskanen deg wadig n unaɣ-agi ad tuɣal d tapaliḍt n tugna (tzemreḍ ad tt-tsefsxeḍ)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "Ad d-tettwasnulfu tissi i yal adig n useggel seg tissi-agi, u amaẓrag n usmussu ad yeldi fell-asent"
+
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "Aseggel ummid = %i n yikataren (tizirigin ttemsalayent daɣen: %s)"
+
+msgid "Full cycle = %i frames"
+msgstr "Aseggel ummid = %i n yikataren"
+
+msgid "Frames per row"
+msgstr "Ikataren i yal izirig"
+
+msgid "No cycle yet: fill in a row"
+msgstr "Ulac aseggel ar tura: ččar yiwen n yizirig"
+
+msgid "//Open Several Images ..."
+msgstr "//Ldi aṭas n tugniwin ..."
+
+msgid "Open Several Images"
+msgstr "Ldi aṭas n tugniwin"
+
+msgid "%i file(s) could not be opened"
+msgstr "D awezɣi aldi n %i n yifuyla"
+
+msgid "Angle (degrees)"
+msgstr "Tiɣmert (tegrawin)"
+
+msgid "Grid"
+msgstr "Tagrumma"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "Tuɣmas tiḍulin (abadu alfa)"
+
+msgid "Horizontal angle"
+msgstr "Tiɣmert taglawant"
+
+msgid "Vertical angle"
+msgstr "Tiɣmert tagnawant"
+
+msgid "The image is too large for this skew."
+msgstr "Tugna meqqret aṭas i uɣwal-agi."
+
+msgid "Keep proportions"
+msgstr "Eǧǧ tamsakwin"
+
+msgid "Fill with colour A"
+msgstr "Ččar s ini A"
+
+msgid "Tiles"
+msgstr "Tacebbaḍt"
+
+msgid "Mirrored tiles"
+msgstr "Tacebbaḍt tamsawit"
+
+msgid "Transparent (alpha channel)"
+msgstr "Ibeqqeq (abadu alfa)"
+
+msgid "Proportion"
+msgstr "Tamsakwin"
+
+msgid "//Rotate ..."
+msgstr "//Zzi ..."
+
+msgid "Isometric"
+msgstr "Isometric"
+
+msgid "Left side down"
+msgstr "Tama tazelmaḍt ɣer uddaw"
+
+msgid "Right side down"
+msgstr "Tama tayeffust ɣer uddaw"
+
+msgid "Top side right"
+msgstr "Tama n ufella ɣer uyeffus"
+
+msgid "Bottom side right"
+msgstr "Tama n uddaw ɣer uyeffus"
+
+msgid "Normalized scale"
+msgstr "Taskala yettwaḥerzen"
+
+msgid "Mode and channels"
+msgstr "Askar d ibuda"
+
+msgid "Transparency"
+msgstr "Tabeqqaqt"
+
+msgid "Levels and brightness"
+msgstr "Isawen d tafat"
+
+msgid "Indexed, %d colours"
+msgstr "Asmatar, %d n yiniten"
+
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "aḥerzaw %.1f%%, abeqqeq %.1f%%, abeqqeq ɣer ṭṭfuf %.1f%%"
+
+msgid "mean brightness"
+msgstr "tafat tamegdayt"
+
+msgid "Dimensions"
+msgstr "Tiddiwin"
+
+msgid "//Black and White Threshold ..."
+msgstr "//Amnaṛ aberkan d umellal ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//Ales aṣebbeɣ s tkarṭ ..."
+
+msgid "Colour of new images"
+msgstr "Ini n tugniwin timaynutin"
+
+msgid "Position of the top-left corner"
+msgstr "Adig n teɣmert n ufella azelmaḍ"
+
+msgid "X (centre)"
+msgstr "X (tlemmast)"
+
+msgid "Y (centre)"
+msgstr "Y (tlemmast)"
+
+msgid "Layer centre"
+msgstr "Tlemmast n tissi"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//Sken tiktiwin n ibuda (RGB/Alfa/Tagelmust)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "Tilelli n yiri n umfezzu azayez: 0 = iri aẓeggan, am deg pixel art. Yella kan s umfezzu azayez"
+
+msgid "Brush softness"
+msgstr "Tilelli n umfezzu"
+
+msgid "Pattern size"
+msgstr "Tiddi n tmɣarit"
+
+msgid "Pattern starts with the stroke"
+msgstr "Tamɣarit tebda s yizirig"
+
+msgid "Pattern offset"
+msgstr "Asnuzu n tmɣarit"
+
+msgid "Pattern generator..."
+msgstr "Asnulfu n tmɣarin..."
+
+msgid "Pattern generator"
+msgstr "Asnulfu n tmɣarin"
+
+msgid "Ordered dither (Bayer)"
+msgstr "Asemmiḍ yettwarnan (Bayer)"
+
+msgid "Halftone dots"
+msgstr "Tifkiwin n yiswiren"
+
+msgid "Lines"
+msgstr "Izirigen"
+
+msgid "Random noise"
+msgstr "Aḍruy ameḍḍuf"
+
+msgid "2 pixels"
+msgstr "2 n yipiksilen"
+
+msgid "4 pixels"
+msgstr "4 n yipiksilen"
+
+msgid "8 pixels"
+msgstr "8 n yipiksilen"
+
+msgid "Diagonal /"
+msgstr "Aglawan /"
+
+msgid "Diagonal \\"
+msgstr "Aglawan \\"
+
+msgid "Family"
+msgstr "Tawacult"
+
+msgid "Density of colour A (%)"
+msgstr "Taẓayt n ini A (%)"
+
+msgid "Structure size"
+msgstr "Tiddi n tjerbit"
+
+msgid "Line direction"
+msgstr "Tikli n yizirigen"
+
+msgid "Dispersion (%)"
+msgstr "Aseḍfer (%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "Tiḍullest n ini A (%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "Tiḍullest n ini B (%)"
+
+msgid "Random opacity variation (%)"
+msgstr "Amgirred ameḍḍuf n tiḍullest (%)"
+
+msgid "Random draw"
+msgstr "Aẓaṛ"
+
+msgid "Generate"
+msgstr "Snulfu"
+
+msgid "Pattern offset X"
+msgstr "Asnuzu X n tmɣarit"
+
+msgid "Pattern offset Y"
+msgstr "Asnuzu Y n tmɣarit"
+
+msgid "Choose pattern A..."
+msgstr "Fren tamɣarit A..."
+
+msgid "Choose pattern B..."
+msgstr "Fren tamɣarit B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "Tamɣarit A tmuddem: ssit akken ad tt-tsensed"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "Tamɣarit A ur tmuddem ara: ssit akken ad tt-tarmeḍ"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "Tamɣarit B tmuddem: ssit akken ad tt-tsensed"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "Tamɣarit B ur tmuddem ara: ssit akken ad tt-tarmeḍ"
+
+msgid "No pattern (plain colours)"
+msgstr "Ulac tamɣarit (ini tamsawit)"
+
+msgid "Audio ..."
+msgstr "Imesli ..."
+
+msgid "Audio track"
+msgstr "Aẓar n yimesli"
+
+msgid "No audio"
+msgstr "Ulac imesli"
+
+msgid "Open"
+msgstr "Ldi"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "Ifuyla n yimesli (WAV, MP3, FLAC, OGG)"
+
+msgid "This audio file cannot be played"
+msgstr "D awezɣi taɣuri n ufaylu-agi n yimesli"
+
+msgid "Audio track for the preview: none"
+msgstr "Aẓar n yimesli n tmuɣli: ulac"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "Aẓar n yimesli i d-yettwurar s tmuɣli (WAV, MP3, FLAC neɣ OGG); tamuɣli tt-ibeddu yal tikkelt seg ukatar amezwaru"
+
+msgid "///Halftone Gradient ..."
+msgstr "///Afesnaw n yiswiren ..."
+
+msgid "Halftone Gradient"
+msgstr "Afesnaw n yiswiren"
+
+msgid "Light to dark, left to right"
+msgstr "Seg ucal ɣer yiṭṭ, seg uzelmaḍ ɣer uyeffus"
+
+msgid "Light to dark, right to left"
+msgstr "Seg ucal ɣer yiṭṭ, seg uyeffus ɣer uzelmaḍ"
+
+msgid "Light to dark, top to bottom"
+msgstr "Seg ucal ɣer yiṭṭ, seg ufella ɣer uddaw"
+
+msgid "Light to dark, bottom to top"
+msgstr "Seg ucal ɣer yiṭṭ, seg uddaw ɣer ufella"
+
+msgid "Light to dark, diagonal"
+msgstr "Seg ucal ɣer yiṭṭ, s uglawan"
+
+msgid "Dark in the centre"
+msgstr "Aberkan deg tlemmast"
+
+msgid "Light in the centre"
+msgstr "Amellal deg tlemmast"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "Ur yettwafren ara: afesnaw yeḍfer izirig i tsuɣeḍ. Tlemmast n tugna ittwaseqdac kan i tmuɣli."
+
+msgid "Save pattern"
+msgstr "Sekles tamɣarit"
+
+msgid "Delete pattern"
+msgstr "Kkes tamɣarit"
+
+msgid "The pattern library is full."
+msgstr "Tamkarḍit n tmɣarin teččur."
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "Ulac amkan deg tgrumma n tmɣarin: tamɣarit tettwasekles maca ur d-tettban ara."
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "Tamɣarit A ur d-tella ara seg tmɣarin i teskelseḍ."
+
+msgid "//Pattern Generator ..."
+msgstr "//Asnulfu n tmɣarin ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//Asnulfu n ufesnaw ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "Ctrl + ssit neɣ Shift + ssit ɣef tmeẓẓuyin ifren aṭas n tugniwin; zuɣer-itent akken ad ten-tsmuttiḍ; tasarut Kkes tekkes-itent (ad d-tsuter send)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "Ssit: fren tamɣarit. Akken ad d-tesnulfuḍ yiwet: Ẓreg > Asnulfu n tmɣarin (F2)"
+
+msgid "Presets"
+msgstr "Iɣewwaren yettwasbadan"
+
+msgid "The list of presets is full."
+msgstr "Tabdart n yiɣewwaren yettwasbadan teččur."
+
+msgid "Choose a preset first."
+msgstr "Fren send aɣewwar yettwasbadan."
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "Ur yettwafren ara: tamɣarit tettwaqqen ɣer tugna, akken izirigen ad msenṭḍen. Yettwafren: tamɣarit tebda daɣen deg tazwara n yal izirig. Ittbin kan deg usuɣu."
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "Afesnaw. Anay azelmaḍ: askar n ufesnaw yedda / yeqqen. Anay ayeffus: iɣewwaren n ufesnaw"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "Initen, amfezzu d tmɣarin. Deg uddaw (tmɣarin): anay azelmaḍ = askar n tmɣarit yedda / yeqqen, anay ayeffus = asnulfu n tmɣarin"
+
+msgid "Open image"
+msgstr "Ldi tugna"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "Yella yakan tugna yeldin. D acu tebɣiḍ ad txedmeḍ s tamaynut?"
+
+msgid "Add as layer"
+msgstr "Rnu am tissi"
+
+msgid "Too many layers"
+msgstr "Aṭas n tissiyin"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "Adig n tissi taɣbalut (tettwasmutti s tidet, ula deg tissiyin); Sefsex tt-id-yertaḥ ɣer wadig-is."
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "Tiḍullest n ufecku: asbadu-nni kan am deg afeggag n yifecku."
+
+msgid "Replace"
+msgstr "Beddel"
+
+msgid "Checkerboard"
+msgstr "Tacebbaḍt n yismitaren"
+
+msgid "Bricks"
+msgstr "Tigejdit"
+
+msgid "Diamonds and squares"
+msgstr "Iḥewwamen d tisekkinin"
+
+msgid "Zigzag"
+msgstr "Zigzag"
+
+msgid "Direction"
+msgstr "Tikli"
+
+msgid "Slope 1:2 /"
+msgstr "Tazwara 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "Tazwara 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "Tazwara 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "Tazwara 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "Fren tamɣarit..."
+
+msgid "Replace the current image"
+msgstr "Beddel tugna tamirant"
+
+msgid "Replace (lose changes)"
+msgstr "Beddel (ur tettuɣal ara ibeddilen)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "Tugna tamirant ur tettwasekles ARA: s ubeddel, ibeddilen-is ad ruḥen."
+
+msgid "The current image is already saved."
+msgstr "Tugna tamirant tettwasekles yakan."
+
+msgid "Gradient mode"
+msgstr "Askar n ufesnaw"
+
+msgid "Pattern mode"
+msgstr "Askar n tmɣarit"
+
+msgid "Colour mode"
+msgstr "Askar n yini"
+
+msgid "Blend"
+msgstr "Amsemlil"
+
+msgid "Shadow"
+msgstr "Aɣil"
+
+msgid "Black"
+msgstr "Aberkan"
+
+msgid "Colour A"
+msgstr "Ini A"
+
+msgid "Colour B"
+msgstr "Ini B"
+
+msgid "White"
+msgstr "Amellal"
+
+msgid "Blur"
+msgstr "Aluɣu"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "Amaẓrag n yini: ini A d ini n uḍris"
+
+msgid "Dark preview"
+msgstr "Tamuɣli taberkant"
+
+msgid "Outline"
+msgstr "Asurif"
+
+msgid "Offset X, Y"
+msgstr "Asnuzu X, Y"
+
+msgid "Blur / Thickness"
+msgstr "Aluɣu / Tuzert"
+
+msgid "Stored"
+msgstr "Yettwasekles"
+
+msgid "Bitmap size"
+msgstr "Tiddi n tmeẓlit"
+
+msgid "Insert Text"
+msgstr "Sidef aḍris"
+
+msgid "Pixmap size"
+msgstr "Tiddi n tpixmap"
+
+msgid "Bitmap geometry"
+msgstr "Tamsakwin n tmeẓlit"
+
+msgid "Text colour"
+msgstr "Ini n uḍris"
+
+msgid "Click to choose a colour"
+msgstr "Ssit akken ad tferneḍ ini"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - Ineflay agejdan d unabaḍ n AndyPop seg lqem 4.0."
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - Amallal n usihel s AI, s uttekki d V. Copovi deg 800 ar 1000 n tekkiwin yemḍefṛen."
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "Tissi 0 (agilal): tiddi-s ad tefk tiddi n tegrumma taneggarut. Ur tezmir ara ad tettwakkes."
+
+msgid "Hide the font \"%s\""
+msgstr "Ffer tasefsit \"%s\""
+
+msgid "Show hidden fonts (%d)"
+msgstr "Sken tisefsiyin yettwaffren (%d)"
+
+#~ msgid "Create GIF frames"
+#~ msgstr "Snulfu-d ikataren n GIF"
+
+#~ msgid "You are trying to save an XPM file with more than 4096 colours.  Either use another format or posterize the image to 4 bits, or otherwise reduce the number of colours."
+#~ msgstr "Ala tettaɛraḍeḍ ad teskelseḍ afaylu XPM s wugar n 4096 n yiniten. Seqdec amasal-nniḍen neɣ err tugna ɣer uskar n 4 n ibiten, neɣ sader amḍan n yiniten."
+
+#~ msgid "Store Values"
+#~ msgstr "Sekles azalen"
+
+msgid "Arabic"
+msgstr "Taɛrabt"
+
+msgid "Layered file"
+msgstr "Afaylu s tissiyin"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "Wagi d afaylu %s s tissiyin."
+
+msgid "Load Flattened Image"
+msgstr "Sali-d tugna yettwasmunen"
+
+msgid "Add its layers"
+msgstr "Rnu tissiyin-is"
+
+msgid "Replace with flattened image"
+msgstr "Beddel s tugna yettwasmunen"
+
+msgid "Replace with its layers"
+msgstr "Beddel s tissiyin-is"
+
+msgid "Corner radius"
+msgstr "Aqqiḍen n yiɣallen"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "Aqqiḍen n yiɣallen n yiwsiren, s ipiksilen: 0 = iɣallen ibaɛden. Ur yettwasqedac ara i yiliḍen"
+
+msgid "Replace the current layer"
+msgstr "Beddel tissi tamirant"
+
+msgid "Replace the whole composition"
+msgstr "Beddel akk tissiyin"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "Beddel akk tissiyin s tugna yettwasmunen"
+
+msgid "Replace the whole composition with its layers"
+msgstr "Beddel akk tissiyin s tissiyin-is"
+
+msgid "//Distort ..."
+msgstr ""
+
+msgid "Distort"
+msgstr ""
+
+msgid "Perspective"
+msgstr ""
+
+msgid "Arc"
+msgstr ""
+
+msgid "Supersampling"
+msgstr ""
+
+msgid "Horizontal perspective (%)"
+msgstr ""
+
+msgid "Vertical perspective (%)"
+msgstr ""
+
+msgid "Arc angle (degrees)"
+msgstr ""
+
+msgid "Arc direction"
+msgstr ""
+
+msgid "The image is too large for this distortion."
+msgstr ""
+
+msgid "PDF Resolution (dpi)"
+msgstr ""
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr ""
+
+msgid "//Export to PDF ..."
+msgstr ""
+
+msgid "Export to PDF"
+msgstr ""
+
+msgid "PDF type"
+msgstr ""
+
+msgid "Screen (RGB)"
+msgstr ""
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr ""
+
+msgid "PDF intent"
+msgstr ""
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr ""
+
+msgid "%s - output intent: %s"
+msgstr ""
+
+msgid "Intent"
+msgstr ""
+
+msgid "Resol. (dpi)"
+msgstr ""
+
+msgid "JPEG quality (0=lossless)"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Current image"
+msgstr ""
+
+msgid "One page per layer"
+msgstr ""
+
+msgid "No visible layer to export."
+msgstr ""
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr ""
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""

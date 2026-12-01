@@ -1,0 +1,5409 @@
+# Latvian translation for mtpaint
+# Copyright (c) mtpaint contributors
+# This file is distributed under the same license as the mtpaint package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mtpaint\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-04 21:31+0200\n"
+"PO-Revision-Date: 2026-08-27 00:00+0200\n"
+"Last-Translator: \n"
+"Language-Team: Latvian\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || n%100>=11 && n%100<=19) ? 0 : ((n%10==1 && n%100!=11) ? 1 : 2);\n"
+
+msgid "Animation Preview"
+msgstr "Animācijas priekšskatījums"
+
+msgid "Play"
+msgstr "Atskaņot"
+
+msgid "Fix"
+msgstr "Labot"
+
+msgid "Close"
+msgstr "Aizvērt"
+
+msgid "Error"
+msgstr "Kļūda"
+
+msgid "Unable to create output directory"
+msgstr "Nevar izveidot izvades direktoriju"
+
+msgid "Creating Animation Frames"
+msgstr "Animācijas kadru veidošana"
+
+msgid "Unable to save image"
+msgstr "Nevar saglabāt attēlu"
+
+msgid "Warning"
+msgstr "Brīdinājums"
+
+msgid "Do you really want to clear all of the position and cycle data for all of the layers?"
+msgstr "Vai tiešām vēlaties notīrīt visu pozīcijas un cikla informāciju visiem slāņiem?"
+
+msgid "No"
+msgstr "Nē"
+
+msgid "Yes"
+msgstr "Jā"
+
+msgid "Set Key Frame"
+msgstr "Iestatīt atslēgas kadru"
+
+msgid "Configure Animation"
+msgstr "Konfigurēt animāciju"
+
+msgid "Output Files"
+msgstr "Izvades faili"
+
+msgid "Start frame"
+msgstr "Sākuma kadrs"
+
+msgid "End frame"
+msgstr "Beigu kadrs"
+
+msgid "Delay"
+msgstr "Aizture"
+
+msgid "Output path"
+msgstr "Izvades ceļš"
+
+msgid "Select Directory"
+msgstr "Izvēlēties direktoriju"
+
+msgid "File prefix"
+msgstr "Faila prefikss"
+
+msgid "File Format"
+msgstr "Faila formāts"
+
+msgid "Positions"
+msgstr "Pozīcijas"
+
+msgid "Cycling"
+msgstr "Cikliski"
+
+msgid "Save"
+msgstr "Saglabāt"
+
+msgid "Preview"
+msgstr "Priekšskatījums"
+
+msgid "Create Frames"
+msgstr "Izveidot kadrus"
+
+msgid "You must have at least 2 layers to create an animation"
+msgstr "Animācijas izveidei nepieciešami vismaz 2 slāņi"
+
+msgid "You must save your layers file before creating an animation"
+msgstr "Pirms animācijas izveides jāsaglabā slāņu fails"
+
+msgid "The image is too large to transform."
+msgstr "Attēls ir pārāk liels, lai to transformētu."
+
+msgid "Gradient"
+msgstr "Gradients"
+
+msgid "Palette"
+msgstr "Palete"
+
+msgid "Clipboard"
+msgstr "Starpliktuve"
+
+msgid "Value"
+msgstr "Vērtība"
+
+msgid "Red"
+msgstr "Sarkans"
+
+msgid "Green"
+msgstr "Zaļš"
+
+msgid "Blue"
+msgstr "Zils"
+
+msgid "From "
+msgstr "No "
+
+msgid "To "
+msgstr "Uz "
+
+msgid "Map"
+msgstr "Karte"
+
+msgid "MT"
+msgstr "MT"
+
+msgid "Sobel"
+msgstr "Sobel"
+
+msgid "Prewitt"
+msgstr "Prewitt"
+
+msgid "Kirsch"
+msgstr "Kirsch"
+
+msgid "Roberts"
+msgstr "Roberts"
+
+msgid "Laplace"
+msgstr "Laplass"
+
+msgid "Morphological"
+msgstr "Morfoloģisks"
+
+msgid "Edge Detect"
+msgstr "Malu noteikšana"
+
+msgid "Edge Sharpen"
+msgstr "Malu asināšana"
+
+msgid "Edge Soften"
+msgstr "Malu mīkstināšana"
+
+msgid "Different X/Y"
+msgstr "Atšķirīgs X/Y"
+
+msgid "Gamma corrected"
+msgstr "Gammas korekcija"
+
+msgid "Gaussian Blur"
+msgstr "Gausa aizmiglošana"
+
+msgid "Radius"
+msgstr "Rādiuss"
+
+msgid "Amount"
+msgstr "Daudzums"
+
+msgid "Threshold "
+msgstr "Slieksnis "
+
+msgid "Unsharp Mask"
+msgstr "Asināšanas maska"
+
+msgid "Outer radius"
+msgstr "Ārējais rādiuss"
+
+msgid "Inner radius"
+msgstr "Iekšējais rādiuss"
+
+msgid "Normalize"
+msgstr "Normalizēt"
+
+msgid "Difference of Gaussians"
+msgstr "Gausa starpība"
+
+msgid "Protect details"
+msgstr "Aizsargāt detaļas"
+
+msgid "Kuwahara-Nagao Blur"
+msgstr "Kuwahara-Nagao aizmiglošana"
+
+msgid "The image is too large for this rotation."
+msgstr "Attēls ir pārāk liels šai pagriešanai."
+
+msgid "Smooth"
+msgstr "Gluds"
+
+msgid "Free Rotate"
+msgstr "Brīva pagriešana"
+
+msgid "Not enough memory to create clipboard"
+msgstr "Nepietiek atmiņas, lai izveidotu starpliktuvi"
+
+msgid "You have not allocated enough memory in the Preferences window to undo this action."
+msgstr "Iestatījumu logā nav piešķirts pietiekami daudz atmiņas, lai atsauktu šo darbību."
+
+msgid "Invalid palette file"
+msgstr "Nederīgs paletes fails"
+
+msgid "Invalid channel file."
+msgstr "Nederīgs kanāla fails."
+
+msgid "Raw frames"
+msgstr "Neapstrādāti kadri"
+
+msgid "Composited frames"
+msgstr "Saliktie kadri"
+
+msgid "Composited frames with nonzero delay"
+msgstr "Saliktie kadri ar nenulles aizturi"
+
+msgid "Load Frames"
+msgstr "Ielādēt kadrus"
+
+msgid "Load into Layers"
+msgstr "Ielādēt slāņos"
+
+msgid "Load First Frame"
+msgstr "Ielādēt pirmo kadru"
+
+msgid "Explode Frames"
+msgstr "Sadalīt kadros"
+
+msgid "View Animation"
+msgstr "Skatīt animāciju"
+
+#, c-format
+msgid "This is an animated %s file."
+msgstr "Šis ir animēts %s fails."
+
+#, c-format
+msgid "This is a multipage %s file."
+msgstr "Šis ir daudzlapu %s fails."
+
+#, c-format
+msgid "File is too big, must be <= to width=%i height=%i"
+msgstr "Fails ir pārāk liels, jābūt <= platums=%i augstums=%i"
+
+msgid "Unable to explode frames"
+msgstr "Nevar sadalīt kadros"
+
+msgid "Unable to load file"
+msgstr "Nevar ielādēt failu"
+
+msgid "The file import library had to terminate due to a problem with the file (possibly corrupt image data or a truncated file). I have managed to load some data as the header seemed fine, but I would suggest you save this image to a new file to ensure this does not happen again."
+msgstr "Faila importēšanas bibliotēkai bija jāpārtrauc darbība problēmas dēļ ar failu (iespējams, bojāti attēla dati vai apgriezts fails). Daļu datu izdevās ielādēt, jo galvene šķita pareiza, tomēr iesakām saglabāt šo attēlu jaunā failā, lai tas neatkārtotos."
+
+msgid "The animation is too long to load all of it into layers."
+msgstr "Animācija ir pārāk gara, lai to visu ielādētu slāņos."
+
+msgid "Could not explode all the frames in the animation."
+msgstr "Neizdevās sadalīt visus animācijas kadrus."
+
+msgid "Size"
+msgstr "Izmērs"
+
+msgid "Width"
+msgstr "Platums"
+
+msgid "Height"
+msgstr "Augstums"
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+msgid "OK"
+msgstr "Labi"
+
+#, c-format
+msgid "This is a scalable %s file."
+msgstr "Šis ir mērogojams %s fails."
+
+msgid "Cannot open file"
+msgstr "Nevar atvērt failu"
+
+msgid "Unsupported file format"
+msgstr "Neatbalstīts faila formāts"
+
+#, c-format
+msgid "File: %s already exists. Do you want to overwrite it?"
+msgstr "Fails: %s jau pastāv. Vai vēlaties to pārrakstīt?"
+
+msgid "File Found"
+msgstr "Fails atrasts"
+
+msgid "NO"
+msgstr "NĒ"
+
+msgid "YES"
+msgstr "JĀ"
+
+msgid "Unable to export undo images"
+msgstr "Nevar eksportēt atsaukšanas attēlus"
+
+msgid "Unable to export ASCII file"
+msgstr "Nevar eksportēt ASCII failu"
+
+#, c-format
+msgid "Unable to save file: %s"
+msgstr "Neizdevās saglabāt failu: %s"
+
+msgid "Transparency index"
+msgstr "Caurspīdīguma indekss"
+
+msgid "TIFF Compression"
+msgstr "TIFF saspiešana"
+
+msgid "JPEG Save Quality (100=High)"
+msgstr "JPEG saglabāšanas kvalitāte (100=Augsta)"
+
+msgid "ZIP Compression (0=None)"
+msgstr "ZIP saspiešana (0=Nav)"
+
+msgid "PNG Compression (0=None)"
+msgstr "PNG saspiešana (0=Nav)"
+
+msgid "LZMA2 Compression (0=None)"
+msgstr "LZMA2 saspiešana (0=Nav)"
+
+msgid "ZSTD Compression Level"
+msgstr "ZSTD saspiešanas līmenis"
+
+msgid "TGA RLE Compression"
+msgstr "TGA RLE saspiešana"
+
+msgid "LBM PackBits Compression"
+msgstr "LBM PackBits saspiešana"
+
+msgid "JPEG2000 Compression (0=Lossless)"
+msgstr "JPEG2000 saspiešana (0=Bezzudumu)"
+
+msgid "WebP Compression"
+msgstr "WebP saspiešana"
+
+msgid "WebP Save Quality (100=High)"
+msgstr "WebP saglabāšanas kvalitāte (100=Augsta)"
+
+msgid "V8 Save Quality (100=High)"
+msgstr "V8 saglabāšanas kvalitāte (100=Augsta)"
+
+msgid "V8L Compression (0=None)"
+msgstr "V8L saspiešana (0=Nav)"
+
+msgid "Hotspot at X ="
+msgstr "Aktīvais punkts X ="
+
+msgid "Y ="
+msgstr "Y ="
+
+msgid "Animation delay"
+msgstr "Animācijas aizture"
+
+msgid "Undoable"
+msgstr "Atsaucams"
+
+msgid "Apply colour profile"
+msgstr "Piemērot krāsu profilu"
+
+msgid "Load Image File"
+msgstr "Ielādēt attēla failu"
+
+msgid "Save Image File"
+msgstr "Saglabāt attēla failu"
+
+msgid "Load Palette File"
+msgstr "Ielādēt paletes failu"
+
+msgid "Save Palette File"
+msgstr "Saglabāt paletes failu"
+
+msgid "Export Undo Images"
+msgstr "Eksportēt atsaukšanas attēlus"
+
+msgid "Export Undo Images (reversed)"
+msgstr "Eksportēt atsaukšanas attēlus (apgriezti)"
+
+msgid "You must have 16 or fewer palette colours to export ASCII art."
+msgstr "ASCII mākslas eksportam paletē drīkst būt ne vairāk kā 16 krāsas."
+
+msgid "Export ASCII Art"
+msgstr "Eksportēt ASCII mākslu"
+
+msgid "Save Layer Files"
+msgstr "Saglabāt slāņu failus"
+
+msgid "Choose frames directory"
+msgstr "Izvēlēties kadru direktoriju"
+
+msgid "You must save at least one frame to create an animated GIF."
+msgstr "Animēta GIF izveidei jāsaglabā vismaz viens kadrs."
+
+msgid "Export GIF animation"
+msgstr "Eksportēt GIF animāciju"
+
+msgid "Load Channel"
+msgstr "Ielādēt kanālu"
+
+msgid "Save Channel"
+msgstr "Saglabāt kanālu"
+
+msgid "Save Composite Image"
+msgstr "Saglabāt salikto attēlu"
+
+msgid "Create Channel"
+msgstr "Izveidot kanālu"
+
+msgid "Channel Type"
+msgstr "Kanāla tips"
+
+msgid "Initial Channel State"
+msgstr "Sākotnējais kanāla stāvoklis"
+
+msgid "Inverted"
+msgstr "Invertēts"
+
+msgid "Cleared"
+msgstr "Notīrīts"
+
+msgid "Set"
+msgstr "Iestatīts"
+
+msgid "Set colour A radius B"
+msgstr "Iestatīt krāsu A rādiusā B"
+
+msgid "Set blend A to B"
+msgstr "Iestatīt saplūšanu no A uz B"
+
+msgid "Image Red"
+msgstr "Attēla sarkanā"
+
+msgid "Image Green"
+msgstr "Attēla zaļā"
+
+msgid "Image Blue"
+msgstr "Attēla zilā"
+
+msgid "Alpha"
+msgstr "Alfa"
+
+msgid "Selection"
+msgstr "Iezīmējums"
+
+msgid "Mask"
+msgstr "Maska"
+
+msgid "Delete Channels"
+msgstr "Dzēst kanālus"
+
+msgid "Threshold Channel"
+msgstr "Kanāla slieksnis"
+
+msgid "Hue"
+msgstr "Tonis"
+
+msgid "Saturation"
+msgstr "Piesātinājums"
+
+msgid "Hex"
+msgstr "Hex"
+
+msgid "Opacity"
+msgstr "Necaurspīdīgums"
+
+msgid "Creating Font Index"
+msgstr "Fontu indeksa veidošana"
+
+msgid "You must select at least one directory to search for fonts."
+msgstr "Jāizvēlas vismaz viena direktorija fontu meklēšanai."
+
+msgid "Paste Text"
+msgstr "Ielīmēt tekstu"
+
+msgid "Text"
+msgstr "Teksts"
+
+msgid "Font"
+msgstr "Fonts"
+
+msgid "Style"
+msgstr "Stils"
+
+msgid "Filename"
+msgstr "Faila nosaukums"
+
+msgid "Face"
+msgstr "Fonta variants"
+
+msgid "Antialias"
+msgstr "Nogludināšana"
+
+msgid "Invert"
+msgstr "Invertēt"
+
+msgid "Background colour ="
+msgstr "Fona krāsa ="
+
+msgid "DPI ="
+msgstr "DPI ="
+
+msgid "Oblique"
+msgstr "Slīps"
+
+msgid "Angle of rotation ="
+msgstr "Pagriešanas leņķis ="
+
+msgid "Align"
+msgstr "Līdzināt"
+
+msgid "Spacing"
+msgstr "Atstarpe"
+
+msgid "Font Directories"
+msgstr "Fontu direktorijas"
+
+msgid "Directory"
+msgstr "Direktorija"
+
+msgid "New Directory"
+msgstr "Jauna direktorija"
+
+msgid "Add"
+msgstr "Pievienot"
+
+msgid "Remove"
+msgstr "Noņemt"
+
+msgid "Create Index"
+msgstr "Izveidot indeksu"
+
+msgid "Enter Text Here"
+msgstr "Ievadiet tekstu šeit"
+
+#, c-format
+msgid "Could not access directory %s"
+msgstr "Nevar piekļūt direktorijai %s"
+
+msgid "Delete"
+msgstr "Dzēst"
+
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+msgid "Create"
+msgstr "Izveidot"
+
+msgid "Enter the new filename"
+msgstr "Ievadiet jauno faila nosaukumu"
+
+msgid "Create Directory"
+msgstr "Izveidot direktoriju"
+
+msgid "Enter the name of the new directory"
+msgstr "Ievadiet jaunās direktorijas nosaukumu"
+
+#, c-format
+msgid "Do you really want to delete \"%s\" ?"
+msgstr "Vai tiešām vēlaties dzēst \"%s\"?"
+
+msgid "Unable to delete"
+msgstr "Nevar izdzēst"
+
+msgid "Unable to rename"
+msgstr "Nevar pārdēvēt"
+
+msgid "Unable to create directory"
+msgstr "Nevar izveidot direktoriju"
+
+msgid "Up"
+msgstr "Uz augšu"
+
+msgid "Home"
+msgstr "Sākums"
+
+msgid "Create New Directory"
+msgstr "Izveidot jaunu direktoriju"
+
+msgid "Show Hidden Files"
+msgstr "Rādīt slēptos failus"
+
+msgid "Case Insensitive Sort"
+msgstr "Kārtot neievērojot reģistru"
+
+msgid "Name"
+msgstr "Nosaukums"
+
+msgid "Type"
+msgstr "Tips"
+
+msgid "Modified"
+msgstr "Mainīts"
+
+msgid "General"
+msgstr "Vispārīgi"
+
+msgid "Keyboard shortcuts"
+msgstr "Tastatūras saīsnes"
+
+msgid "Mouse shortcuts"
+msgstr "Peles saīsnes"
+
+msgid "Credits"
+msgstr "Autori"
+
+msgid "AndyPop 4.0 (fork of mtPaint 3.51) - Copyright (C) 2004-2026 The Authors\n"
+msgstr "AndyPop 4.0 (mtPaint 3.51) - Autortiesības (C) 2004-2026 Autori\n"
+
+msgid "See 'Credits' section for a list of the authors.\n"
+msgstr "Autoru sarakstu skatiet sadaļā 'Autori'.\n"
+
+msgid "AndyPop is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.\n"
+msgstr "AndyPop ir brīva programmatūra; jūs varat to izplatīt un/vai modificēt saskaņā ar GNU General Public License noteikumiem, ko publicējis Free Software Foundation; vai nu licences 3. versiju, vai (pēc jūsu izvēles) jebkuru vēlāku versiju.\n"
+
+msgid "AndyPop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.\n"
+msgstr "AndyPop tiek izplatīts cerībā, ka tas būs noderīgs, taču BEZ JEBKĀDAS GARANTIJAS; pat bez netiešas garantijas par PIEMĒROTĪBU PĀRDOŠANAI vai NODERĪGUMU KONKRĒTAM MĒRĶIM. Sīkāku informāciju skatiet GNU General Public License.\n"
+
+msgid "AndyPop is a GTK3 painting program designed for creating icons and pixel based artwork. It can edit indexed palette or 24 bit RGB images and offers basic painting and palette manipulation tools. It also has several other more powerful features such as channels, layers and animation, as well as graphic effects without external dependencies and integration into a \"Print\" workflow with CMYK exports. Due to its simplicity it runs well on GNU/Linux, Windows and older PC hardware.\n"
+msgstr "AndyPop ir GTK3 zīmēšanas programma ikonu un pikseļu grafikas izveidei. Tā var rediģēt attēlus ar indeksētu paleti un 24 bitu RGB un piedāvā pamata zīmēšanas un paletes rīkus. Tai ir arī jaudīgākas funkcijas, piemēram, kanāli, slāņi un animācija, kā arī grafiskie efekti bez ārējām atkarībām un integrācija „Print” darbplūsmā ar CMYK eksportu. Pateicoties vienkāršībai, tā labi darbojas GNU/Linux, Windows un vecākos datoros.\n"
+
+msgid "There is full documentation of AndyPop's features contained in a handbook.  If you don't already have this, you can download it from the AndyPop website.\n"
+msgstr "Pilnīga AndyPop funkciju dokumentācija ir pieejama rokasgrāmatā. Ja tās jums vēl nav, varat to lejupielādēt no AndyPop tīmekļa vietnes.\n"
+
+msgid "If you like AndyPop and you want to keep up to date with new releases, or you want to give some feedback, then the mailing lists may be of interest to you:\n"
+msgstr "Ja jums patīk AndyPop un vēlaties sekot līdzi jaunajiem izlaidumiem vai sniegt atsauksmes, jūs varētu interesēt vēstkopas:\n"
+
+msgid "http://sourceforge.net/mail/?group_id=155874"
+msgstr "http://sourceforge.net/mail/?group_id=155874"
+
+msgid "  Ctrl-N            Create new image"
+msgstr "  Ctrl-N            Izveidot jaunu attēlu"
+
+msgid "  Ctrl-O            Open Image"
+msgstr "  Ctrl-O            Atvērt attēlu"
+
+msgid "  Ctrl-S            Save Image"
+msgstr "  Ctrl-S            Saglabāt attēlu"
+
+msgid "  Ctrl-Shift-S      Save layers file"
+msgstr "  Ctrl-Shift-S      Saglabāt slāņu failu"
+
+msgid "  Ctrl-Q            Quit program\n"
+msgstr "  Ctrl-Q            Iziet no programmas\n"
+
+msgid "  Ctrl-A            Select whole image"
+msgstr "  Ctrl-A            Iezīmēt visu attēlu"
+
+msgid "  Escape            Select nothing, cancel paste box"
+msgstr "  Escape            Noņemt iezīmējumu, atcelt ielīmēšanas lodziņu"
+
+msgid "  J                 Lasso selection\n"
+msgstr "  J                 Lasso iezīmējums\n"
+
+msgid "  Ctrl-C            Copy selection to clipboard"
+msgstr "  Ctrl-C            Kopēt iezīmējumu starpliktuvē"
+
+msgid "  Ctrl-X            Copy selection to clipboard, and then paint current pattern to selection area"
+msgstr "  Ctrl-X            Kopēt iezīmējumu starpliktuvē un aizpildīt iezīmējuma laukumu ar pašreizējo rakstu"
+
+msgid "  Ctrl-V            Paste clipboard to centre of current view"
+msgstr "  Ctrl-V            Ielīmēt starpliktuvi pašreizējā skata centrā"
+
+msgid "  Ctrl-K            Paste clipboard to location it was copied from"
+msgstr "  Ctrl-K            Ielīmēt starpliktuvi tur, no kurienes tā tika kopēta"
+
+msgid "  Ctrl-Shift-V      Paste clipboard to new layer"
+msgstr "  Ctrl-Shift-V      Ielīmēt starpliktuvi jaunā slānī"
+
+msgid "  Enter/Return      Commit paste to canvas"
+msgstr "  Enter/Return      Apstiprināt ielīmēšanu audeklā"
+
+msgid "  Shift+Enter/Return  Commit paste and swap canvas into the clipboard\n"
+msgstr "  Shift+Enter/Return  Apstiprināt ielīmēšanu un ievietot audeklu starpliktuvē\n"
+
+msgid "  Arrow keys        Paint Mode - Move the mouse pointer"
+msgstr "  Arrow keys        Zīmēšanas režīms - pārvietot peles rādītāju"
+
+msgid "  Arrow keys        Selection Mode - Nudge selection box or paste box by one pixel"
+msgstr "  Arrow keys        Iezīmēšanas režīms - pārvietot iezīmējuma vai ielīmēšanas lodziņu par vienu pikseli"
+
+msgid "  Shift+Arrow keys  Nudge mouse pointer, selection box or paste box by x pixels - x is defined by the Preferences window"
+msgstr "  Shift+Arrow keys  Pārvietot peles rādītāju, iezīmējuma vai ielīmēšanas lodziņu par x pikseļiem - x tiek noteikts Iestatījumu logā"
+
+msgid "  Ctrl+Arrows       Move layer or resize selection box"
+msgstr "  Ctrl+Arrows       Pārvietot slāni vai mainīt iezīmējuma lodziņa izmēru"
+
+msgid "  Ctrl+Shift+Arrows  Move layer or resize selection box by x pixels\n"
+msgstr "  Ctrl+Shift+Arrows  Pārvietot slāni vai mainīt iezīmējuma lodziņa izmēru par x pikseļiem\n"
+
+msgid "  Enter/Return      Paint Mode - Simulate left click"
+msgstr "  Enter/Return      Zīmēšanas režīms - imitēt kreiso klikšķi"
+
+msgid "  Backspace         Paint Mode - Simulate right click\n"
+msgstr "  Backspace         Zīmēšanas režīms - imitēt labo klikšķi\n"
+
+msgid "  [ or ]            Change colour A to the next or previous palette item"
+msgstr "  [ or ]            Mainīt krāsu A uz nākamo vai iepriekšējo paletes vienumu"
+
+msgid "  Shift+[ or ]      Change colour B to the next or previous palette item\n"
+msgstr "  Shift+[ or ]      Mainīt krāsu B uz nākamo vai iepriekšējo paletes vienumu\n"
+
+msgid "  Delete            Crop image to selection"
+msgstr "  Delete            Apgriezt attēlu pēc iezīmējuma"
+
+msgid "  Insert            Transform colours - i.e. Brightness, Contrast, Saturation, Posterize, Gamma"
+msgstr "  Insert            Transformēt krāsas - piem. Spilgtums, Kontrasts, Piesātinājums, Posterizācija, Gamma"
+
+msgid "  Ctrl-G            Greyscale the image"
+msgstr "  Ctrl-G            Pārveidot attēlu pelēktoņos"
+
+msgid "  Shift-Ctrl-G      Greyscale the image (Gamma corrected)"
+msgstr "  Shift-Ctrl-G      Pārveidot attēlu pelēktoņos (ar gammas korekciju)"
+
+msgid "  Ctrl+M            Mirror the image"
+msgstr "  Ctrl+M            Spoguļot attēlu"
+
+msgid "  Shift-Ctrl-I      Invert the image\n"
+msgstr "  Shift-Ctrl-I      Invertēt attēlu\n"
+
+msgid "  Ctrl-T            Draw a rectangle around the selection area with the current fill"
+msgstr "  Ctrl-T            Zīmēt taisnstūri ap iezīmējuma laukumu ar pašreizējo aizpildījumu"
+
+msgid "  Ctrl-Shift-T      Fill in the selection area with the current fill"
+msgstr "  Ctrl-Shift-T      Aizpildīt iezīmējuma laukumu ar pašreizējo aizpildījumu"
+
+msgid "  Ctrl-L            Draw an ellipse spanning the selection area"
+msgstr "  Ctrl-L            Zīmēt elipsi iezīmējuma laukumā"
+
+msgid "  Ctrl-Shift-L      Draw a filled ellipse spanning the selection area\n"
+msgstr "  Ctrl-Shift-L      Zīmēt aizpildītu elipsi iezīmējuma laukumā\n"
+
+msgid "  Ctrl-E            Edit the RGB values for colours A & B"
+msgstr "  Ctrl-E            Rediģēt RGB vērtības krāsām A un B"
+
+msgid "  Ctrl-W            Edit all palette colours\n"
+msgstr "  Ctrl-W            Rediģēt visas paletes krāsas\n"
+
+msgid "  Ctrl-P            Preferences"
+msgstr "  Ctrl-P            Iestatījumi"
+
+msgid "  Ctrl-I            Information\n"
+msgstr "  Ctrl-I            Informācija\n"
+
+msgid "  Ctrl-Z            Undo last action"
+msgstr "  Ctrl-Z            Atsaukt pēdējo darbību"
+
+msgid "  Ctrl-R            Redo an undone action\n"
+msgstr "  Ctrl-R            Atkārtot atsaukto darbību\n"
+
+msgid "  Shift-T           Text Tool (GTK+)"
+msgstr "  Shift-T           Teksta rīks (GTK+)"
+
+msgid "  T                 Text Tool (FreeType)\n"
+msgstr "  T                 Teksta rīks (FreeType)\n"
+
+msgid "  V                 View Window"
+msgstr "  V                 Skata logs"
+
+msgid "  L                 Layers Window\n"
+msgstr "  L                 Slāņu logs\n"
+
+msgid "  Ctrl-H            Toggle Hide Image mode"
+msgstr "  Ctrl-H            Pārslēgt attēla slēpšanas režīmu"
+
+msgid "  B                 Toggle Snap to Tile Grid mode\n"
+msgstr "  B                 Pārslēgt piesaisti flīžu režģim\n"
+
+msgid "  X                 Swap Colours A & B"
+msgstr "  X                 Samainīt krāsas A un B"
+
+msgid "  E                 Choose Colour\n"
+msgstr "  E                 Izvēlēties krāsu\n"
+
+msgid "  A                 Draw open arrow head when using the line tool (size set by flow setting)"
+msgstr "  A                 Zīmēt atvērtu bultas galu, izmantojot līnijas rīku (izmēru nosaka plūsmas iestatījums)"
+
+msgid "  S                 Draw closed arrow head when using the line tool (size set by flow setting)\n"
+msgstr "  S                 Zīmēt aizvērtu bultas galu, izmantojot līnijas rīku (izmēru nosaka plūsmas iestatījums)\n"
+
+msgid "  D                 Line Tool"
+msgstr "  D                 Līnijas rīks"
+
+msgid "  F                 Flood Fill Tool\n"
+msgstr "  F                 Aizpildīšanas rīks\n"
+
+msgid "  +,=               Main edit window - Zoom in"
+msgstr "  +,=               Galvenais rediģēšanas logs - Palielināt"
+
+msgid "  -                 Main edit window - Zoom out"
+msgstr "  -                 Galvenais rediģēšanas logs - Samazināt"
+
+msgid "  Shift +,=         View window - Zoom in"
+msgstr "  Shift +,=         Skata logs - Palielināt"
+
+msgid "  Shift -           View window - Zoom out\n"
+msgstr "  Shift -           Skata logs - Samazināt\n"
+
+#, no-c-format
+msgid "  1                 10% zoom"
+msgstr "  1                 10% mērogs"
+
+#, no-c-format
+msgid "  2                 25% zoom"
+msgstr "  2                 25% mērogs"
+
+#, no-c-format
+msgid "  3                 50% zoom"
+msgstr "  3                 50% mērogs"
+
+#, no-c-format
+msgid "  4                 100% zoom"
+msgstr "  4                 100% mērogs"
+
+#, no-c-format
+msgid "  5                 400% zoom"
+msgstr "  5                 400% mērogs"
+
+#, no-c-format
+msgid "  6                 800% zoom"
+msgstr "  6                 800% mērogs"
+
+#, no-c-format
+msgid "  7                 1200% zoom"
+msgstr "  7                 1200% mērogs"
+
+#, no-c-format
+msgid "  8                 1600% zoom"
+msgstr "  8                 1600% mērogs"
+
+#, no-c-format
+msgid "  9                 2000% zoom\n"
+msgstr "  9                 2000% mērogs\n"
+
+msgid "  Shift + 1         Edit image channel"
+msgstr "  Shift + 1         Rediģēt attēla kanālu"
+
+msgid "  Shift + 2         Edit alpha channel"
+msgstr "  Shift + 2         Rediģēt alfa kanālu"
+
+msgid "  Shift + 3         Edit selection channel"
+msgstr "  Shift + 3         Rediģēt iezīmējuma kanālu"
+
+msgid "  Shift + 4         Edit mask channel\n"
+msgstr "  Shift + 4         Rediģēt maskas kanālu\n"
+
+msgid "  F1                Help"
+msgstr "  F1                Palīdzība"
+
+msgid "  F2                Choose Pattern"
+msgstr "  F2                Izvēlēties rakstu"
+
+msgid "  F3                Choose Brush"
+msgstr "  F3                Izvēlēties otu"
+
+msgid "  F4                Paint Tool"
+msgstr "  F4                Zīmēšanas rīks"
+
+msgid "  F5                Toggle Main Toolbar"
+msgstr "  F5                Pārslēgt galveno rīkjoslu"
+
+msgid "  F6                Toggle Tools Toolbar"
+msgstr "  F6                Pārslēgt rīku joslu"
+
+msgid "  F7                Toggle Settings Toolbar"
+msgstr "  F7                Pārslēgt iestatījumu joslu"
+
+msgid "  F8                Toggle Palette"
+msgstr "  F8                Pārslēgt paleti"
+
+msgid "  F9                Selection Tool"
+msgstr "  F9                Iezīmēšanas rīks"
+
+msgid "  F12               Toggle Dock Area\n"
+msgstr "  F12               Pārslēgt paneļa laukumu\n"
+
+msgid "  Ctrl + F1 - F12   Save current clipboard to file 1-12"
+msgstr "  Ctrl + F1 - F12   Saglabāt pašreizējo starpliktuvi failā 1-12"
+
+msgid "  Shift + F1 - F12  Load clipboard from file 1-12\n"
+msgstr "  Shift + F1 - F12  Ielādēt starpliktuvi no faila 1-12\n"
+
+msgid "  Ctrl + 1, 2, ... , 0  Set opacity to 10%, 20%, ... , 100% (main or keypad numbers)"
+msgstr "  Ctrl + 1, 2, ... , 0  Iestatīt necaurspīdīgumu uz 10%, 20%, ... , 100% (galvenie vai ciparu tastatūras cipari)"
+
+msgid "  Ctrl + + or =     Increase opacity by 1"
+msgstr "  Ctrl + + or =     Palielināt necaurspīdīgumu par 1"
+
+msgid "  Ctrl + -          Decrease opacity by 1\n"
+msgstr "  Ctrl + -          Samazināt necaurspīdīgumu par 1\n"
+
+msgid "  Home              Show or hide main window menu/toolbar/status bar/palette"
+msgstr "  Home              Rādīt vai slēpt galvenā loga izvēlni/rīkjoslu/statusa joslu/paleti"
+
+msgid "  Page Up           Scale Image"
+msgstr "  Page Up           Mērogot attēlu"
+
+msgid "  Page Down         Resize Image canvas"
+msgstr "  Page Down         Mainīt attēla audekla izmēru"
+
+msgid "  End               Pan Window"
+msgstr "  End               Pārvietot skatu"
+
+msgid "  Left button          Paint to canvas using the current tool"
+msgstr "  Left button          Zīmēt audeklā ar pašreizējo rīku"
+
+msgid "  Middle button        Selects the point which will be the centre of the image after the next zoom"
+msgstr "  Middle button        Izvēlas punktu, kas būs attēla centrs pēc nākamā mērogošanas soļa"
+
+msgid "  Right button         Commit paste to canvas / Stop drawing current line / Cancel selection\n"
+msgstr "  Right button         Apstiprināt ielīmēšanu audeklā / Pārtraukt pašreizējās līnijas zīmēšanu / Atcelt iezīmējumu\n"
+
+msgid "  Scroll Wheel         In GTK+2/3 the user can have the scroll wheel zoom in or out via the Preferences window\n"
+msgstr "  Scroll Wheel         GTK+2/3 lietotājs var iestatīt ritenīti mērogošanai, izmantojot Iestatījumu logu\n"
+
+msgid "  Ctrl+Left button     Choose colour A from under mouse pointer"
+msgstr "  Ctrl+Left button     Izvēlēties krāsu A zem peles rādītāja"
+
+msgid "  Ctrl+Left button     Clone tool - Select source"
+msgstr "  Ctrl+Left button     Klonēšanas rīks - izvēlēties avotu"
+
+msgid "  Ctrl+Middle button   Create colour A/B and pattern based on the RGB colour in A (RGB images only)"
+msgstr "  Ctrl+Middle button   Izveidot krāsu A/B un rakstu, balstoties uz RGB krāsu A (tikai RGB attēliem)"
+
+msgid "  Ctrl+Right button    Choose colour B from under mouse pointer"
+msgstr "  Ctrl+Right button    Izvēlēties krāsu B zem peles rādītāja"
+
+msgid "  Ctrl+Right button    Polygon tool - Delete last point / Delete nearest point"
+msgstr "  Ctrl+Right button    Daudzstūra rīks - dzēst pēdējo punktu / dzēst tuvāko punktu"
+
+msgid "  Ctrl+Scroll Wheel    Scroll the main edit window left or right\n"
+msgstr "  Ctrl+Scroll Wheel    Ritināt galveno rediģēšanas logu pa kreisi vai pa labi\n"
+
+msgid "  Ctrl+Double click    Set colour A or B to average colour under brush square or selection marquee (RGB only)\n"
+msgstr "  Ctrl+Double click    Iestatīt krāsu A vai B uz vidējo krāsu zem otas kvadrāta vai iezīmējuma (tikai RGB)\n"
+
+msgid ""
+"  Shift+Right button   Selects the point which will be the centre of the image after the next zoom\n"
+"\n"
+msgstr ""
+"  Shift+Right button   Izvēlas punktu, kas būs attēla centrs pēc nākamā mērogošanas soļa\n"
+"\n"
+
+msgid "You can fixate the X/Y co-ordinates while moving the mouse:\n"
+msgstr "Peles kustības laikā var fiksēt X/Y koordinātas:\n"
+
+msgid "  Shift                Constrain mouse movements to vertical line"
+msgstr "  Shift                Ierobežot peles kustību vertikālā līnijā"
+
+msgid "  Shift+Ctrl           Constrain mouse movements to horizontal line"
+msgstr "  Shift+Ctrl           Ierobežot peles kustību horizontālā līnijā"
+
+msgid "mtPaint is maintained by Dmitry Groshev.\n"
+msgstr "mtPaint uztur Dmitrijs Groševs.\n"
+
+msgid "wjaguar@users.sourceforge.net"
+msgstr "wjaguar@users.sourceforge.net"
+
+msgid "http://mtpaint.sourceforge.net/\n"
+msgstr "http://mtpaint.sourceforge.net/\n"
+
+msgid ""
+"The following people (in alphabetical order) have contributed directly to the project, and are therefore worthy of gracious thanks for their generosity and hard work:\n"
+"\n"
+msgstr ""
+"Šādi cilvēki (alfabētiskā secībā) ir tieši veicinājuši projektu un ir pelnījuši sirsnīgu pateicību par savu dāsnumu un smago darbu:\n"
+"\n"
+
+msgid "Authors\n"
+msgstr "Autori\n"
+
+msgid "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+msgstr "Dmitry Groshev - Contributing developer for version 2.30. Lead developer and maintainer from version 3.00 to the present."
+
+msgid "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+msgstr "Mark Tyler - Original author and maintainer up to version 3.00, occasional contributor thereafter."
+
+msgid ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n"
+"\n"
+msgstr ""
+"Xiaolin Wu - Wrote the Wu quantizing method - see wu.c for more information.\n"
+"\n"
+
+msgid "General Contributions (Feedback and Ideas for improvements unless otherwise stated)\n"
+msgstr "Vispārīgs ieguldījums (atsauksmes un idejas uzlabojumiem, ja nav norādīts citādi)\n"
+
+msgid "Abdulla Al Muhairi - Website redesign April 2005"
+msgstr "Abdulla Al Muhairi - Website redesign April 2005"
+
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+msgid "Alexandre Prokoudine"
+msgstr "Alexandre Prokoudine"
+
+msgid "Antonio Andrea Bianco"
+msgstr "Antonio Andrea Bianco"
+
+msgid "Charlie Ledocq"
+msgstr "Charlie Ledocq"
+
+msgid "Dennis Lee"
+msgstr "Dennis Lee"
+
+msgid "Donald White"
+msgstr "Donald White"
+
+msgid "Ed Jason"
+msgstr "Ed Jason"
+
+msgid "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+msgstr "Eddie Kohler - Created Gifsicle which is needed for the creation and viewing of animated GIF files http://www.lcdf.org/gifsicle/"
+
+msgid "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+msgstr "Guadalinex Team (Junta de Andalucia) - man page, Launchpad/Rosetta registration"
+
+msgid "Lou Afonso"
+msgstr "Lou Afonso"
+
+msgid "Magnus Hjorth"
+msgstr "Magnus Hjorth"
+
+msgid "Martin Zelaia"
+msgstr "Martin Zelaia"
+
+msgid "Pasi Kallinen"
+msgstr "Pasi Kallinen"
+
+msgid "Pavel Ruzicka"
+msgstr "Pavel Ruzicka"
+
+msgid "Puppy Linux (Barry Kauler)"
+msgstr "Puppy Linux (Barry Kauler)"
+
+msgid "Victor Copovi"
+msgstr "Victor Copovi"
+
+msgid "Vlastimil Krejcir"
+msgstr "Vlastimil Krejcir"
+
+msgid ""
+"William Kern\n"
+"\n"
+msgstr ""
+"William Kern\n"
+"\n"
+
+msgid "Translations\n"
+msgstr "Tulkojumi\n"
+
+msgid "Brazilian Portuguese - Paulo Trevizan, Valter Nazianzeno"
+msgstr "Brazīlijas portugāļu - Paulo Trevizan, Valter Nazianzeno"
+
+msgid "Czech - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+msgstr "Čehu - Pavel Ruzicka, Martin Petricek, Roman Hornik, Pavel Fric"
+
+msgid "Dutch - Hans Strijards, Pjotr"
+msgstr "Holandiešu - Hans Strijards, Pjotr"
+
+msgid "French - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+msgstr "Franču - Nicolas Velin, Pascal Billard, Sylvain Cresto, Johan Serre, Philippe Etienne, Victor Copovi"
+
+msgid "Galician - Miguel Anxo Bouzada"
+msgstr "Galīsiešu - Miguel Anxo Bouzada"
+
+msgid "German - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+msgstr "Vācu - Oliver Frommel, B. Clausius, Ulrich Ringel, Simon Brixel"
+
+msgid "Hungarian - Ur Balazs"
+msgstr "Ungāru - Ur Balazs"
+
+msgid "Italian - Angelo Gemmi"
+msgstr "Itāļu - Angelo Gemmi"
+
+msgid "Japanese - Norihiro YONEDA"
+msgstr "Japāņu - Norihiro YONEDA"
+
+msgid "Kabyle - Yacine Bouklif"
+msgstr "Kabilu - Yacine Bouklif"
+
+msgid "Polish - Bartosz Kaszubowski, LucaS"
+msgstr "Poļu - Bartosz Kaszubowski, LucaS"
+
+msgid "Portuguese - Israel G. Lugo, Tiago Silva"
+msgstr "Portugāļu - Israel G. Lugo, Tiago Silva"
+
+msgid "Russian - Sergey Irupin, Dmitry Groshev"
+msgstr "Krievu - Sergey Irupin, Dmitry Groshev"
+
+msgid "Simplified Chinese - Cecc"
+msgstr "Vienkāršotā ķīniešu - Cecc"
+
+msgid "Slovak - Jozef Riha"
+msgstr "Slovāku - Jozef Riha"
+
+msgid "Spanish - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+msgstr "Spāņu - Guadalinex Team (Junta de Andalucia), Antonio Sanchez Leon, Miguel Anxo Bouzada, Francisco Jose Rey, Adolfo Jayme"
+
+msgid "Swedish - Daniel Nylander, Daniel Eriksson"
+msgstr "Zviedru - Daniel Nylander, Daniel Eriksson"
+
+msgid "Tagalog - Anjelo delCarmen"
+msgstr "Tagalogu - Anjelo delCarmen"
+
+msgid "Taiwanese Chinese - Wei-Lun Chao"
+msgstr "Taivānas ķīniešu - Wei-Lun Chao"
+
+msgid "Turkish - Muhammet Kara, Tutku Dalmaz"
+msgstr "Turku - Muhammet Kara, Tutku Dalmaz"
+
+msgid "Information"
+msgstr "Informācija"
+
+msgid "Memory"
+msgstr "Atmiņa"
+
+msgid "Total memory for main + undo images"
+msgstr "Kopējā atmiņa galvenajiem + atsaukšanas attēliem"
+
+msgid "Undo / Redo / Max levels used"
+msgstr "Atsaukt / Atkārtot / Maks. izmantotie līmeņi"
+
+msgid "Unused"
+msgstr "Neizmantots"
+
+msgid "Unique RGB pixels"
+msgstr "Unikāli RGB pikseļi"
+
+msgid "Layers"
+msgstr "Slāņi"
+
+msgid "Total layer memory usage"
+msgstr "Kopējais slāņu atmiņas patēriņš"
+
+msgid "Colour Histogram"
+msgstr "Krāsu histogramma"
+
+msgid "Index"
+msgstr "Indekss"
+
+msgid "Canvas pixels"
+msgstr "Audekla pikseļi"
+
+#, c-format
+msgid "Clipboard = %i x %i"
+msgstr "Starpliktuve = %i x %i"
+
+#, c-format
+msgid "Clipboard = %i x %i x RGB"
+msgstr "Starpliktuve = %i x %i x RGB"
+
+msgid "Orphans"
+msgstr "Bāreņi"
+
+#, c-format
+msgid "Colour index totals - %i of %i used"
+msgstr "Krāsu indeksu kopsumma - izmantoti %i no %i"
+
+msgid "Could not find home directory. Using current directory as home directory."
+msgstr "Nevar atrast mājas direktoriju. Kā mājas direktorija tiek izmantota pašreizējā direktorija."
+
+msgid "Background"
+msgstr "Fons"
+
+msgid "(Modified)"
+msgstr "(Mainīts)"
+
+msgid "Untitled"
+msgstr "Bez nosaukuma"
+
+#, c-format
+msgid "Do you really want to delete layer %i (%s) ?"
+msgstr "Vai tiešām vēlaties dzēst slāni %i (%s)?"
+
+msgid "One or more of the layers contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Vienā vai vairākos slāņos ir nesaglabātas izmaiņas. Vai tiešām vēlaties zaudēt šīs izmaiņas?"
+
+msgid "Cancel Operation"
+msgstr "Atcelt darbību"
+
+msgid "Lose Changes"
+msgstr "Zaudēt izmaiņas"
+
+#, c-format
+msgid "%d layers failed to load"
+msgstr "%d slāņus neizdevās ielādēt"
+
+msgid "One or more of the image layers has not been saved.  You must save each image individually before saving the layers text file in order to load this composite image in the future."
+msgstr "Viens vai vairāki attēla slāņi nav saglabāti. Pirms slāņu teksta faila saglabāšanas jāsaglabā katrs attēls atsevišķi, lai nākotnē varētu ielādēt šo salikto attēlu."
+
+msgid "Do you really want to delete all of the layers?"
+msgstr "Vai tiešām vēlaties dzēst visus slāņus?"
+
+msgid "You cannot add any more layers."
+msgstr "Vairs nevar pievienot slāņus."
+
+msgid "New Layer"
+msgstr "Jauns slānis"
+
+msgid "Raise"
+msgstr "Pacelt"
+
+msgid "Lower"
+msgstr "Nolaist"
+
+msgid "Duplicate Layer"
+msgstr "Dublēt slāni"
+
+msgid "Centralise Layer"
+msgstr "Centrēt slāni"
+
+msgid "Delete Layer"
+msgstr "Dzēst slāni"
+
+msgid "Close Layers Window"
+msgstr "Aizvērt slāņu logu"
+
+msgid "Layer Name"
+msgstr "Slāņa nosaukums"
+
+msgid "Position"
+msgstr "Pozīcija"
+
+msgid "Transparent Colour"
+msgstr "Caurspīdīgā krāsa"
+
+msgid "Show all layers in main window"
+msgstr "Rādīt visus slāņus galvenajā logā"
+
+msgid "Image"
+msgstr "Attēls"
+
+msgid "RGB"
+msgstr "RGB"
+
+msgid "sRGB"
+msgstr "sRGB"
+
+msgid "There were no unused colours to remove!"
+msgstr "Nebija neizmantotu krāsu, ko noņemt!"
+
+msgid "The palette does not contain 2 colours that have identical RGB values"
+msgstr "Palete nesatur 2 krāsas ar identiskām RGB vērtībām"
+
+#, c-format
+msgid "The palette contains %i colours that have identical RGB values.  Do you really want to merge them into one index and realign the canvas?"
+msgstr "Paletē ir %i krāsas ar identiskām RGB vērtībām. Vai tiešām vēlaties tās apvienot vienā indeksā un izlīdzināt audeklu?"
+
+msgid "indexed"
+msgstr "indeksēts"
+
+#, c-format
+msgid "You are trying to save an %s image to an %s file which is not possible.  I would suggest you save with a PNG extension."
+msgstr "Jūs mēģināt saglabāt %s attēlu %s failā, kas nav iespējams. Ieteicams saglabāt ar PNG paplašinājumu."
+
+#, c-format
+msgid "You are trying to save an %s file with a palette of more than %d colours.  Either use another format or reduce the palette to %d colours."
+msgstr "Jūs mēģināt saglabāt %s failu ar paleti, kurā ir vairāk nekā %d krāsas. Izmantojiet citu formātu vai samaziniet paleti līdz %d krāsām."
+
+msgid "Unable to load clipboard"
+msgstr "Nevar ielādēt starpliktuvi"
+
+msgid "Unable to save clipboard"
+msgstr "Nevar saglabāt starpliktuvi"
+
+msgid "Zoom in"
+msgstr "Palielināt"
+
+msgid "Zoom out"
+msgstr "Samazināt"
+
+#, no-c-format
+msgid "10% zoom"
+msgstr "10% mērogs"
+
+#, no-c-format
+msgid "25% zoom"
+msgstr "25% mērogs"
+
+#, no-c-format
+msgid "50% zoom"
+msgstr "50% mērogs"
+
+#, no-c-format
+msgid "100% zoom"
+msgstr "100% mērogs"
+
+#, no-c-format
+msgid "400% zoom"
+msgstr "400% mērogs"
+
+#, no-c-format
+msgid "600% zoom"
+msgstr "600% mērogs"
+
+#, no-c-format
+msgid "800% zoom"
+msgstr "800% mērogs"
+
+#, no-c-format
+msgid "1000% zoom"
+msgstr "1000% mērogs"
+
+#, no-c-format
+msgid "1200% zoom"
+msgstr "1200% mērogs"
+
+#, no-c-format
+msgid "1600% zoom"
+msgstr "1600% mērogs"
+
+#, no-c-format
+msgid "2000% zoom"
+msgstr "2000% mērogs"
+
+#, no-c-format
+msgid "4000% zoom"
+msgstr "4000% mērogs"
+
+#, no-c-format
+msgid "8000% zoom"
+msgstr "8000% mērogs"
+
+#, no-c-format
+msgid "10% opacity"
+msgstr "10% necaurspīdīgums"
+
+#, no-c-format
+msgid "20% opacity"
+msgstr "20% necaurspīdīgums"
+
+#, no-c-format
+msgid "30% opacity"
+msgstr "30% necaurspīdīgums"
+
+#, no-c-format
+msgid "40% opacity"
+msgstr "40% necaurspīdīgums"
+
+#, no-c-format
+msgid "50% opacity"
+msgstr "50% necaurspīdīgums"
+
+#, no-c-format
+msgid "60% opacity"
+msgstr "60% necaurspīdīgums"
+
+#, no-c-format
+msgid "70% opacity"
+msgstr "70% necaurspīdīgums"
+
+#, no-c-format
+msgid "80% opacity"
+msgstr "80% necaurspīdīgums"
+
+#, no-c-format
+msgid "90% opacity"
+msgstr "90% necaurspīdīgums"
+
+#, no-c-format
+msgid "100% opacity"
+msgstr "100% necaurspīdīgums"
+
+msgid "Increase opacity"
+msgstr "Palielināt necaurspīdīgumu"
+
+msgid "Decrease opacity"
+msgstr "Samazināt necaurspīdīgumu"
+
+msgid "Draw open arrow head"
+msgstr "Zīmēt atvērtu bultas galu"
+
+msgid "Draw closed arrow head"
+msgstr "Zīmēt aizvērtu bultas galu"
+
+msgid "Previous colour A"
+msgstr "Iepriekšējā krāsa A"
+
+msgid "Next colour A"
+msgstr "Nākamā krāsa A"
+
+msgid "Previous colour B"
+msgstr "Iepriekšējā krāsa B"
+
+msgid "Next colour B"
+msgstr "Nākamā krāsa B"
+
+msgid "Previous pattern"
+msgstr "Iepriekšējais raksts"
+
+msgid "Next pattern"
+msgstr "Nākamais raksts"
+
+msgid "Larger brush"
+msgstr "Lielāka ota"
+
+msgid "Smaller brush"
+msgstr "Mazāka ota"
+
+msgid "View window - Zoom in"
+msgstr "Skata logs - Palielināt"
+
+msgid "View window - Zoom out"
+msgstr "Skata logs - Samazināt"
+
+msgid "This canvas/palette contains changes that have not been saved.  Do you really want to lose these changes?"
+msgstr "Šis audekls/palete satur nesaglabātas izmaiņas. Vai tiešām vēlaties zaudēt šīs izmaiņas?"
+
+msgid "Do you really want to quit?"
+msgstr "Vai tiešām vēlaties iziet?"
+
+msgid "Empty string or broken quoting"
+msgstr "Tukša virkne vai nepareizas pēdiņas"
+
+msgid "Script must begin with a command"
+msgstr "Skriptam jāsākas ar komandu"
+
+msgid "Script nesting limit exceeded"
+msgstr "Pārsniegts skripta ligzdošanas ierobežojums"
+
+#, c-format
+msgid "'%s' does not match any item"
+msgstr "'%s' neatbilst nevienam vienumam"
+
+#, c-format
+msgid "'%s' matches a non-scriptable item"
+msgstr "'%s' atbilst vienumam, kuru nevar izmantot skriptā"
+
+#, c-format
+msgid "'%s' matches a disabled item"
+msgstr "'%s' atbilst atspējotam vienumam"
+
+#, c-format
+msgid "'%s' value does not fit item"
+msgstr "'%s' vērtība neatbilst vienumam"
+
+msgid "Script"
+msgstr "Skripts"
+
+msgid "Action"
+msgstr "Darbība"
+
+msgid "Execute"
+msgstr "Izpildīt"
+
+msgid "Unable to load script"
+msgstr "Nevar ielādēt skriptu"
+
+msgid "/_File"
+msgstr "/_Fails"
+
+msgid "//New"
+msgstr "//Jauns"
+
+msgid "//Open ..."
+msgstr "//Atvērt..."
+
+msgid "//Save"
+msgstr "//Saglabāt"
+
+msgid "//Save As ..."
+msgstr "//Saglabāt kā..."
+
+msgid "//Export Undo Images ..."
+msgstr "//Eksportēt atsaukšanas attēlus..."
+
+msgid "//Export Undo Images (reversed) ..."
+msgstr "//Eksportēt atsaukšanas attēlus (apgriezti)..."
+
+msgid "//Export ASCII Art ..."
+msgstr "//Eksportēt ASCII mākslu..."
+
+msgid "//Export Animated GIF ..."
+msgstr "//Eksportēt animētu GIF..."
+
+msgid "//Actions"
+msgstr "//Darbības"
+
+msgid "///Configure"
+msgstr "///Konfigurēt"
+
+msgid "//Quit"
+msgstr "//Iziet"
+
+msgid "/_Edit"
+msgstr "/_Rediģēt"
+
+msgid "//Undo"
+msgstr "//Atsaukt"
+
+msgid "//Redo"
+msgstr "//Atkārtot"
+
+msgid "//Cut"
+msgstr "//Izgriezt"
+
+msgid "//Copy"
+msgstr "//Kopēt"
+
+msgid "//Copy To Palette"
+msgstr "//Kopēt uz paleti"
+
+msgid "//Paste To Centre"
+msgstr "//Ielīmēt centrā"
+
+msgid "//Paste To New Layer"
+msgstr "//Ielīmēt jaunā slānī"
+
+msgid "//Paste"
+msgstr "//Ielīmēt"
+
+msgid "//Paste Text"
+msgstr "//Ielīmēt tekstu"
+
+msgid "//Paste Text (FreeType)"
+msgstr "//Ielīmēt tekstu (FreeType)"
+
+msgid "//Paste Palette"
+msgstr "//Ielīmēt paleti"
+
+msgid "//Load Clipboard"
+msgstr "//Ielādēt starpliktuvi"
+
+msgid "//Save Clipboard"
+msgstr "//Saglabāt starpliktuvi"
+
+msgid "//Import Clipboard from System"
+msgstr "//Importēt starpliktuvi no sistēmas"
+
+msgid "//Export Clipboard to System"
+msgstr "//Eksportēt starpliktuvi uz sistēmu"
+
+msgid "//Choose Pattern ..."
+msgstr "//Izvēlēties rakstu..."
+
+msgid "//Choose Brush ..."
+msgstr "//Izvēlēties otu..."
+
+msgid "//Choose Colour ..."
+msgstr "//Izvēlēties krāsu..."
+
+msgid "/_View"
+msgstr "/_Skats"
+
+msgid "//Show Main Toolbar"
+msgstr "//Rādīt galveno rīkjoslu"
+
+msgid "//Show Tools Toolbar"
+msgstr "//Rādīt rīku joslu"
+
+msgid "//Show Settings Toolbar"
+msgstr "//Rādīt iestatījumu joslu"
+
+msgid "//Show Dock"
+msgstr "//Rādīt paneli"
+
+msgid "//Show Palette"
+msgstr "//Rādīt paleti"
+
+msgid "//Show Status Bar"
+msgstr "//Rādīt statusa joslu"
+
+msgid "//Toggle Image View"
+msgstr "//Pārslēgt attēla skatu"
+
+msgid "//Centralize Image"
+msgstr "//Centrēt attēlu"
+
+msgid "//Show Zoom Grid"
+msgstr "//Rādīt mēroga režģi"
+
+msgid "//Snap To Tile Grid"
+msgstr "//Piesaistīt flīžu režģim"
+
+msgid "//Configure Grid ..."
+msgstr "//Konfigurēt režģi..."
+
+msgid "//Tracing Image ..."
+msgstr "//Pauskalka attēls..."
+
+msgid "//View Window"
+msgstr "//Skata logs"
+
+msgid "//Horizontal Split"
+msgstr "//Horizontāls sadalījums"
+
+msgid "//Focus View Window"
+msgstr "//Fokusēt skata logu"
+
+msgid "//Pan Window"
+msgstr "//Pārvietot skatu"
+
+msgid "//Layers Window"
+msgstr "//Slāņu logs"
+
+msgid "/_Image"
+msgstr "/_Attēls"
+
+msgid "//Convert To RGB"
+msgstr "//Pārveidot uz RGB"
+
+msgid "//Convert To Indexed ..."
+msgstr "//Pārveidot uz indeksētu..."
+
+msgid "//Scale Canvas ..."
+msgstr "//Mērogot audeklu..."
+
+msgid "//Resize Canvas ..."
+msgstr "//Mainīt audekla izmēru..."
+
+msgid "//Crop"
+msgstr "//Apgriezt"
+
+msgid "//Flip Vertically"
+msgstr "//Apmest vertikāli"
+
+msgid "//Flip Horizontally"
+msgstr "//Apmest horizontāli"
+
+msgid "//Rotate Clockwise"
+msgstr "//Pagriezt pulksteņrādītāja virzienā"
+
+msgid "//Rotate Anti-Clockwise"
+msgstr "//Pagriezt pretēji pulksteņrādītāja virzienam"
+
+msgid "//Free Rotate ..."
+msgstr "//Brīva pagriešana..."
+
+msgid "//Skew ..."
+msgstr "//Sašķiebt..."
+
+msgid "//Segment ..."
+msgstr "//Segmentēt..."
+
+msgid "//Script ..."
+msgstr "//Skripts..."
+
+msgid "//Scripts"
+msgstr "//Skripti"
+
+msgid "//Information ..."
+msgstr "//Informācija..."
+
+msgid "//Preferences ..."
+msgstr "//Iestatījumi..."
+
+msgid "/_Selection"
+msgstr "/_Iezīmējums"
+
+msgid "//Select All"
+msgstr "//Iezīmēt visu"
+
+msgid "//Select None (Esc)"
+msgstr "//Noņemt iezīmējumu (Esc)"
+
+msgid "//Lasso Selection"
+msgstr "//Lasso iezīmējums"
+
+msgid "//Lasso Selection Cut"
+msgstr "//Lasso iezīmējuma izgriešana"
+
+msgid "//Outline Selection"
+msgstr "//Iezīmējuma kontūra"
+
+msgid "//Fill Selection"
+msgstr "//Aizpildīt iezīmējumu"
+
+msgid "//Outline Ellipse"
+msgstr "//Elipses kontūra"
+
+msgid "//Fill Ellipse"
+msgstr "//Aizpildīt elipsi"
+
+msgid "//Horizontal Ramp"
+msgstr "//Horizontāla pāreja"
+
+msgid "//Vertical Ramp"
+msgstr "//Vertikāla pāreja"
+
+msgid "//Alpha Blend A,B"
+msgstr "//Alfa saplūšana A,B"
+
+msgid "//Move Alpha to Mask"
+msgstr "//Pārvietot alfu uz masku"
+
+msgid "//Mask Colour A,B"
+msgstr "//Maskēt krāsu A,B"
+
+msgid "//Unmask Colour A,B"
+msgstr "//Noņemt masku krāsai A,B"
+
+msgid "//Mask All Colours"
+msgstr "//Maskēt visas krāsas"
+
+msgid "//Clear Mask"
+msgstr "//Notīrīt masku"
+
+msgid "/_Palette"
+msgstr "/_Palete"
+
+msgid "//Load ..."
+msgstr "//Ielādēt..."
+
+msgid "//Load Default"
+msgstr "//Ielādēt noklusējuma"
+
+msgid "//Mask All"
+msgstr "//Maskēt visu"
+
+msgid "//Mask None"
+msgstr "//Nemaskēt neko"
+
+msgid "//Swap A & B"
+msgstr "//Samainīt A un B"
+
+msgid "//Edit Colour A & B ..."
+msgstr "//Rediģēt krāsu A un B..."
+
+msgid "//Dither A"
+msgstr "//Difūzija A"
+
+msgid "//Palette Editor ..."
+msgstr "//Paletes redaktors..."
+
+msgid "//Set Palette Size ..."
+msgstr "//Iestatīt paletes izmēru..."
+
+msgid "//Merge Duplicate Colours"
+msgstr "//Apvienot dublētās krāsas"
+
+msgid "//Remove Unused Colours"
+msgstr "//Noņemt neizmantotās krāsas"
+
+msgid "//Create Quantized ..."
+msgstr "//Izveidot kvantizētu..."
+
+msgid "//Sort Colours ..."
+msgstr "//Kārtot krāsas..."
+
+msgid "//Palette Shifter ..."
+msgstr "//Paletes nobīdītājs..."
+
+msgid "//Pick Gradient ..."
+msgstr "//Izvēlēties gradientu..."
+
+msgid "/Effe_cts"
+msgstr "/Efe_kti"
+
+msgid "//Transform Colour ..."
+msgstr "//Transformēt krāsu..."
+
+msgid "//Invert"
+msgstr "//Invertēt"
+
+msgid "//Greyscale"
+msgstr "//Pelēktoņi"
+
+msgid "//Greyscale (Gamma corrected)"
+msgstr "//Pelēktoņi (ar gammas korekciju)"
+
+msgid "//Normalize"
+msgstr "//Normalizēt"
+
+msgid "//Threshold ..."
+msgstr "//Slieksnis..."
+
+msgid "//Map ..."
+msgstr "//Karte..."
+
+msgid "//Isometric Transformation"
+msgstr "//Izometriskā transformācija"
+
+msgid "///Left Side Down"
+msgstr "///Kreisā puse uz leju"
+
+msgid "///Right Side Down"
+msgstr "///Labā puse uz leju"
+
+msgid "///Top Side Right"
+msgstr "///Augšpuse pa labi"
+
+msgid "///Bottom Side Right"
+msgstr "///Apakšpuse pa labi"
+
+msgid "//Edge Detect ..."
+msgstr "//Malu noteikšana..."
+
+msgid "//Difference of Gaussians ..."
+msgstr "//Gausa starpība..."
+
+msgid "//Sharpen ..."
+msgstr "//Asināt..."
+
+msgid "//Unsharp Mask ..."
+msgstr "//Asināšanas maska..."
+
+msgid "//Soften ..."
+msgstr "//Mīkstināt..."
+
+msgid "//Gaussian Blur ..."
+msgstr "//Gausa aizmiglošana..."
+
+msgid "//Kuwahara-Nagao Blur ..."
+msgstr "//Kuwahara-Nagao aizmiglošana..."
+
+msgid "//Emboss"
+msgstr "//Reljefs"
+
+msgid "//Dilate"
+msgstr "//Paplašināt"
+
+msgid "//Erode"
+msgstr "//Sašaurināt"
+
+msgid "///Solid Noise ..."
+msgstr "///Cietais troksnis ..."
+
+msgid "///Bacteria ..."
+msgstr "///Baktērijas ..."
+
+msgid "/Cha_nnels"
+msgstr "/Ka_nāli"
+
+msgid "//New ..."
+msgstr "//Jauns..."
+
+msgid "//Delete ..."
+msgstr "//Dzēst..."
+
+msgid "//Edit Image"
+msgstr "//Rediģēt attēlu"
+
+msgid "//Edit Alpha"
+msgstr "//Rediģēt alfu"
+
+msgid "//Edit Selection"
+msgstr "//Rediģēt iezīmējumu"
+
+msgid "//Edit Mask"
+msgstr "//Rediģēt masku"
+
+msgid "//Hide Image"
+msgstr "//Slēpt attēlu"
+
+msgid "//Disable Alpha"
+msgstr "//Atspējot alfu"
+
+msgid "//Disable Selection"
+msgstr "//Atspējot iezīmējumu"
+
+msgid "//Disable Mask"
+msgstr "//Atspējot masku"
+
+msgid "//Couple RGBA Operations"
+msgstr "//Sasaistīt RGBA darbības"
+
+msgid "//Unassociate Alpha"
+msgstr "//Atsaistīt alfu"
+
+msgid "//View Alpha as an Overlay"
+msgstr "//Skatīt alfu kā pārklājumu"
+
+msgid "//Configure Overlays ..."
+msgstr "//Konfigurēt pārklājumus..."
+
+msgid "/_Layers"
+msgstr "/S_lāņi"
+
+msgid "//New Layer"
+msgstr "//Jauns slānis"
+
+msgid "//Save Composite Image ..."
+msgstr "//Saglabāt salikto attēlu..."
+
+msgid "//Composite to New Layer"
+msgstr "//Apvienot jaunā slānī"
+
+msgid "//Remove All Layers"
+msgstr "//Noņemt visus slāņus"
+
+msgid "//Configure Animation ..."
+msgstr "//Konfigurēt animāciju..."
+
+msgid "//Preview Animation ..."
+msgstr "//Priekšskatīt animāciju..."
+
+msgid "//Set Key Frame ..."
+msgstr "//Iestatīt atslēgas kadru..."
+
+msgid "//Remove All Key Frames ..."
+msgstr "//Noņemt visus atslēgas kadrus..."
+
+msgid "/More..."
+msgstr "/Vairāk..."
+
+msgid "/_Help"
+msgstr "/_Palīdzība"
+
+msgid "//Documentation"
+msgstr "//Dokumentācija"
+
+msgid "//About"
+msgstr "//Par programmu"
+
+msgid "//Keyboard Shortcuts ..."
+msgstr "//Tastatūras saīsnes..."
+
+msgid "//Rebind Shortcut Keycodes"
+msgstr "//Pārsaistīt saīšņu kodus"
+
+msgid "Quantize Pass 1"
+msgstr "Kvantizēšana - 1. solis"
+
+msgid "Quantize Pass 2"
+msgstr "Kvantizēšana - 2. solis"
+
+msgid "Converting to Indexed Palette"
+msgstr "Pārveidošana uz indeksētu paleti"
+
+msgid "Bacteria Effect"
+msgstr "Baktēriju efekts"
+
+msgid "Rotating"
+msgstr "Pagriešana"
+
+msgid "Free Rotation"
+msgstr "Brīva pagriešana"
+
+msgid "Scaling Image"
+msgstr "Attēla mērogošana"
+
+msgid "Counting Unique RGB Pixels"
+msgstr "Unikālo RGB pikseļu skaitīšana"
+
+msgid "Applying Effect"
+msgstr "Efekta piemērošana"
+
+msgid "Kuwahara-Nagao Filter"
+msgstr "Kuwahara-Nagao filtrs"
+
+msgid "Skew"
+msgstr "Sašķiebt"
+
+msgid "Segmentation Pass 1"
+msgstr "Segmentācija - 1. solis"
+
+msgid "Segmentation Pass 2"
+msgstr "Segmentācija - 2. solis"
+
+msgid "Solid Noise"
+msgstr "Viengabala troksnis"
+
+msgid "Please Wait ..."
+msgstr "Lūdzu, uzgaidiet..."
+
+msgid "STOP"
+msgstr "APTURĒT"
+
+msgid "Disabled"
+msgstr "Atspējots"
+
+msgid "Screen"
+msgstr "Ekrāns"
+
+msgid "Window"
+msgstr "Logs"
+
+msgid "Input"
+msgstr "Ievade"
+
+msgid "Device:"
+msgstr "Ierīce:"
+
+msgid "Mode:"
+msgstr "Režīms:"
+
+msgid "Axes"
+msgstr "Asis"
+
+msgid "X:"
+msgstr "X:"
+
+msgid "Y:"
+msgstr "Y:"
+
+msgid "Pressure:"
+msgstr "Spiediens:"
+
+msgid "X tilt:"
+msgstr "X slīpums:"
+
+msgid "Y tilt:"
+msgstr "Y slīpums:"
+
+msgid "Wheel:"
+msgstr "Ritenītis:"
+
+msgid "none"
+msgstr "nav"
+
+msgid "24 bit RGB"
+msgstr "24 bitu RGB"
+
+msgid "Greyscale"
+msgstr "Pelēktoņi"
+
+msgid "Indexed Palette"
+msgstr "Indeksēta palete"
+
+msgid "From Clipboard"
+msgstr "No starpliktuves"
+
+msgid "Grab Screenshot"
+msgstr "Uzņemt ekrānuzņēmumu"
+
+msgid "New Image"
+msgstr "Jauns attēls"
+
+msgid "Colours"
+msgstr "Krāsas"
+
+msgid "Pattern Chooser"
+msgstr "Rakstu izvēlētājs"
+
+msgid "Set Palette Size"
+msgstr "Iestatīt paletes izmēru"
+
+msgid "Apply"
+msgstr "Piemērot"
+
+msgid "Luminance"
+msgstr "Spilgtums"
+
+msgid "Brightness"
+msgstr "Gaišums"
+
+msgid "Distance to A"
+msgstr "Attālums līdz A"
+
+msgid "Projection to A->B"
+msgstr "Projekcija uz A->B"
+
+msgid "Frequency"
+msgstr "Frekvence"
+
+msgid "Sort Palette Colours"
+msgstr "Kārtot paletes krāsas"
+
+msgid "Start Index"
+msgstr "Sākuma indekss"
+
+msgid "End Index"
+msgstr "Beigu indekss"
+
+msgid "Reverse Order"
+msgstr "Apgriezta secība"
+
+msgid "Bitwise"
+msgstr "Bitu"
+
+msgid "Truncated"
+msgstr "Saīsināts"
+
+msgid "Rounded"
+msgstr "Noapaļots"
+
+msgid "Transform Colour"
+msgstr "Transformēt krāsu"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Contrast"
+msgstr "Kontrasts"
+
+msgid "Posterize"
+msgstr "Posterizācija"
+
+msgid "Show Detail"
+msgstr "Rādīt detaļas"
+
+msgid "Posterize type"
+msgstr "Posterizācijas veids"
+
+msgid "Auto-Preview"
+msgstr "Automātisks priekšskatījums"
+
+msgid "Reset"
+msgstr "Atiestatīt"
+
+msgid "New geometry is the same as now - nothing to do."
+msgstr "Jaunā ģeometrija ir tāda pati kā tagad - nav ko darīt."
+
+msgid "The operating system cannot allocate the memory for this operation."
+msgstr "Operētājsistēma nevar piešķirt atmiņu šai darbībai."
+
+msgid "You have not allocated enough memory in the Preferences window for this operation."
+msgstr "Iestatījumu logā nav piešķirts pietiekami daudz atmiņas šai darbībai."
+
+msgid "Mirror"
+msgstr "Spogulis"
+
+msgid "Tile"
+msgstr "Flīze"
+
+msgid "Void"
+msgstr "Tukšums"
+
+msgid "Clear"
+msgstr "Notīrīt"
+
+msgid "Mirror tile"
+msgstr "Spoguļflīze"
+
+msgid "Nearest Neighbour"
+msgstr "Tuvākais kaimiņš"
+
+msgid "Bilinear / Area Mapping"
+msgstr "Bilineārs / laukuma kartēšana"
+
+msgid "Bicubic"
+msgstr "Bikubisks"
+
+msgid "Bicubic edged"
+msgstr "Bikubisks ar malām"
+
+msgid "Bicubic better"
+msgstr "Bikubisks labāks"
+
+msgid "Bicubic sharper"
+msgstr "Bikubisks asāks"
+
+msgid "Blackman-Harris"
+msgstr "Blackman-Harris"
+
+msgid "Scale Canvas"
+msgstr "Mērogot audeklu"
+
+msgid "Resize Canvas"
+msgstr "Mainīt audekla izmēru"
+
+msgid "Original      "
+msgstr "Oriģināls      "
+
+msgid "New"
+msgstr "Jauns"
+
+msgid "Width     "
+msgstr "Platums     "
+
+msgid "Height    "
+msgstr "Augstums    "
+
+msgid "Offset"
+msgstr "Nobīde"
+
+msgid "Centre"
+msgstr "Centrs"
+
+msgid "Fix Aspect Ratio"
+msgstr "Fiksēt malu attiecību"
+
+msgid "Settings"
+msgstr "Iestatījumi"
+
+msgid "Sharper image reduction"
+msgstr "Asāka attēla samazināšana"
+
+msgid "Boundary extension"
+msgstr "Robežas paplašinājums"
+
+msgid "HSV"
+msgstr "HSV"
+
+msgid "Highlight"
+msgstr "Izgaismojums"
+
+msgid "Limit"
+msgstr "Ierobežojums"
+
+msgid "Sphere"
+msgstr "Sfēra"
+
+msgid "Angle"
+msgstr "Leņķis"
+
+msgid "Cube"
+msgstr "Kubs"
+
+msgid "Opaque"
+msgstr "Necaurspīdīgs"
+
+msgid "Border"
+msgstr "Mala"
+
+msgid "Transparent"
+msgstr "Caurspīdīgs"
+
+msgid "Tile "
+msgstr "Flīze "
+
+msgid "Segment"
+msgstr "Segments"
+
+msgid "Scale"
+msgstr "Mērogs"
+
+msgid "From"
+msgstr "No"
+
+msgid "To"
+msgstr "Uz"
+
+msgid "Range"
+msgstr "Diapazons"
+
+msgid "Inverse"
+msgstr "Apgriezts"
+
+msgid "Smart grid"
+msgstr "Gudrais režģis"
+
+msgid "Tile grid"
+msgstr "Flīžu režģis"
+
+msgid "Minimum grid zoom"
+msgstr "Minimālais režģa mērogs"
+
+msgid "Tile width"
+msgstr "Flīzes platums"
+
+msgid "Tile height"
+msgstr "Flīzes augstums"
+
+msgid "Palette Editor"
+msgstr "Paletes redaktors"
+
+msgid "Configure Overlays"
+msgstr "Konfigurēt pārklājumus"
+
+msgid "Colour Editor"
+msgstr "Krāsu redaktors"
+
+msgid "Colour-Selective Mode"
+msgstr "Krāsu izlases režīms"
+
+msgid "Configure Grid"
+msgstr "Konfigurēt režģi"
+
+msgid "Exact Conversion"
+msgstr "Precīza pārveidošana"
+
+msgid "Use Current Palette"
+msgstr "Izmantot pašreizējo paleti"
+
+msgid "PNN Quantize (slow, better quality)"
+msgstr "PNN kvantizēšana (lēna, labāka kvalitāte)"
+
+msgid "Wu Quantize (fast)"
+msgstr "Wu kvantizēšana (ātra)"
+
+msgid "Max-Min Quantize (best for small palettes and dithering)"
+msgstr "Max-Min kvantizēšana (labākā mazām paletēm un difūzijai)"
+
+msgid "None"
+msgstr "Nav"
+
+msgid "Floyd-Steinberg"
+msgstr "Floyd-Steinberg"
+
+msgid "Stucki"
+msgstr "Stucki"
+
+msgid "Floyd-Steinberg (quick)"
+msgstr "Floyd-Steinberg (ātrā)"
+
+msgid "Dithered (effect)"
+msgstr "Difūzija (efekts)"
+
+msgid "Scattered (effect)"
+msgstr "Izkliedēts (efekts)"
+
+msgid "Gamut"
+msgstr "Krāsu tvērums"
+
+msgid "Weakly"
+msgstr "Vāji"
+
+msgid "Strongly"
+msgstr "Stipri"
+
+msgid "Off"
+msgstr "Izslēgts"
+
+msgid "Separate/Sum"
+msgstr "Atsevišķi/Summa"
+
+msgid "Separate/Split"
+msgstr "Atsevišķi/Sadalīts"
+
+msgid "Length/Sum"
+msgstr "Garums/Summa"
+
+msgid "Length/Split"
+msgstr "Garums/Sadalīts"
+
+msgid "Largest (Linf)"
+msgstr "Lielākais (Linf)"
+
+msgid "Sum (L1)"
+msgstr "Summa (L1)"
+
+msgid "Euclidean (L2)"
+msgstr "Eiklīda (L2)"
+
+msgid "Create Quantized"
+msgstr "Izveidot kvantizētu"
+
+msgid "Convert To Indexed"
+msgstr "Pārveidot uz indeksētu"
+
+msgid "Indexed Colours To Use"
+msgstr "Izmantojamo indeksēto krāsu skaits"
+
+msgid "Truncate palette"
+msgstr "Saīsināt paleti"
+
+msgid "Diameter based weighting"
+msgstr "Uz diametru balstīts svērums"
+
+msgid "Dither"
+msgstr "Difūzija"
+
+msgid "Colour space"
+msgstr "Krāsu telpa"
+
+msgid "Difference measure"
+msgstr "Atšķirības mērs"
+
+msgid "Reduce colour bleed"
+msgstr "Samazināt krāsu izplūšanu"
+
+msgid "Serpentine scan"
+msgstr "Serpentīna skenēšana"
+
+msgid "Error propagation, %"
+msgstr "Kļūdas izplatīšana, %"
+
+msgid "Selective error propagation"
+msgstr "Selektīva kļūdas izplatīšana"
+
+msgid "Full error precision"
+msgstr "Pilna kļūdas precizitāte"
+
+msgid "Backward HSV"
+msgstr "Apgrieztais HSV"
+
+msgid "Constant"
+msgstr "Konstante"
+
+msgid "Edit Gradient"
+msgstr "Rediģēt gradientu"
+
+msgid "Points:"
+msgstr "Punkti:"
+
+msgid "Linear"
+msgstr "Lineārs"
+
+msgid "Bilinear"
+msgstr "Bilineārs"
+
+msgid "Radial"
+msgstr "Radiāls"
+
+msgid "Square"
+msgstr "Kvadrāts"
+
+msgid "Angular"
+msgstr "Leņķisks"
+
+msgid "Conical"
+msgstr "Konisks"
+
+msgid "Level "
+msgstr "Līmenis "
+
+msgid "Repeat"
+msgstr "Atkārtot"
+
+msgid "A to B"
+msgstr "No A uz B"
+
+msgid "A to B (RGB)"
+msgstr "No A uz B (RGB)"
+
+msgid "A to B (sRGB)"
+msgstr "No A uz B (sRGB)"
+
+msgid "A to B (HSV)"
+msgstr "No A uz B (HSV)"
+
+msgid "A to B (backward HSV)"
+msgstr "No A uz B (apgrieztais HSV)"
+
+msgid "A only"
+msgstr "Tikai A"
+
+msgid "Custom"
+msgstr "Pielāgots"
+
+msgid "Current to 0"
+msgstr "No pašreizējā uz 0"
+
+msgid "Current only"
+msgstr "Tikai pašreizējais"
+
+msgid "Configure Gradient"
+msgstr "Konfigurēt gradientu"
+
+msgid "Channel"
+msgstr "Kanāls"
+
+msgid "Length"
+msgstr "Garums"
+
+msgid "Repeat length"
+msgstr "Atkārtojuma garums"
+
+msgid "Gradient type"
+msgstr "Gradienta tips"
+
+msgid "Extension type"
+msgstr "Paplašinājuma tips"
+
+msgid "Distance type"
+msgstr "Attāluma tips"
+
+msgid "Preview opacity"
+msgstr "Priekšskatījuma necaurspīdīgums"
+
+msgid "Reverse"
+msgstr "Apgriezt"
+
+msgid "Edit Custom"
+msgstr "Rediģēt pielāgotu"
+
+msgid "Pick Gradient"
+msgstr "Izvēlēties gradientu"
+
+msgid "Horizontal "
+msgstr "Horizontāli "
+
+msgid "At distance"
+msgstr "Attālumā"
+
+msgid "Vertical"
+msgstr "Vertikāli"
+
+msgid "Unchanged"
+msgstr "Nemainīts"
+
+msgid "Tracing Image"
+msgstr "Pauskalka attēls"
+
+msgid "Source"
+msgstr "Avots"
+
+msgid "Origin"
+msgstr "Sākumpunkts"
+
+msgid "Relative scale"
+msgstr "Relatīvais mērogs"
+
+msgid "Display"
+msgstr "Attēlot"
+
+msgid "Segment Image"
+msgstr "Segmentēt attēlu"
+
+msgid "Threshold"
+msgstr "Slieksnis"
+
+msgid "Level"
+msgstr "Līmenis"
+
+msgid "Minimum size"
+msgstr "Minimālais izmērs"
+
+msgid "Max"
+msgstr "Maks"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Threshold Image"
+msgstr "Sliekšņa attēls"
+
+msgid "Seed"
+msgstr "Sēkla"
+
+msgid "X span"
+msgstr "X diapazons"
+
+msgid "Y span"
+msgstr "Y diapazons"
+
+msgid "Octaves"
+msgstr "Oktāvas"
+
+#, c-format
+msgid "Saving %s image"
+msgstr "Saglabā %s attēlu"
+
+#, c-format
+msgid "Loading %s image"
+msgstr "Ielādē %s attēlu"
+
+msgid "Layer"
+msgstr "Slānis"
+
+msgid "Lossless"
+msgstr "Bezzudumu"
+
+msgid "Default"
+msgstr "Noklusējums"
+
+msgid "Picture"
+msgstr "Attēls"
+
+msgid "Photo"
+msgstr "Fotoattēls"
+
+msgid "Drawing"
+msgstr "Zīmējums"
+
+msgid "Icon"
+msgstr "Ikona"
+
+msgid "Applying colour profile"
+msgstr "Krāsu profila piemērošana"
+
+#, c-format
+msgid "%d out of %d frames could not be saved as %s - saved as PNG instead"
+msgstr "%d no %d kadriem neizdevās saglabāt kā %s - tā vietā saglabāti kā PNG"
+
+msgid "Explode frames"
+msgstr "Sadalīt kadros"
+
+msgid "Default System Language"
+msgstr "Noklusējuma sistēmas valoda"
+
+msgid "Chinese (Simplified)"
+msgstr "Ķīniešu (vienkāršotā)"
+
+msgid "Chinese (Taiwanese)"
+msgstr "Ķīniešu (taivāniešu)"
+
+msgid "Czech"
+msgstr "Čehu"
+
+msgid "Dutch"
+msgstr "Holandiešu"
+
+msgid "English (UK)"
+msgstr "Angļu (Lielbritānijas)"
+
+msgid "French"
+msgstr "Franču"
+
+msgid "Galician"
+msgstr "Galīsiešu"
+
+msgid "German"
+msgstr "Vācu"
+
+msgid "Hungarian"
+msgstr "Ungāru"
+
+msgid "Italian"
+msgstr "Itāļu"
+
+msgid "Japanese"
+msgstr "Japāņu"
+
+msgid "Kabyle"
+msgstr "Kabilu"
+
+msgid "Polish"
+msgstr "Poļu"
+
+msgid "Portuguese"
+msgstr "Portugāļu"
+
+msgid "Portuguese (Brazilian)"
+msgstr "Portugāļu (Brazīlijas)"
+
+msgid "Russian"
+msgstr "Krievu"
+
+msgid "Slovak"
+msgstr "Slovāku"
+
+msgid "Spanish"
+msgstr "Spāņu"
+
+msgid "Swedish"
+msgstr "Zviedru"
+
+msgid "Tagalog"
+msgstr "Tagalogu"
+
+msgid "Turkish"
+msgstr "Turku"
+
+msgid "Current Device"
+msgstr "Pašreizējā ierīce"
+
+msgid "Pressure"
+msgstr "Spiediens"
+
+msgid "Preferences"
+msgstr "Iestatījumi"
+
+msgid "Max threads (0 to autodetect)"
+msgstr "Maks. pavedieni (0 - automātiski noteikt)"
+
+msgid "Min kpixels per render thread"
+msgstr "Min. kpikseļi vienam renderēšanas pavedienam"
+
+msgid "Max memory used for undo (MB)"
+msgstr "Maks. atmiņa atsaukšanai (MB)"
+
+msgid "Max undo levels"
+msgstr "Maks. atsaukšanas līmeņi"
+
+msgid "Communal layer undo space (%)"
+msgstr "Kopīgā slāņu atsaukšanas telpa (%)"
+
+msgid "Bayer master pattern"
+msgstr "Bayer pamatraksts"
+
+msgid "Use gamma correction by default"
+msgstr "Pēc noklusējuma izmantot gammas korekciju"
+
+msgid "Use gamma correction when painting"
+msgstr "Izmantot gammas korekciju zīmējot"
+
+msgid "Separate patterns for A & B"
+msgstr "Atsevišķi raksti A un B"
+
+msgid "Optimize alpha chequers"
+msgstr "Optimizēt alfas rūtiņas"
+
+msgid "Disable view window transparencies"
+msgstr "Atspējot skata loga caurspīdīgumu"
+
+msgid "Enable overlays by layer"
+msgstr "Iespējot pārklājumus pa slāņiem"
+
+msgid "Language"
+msgstr "Valoda"
+
+msgid ""
+"Select preferred language translation\n"
+"\n"
+"You will need to restart mtPaint\n"
+"for this to take full effect"
+msgstr ""
+"Izvēlieties vēlamo tulkojuma valodu\n"
+"\n"
+"Pilnīgai efektivitātei jums būs jārestartē mtPaint"
+
+msgid "Interface"
+msgstr "Saskarne"
+
+msgid "Greyscale backdrop"
+msgstr "Pelēktoņu fons"
+
+msgid "Selection nudge pixels"
+msgstr "Iezīmējuma pārvietošanas pikseļi"
+
+msgid "Max Pan Window Size"
+msgstr "Maks. pārvietošanas loga izmērs"
+
+msgid "Display clipboard while pasting"
+msgstr "Rādīt starpliktuvi ielīmējot"
+
+msgid "Mouse cursor = Tool"
+msgstr "Peles kursors = rīks"
+
+msgid "Confirm Exit"
+msgstr "Apstiprināt iziešanu"
+
+msgid "Q key quits AndyPop"
+msgstr "Q taustiņš aizver AndyPop"
+
+msgid "Arrow keys scroll canvas"
+msgstr "Bulttaustiņi ritina audeklu"
+
+msgid "Changing tool commits paste"
+msgstr "Rīka maiņa apstiprina ielīmēšanu"
+
+msgid "Centre tool settings dialogs"
+msgstr "Centrēt rīku iestatījumu logus"
+
+msgid "New image sets zoom to 100%"
+msgstr "Jauns attēls iestata mērogu uz 100%"
+
+msgid "Zoom on cursor position"
+msgstr "Mērogot pie kursora pozīcijas"
+
+msgid "Mouse Scroll Wheel = Zoom"
+msgstr "Peles ritenītis = mērogošana"
+
+msgid "Use menu icons"
+msgstr "Izmantot izvēlnes ikonas"
+
+msgid "Files"
+msgstr "Faili"
+
+msgid "XBM X hotspot"
+msgstr "XBM X aktīvais punkts"
+
+msgid "XBM Y hotspot"
+msgstr "XBM Y aktīvais punkts"
+
+msgid "Recently Used Files"
+msgstr "Nesen izmantotie faili"
+
+msgid "Progress bar silence limit"
+msgstr "Progresa joslas klusuma ierobežojums"
+
+msgid "Read 16-bit TGAs as 5:6:5 BGR"
+msgstr "Lasīt 16 bitu TGA kā 5:6:5 BGR"
+
+msgid "Write TGAs in bottom-up row order"
+msgstr "Rakstīt TGA no apakšas uz augšu"
+
+msgid "Undoable image loading"
+msgstr "Atsaucama attēla ielāde"
+
+msgid "Compression (RGB)"
+msgstr "Saspiešana (RGB)"
+
+msgid "Compression (indexed)"
+msgstr "Saspiešana (indeksēta)"
+
+msgid "Compression (monochrome)"
+msgstr "Saspiešana (melnbalta)"
+
+msgid "Enable predictor"
+msgstr "Iespējot prognozētāju"
+
+msgid "Compression mode"
+msgstr "Saspiešanas režīms"
+
+msgid "Channel for Mask Plane"
+msgstr "Kanāls maskas plaknei"
+
+msgid "Ignore Transparent Colour"
+msgstr "Ignorēt caurspīdīgo krāsu"
+
+msgid "PackBits Compression"
+msgstr "PackBits saspiešana"
+
+msgid "Write Indexed as Planar Bitmap (PBM)"
+msgstr "Rakstīt indeksētu kā planāro bitkarti (PBM)"
+
+msgid "Paths"
+msgstr "Ceļi"
+
+msgid "Clipboard Files"
+msgstr "Starpliktuves faili"
+
+msgid "Select Clipboard File"
+msgstr "Izvēlēties starpliktuves failu"
+
+msgid "HTML Browser Program"
+msgstr "HTML pārlūkprogramma"
+
+msgid "Select Browser Program"
+msgstr "Izvēlēties pārlūkprogrammu"
+
+msgid "Location of Handbook index"
+msgstr "Rokasgrāmatas indeksa atrašanās vieta"
+
+msgid "Select Handbook Index File"
+msgstr "Izvēlēties rokasgrāmatas indeksa failu"
+
+msgid "Default Palette"
+msgstr "Noklusējuma palete"
+
+msgid "Select Default Palette"
+msgstr "Izvēlēties noklusējuma paleti"
+
+msgid "Default Patterns"
+msgstr "Noklusējuma raksti"
+
+msgid "Select Default Patterns File"
+msgstr "Izvēlēties noklusējuma rakstu failu"
+
+msgid "Default CSS"
+msgstr "Noklusējuma CSS"
+
+msgid "Select Default CSS File"
+msgstr "Izvēlēties noklusējuma CSS failu"
+
+msgid "Default Theme"
+msgstr "Noklusējuma tēma"
+
+msgid "Select Default Theme File"
+msgstr "Izvēlēties noklusējuma tēmas failu"
+
+msgid "Status Bar"
+msgstr "Statusa josla"
+
+msgid "Canvas Geometry"
+msgstr "Audekla ģeometrija"
+
+msgid "Cursor X,Y"
+msgstr "Kursors X,Y"
+
+msgid "Pixel [I] {RGB}"
+msgstr "Pikselis [I] {RGB}"
+
+msgid "Selection Geometry"
+msgstr "Iezīmējuma ģeometrija"
+
+msgid "Undo / Redo"
+msgstr "Atsaukt / Atkārtot"
+
+msgid "Tablet"
+msgstr "Planšete"
+
+msgid "Device Settings"
+msgstr "Ierīces iestatījumi"
+
+msgid "Configure Device"
+msgstr "Konfigurēt ierīci"
+
+msgid "Tool Variable"
+msgstr "Rīka mainīgais"
+
+msgid "Flow"
+msgstr "Plūsma"
+
+msgid "Test Area"
+msgstr "Testa laukums"
+
+msgid "Factor"
+msgstr "Koeficients"
+
+msgid "This key is builtin"
+msgstr "Šis taustiņš ir iebūvēts"
+
+#, c-format
+msgid ""
+"This key is mapped to:\n"
+"\"%s\""
+msgstr "Šis taustiņš ir piešķirts:\n\"%s\""
+
+msgid "Remap"
+msgstr "Pārkartēt"
+
+msgid "Keyboard Shortcuts"
+msgstr "Tastatūras saīsnes"
+
+msgid "Frames"
+msgstr "Kadri"
+
+msgid "Palette Shifter"
+msgstr "Paletes nobīdītājs"
+
+msgid "Start"
+msgstr "Sākums"
+
+msgid "Finish"
+msgstr "Beigas"
+
+msgid "Fix Palette"
+msgstr "Fiksēt paleti"
+
+msgid "Configure File Actions"
+msgstr "Konfigurēt failu darbības"
+
+msgid "Command"
+msgstr "Komanda"
+
+#, c-format
+msgid "Error %i reported when trying to run %s"
+msgstr "Kļūda %i, mēģinot palaist %s"
+
+msgid "I am unable to find the documentation.  Either you need to download the mtPaint Handbook from the web site and install it, or you need to set the correct location in the Preferences window."
+msgstr "Nevar atrast dokumentāciju. Vai nu jums jālejupielādē mtPaint rokasgrāmata no tīmekļa vietnes un jāinstalē, vai arī jāiestata pareiza atrašanās vieta Iestatījumu logā."
+
+msgid "There was a problem running the HTML browser.  You need to set the correct program name in the Preferences window."
+msgstr "Radās problēma, palaižot HTML pārlūkprogrammu. Iestatījumu logā jāiestata pareizais programmas nosaukums."
+
+msgid "Helper thread is not responding. Save your work and exit the program."
+msgstr "Palīgpavediens nereaģē. Saglabājiet darbu un aizveriet programmu."
+
+msgid "RGB Cube"
+msgstr "RGB kubs"
+
+msgid "By image channel"
+msgstr "Pēc attēla kanāla"
+
+msgid "Progressive tolerance"
+msgstr "Progresīvā pielaide"
+
+msgid "Fill settings"
+msgstr "Aizpildīšanas iestatījumi"
+
+msgid "Respect opacity mode"
+msgstr "Ievērot necaurspīdīguma režīmu"
+
+msgid "Smudge settings"
+msgstr "Smērēšanas iestatījumi"
+
+msgid "Aligned"
+msgstr "Izlīdzināts"
+
+msgid "Clone settings"
+msgstr "Klonēšanas iestatījumi"
+
+msgid "By selection channel"
+msgstr "Pēc iezīmējuma kanāla"
+
+msgid "Lasso settings"
+msgstr "Lasso iestatījumi"
+
+msgid "Brush spacing"
+msgstr "Otas atstarpe"
+
+msgid "Normal"
+msgstr "Normāls"
+
+msgid "Colour"
+msgstr "Krāsa"
+
+msgid "Saturate More"
+msgstr "Vairāk piesātināt"
+
+msgid "Multiply"
+msgstr "Reizināt"
+
+msgid "Divide"
+msgstr "Dalīt"
+
+msgid "Dodge"
+msgstr "Izgaismot"
+
+msgid "Burn"
+msgstr "Aptumšot"
+
+msgid "Hard Light"
+msgstr "Cieta gaisma"
+
+msgid "Soft Light"
+msgstr "Mīksta gaisma"
+
+msgid "Difference"
+msgstr "Starpība"
+
+msgid "Darken"
+msgstr "Tumšāks"
+
+msgid "Lighten"
+msgstr "Gaišāks"
+
+msgid "Grain Extract"
+msgstr "Graudu izvilkšana"
+
+msgid "Grain Merge"
+msgstr "Graudu apvienošana"
+
+msgid "Blend mode"
+msgstr "Saplūšanas režīms"
+
+msgid "Continuous Mode"
+msgstr "Nepārtrauktais režīms"
+
+msgid "Opacity Mode"
+msgstr "Necaurspīdīguma režīms"
+
+msgid "Tint Mode"
+msgstr "Nokrāsas režīms"
+
+msgid "Tint +-"
+msgstr "Nokrāsa +-"
+
+msgid "Blend Mode"
+msgstr "Saplūšanas režīms"
+
+msgid "Disable All Masks"
+msgstr "Atspējot visas maskas"
+
+msgid "Gradient Mode"
+msgstr "Gradienta režīms"
+
+msgid "Settings Toolbar"
+msgstr "Iestatījumu josla"
+
+msgid "Cut"
+msgstr "Izgriezt"
+
+msgid "Copy"
+msgstr "Kopēt"
+
+msgid "Paste"
+msgstr "Ielīmēt"
+
+msgid "Undo"
+msgstr "Atsaukt"
+
+msgid "Redo"
+msgstr "Atkārtot"
+
+msgid "Pan Window"
+msgstr "Pārvietot skatu"
+
+msgid "More..."
+msgstr "Vairāk..."
+
+msgid "Paint"
+msgstr "Zīmēt"
+
+msgid "Shuffle"
+msgstr "Sajaukt"
+
+msgid "Flood Fill"
+msgstr "Aizpildīšana"
+
+msgid "Straight Line"
+msgstr "Taisna līnija"
+
+msgid "Smudge"
+msgstr "Smērēt"
+
+msgid "Clone"
+msgstr "Klonēt"
+
+msgid "Make Selection"
+msgstr "Veidot iezīmējumu"
+
+msgid "Polygon Selection"
+msgstr "Daudzstūra iezīmējums"
+
+msgid "Place Gradient"
+msgstr "Novietot gradientu"
+
+msgid "Lasso Selection"
+msgstr "Lasso iezīmējums"
+
+msgid "Ellipse Outline"
+msgstr "Elipses kontūra"
+
+msgid "Filled Ellipse"
+msgstr "Aizpildīta elipse"
+
+msgid "Outline Selection"
+msgstr "Iezīmējuma kontūra"
+
+msgid "Fill Selection"
+msgstr "Aizpildīt iezīmējumu"
+
+msgid "Flip Selection Vertically"
+msgstr "Apmest iezīmējumu vertikāli"
+
+msgid "Flip Selection Horizontally"
+msgstr "Apmest iezīmējumu horizontāli"
+
+msgid "Rotate Selection Clockwise"
+msgstr "Pagriezt iezīmējumu pulksteņrādītāja virzienā"
+
+msgid "Rotate Selection Anti-Clockwise"
+msgstr "Pagriezt iezīmējumu pretēji pulksteņrādītāja virzienam"
+
+msgid "Browse"
+msgstr "Pārlūkot"
+
+msgid "New key ..."
+msgstr "Jauns taustiņš..."
+
+#, c-format
+msgid "'%s' does not match any widget"
+msgstr "'%s' neatbilst nevienam vadīklai"
+
+#, c-format
+msgid "'%s' value does not fit '%s' widget"
+msgstr "'%s' vērtība neatbilst '%s' vadīklai"
+
+msgid "About"
+msgstr "Par programmu"
+
+msgid "No font selected"
+msgstr "Fonts nav izvēlēts"
+
+msgid "Left"
+msgstr "Kreisais"
+
+msgid "Right"
+msgstr "Labais"
+
+msgid "AVIF Save Quality (100=High)"
+msgstr "AVIF saglabāšanas kvalitāte (100=Augsta)"
+
+msgid "AVIF Speed (0=Slow/Best)"
+msgstr "AVIF ātrums (0=Lēns/Labākais)"
+
+msgid "JPEG XL Save Quality (100=High)"
+msgstr "JPEG XL saglabāšanas kvalitāte (100=Augsta)"
+
+msgid "JPEG XL Effort (1=Fast, 9=Best)"
+msgstr "JPEG XL piepūle (1=Ātrs, 9=Labākais)"
+
+msgid "Auto-Adjust (aaRGB)"
+msgstr "Automātiskā korekcija (aaRGB)"
+
+msgid "Delete Layer(s)"
+msgstr "Dzēst slāni(us)"
+
+msgid "Composite to New Layer"
+msgstr "Apvienot jaunā slānī"
+
+msgid "Save Composite Image ..."
+msgstr "Saglabāt salikto attēlu..."
+
+msgid "Remove All Layers"
+msgstr "Noņemt visus slāņus"
+
+msgid "Please save the image to a file first"
+msgstr "Lūdzu, vispirms saglabājiet attēlu failā"
+
+msgid ""
+"CMYK profile paths are not configured.\n"
+"Set them in Preferences, under the \"Paths\" tab."
+msgstr ""
+"CMYK profilu ceļi nav konfigurēti.\n"
+"Iestatiet tos Iestatījumos, cilnē \"Ceļi\"."
+
+msgid "CMYK export failed: %s"
+msgstr "CMYK eksports neizdevās: %s"
+
+msgid "unknown error"
+msgstr "nezināma kļūda"
+
+msgid "Exported to: %s"
+msgstr "Eksportēts uz: %s"
+
+msgid "Success"
+msgstr "Izdevās"
+
+msgid "//Export CMYK"
+msgstr "//Eksportēt CMYK"
+
+msgid "///Perceptual ..."
+msgstr "///Perceptuāls..."
+
+msgid "///Relative ..."
+msgstr "///Relatīvs..."
+
+msgid "///Grayscale ..."
+msgstr "///Pelēktoņu..."
+
+msgid "//Show Modes Toolbar"
+msgstr "//Rādīt režīmu joslu"
+
+msgid "//Show Effects Bar"
+msgstr "//Rādīt efektu joslu"
+
+msgid "//Show Flip/Rotate Buttons"
+msgstr "//Rādīt Apmest/Pagriezt pogas"
+
+msgid "//Show Channel Buttons (RGB/Alpha)"
+msgstr "//Rādīt kanālu pogas (RGB/Alpha)"
+
+msgid "//Show Channel Buttons (Selection/Mask)"
+msgstr "//Rādīt kanālu pogas (Selection/Mask)"
+
+msgid "//Show Settings && Layers"
+msgstr "//Rādīt Iestatījumus && Slāņus"
+
+msgid "//Auto-Adjust (aaRGB)"
+msgstr "//Automātiskā korekcija (aaRGB)"
+
+msgid "Settings && Layers"
+msgstr "Iestatījumi && Slāņi"
+
+msgid "Show tile grid"
+msgstr "Rādīt flīžu režģi"
+
+msgid "Max (L∞)"
+msgstr "Maks. (L∞)"
+
+msgid "Eucl. (L2)"
+msgstr "Eikl. (L2)"
+
+msgid "Selection only (image stays RGB)"
+msgstr "Tikai atlase (attēls paliek RGB)"
+
+msgid "Gradient shape"
+msgstr "Gradienta forma"
+
+msgid "Gradient fill"
+msgstr "Gradienta aizpildījums"
+
+msgid "Gradient length"
+msgstr "Gradienta garums"
+
+msgid "Fixed position"
+msgstr "Fiksēta pozīcija"
+
+msgid "Gradient colours"
+msgstr "Gradienta krāsas"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Gradient flat zone"
+msgstr "Gradienta plakanā zona"
+
+msgid "Gradient band width"
+msgstr "Gradienta joslas platums"
+
+msgid "Length of the gradient (degrees for the angular shapes)"
+msgstr "Gradienta garums (grādos leņķa formām)"
+
+msgid "Width of a band that repeats, when the fill repeats or mirrors"
+msgstr "Atkārtojošās joslas platums, kad aizpildījums atkārtojas vai atspoguļojas"
+
+msgid "Length of plain colour A before the gradient starts"
+msgstr "Vienkrāsainas krāsas A garums pirms gradienta sākuma"
+
+msgid "Opacity start"
+msgstr "Necaurspīdīguma sākums"
+
+msgid "Opacity end"
+msgstr "Necaurspīdīguma beigas"
+
+msgid "Adapt"
+msgstr "Pielāgot"
+
+msgid "Latvian"
+msgstr "Latviešu"
+
+msgid "Save Quality (100=High)"
+msgstr "Saglabāšanas kvalitāte (100=Augsta)"
+
+msgid "Encoder Speed (0=Slow/Best, 10=Fast)"
+msgstr "Kodētāja ātrums (0=Lēns/Labākais, 10=Ātrs)"
+
+msgid "Encoder Effort (1=Fast, 9=Slow/Best)"
+msgstr "Kodētāja piepūle (1=Ātrs, 9=Lēns/Labākais)"
+
+msgid "CMYK Export: Source ICC Profile"
+msgstr "CMYK eksports: avota ICC profils"
+
+msgid "Select Source ICC Profile"
+msgstr "Izvēlēties avota ICC profilu"
+
+msgid "CMYK Export: CMYK ICC Profile"
+msgstr "CMYK eksports: CMYK ICC profils"
+
+msgid "Select CMYK Destination ICC Profile"
+msgstr "Izvēlēties CMYK mērķa ICC profilu"
+
+msgid "CMYK Export: Grayscale ICC Profile"
+msgstr "CMYK eksports: pelēktoņu ICC profils"
+
+msgid "Select Grayscale Destination ICC Profile"
+msgstr "Izvēlēties pelēktoņu mērķa ICC profilu"
+
+msgid "View: %d%%"
+msgstr "Aplūkot: %d%%"
+
+msgid "- - - - -"
+msgstr "- - - - -"
+
+msgid "Channel Value"
+msgstr "Kanāla vērtība"
+
+msgid "Gradient Mode: paint and fill tools use the gradient (right-click: settings)"
+msgstr "Gradienta režīms: krāsošanas un aizpildīšanas rīki izmanto gradientu (labais klikšķis: iestatījumi)"
+
+msgid "Edit Image"
+msgstr "Rediģēt attēlu"
+
+msgid "Hide Image"
+msgstr "Slēpt attēlu"
+
+msgid "Edit Alpha"
+msgstr "Rediģēt alfu"
+
+msgid "Disable Alpha"
+msgstr "Atspējot alfu"
+
+msgid "Edit Selection"
+msgstr "Rediģēt iezīmējumu"
+
+msgid "Disable Selection"
+msgstr "Atspējot iezīmējumu"
+
+msgid "Edit Mask"
+msgstr "Rediģēt masku"
+
+msgid "Disable Mask"
+msgstr "Atspējot masku"
+
+msgid "Layer opacity"
+msgstr "Slāņa necaurspīdīgums"
+
+msgid "Tool size"
+msgstr "Rīka izmērs"
+
+msgid "Tool flow"
+msgstr "Rīka plūsma"
+
+msgid "Tool opacity"
+msgstr "Rīka necaurspīdīgums"
+
+msgid "Alpha channel transparency"
+msgstr "Alfa kanāla caurspīdīgums"
+
+msgid "Selection channel transparency"
+msgstr "Iezīmējuma kanāla caurspīdīgums"
+
+msgid "Protection channel transparency"
+msgstr "Maskas kanāla caurspīdīgums"
+
+msgid "The frames have been created in the Undo history (not shown on screen). To save them as image files, use File -> Export Undo Images ..."
+msgstr "Kadri ir izveidoti atsaukšanas vēsturē (ekrānā nav redzami). Lai saglabātu tos kā attēlu failus, izmantojiet Fails -> Eksportēt atsaukšanas attēlus..."
+
+msgid "Place or cancel the pasted area first"
+msgstr "Vispirms apstipriniet vai atceliet ielīmēto apgabalu"
+
+msgid "//Polygon from Channel"
+msgstr "//Daudzstūris no kanāla"
+
+msgid "///Selection"
+msgstr "///Atlase"
+
+msgid "///Alpha"
+msgstr "///Alfa"
+
+msgid "///Mask"
+msgstr "///Maska"
+
+msgid "There is no %s channel"
+msgstr "Kanāla %s nav"
+
+msgid "The %s channel has no area large enough to make a polygon"
+msgstr "Kanālā %s nav pietiekami liela apgabala daudzstūra izveidei"
+
+msgid "The %s channel is empty"
+msgstr "Kanāls %s ir tukšs"
+
+msgid "Only the largest area of the %s channel was converted: the other areas were ignored"
+msgstr "Pārvērsts tikai lielākais kanāla %s apgabals: pārējie tika ignorēti"
+
+msgid "Greyscale (Gamma corrected)"
+msgstr "Pelēktoņi (ar gammas korekciju)"
+
+msgid "Unsharp Mask ..."
+msgstr "Asināšanas maska..."
+
+msgid "Gaussian Blur ..."
+msgstr "Gausa aizmiglošana..."
+
+msgid "Dilate"
+msgstr "Paplašināt"
+
+msgid "Erode"
+msgstr "Sašaurināt"
+
+msgid "//Save Current Image"
+msgstr "//Saglabāt pašreizējo attēlu"
+
+msgid "//Save Current Image As ..."
+msgstr "//Saglabāt pašreizējo attēlu kā ..."
+
+msgid "//Save Current Composition"
+msgstr "//Saglabāt pašreizējo kompozīciju"
+
+msgid "//Save Current Composition As ..."
+msgstr "//Saglabāt pašreizējo kompozīciju kā ..."
+
+msgid "Save Current Image"
+msgstr "Saglabāt pašreizējo attēlu"
+
+msgid "Save Composition"
+msgstr "Saglabāt kompozīciju"
+
+msgid "Square brush"
+msgstr "Kvadrātveida ota"
+
+msgid "Round brush"
+msgstr "Apaļa ota"
+
+msgid "Spray brush"
+msgstr "Aerosola ota"
+
+msgid "Diagonal lines brush"
+msgstr "Diagonālu līniju ota"
+
+msgid "Arrow head size"
+msgstr "Bultas gala izmērs"
+
+msgid "Tolerance"
+msgstr "Pielaide"
+
+msgid "//Show Tile Grid"
+msgstr "//Rādīt flīžu režģi"
+
+msgid "Backward diagonal lines brush"
+msgstr "Apgriezto diagonālo līniju ota"
+
+msgid "Horizontal lines brush"
+msgstr "Horizontālu līniju ota"
+
+msgid "Vertical lines brush"
+msgstr "Vertikālu līniju ota"
+
+msgid "Right-click for other directions"
+msgstr "Labais klikšķis citiem virzieniem"
+
+msgid "Pattern A"
+msgstr "A raksts"
+
+msgid "Pattern B"
+msgstr "B raksts"
+
+msgid "//Animation Editor ..."
+msgstr "//Animācijas redaktors ..."
+
+msgid "Animation"
+msgstr "Animācija"
+
+msgid "Frame %i / %i  -  %i ms"
+msgstr "Kadrs %i / %i  -  %i ms"
+
+msgid "%i frames, %.2f s"
+msgstr "%i kadri, %.2f s"
+
+msgid "Delay (ms)"
+msgstr "Aizture (ms)"
+
+msgid "Include background"
+msgstr "Iekļaut fonu"
+
+msgid "Loop"
+msgstr "Cikls"
+
+msgid "All delays (ms)"
+msgstr "Visas aizktures (ms)"
+
+msgid "Export animated WebP ..."
+msgstr "Eksportēt animēto WebP ..."
+
+msgid "Export animated WebP"
+msgstr "Eksportēt animēto WebP"
+
+msgid "Play / Pause"
+msgstr "Atskaņot / Pauze"
+
+msgid "Previous frame"
+msgstr "Iepriekšējais kadrs"
+
+msgid "Next frame"
+msgstr "Nākamais kadrs"
+
+msgid "You need at least 2 layers to build an animation"
+msgstr "Animācijai nepieciešami vismaz 2 slāņi"
+
+msgid "This build has no animated WebP support (libwebpmux is missing)"
+msgstr "Šī versija neatbalsta animēto WebP (trūkst libwebpmux)"
+
+msgid "Exporting frame %i / %i"
+msgstr "Eksportē kadru %i / %i"
+
+msgid "Animation saved"
+msgstr "Animācija saglabāta"
+
+msgid "Export ..."
+msgstr "Eksportēt ..."
+
+msgid "Export animation"
+msgstr "Eksportēt animāciju"
+
+msgid "Unable to save file"
+msgstr "Nevar saglabāt failu"
+
+msgid "Transition after frame %i:"
+msgstr "Pāreja pēc kadra %i:"
+
+msgid "Cross-fade"
+msgstr "Šķērspāreja"
+
+msgid "Move"
+msgstr "Pārvietošana"
+
+msgid "Move + fade"
+msgstr "Pārvietošana + pāreja"
+
+msgid "Fade: this frame fades out as the next fades in. Move: this frame travels to the position and opacity of the next one"
+msgstr "Pāreja: šis kadrs izzūd, kamēr nākamais parādās. Pārvietošana: šis kadrs pārvietojas uz nākamā pozīciju un caurspīdību"
+
+msgid "Number of in-between images"
+msgstr "Starpkadru skaits"
+
+msgid "images"
+msgstr "kadri"
+
+msgid "Apply to all"
+msgstr "Lietot visiem"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms"
+msgstr "Kadrs %i / %i (+%i/%i)  -  %i ms"
+
+msgid "One layer per image"
+msgstr "Kadrs pa kadram"
+
+msgid "Layers stay"
+msgstr "Pārklājums"
+
+msgid "One layer per image: each layer is one image of the animation. Layers stay: layers arrive one after the other, or together, and remain in place"
+msgstr "Kadrs pa kadram: katrs slānis ir viens animācijas kadrs. Pārklājums: slāņi ierodas citi pēc cita vai kopā un paliek vietā"
+
+msgid "Image %i / %i  -  %i ms"
+msgstr "Kadrs %i / %i  -  %i ms"
+
+msgid "Layer %i:"
+msgstr "Slānis %i:"
+
+msgid "Starts at image"
+msgstr "Sākas kadrā"
+
+msgid "Image where this layer starts to move"
+msgstr "Kadrs, kurā šis slānis sāk kustēties"
+
+msgid "No. of images"
+msgstr "Att. sk."
+
+msgid "Number of images the movement lasts; 0 = appears at once"
+msgstr "Kadru skaits, cik ilgst kustība; 0 = parādās uzreiz"
+
+msgid "Comes from"
+msgstr "Nāk no"
+
+msgid "From the left, outside the picture"
+msgstr "No kreisās, ārpus attēla"
+
+msgid "From the right, outside the picture"
+msgstr "No labās, ārpus attēla"
+
+msgid "From the top, outside the picture"
+msgstr "No augšas, ārpus attēla"
+
+msgid "From the bottom, outside the picture"
+msgstr "No apakšas, ārpus attēla"
+
+msgid "Start position"
+msgstr "Sākuma pozīcija"
+
+msgid "Opacity %"
+msgstr "Necaurspīdība %"
+
+msgid "Opacity at the start"
+msgstr "Necaurspīdība sākumā"
+
+msgid "No movement"
+msgstr "Bez kustības"
+
+msgid "Total images"
+msgstr "Kopējais kadru skaits"
+
+msgid "Length of the animation"
+msgstr "Animācijas garums"
+
+msgid "Delay of each image (ms)"
+msgstr "Katra kadra aizture (ms)"
+
+msgid "Opacity at the start; the same as the layer's own opacity means no fade"
+msgstr "Necaurspīdība sākumā; tāda pati kā slānim = bez pārejas"
+
+msgid "Remove the start position; the opacity setting is kept"
+msgstr "Noņem sākuma pozīciju; necaurspīdības iestatījums paliek"
+
+msgid "Opacity on arrival: the layer's own opacity, also shown in the layers window"
+msgstr "Necaurspīdība pie ierašanās: paša slāņa necaurspīdība, redzama arī slāņu logā"
+
+msgid "Arrival"
+msgstr "Ierašanās"
+
+msgid "Duration of every image, in milliseconds"
+msgstr "Katra attēla ilgums milisekundēs"
+
+msgid "Enters from"
+msgstr "Ienāk no"
+
+msgid "Opacity at the start of the movement"
+msgstr "Necaurredzamība kustības sākumā"
+
+msgid "Position on arrival: the layer's own position, also shown in the layers window"
+msgstr "Ierašanās pozīcija: pašas kārtas pozīcija, redzama arī kārtu logā"
+
+msgid "Play this layer"
+msgstr "Atskaņot šo kārtu"
+
+msgid "Play this frame"
+msgstr "Atskaņot šo kadru"
+
+msgid "Play only the movement of the selected layer, over the images assigned to it"
+msgstr "Atskaņo tikai izvēlētās kārtas kustību tai piešķirtajos attēlos"
+
+msgid "Play only the selected frame and its transition, for its own duration"
+msgstr "Atskaņo tikai izvēlēto kadru un tā pāreju tā paša ilgumā"
+
+msgid "Selected layer only"
+msgstr "Tikai izvēlētā kārta"
+
+msgid "Preview only: hide the other layers (the background option still applies). Exports are not affected"
+msgstr "Tikai priekšskatījumam: paslēpj pārējās kārtas (fona opcija paliek spēkā). Eksports netiek mainīts"
+
+msgid "Image %i / %i  -  %i ms  -  total %.2f s"
+msgstr "Attēls %i / %i  -  %i ms  -  kopā %.2f s"
+
+msgid "Frame %i / %i (+%i/%i)  -  %i ms  -  %i images, %.2f s"
+msgstr "Kadrs %i / %i (+%i/%i)  -  %i ms  -  %i attēli, %.2f s"
+
+msgid "Frame %i / %i  -  %i ms  -  %i images, %.2f s"
+msgstr "Kadrs %i / %i  -  %i ms  -  %i attēli, %.2f s"
+
+msgid "ON: play only the movement of the selected layer, over the images assigned to it (repeated if Loop is checked). OFF: stop"
+msgstr "ON: atskaņo tikai izvēlētās kārtas kustību tai piešķirtajos attēlos (atkārto, ja ieslēgts «Cikls»). OFF: aptur"
+
+msgid "ON: play only the selected frame and its transition, for its own duration (repeated if Loop is checked). OFF: stop"
+msgstr "ON: atskaņo tikai izvēlēto kadru un tā pāreju tā paša ilgumā (atkārto, ja ieslēgts «Cikls»). OFF: aptur"
+
+msgid "Animation (%i x %i px)"
+msgstr "Animācija (%i x %i px)"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%"
+msgstr "Kārta %i  -  attēls %i: X %i, Y %i, necaurredzamība %i %%"
+
+msgid "Layer %i%s  -  image %i: not there yet"
+msgstr "Kārta %i%s  -  attēls %i: vēl nav ieradusies"
+
+msgid "start simulation, the orange frame is the animation"
+msgstr "sākuma simulācija, oranžais rāmis ir animācija"
+
+msgid "%s  -  %i x %i px"
+msgstr "%s  -  %i x %i px"
+
+msgid "Point %i"
+msgstr "Punkts %i"
+
+msgid "Intermediate point: the layer goes through it at the given image"
+msgstr "Starppunkts: kārta tam iet cauri norādītajā attēlā"
+
+msgid "Image where the layer is on this point"
+msgstr "Attēls, kurā kārta atrodas šajā punktā"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0 and put the opacity and the zoom back to 100"
+msgstr "Noņemt sākuma pozīciju un starppunktus, centrēt slāni pret slāni 0 un atgriezt necaurredzamību un tālummaiņu uz 100"
+
+msgid "Quality"
+msgstr "Kvalitāte"
+
+msgid "Colours (4 to 256)"
+msgstr "Krāsas (4 līdz 256)"
+
+msgid "Colours (0 = all, otherwise 4 to 256)"
+msgstr "Krāsas (0 = visas, citādi 4 līdz 256)"
+
+msgid "Perfect image, heavier file. Unchecked: smaller file, with some loss"
+msgstr "Perfekts attēls, lielāks fails. Neatzīmēts: mazāks fails ar zaudējumiem"
+
+msgid "Fewer colours give a smaller file"
+msgstr "Mazāk krāsu dod mazāku failu"
+
+msgid "Dithering"
+msgstr "Rastrēšana"
+
+msgid "Softens gradients with a fixed pattern; the file is a little heavier"
+msgstr "Maina pārejas ar fiksētu rakstu; fails ir nedaudz lielāks"
+
+msgid "Zoom %"
+msgstr "Tālummaiņa %"
+
+msgid "Layer %i  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%"
+msgstr "Slānis %i  -  attēls %i: X %i, Y %i, necaurspīdība %i %%, tālummaiņa %i %%"
+
+msgid "Zoom at the start of the movement, around the centre of the layer (100 = its size)"
+msgstr "Tālummaiņa kustības sākumā ap slāņa centru (100 = tā izmērs)"
+
+msgid "Zoom on arrival, around the centre of the layer; the layer keeps this size afterwards (100 = its size)"
+msgstr "Tālummaiņa nonākot, ap slāņa centru; slānis pēc tam saglabā šo izmēru (100 = tā izmērs)"
+
+msgid "Start position (centre of the layer)"
+msgstr "Sākuma pozīcija (slāņa centrs)"
+
+msgid "Position on arrival (centre of the layer): it is the layer's own position, the layers window shows its top-left corner"
+msgstr "Pozīcija nonākot (slāņa centrs): tā ir slāņa pozīcija, slāņu logs rāda tā augšējo kreiso stūri"
+
+msgid "Preview only: hide the other layers, except the background. Exports are not affected"
+msgstr "Tikai priekšskatījums: paslēpj citus slāņus, izņemot fonu. Eksports nemainās"
+
+msgid "Layer 0  -  the background of the animation: nothing to animate here"
+msgstr "Slānis 0  -  animācijas fons: te nav ko animēt"
+
+msgid "Frame 1 is layer 0, the reference of the animation: nothing to set here"
+msgstr "1. kadrs ir slānis 0, animācijas atskaites punkts: te nav ko iestatīt"
+
+msgid "Frame %i  -  position, opacity and zoom of its layer"
+msgstr "%i. kadrs  -  tā slāņa pozīcija, necaurspīdība un tālummaiņa"
+
+msgid "Position (centre of the layer); the layers window shows its top-left corner"
+msgstr "Pozīcija (slāņa centrs); slāņu logs rāda tā augšējo kreiso stūri"
+
+msgid "Opacity of the layer, also shown in the layers window"
+msgstr "Slāņa necaurspīdība, redzama arī slāņu logā"
+
+msgid "Zoom around the centre of the layer (100 = its size)"
+msgstr "Tālummaiņa ap slāņa centru (100 = tā izmērs)"
+
+msgid "Image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Attēls %i / %i  -  %i ms (%.1f kps)  -  kopā %.2f s"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%  -  %.1f fps"
+msgstr "Slānis %i%s  -  attēls %i: X %i, Y %i, necaurspīdība %i %%, tālummaiņa %i %%  -  %.1f kps"
+
+msgid "Colours (0 = all)"
+msgstr "Krāsas (0 = visas)"
+
+msgid "Algorithm of the palette. Wu: fast. PNN: slow, better quality. Max-Min: best for small palettes and dithering"
+msgstr "Paletes algoritms. Wu: ātrs. PNN: lēns, labāka kvalitāte. Max-Min: vislabāk mazām paletēm un rastrēšanai"
+
+msgid "//Animation Editor: Layers Stay ..."
+msgstr "//Animācijas redaktors: pārklājums ..."
+
+msgid "//Animation Editor: One Layer per Image ..."
+msgstr "//Animācijas redaktors: kadrs pa kadram ..."
+
+msgid "Play from the start"
+msgstr "Atskaņot no sākuma"
+
+msgid "Fixed background"
+msgstr "Fiksēts fons"
+
+msgid "Layer 0 stays under every image, for the whole animation. The animation then starts with layer 1"
+msgstr "0. slānis paliek zem katra attēla visu animācijas laiku. Animācija tad sākas ar 1. slāni"
+
+msgid "Centre the layer on layer 0"
+msgstr "Centrēt slāni uz 0. slāņa"
+
+msgid "Initial"
+msgstr "Sākotnēji"
+
+msgid "Put the layer back where it was when the editor was first opened"
+msgstr "Atgriezt slāni tur, kur tas bija, pirmoreiz atverot redaktoru"
+
+msgid "Frame %i  -  transition image %i / %i (values of this image)"
+msgstr "%i. kadrs  -  pārejas attēls %i / %i (šī attēla vērtības)"
+
+msgid "Layer %i / %i (+%i/%i, %i %%)  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Slānis %i / %i (+%i/%i, %i %%)  -  attēls %i / %i  -  %i ms (%.1f kps)  -  kopā %.2f s"
+
+msgid "Layer %i / %i  -  image %i / %i  -  %i ms (%.1f fps)  -  total %.2f s"
+msgstr "Slānis %i / %i  -  attēls %i / %i  -  %i ms (%.1f kps)  -  kopā %.2f s"
+
+msgid "Put every layer back to its starting values (centred, opacity 100, zoom 100, no transition)?"
+msgstr "Atgriezt visus slāņus sākotnējās vērtībās (centrēti, necaurredzamība 100, tālummaiņa 100, bez pārejas)?"
+
+msgid "Reset all"
+msgstr "Atiestatīt visu"
+
+msgid "Every layer back to its starting values: centred, opacity 100, zoom 100, no transition"
+msgstr "Visi slāņi atgriežas sākotnējās vērtībās: centrēti, necaurredzamība 100, tālummaiņa 100, bez pārejas"
+
+msgid "Give this delay to every frame"
+msgstr "Piemērot šo ilgumu visiem kadriem"
+
+msgid "Transition"
+msgstr "Pāreja"
+
+msgid "after frame %i:"
+msgstr "pēc kadra %i:"
+
+msgid "Save animation"
+msgstr "Saglabāt"
+
+msgid "Higher quality gives a heavier file"
+msgstr "Augstāka kvalitāte dod lielāku failu"
+
+msgid "A video does not loop by itself: the animation is repeated this number of times"
+msgstr "Video pats neatkārtojas: animācija tiek atkārtota norādīto reižu skaitu"
+
+msgid "White background"
+msgstr "Balts fons"
+
+msgid "0: full colour. Otherwise one palette shared by all images (graphic look; the file is not lighter)"
+msgstr "0: visas krāsas. Citādi viena palete visiem attēliem (grafisks izskats; fails nav vieglāks)"
+
+msgid "Mixes palette colours to imitate the others, at the price of a visible pattern and a video about three times heavier"
+msgstr "Sajauc paletes krāsas, lai atdarinātu pārējās, par cenu redzamam rakstam un videofailu, kas ir aptuveni trīs reizes lielāks"
+
+msgid "Free"
+msgstr "Brīvs"
+
+msgid "Google Ads GIF"
+msgstr "Google Ads GIF"
+
+msgid "IAB 15 s max"
+msgstr "IAB 15 s max"
+
+msgid "Smooth (25 fps)"
+msgstr "Plūstošs (25 k/s)"
+
+msgid "Format"
+msgstr "Formāts"
+
+msgid "Delay and length of the animation for a common ad format. The info line tells when the animation is longer than the format allows"
+msgstr "Animācijas ilgums un garums parastam reklāmas formātam. Info rindā redzams, ja animācija ir garāka, nekā formāts atļauj"
+
+msgid "%s  -  more than the %i s of the format"
+msgstr "%s  -  vairāk nekā formāta %i s"
+
+msgid "Animation saved  -  %i KB: above the 150 KB usually asked for ad banners"
+msgstr "Animācija saglabāta  -  %i KB: virs reklāmas baneriem parasti prasītajiem 150 KB"
+
+msgid "Play from the first image / Pause"
+msgstr "Atskaņot no pirmā attēla / Pauze"
+
+msgid "Ordered (stable)"
+msgstr "Sakārtots (stabils)"
+
+msgid "Print effect (stable)"
+msgstr "Drukas efekts (stabils)"
+
+msgid "Floyd-Steinberg (may shimmer)"
+msgstr "Floyd-Steinberg (var mirgot)"
+
+msgid "Stucki (may shimmer)"
+msgstr "Stucki (var mirgot)"
+
+msgid "Dithering imitates missing colours with dots. Ordered and print effect keep a fixed pattern. Floyd-Steinberg, Stucki, Atkinson, Burkes and Sierra Lite spread the error: where the image changes, the dots move around and the animation may shimmer. Dithering makes the files heavier, a video up to three times"
+msgstr "Rastrēšana atdarina trūkstošās krāsas ar punktiem. Sakārtotā un drukas efekta raksts ir nemainīgs. Floyd-Steinberg, Stucki, Atkinson, Burkes un Sierra Lite izkliedē kļūdu: kur attēls mainās, punkti pārvietojas un animācija var mirgot. Rastrēšana palielina failus, video līdz trīs reizēm"
+
+msgid "//Show Animation Buttons"
+msgstr "//Rādīt animācijas pogas"
+
+msgid "Animation Editor: One Layer per Image"
+msgstr "Animācijas redaktors: viens slānis katram attēlam"
+
+msgid "Animation Editor: Layers Stay"
+msgstr "Animācijas redaktors: slāņi paliek"
+
+msgid "Put every layer back to its starting values (no movement, one image each, centred, opacity 100, zoom 100)?"
+msgstr "Atiestatīt visus slāņus uz sākuma vērtībām (bez kustības, viens attēls katram, centrēti, necaurspīdīgums 100, tālummaiņa 100)?"
+
+msgid "Every layer back to its starting values: no movement, one image each, centred, opacity 100, zoom 100. The format goes back to Free"
+msgstr "Visi slāņi uz sākuma vērtībām: bez kustības, viens attēls katram, centrēti, necaurspīdīgums 100, tālummaiņa 100. Formāts atgriežas uz «Brīvs»"
+
+msgid "ms"
+msgstr "ms"
+
+msgid "The same travel in milliseconds (images x delay); rounded to a whole number of images"
+msgstr "Tas pats kustības ilgums milisekundēs (attēli x aizture); noapaļots līdz veselam attēlu skaitam"
+
+msgid "Image delay"
+msgstr "Attēla aizture"
+
+msgid "Delay of each image of this travel, in milliseconds. Where several travels overlap, the shortest delay is used"
+msgstr "Šīs kustības katra attēla aizture milisekundēs. Ja vairākas kustības pārklājas, tiek izmantota īsākā aizture"
+
+msgid "How the durations are calculated"
+msgstr "Kā tiek aprēķināts ilgums"
+
+msgid "An animation is a series of images. Each image stays on screen for a certain time, its delay. The total duration is the sum of these delays."
+msgstr "Animācija ir attēlu virkne. Katrs attēls ekrānā paliek noteiktu laiku — savu aizturi. Kopējais ilgums ir šo aizturu summa."
+
+msgid "Each layer is one image. You set the delay of each image (\"All delays\" gives the same delay to all of them). Total duration = number of layers x delay. Example: 7 images x 250 ms = 1.75 s."
+msgstr "Katrs slānis ir viens attēls. Jūs iestatāt katra attēla aizturi («Visas aiztures» visiem piešķir vienādu aizturi). Kopējais ilgums = slāņu skaits x aizture. Piemērs: 7 attēli x 250 ms = 1,75 s."
+
+msgid "The layers arrive and move over several images. You set the total number of images, the delay of each image and, for each layer, its starting image and the number of images of its travel. Total duration = total images x delay. Example: 120 images x 250 ms = 30 s."
+msgstr "Slāņi parādās un kustas vairāku attēlu garumā. Jūs iestatāt kopējo attēlu skaitu, katra attēla aizturi un katram slānim — sākuma attēlu un tā kustības attēlu skaitu. Kopējais ilgums = kopējais attēlu skaits x aizture. Piemērs: 120 attēli x 250 ms = 30 s."
+
+msgid "A layer can have a delay of its own. Where several layers move at the same time, the image takes the shortest delay, so that the quickest movement stays smooth. The images where no layer moves keep the general delay."
+msgstr "Slānim var būt sava aizture. Ja vairāki slāņi kustas vienlaikus, attēls izmanto īsāko aizturi, lai ātrākā kustība paliktu plūstoša. Attēliem, kuros neviens slānis nekustas, paliek vispārējā aizture."
+
+msgid "Changing the total only adds or removes a margin after the last layer: the layers are not moved, unless the new total would cut into them."
+msgstr "Kopējā skaita maiņa tikai pievieno vai noņem rezervi aiz pēdējā slāņa: slāņi netiek pārvietoti, ja vien jaunais skaits tos nenogriež."
+
+msgid "Ad formats"
+msgstr "Reklāmas formāti"
+
+msgid "A format only sets values. One layer per image: it sets the delay, and the number of images is the number of layers. Layers stay: it sets the delay and the total, and the layers are spread in proportion over this length. Changing one of these values afterwards puts the format back to Free."
+msgstr "Formāts tikai iestata vērtības. Kadrs pa kadram: tas iestata aizturi, un attēlu skaits ir slāņu skaits. Pārklājums: tas iestata aizturi un kopējo skaitu, un slāņi tiek proporcionāli izkliedēti pa šo ilgumu. Vēlāk mainot kādu no šīm vērtībām, formāts atgriežas uz «Brīvs»."
+
+msgid "//Animation Help ..."
+msgstr "//Animācijas redaktora palīdzība ..."
+
+msgid "Help on the Animation window"
+msgstr "Animācijas redaktora palīdzība"
+
+msgid "Ordered (Bayer)"
+msgstr "Sakārtots (Bayer)"
+
+msgid "Atkinson"
+msgstr "Atkinson"
+
+msgid "Burkes"
+msgstr "Burkes"
+
+msgid "Sierra Lite"
+msgstr "Sierra Lite"
+
+msgid "Atkinson (may shimmer)"
+msgstr "Atkinson (var mirgot)"
+
+msgid "Burkes (may shimmer)"
+msgstr "Burkes (var mirgot)"
+
+msgid "Sierra Lite (may shimmer)"
+msgstr "Sierra Lite (var mirgot)"
+
+msgid "All visible layers"
+msgstr "Visi redzamie slāņi"
+
+msgid "Selected layers"
+msgstr "Atlasītie slāņi"
+
+msgid "//Undo Batch"
+msgstr "//Atsaukt grupu"
+
+msgid "//Redo Batch"
+msgstr "//Atkārtot grupu"
+
+msgid "Convert To RGB"
+msgstr "Pārveidot uz RGB"
+
+msgid "Convert to RGB"
+msgstr "Pārveidot uz RGB"
+
+msgid "Common palette"
+msgstr "Kopīga palete"
+
+msgid "Individual palette"
+msgstr "Atsevišķa palete"
+
+msgid "Palette of selected layers"
+msgstr "Atlasīto slāņu palete"
+
+msgid "Some visible layers were skipped: the operation does not apply to their type."
+msgstr "Daži redzamie slāņi tika izlaisti: darbība neattiecas uz to tipu."
+
+msgid "Cannot build a common palette: too many colours for an exact conversion."
+msgstr "Nevar izveidot kopīgu paleti: pārāk daudz krāsu precīzai pārveidošanai."
+
+msgid "The blend mode source must be Normal to fill all layers."
+msgstr "Sapludināšanas režīma avotam jābūt Normal, lai aizpildītu visus slāņus."
+
+msgid "Show the image of this row in the viewer"
+msgstr "Rādīt šīs rindas attēlu skatītājā"
+
+msgid "Sound"
+msgstr "Skaņa"
+
+msgid "Sound track"
+msgstr "Skaņas celiņš"
+
+msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); by default the audio track of the montage, if any"
+msgstr "Videoklipam pievienotā skaņa (mp3, ogg, wav, flac, m4a ...); pēc noklusējuma montāžas skaņu celiņš, ja tāds ir"
+
+msgid "No sound"
+msgstr "Bez skaņas"
+
+msgid "Offset (ms)"
+msgstr "Nobīde (ms)"
+
+msgid "Positive: the sound starts later than the video. Negative: the beginning of the sound is skipped"
+msgstr "Pozitīva: skaņa sākas vēlāk nekā video. Negatīva: skaņas sākums tiek izlaists"
+
+msgid "Fade-out (ms)"
+msgstr "Izdzišana (ms)"
+
+msgid "The sound fades out at the end of the video"
+msgstr "Skaņa izdziest video beigās"
+
+msgid "Loop the sound"
+msgstr "Atkārtot skaņu"
+
+msgid "If the sound is shorter than the video, it starts again. Otherwise it is followed by silence; a longer sound is always cut"
+msgstr "Ja skaņa ir īsāka par video, tā sākas no jauna. Citādi seko klusums; garāka skaņa vienmēr tiek nogriezta"
+
+msgid "ffmpeg and ffprobe are needed to open a video"
+msgstr "Lai atvērtu video, nepieciešami ffmpeg un ffprobe"
+
+msgid "Cannot read this video"
+msgstr "Nevar nolasīt šo video"
+
+msgid "Open a video"
+msgstr "Atvērt video"
+
+msgid "%s  -  %i x %i, %.2f images/s, %.2f s"
+msgstr "%s  -  %i x %i, %.2f kadri/s, %.2f s"
+
+msgid "Start (s)"
+msgstr "Sākums (s)"
+
+msgid "End (s)"
+msgstr "Beigas (s)"
+
+msgid "Maximum width (0 = original)"
+msgstr "Maksimālais platums (0 = oriģināls)"
+
+msgid "One image out of"
+msgstr "Viens kadrs no"
+
+msgid "Maximum width of the images. If the memory limit is reached, the number of images is reduced"
+msgstr "Attēlu maksimālais platums. Ja atmiņas ierobežojums ir sasniegts, attēlu skaits tiek samazināts"
+
+msgid "Keep one image out of this number. The minimum is set by the limit of layers and by the memory"
+msgstr "Paturēt vienu kadru no šī skaita. Minimumu nosaka slāņu ierobežojums un atmiņa"
+
+msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers, delay %i ms per layer"
+msgstr "Fragments: %.2f s pie %.2f attēliem/s = %i attēli. Tiek paturēts viens attēls no %i: %i slāņi, aizture %i ms uz slāni"
+
+msgid "The end must be after the start"
+msgstr "Beigām jābūt pēc sākuma"
+
+msgid "ffmpeg could not extract the images"
+msgstr "ffmpeg nevarēja izvilkt kadrus"
+
+msgid "With \"Selected layer only\" ticked, drag the layer here when the image shown is a row of the table (start, points, arrival)"
+msgstr "Ja ieslēgts «Tikai izvēlētā kārta», velciet kārtu šeit, kad parādītais attēls atbilst tabulas rindai (sākums, punkti, beigas)"
+
+msgid "Show the others, faded"
+msgstr "Rādīt pārējās, blāvas"
+
+msgid "Shows the other layers, faded, to help placing the selected layer. They cannot be selected or moved here"
+msgstr "Parāda pārējās kārtas blāvas, lai palīdzētu novietot izvēlēto kārtu. Šeit tās nevar izvēlēties vai pārvietot"
+
+msgid "Proportional (sizes and positions)"
+msgstr "Proporcionāli (izmēri un pozīcijas)"
+
+msgid "Disappears after image"
+msgstr "Pazūd pēc attēla"
+
+msgid "Last image where the layer is shown, then it disappears at once; 0 = it stays until the end. Cannot be before the end of its movement"
+msgstr "Pēdējais attēls, kurā slānis ir redzams, pēc tam tas uzreiz pazūd; 0 = paliek līdz beigām. Nevar būt pirms tā kustības beigām"
+
+msgid "Layer %i%s  -  image %i: gone"
+msgstr "Slānis %i%s  -  attēls %i: pazudis"
+
+msgid "Short 3 s (10 fps)"
+msgstr "Īss 3 s (10 kps)"
+
+msgid "Light (12 fps)"
+msgstr "Viegls (12 kps)"
+
+msgid "Slideshow (1 s per image)"
+msgstr "Slaidrāde (1 s uz attēlu)"
+
+msgid "Each layer arrives and then stays on screen until the end of the animation. With \"Disappears after image\" set, it is shown up to that image included and disappears at once; it cannot disappear before the end of its movement. 0 means it stays to the end."
+msgstr "Katrs slānis ierodas un paliek ekrānā līdz animācijas beigām. Ja ir iestatīts «Pazūd pēc attēla», tas tiek rādīts līdz šim attēlam ieskaitot un uzreiz pazūd; tas nevar pazust pirms kustības beigām. 0 nozīmē, ka tas paliek līdz beigām."
+
+msgid "Each layer has a zoom at the start of its movement and a zoom on arrival (percent, around the centre of the layer), and two optional intermediate points. The zoom of \"One layer per image\" and the one of \"Layers stay\" are independent: each mode keeps its own values when you switch."
+msgstr "Katram slānim ir tālummaiņa kustības sākumā un ierašanās brīdī (procentos, ap slāņa centru), kā arī divi neobligāti starppunkti. «Viens slānis uz attēlu» un «Slāņi paliek» tālummaiņa ir neatkarīga: katrs režīms, pārslēdzoties, saglabā savas vērtības."
+
+msgid "Space starts or stops the playback."
+msgstr "Atstarpes taustiņš sāk vai aptur atskaņošanu."
+
+msgid "The + button next to the list keeps the present delay and length (the delay only in One layer per image) under a name of your choice; the format then appears in the list. The - button deletes the selected format of your own."
+msgstr "Poga + blakus sarakstam saglabā pašreizējo aizkavi un garumu (režīmā Viens slānis uz attēlu tikai aizkavi) ar jūsu izvēlēto nosaukumu; formāts tad parādās sarakstā. Poga - izdzēš izvēlēto paša formātu."
+
+msgid "Heavy animations"
+msgstr "Smagas animācijas"
+
+msgid "Once decoded, every image takes width x height x 4 bytes of memory in the viewer that plays it. A large animation (for example 1500 x 833 pixels over 125 images, about 600 MB) can be slow to load or stop some viewers. Reducing the size of the image (Image > Scale Canvas, with Proportional ticked) makes it much lighter."
+msgstr "Pēc atkodēšanas katrs attēls atskaņotājā aizņem platums x augstums x 4 baiti atmiņas. Liela animācija (piemēram, 1500 x 833 pikseļi 125 attēlos, ap 600 MB) var ielādēties lēni vai apturēt dažus skatītājus. Attēla izmēra samazināšana (Attēls > Mērogot audeklu ar atzīmētu Proporcionāli) to ievērojami atvieglo."
+
+msgid "Keep the present delay and length as a format of your own, added to the list"
+msgstr "Saglabāt pašreizējo aizkavi un garumu kā paša formātu, pievienotu sarakstam"
+
+msgid "Delete the selected format of your own (the built-in ones cannot be deleted)"
+msgstr "Dzēst izvēlēto paša formātu (iebūvētos nevar dzēst)"
+
+msgid "You can keep up to %i formats of your own: delete one first"
+msgstr "Var saglabāt līdz %i paša formātiem: vispirms izdzēsiet kādu"
+
+msgid "%i images x %i ms"
+msgstr "%i attēli x %i ms"
+
+msgid "%i ms per image"
+msgstr "%i ms uz attēlu"
+
+msgid "Save as format"
+msgstr "Saglabāt kā formātu"
+
+msgid "Name of the format"
+msgstr "Formāta nosaukums"
+
+msgid "This name is already used by a built-in format"
+msgstr "Šo nosaukumu jau izmanto iebūvēts formāts"
+
+msgid "This animation is heavy: %i images of %i x %i px take about %i MB once decoded. Some viewers will be slow or stop. Reducing the size of the image first (Image > Scale Canvas, Proportional) makes it much lighter. Export anyway?"
+msgstr "Šī animācija ir smaga: %i attēli %i x %i px pēc atkodēšanas aizņem apmēram %i MB. Daži skatītāji būs lēni vai apstāsies. Vispirms samazinot attēla izmēru (Attēls > Mērogot audeklu, Proporcionāli), to var ievērojami atvieglot. Tomēr eksportēt?"
+
+msgid "Colour A: click to edit"
+msgstr "Krāsa A: noklikšķiniet, lai mainītu"
+
+msgid "Colour B: click to edit"
+msgstr "Krāsa B: noklikšķiniet, lai mainītu"
+
+msgid "Previous layer"
+msgstr "Iepriekšējais slānis"
+
+msgid "Next layer"
+msgstr "Nākamais slānis"
+
+msgid "Exporting the video ..."
+msgstr "Video eksportēšana ..."
+
+msgid "Finishing the video ..."
+msgstr "Video pabeigšana ..."
+
+msgid "Export cancelled"
+msgstr "Eksportēšana atcelta"
+
+msgid "Colours and patterns common to all layers"
+msgstr "Krāsas un raksti kopīgi visiem slāņiem"
+
+msgid "Do you really want to delete these %i layers ?"
+msgstr "Vai tiešām dzēst šos %i slāņus?"
+
+msgid "Sepia"
+msgstr "Sēpija"
+
+msgid "Warm"
+msgstr "Silts"
+
+msgid "Cold"
+msgstr "Auksts"
+
+msgid "Teal and orange"
+msgstr "Oranžs un tirkīzs"
+
+msgid "Black and white (contrast)"
+msgstr "Melnbalts kontrastains"
+
+msgid "Faded"
+msgstr "Izbalējis"
+
+msgid "Old film"
+msgstr "Vecā filma"
+
+msgid "Pop colours"
+msgstr "Pop krāsas"
+
+msgid "Look (LUT)"
+msgstr "Izskats (LUT)"
+
+msgid "Intensity"
+msgstr "Intensitāte"
+
+msgid "Looks (LUT): folder of .cube files"
+msgstr "Izskati (LUT): .cube failu mape"
+
+msgid "Select LUT Folder"
+msgstr "Izvēlēties LUT mapi"
+
+msgid "Golden hour"
+msgstr "Zelta stunda"
+
+msgid "Day for night"
+msgstr "Diena kā nakts"
+
+msgid "Cross process"
+msgstr "Krusteniskā apstrāde"
+
+msgid "Bleach bypass"
+msgstr "Bleach bypass"
+
+msgid "Cyanotype"
+msgstr "Ciānotipija"
+
+msgid "Soft black and white"
+msgstr "Maigs melnbalts"
+
+msgid "Idx"
+msgstr "Idx"
+
+msgid "Indexed"
+msgstr "Indeksēts"
+
+msgid "%s : %s, %i x %i"
+msgstr "%s : %s, %i x %i"
+
+msgid "Show Selected Layers"
+msgstr "Rādīt atlasītos slāņus"
+
+msgid "Hide Selected Layers"
+msgstr "Paslēpt atlasītos slāņus"
+
+msgid "Show Only Selected Layers"
+msgstr "Rādīt tikai atlasītos slāņus"
+
+msgid "Select All Layers"
+msgstr "Atlasīt visus slāņus"
+
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+msgid "%i MB"
+msgstr "%i MB"
+
+msgid "Memory: about %s out of %s (%i layers of %i x %i px)"
+msgstr "Atmiņa: apmēram %s no %s (%i slāņi pa %i x %i px)"
+
+msgid "Saving layers"
+msgstr "Slāņu saglabāšana"
+
+msgid "Saving layers: %i / %i"
+msgstr "Saglabāšana: slānis %i / %i"
+
+msgid "Writing the file"
+msgstr "Faila rakstīšana"
+
+msgid "Opening layers"
+msgstr "Slāņu atvēršana"
+
+msgid "Opening layers: %i / %i"
+msgstr "Atvēršana: slānis %i / %i"
+
+msgid "Extracting images"
+msgstr "Attēlu izvilkšana"
+
+msgid "Extracting images: %i / %i"
+msgstr "Attēlu izvilkšana: %i / %i"
+
+msgid "Rotation °"
+msgstr "Pagrieziens °"
+
+msgid "Layer %i%s  -  image %i: X %i, Y %i, opacity %i %%, zoom %i %%, rotation %i °  -  %.1f fps"
+msgstr "Slānis %i%s  -  attēls %i: X %i, Y %i, necaurredzamība %i %%, tālummaiņa %i %%, pagrieziens %i °  -  %.1f kadri/s"
+
+msgid "Rotation at the start of the movement, in degrees clockwise, around the centre of the layer (360 = one turn)"
+msgstr "Pagrieziens kustības sākumā grādos pulksteņrādītāja virzienā ap slāņa centru (360 = viens pilns apgrieziens)"
+
+msgid "Rotation on arrival, in degrees clockwise, around the centre of the layer; the layer keeps this angle afterwards"
+msgstr "Pagrieziens pie ierašanās grādos pulksteņrādītāja virzienā ap slāņa centru; pēc tam slānis saglabā šo leņķi"
+
+msgid "Remove the start position and the intermediate points, centre the layer on layer 0, put the opacity and the zoom back to 100 and the rotation to 0"
+msgstr "Noņemt sākuma pozīciju un starppunktus, centrēt slāni pret slāni 0, atjaunot necaurredzamību un tālummaiņu uz 100 un pagriezienu uz 0"
+
+msgid "Curves"
+msgstr "Līknes"
+
+msgid "Save as LUT"
+msgstr "Saglabāt kā LUT"
+
+msgid "Save as LUT ..."
+msgstr "Saglabāt kā LUT ..."
+
+msgid "Saving layers: %i / %i (%i unchanged)"
+msgstr "Saglabā slāņus: %i / %i (%i nemainīti pārkopēti)"
+
+msgid "Approximate settings"
+msgstr "Aptuvenie iestatījumi"
+
+msgid "Affected channels"
+msgstr "Ietekmētie kanāli"
+
+msgid "Channel off"
+msgstr "Kanāls neaktīvs"
+
+msgid "Palette range"
+msgstr "Paletes diapazons"
+
+msgid "Levels"
+msgstr "Līmeņi"
+
+msgid "Output"
+msgstr "Izeja"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Pick the black point in the image"
+msgstr "Paņemt melno punktu no attēla"
+
+msgid "Pick the white point in the image"
+msgstr "Paņemt balto punktu no attēla"
+
+msgid "Add a curve point from a pixel of the image"
+msgstr "Pievienot līknes punktu pēc attēla pikseļa"
+
+msgid "Print proof"
+msgstr "Drukas pārbaude"
+
+msgid "Relative"
+msgstr "Relatīvs"
+
+msgid "Perceptual"
+msgstr "Uztveres"
+
+msgid "Gamut warning"
+msgstr "Gamuta brīdinājums"
+
+msgid "Grayscale"
+msgstr "Pelēktoņi"
+
+msgid "Paint colour"
+msgstr "Krāsošanas krāsa"
+
+msgid "Where the paint comes from. Paint colour: colour A (or colour B with the right button); the mode combines it with the image. A layer: the pixels of that layer at the same place."
+msgstr "No kurienes nāk krāsa. Krāsošanas krāsa: krāsa A (vai krāsa B ar labo pogu); režīms to apvieno ar attēlu. Slānis: šī slāņa pikseļi tajā pašā vietā."
+
+msgid "The painting colour (or the pixels taken from the source) goes through the colour settings before blending. With the source Image, the brush retouches the colours of what you paint over."
+msgstr "Krāsošanas krāsa (vai no avota ņemtie pikseļi) pirms sajaukšanas iziet cauri krāsu iestatījumiem. Ar avotu Attēls ota retušē krāsas tam, ko krāso."
+
+msgid "Keeps these settings and turns the Blend Mode on: you can now paint, fill rectangles and ellipses, or draw lines with it."
+msgstr "Saglabā šos iestatījumus un ieslēdz sajaukšanas režīmu: tagad ar to var krāsot, aizpildīt taisnstūrus un elipses vai zīmēt līnijas."
+
+msgid "Shows the whole image painted with colour A in this blend mode, on the screen only: the image is not modified. Not shown with a source other than Normal, nor for Transform Colour."
+msgstr "Rāda visu attēlu, krāsotu ar krāsu A šajā sajaukšanas režīmā, tikai ekrānā: attēls netiek mainīts. Nerāda ar citu avotu kā Normāls, kā arī krāsas pārveidošanai."
+
+msgid "Simulation on the screen only: shows how the image would look printed. The image itself is not modified."
+msgstr "Simulācija tikai ekrānā: parāda, kā attēls izskatītos izdrukāts. Pats attēls netiek mainīts."
+
+msgid "Really changes the colours of the image when you click Apply: the colours that the printer cannot reproduce are brought into its range. Use the print proof (Gamut warning) to check the result."
+msgstr "Patiešām maina attēla krāsas, kad noklikšķināt uz Lietot: krāsas, ko printeris nevar atveidot, tiek ievestas tā diapazonā. Rezultāta pārbaudei izmantojiet izdrukas izmēģinājumu (Gamuta brīdinājums)."
+
+msgid ""
+"The grayscale ICC profile is not configured.\n"
+"Set it in Preferences, under the \"Paths\" tab."
+msgstr "Pelēktoņu ICC profils nav konfigurēts.\nIestatiet to sadaļā Iestatījumi, cilnē \"Ceļi\"."
+
+msgid ""
+"The ICC profiles cannot be used.\n"
+"Check them in Preferences, under the \"Paths\" tab."
+msgstr ""
+"ICC profilus nevar izmantot.\n"
+"Pārbaudiet tos iestatījumos, cilnē \"Ceļi\"."
+
+msgid "Bring into gamut"
+msgstr "Ietilpināt gamutā"
+
+msgid "Soft portrait"
+msgstr "Maigs portrets"
+
+msgid "Vivid landscape"
+msgstr "Spilgta ainava"
+
+msgid "Matte"
+msgstr "Matēts"
+
+msgid "Forest"
+msgstr "Mežs"
+
+msgid "Seventies"
+msgstr "Septiņdesmitie"
+
+msgid "High key"
+msgstr "Gaišs tonis"
+
+msgid "Photo Effects"
+msgstr "Foto efekti"
+
+msgid "Photo Effects ..."
+msgstr "Foto efekti ..."
+
+msgid "Vignette"
+msgstr "Vinjete"
+
+msgid "Softness"
+msgstr "Maigums"
+
+msgid "Roundness"
+msgstr "Noapaļojums"
+
+msgid "Glow"
+msgstr "Mirdzums"
+
+msgid "Strength"
+msgstr "Spēks"
+
+msgid "Mode"
+msgstr "Režīms"
+
+msgid "Artistic Effects"
+msgstr "Mākslinieciskie efekti"
+
+msgid "Pencil Sketch ..."
+msgstr "Zīmuļa skice ..."
+
+msgid "Watercolour ..."
+msgstr "Akvarelis ..."
+
+msgid "Halftone ..."
+msgstr "Pustoņu raster ..."
+
+msgid "Duotone ..."
+msgstr "Divtoņu ..."
+
+msgid "Chromatic Aberration ..."
+msgstr "Hromatiskā aberācija ..."
+
+msgid "Pencil Sketch"
+msgstr "Zīmuļa skice"
+
+msgid "Watercolour"
+msgstr "Akvarelis"
+
+msgid "Halftone"
+msgstr "Pustoņu raster"
+
+msgid "Duotone"
+msgstr "Divtoņu"
+
+msgid "Chromatic Aberration"
+msgstr "Hromatiskā aberācija"
+
+msgid "Edges"
+msgstr "Kontūras"
+
+msgid "Paper"
+msgstr "Papīrs"
+
+msgid "Balance"
+msgstr "Līdzsvars"
+
+msgid "Clear centre"
+msgstr "Saglabātais centrs"
+
+msgid "Black dots"
+msgstr "Melni punkti"
+
+msgid "Colour dots"
+msgstr "Krāsaini punkti"
+
+msgid "Pixels"
+msgstr "Pikseļi"
+
+msgid "Blue and gold"
+msgstr "Zils un zelta"
+
+msgid "Purple and yellow"
+msgstr "Violets un dzeltens"
+
+msgid "Red and cream"
+msgstr "Sarkans un krēmkrāsa"
+
+msgid "Green and pink"
+msgstr "Zaļš un rozā"
+
+msgid "Colours A and B"
+msgstr "Krāsas A un B"
+
+msgid "Ink A, paper B"
+msgstr "Tinte A, papīrs B"
+
+msgid "Grey pencil"
+msgstr "Pelēks zīmulis"
+
+msgid "Image colours"
+msgstr "Attēla krāsas"
+
+msgid "Outlines in A"
+msgstr "Kontūras A krāsā"
+
+msgid "Horizontal"
+msgstr "Horizontāls"
+
+msgid "Oil Painting ..."
+msgstr "Eļļas glezna ..."
+
+msgid "Pointillism ..."
+msgstr "Pointilisms ..."
+
+msgid "Frosted Glass ..."
+msgstr "Matēts stikls ..."
+
+msgid "Comic ..."
+msgstr "Komikss ..."
+
+msgid "Oil Painting"
+msgstr "Eļļas glezna"
+
+msgid "Pointillism"
+msgstr "Pointilisms"
+
+msgid "Frosted Glass"
+msgstr "Matēts stikls"
+
+msgid "Comic"
+msgstr "Komikss"
+
+msgid "Relief"
+msgstr "Reljefs"
+
+msgid "Coverage"
+msgstr "Pārklājums"
+
+msgid "Variation"
+msgstr "Variācija"
+
+msgid "Grain"
+msgstr "Grauds"
+
+msgid "Outlines"
+msgstr "Kontūrlīnijas"
+
+msgid "Smoothing"
+msgstr "Izlīdzināšana"
+
+msgid "White paper"
+msgstr "Balts papīrs"
+
+msgid "Black paper"
+msgstr "Melns papīrs"
+
+msgid "Cream paper"
+msgstr "Krēmkrāsas papīrs"
+
+msgid "//Artistic Effects"
+msgstr "//Mākslinieciskie efekti"
+
+msgid "///Pencil Sketch ..."
+msgstr "///Zīmuļa skice..."
+
+msgid "///Watercolour ..."
+msgstr "///Akvarelis..."
+
+msgid "///Halftone ..."
+msgstr "///Pustoņu raster..."
+
+msgid "///Duotone ..."
+msgstr "///Divtoņu..."
+
+msgid "///Chromatic Aberration ..."
+msgstr "///Hromatiskā aberācija..."
+
+msgid "///Oil Painting ..."
+msgstr "///Eļļas glezna..."
+
+msgid "///Pointillism ..."
+msgstr "///Pointilisms..."
+
+msgid "///Frosted Glass ..."
+msgstr "///Matēts stikls..."
+
+msgid "///Comic ..."
+msgstr "///Komikss..."
+
+msgid "///Poster ..."
+msgstr "///Plakāts..."
+
+msgid "Poster"
+msgstr "Plakāts"
+
+msgid "Tones"
+msgstr "Toņi"
+
+msgid "Red, cream and blue"
+msgstr "Sarkans, krēms un zils"
+
+msgid "Black, red and cream"
+msgstr "Melns, sarkans un krēms"
+
+msgid "Pop yellow and violet"
+msgstr "Pop dzeltens un violets"
+
+msgid "Green and sand"
+msgstr "Zaļš un smilšu"
+
+msgid "Shades of blue"
+msgstr "Zilie toņi"
+
+msgid "Black and white"
+msgstr "Melnbalts"
+
+msgid "///Photo Effects ..."
+msgstr "///Foto efekti..."
+
+msgid ""
+"The CMYK export uses the saved file, and this image has changes that have not been saved.\n"
+"Save the RGB image first?"
+msgstr ""
+"CMYK eksports izmanto saglabāto failu, un šajā attēlā ir nesaglabātas izmaiņas.\n"
+"Vai vispirms saglabāt RGB attēlu?"
+
+msgid "Save and export"
+msgstr "Saglabāt un eksportēt"
+
+msgid "Memory limit: %i MB. The width and the number of images adjust each other."
+msgstr "Atmiņas ierobežojums: %i MB. Platums un attēlu skaits pielāgojas viens otram."
+
+msgid "Video import memory (MB)"
+msgstr "Video importa atmiņa (MB)"
+
+msgid "The layers have their own timing in the animation, which may now have a gap. Use the reset button of the animation window to put the images back in sequence"
+msgstr "Animācijā slāņiem ir savs laiks, kurā tagad var būt robs. Izmantojiet animācijas loga atiestatīšanas pogu, lai atjaunotu attēlu secību"
+
+msgid "Put the animation editor in a window of its own"
+msgstr "Ievietot animācijas redaktoru atsevišķā logā"
+
+msgid "Dock the animation editor in the main window, next to the image"
+msgstr "Piestiprināt animācijas redaktoru galvenajā logā blakus attēlam"
+
+msgid "Move the selected image(s) one place back. Ctrl + click or Shift + click on the thumbnails selects several"
+msgstr "Pārvietot atlasītos attēlus par vienu vietu atpakaļ. Ctrl + klikšķis vai Shift + klikšķis uz sīktēliem atlasa vairākus"
+
+msgid "Move the selected image(s) one place forward"
+msgstr "Pārvietot atlasītos attēlus par vienu vietu uz priekšu"
+
+msgid "Delete the selected image(s), which are layers: it asks first"
+msgstr "Dzēst atlasītos attēlus, kas ir slāņi: vispirms tiks jautāts"
+
+msgid "Select Sound File"
+msgstr "Izvēlēties skaņas failu"
+
+msgid "Fade-in (ms)"
+msgstr "Pieaugšana (ms)"
+
+msgid "Fade-out"
+msgstr "Izzušana"
+
+msgid "The sound fades in at the start of the video"
+msgstr "Skaņa pakāpeniski pieaug video sākumā"
+
+msgid "Curve: tension in %, 0 for a straight line"
+msgstr "Līkne: spriegums %, 0 taisnai līnijai"
+
+msgid "Smooth outline"
+msgstr "Gluds kontūrs"
+
+msgid "Tension (%)"
+msgstr "Spriegums (%)"
+
+msgid "Show the curve as outline"
+msgstr "Rādīt līkni kā kontūru"
+
+msgid "Curve"
+msgstr "Līkne"
+
+msgid "//Show Painting Tools"
+msgstr "//Rādīt krāsošanas rīkus"
+
+msgid "Send to the Animation editor"
+msgstr "Sūtīt uz animācijas redaktoru"
+
+msgid "Nothing to send: give at least one row a start different from its finish."
+msgstr "Nav ko sūtīt: dodiet vismaz vienai rindai sākumu, kas atšķiras no tās beigām."
+
+msgid "The cycle is longer than the editor accepts: it is cut at 2000 images."
+msgstr "Cikls ir garāks, nekā redaktors pieņem: tas tiek apcirpts pie 2000 attēliem."
+
+msgid "Not enough room for the images of the cycle (layers or memory)."
+msgstr "Nepietiek vietas cikla attēliem (slāņi vai atmiņa)."
+
+msgid "The cycle is too long for the limits of layers and memory: one position out of several is kept, each image lasting longer."
+msgstr "Cikls ir pārāk garš slāņu un atmiņas ierobežojumiem: no vairākām pozīcijām tiek paturēta viena, un katrs attēls ilgst ilgāk."
+
+msgid "Number of images x duration"
+msgstr "Attēlu skaits x ilgums"
+
+msgid "Total duration (ms)"
+msgstr "Kopējais ilgums (ms)"
+
+msgid "Duration of the whole animation: the delay of every image follows. Changing the total images spreads the layers over the new length and keeps this duration"
+msgstr "Visas animācijas ilgums: no tā izriet katra attēla aizture. Mainot kopējo attēlu skaitu, slāņi tiek sadalīti pa jauno ilgumu un šis ilgums tiek saglabāts"
+
+msgid "Start index"
+msgstr "Sākuma indekss"
+
+msgid "Finish index"
+msgstr "Beigu indekss"
+
+msgid "Delay (frames)"
+msgstr "Aizture (kadri)"
+
+msgid "Full cycle = %i frames  -  TOO MANY (max %i): 1 out of %i kept"
+msgstr "Pilns cikls = %i kadri  -  PĀRĀK DAUDZ (maks. %i): tiek paturēts 1 no %i"
+
+msgid "Full cycle = %i frames  -  NO ROOM left in the editor"
+msgstr "Pilns cikls = %i kadri  -  REDAKTORĀ VAIRS NAV VIETAS"
+
+msgid "//Show Selected Layers"
+msgstr "//Rādīt atlasītos slāņus"
+
+msgid "//Hide Selected Layers"
+msgstr "//Slēpt atlasītos slāņus"
+
+msgid "//Show Only Selected Layers"
+msgstr "//Rādīt tikai atlasītos slāņus"
+
+msgid "Clear rows"
+msgstr "Notīrīt rindas"
+
+msgid "Set every row of the table back to zero"
+msgstr "Atiestatīt visas tabulas rindas uz nulli"
+
+msgid "Keep this position"
+msgstr "Paturēt šo pozīciju"
+
+msgid "The palette shown at the position of the slider becomes the palette of the image (it can be undone)"
+msgstr "Slīdņa pozīcijā parādītā palete kļūst par attēla paleti (var atsaukt)"
+
+msgid "One layer per position of the cycle is made from this layer, and the Animation editor opens on them"
+msgstr "No šī slāņa katrai cikla pozīcijai tiek izveidots slānis, un virs tiem tiek atvērts animācijas redaktors"
+
+msgid "Full cycle = %i frames (rows meet again: %s)"
+msgstr "Pilns cikls = %i kadri (rindas atkal sakrīt: %s)"
+
+msgid "Full cycle = %i frames"
+msgstr "Pilns cikls = %i kadri"
+
+msgid "Frames per row"
+msgstr "Kadri uz rindu"
+
+msgid "No cycle yet: fill in a row"
+msgstr "Cikla vēl nav: aizpildiet rindu"
+
+msgid "//Open Several Images ..."
+msgstr "//Atvērt vairākus attēlus ..."
+
+msgid "Open Several Images"
+msgstr "Atvērt vairākus attēlus"
+
+msgid "%i file(s) could not be opened"
+msgstr "Neizdevās atvērt %i failus"
+
+msgid "Angle (degrees)"
+msgstr "Leņķis (grādi)"
+
+msgid "Grid"
+msgstr "Režģis"
+
+msgid "Transparent corners (alpha channel)"
+msgstr "Caurspīdīgi stūri (alfa kanāls)"
+
+msgid "Horizontal angle"
+msgstr "Horizontālais leņķis"
+
+msgid "Vertical angle"
+msgstr "Vertikālais leņķis"
+
+msgid "The image is too large for this skew."
+msgstr "Attēls ir pārāk liels šim slīpumam."
+
+msgid "Keep proportions"
+msgstr "Saglabāt proporcijas"
+
+msgid "Fill with colour A"
+msgstr "Aizpildīt ar krāsu A"
+
+msgid "Tiles"
+msgstr "Flīzes"
+
+msgid "Mirrored tiles"
+msgstr "Atspoguļotas flīzes"
+
+msgid "Transparent (alpha channel)"
+msgstr "Caurspīdīgs (alfa kanāls)"
+
+msgid "Proportion"
+msgstr "Proporcija"
+
+msgid "//Rotate ..."
+msgstr "//Pagriezt ..."
+
+msgid "Isometric"
+msgstr "Izometrisks"
+
+msgid "Left side down"
+msgstr "Kreisā mala uz leju"
+
+msgid "Right side down"
+msgstr "Labā mala uz leju"
+
+msgid "Top side right"
+msgstr "Augšējā mala pa labi"
+
+msgid "Bottom side right"
+msgstr "Apakšējā mala pa labi"
+
+msgid "Normalized scale"
+msgstr "Normalizēts mērogs"
+
+msgid "Mode and channels"
+msgstr "Režīms un kanāli"
+
+msgid "Transparency"
+msgstr "Caurspīdīgums"
+
+msgid "Levels and brightness"
+msgstr "Līmeņi un spilgtums"
+
+msgid "Indexed, %d colours"
+msgstr "Indeksēts, %d krāsas"
+
+msgid "opaque %.1f%%, transparent %.1f%%, semi-transparent %.1f%%"
+msgstr "necaurspīdīgs %.1f%%, caurspīdīgs %.1f%%, daļēji caurspīdīgs %.1f%%"
+
+msgid "mean brightness"
+msgstr "vidējais spilgtums"
+
+msgid "Dimensions"
+msgstr "Izmēri"
+
+msgid "//Black and White Threshold ..."
+msgstr "//Melnbalts slieksnis ..."
+
+msgid "//Recolour by Map ..."
+msgstr "//Pārkrāsot pēc kartes ..."
+
+msgid "Colour of new images"
+msgstr "Jauno attēlu krāsa"
+
+msgid "Position of the top-left corner"
+msgstr "Augšējā kreisā stūra pozīcija"
+
+msgid "X (centre)"
+msgstr "X (centrs)"
+
+msgid "Y (centre)"
+msgstr "Y (centrs)"
+
+msgid "Layer centre"
+msgstr "Slāņa centrs"
+
+msgid "//Show Channel Buttons (RGB/Alpha/Mask)"
+msgstr "//Rādīt kanālu pogas (RGB/Alfa/Maska)"
+
+msgid "Softness of the round brush edge: 0 = hard edge, as for pixel art. Only available with the round brush"
+msgstr "Apaļās otas malas mīkstums: 0 = ciets mala, kā pikseļu mākslā. Pieejams tikai ar apaļo otu"
+
+msgid "Brush softness"
+msgstr "Otas mīkstums"
+
+msgid "Pattern size"
+msgstr "Raksta izmērs"
+
+msgid "Pattern starts with the stroke"
+msgstr "Raksts sākas ar triepienu"
+
+msgid "Pattern offset"
+msgstr "Raksta nobīde"
+
+msgid "Pattern generator..."
+msgstr "Rakstu ģenerators..."
+
+msgid "Pattern generator"
+msgstr "Rakstu ģenerators"
+
+msgid "Ordered dither (Bayer)"
+msgstr "Sakārtota rastrēšana (Bayer)"
+
+msgid "Halftone dots"
+msgstr "Pustoņu punkti"
+
+msgid "Lines"
+msgstr "Līnijas"
+
+msgid "Random noise"
+msgstr "Nejaušs troksnis"
+
+msgid "2 pixels"
+msgstr "2 pikseļi"
+
+msgid "4 pixels"
+msgstr "4 pikseļi"
+
+msgid "8 pixels"
+msgstr "8 pikseļi"
+
+msgid "Diagonal /"
+msgstr "Diagonāle /"
+
+msgid "Diagonal \\"
+msgstr "Diagonāle \\"
+
+msgid "Family"
+msgstr "Saime"
+
+msgid "Density of colour A (%)"
+msgstr "Krāsas A blīvums (%)"
+
+msgid "Structure size"
+msgstr "Struktūras izmērs"
+
+msgid "Line direction"
+msgstr "Līniju virziens"
+
+msgid "Dispersion (%)"
+msgstr "Izkliede (%)"
+
+msgid "Opacity of colour A (%)"
+msgstr "Krāsas A necaurspīdīgums (%)"
+
+msgid "Opacity of colour B (%)"
+msgstr "Krāsas B necaurspīdīgums (%)"
+
+msgid "Random opacity variation (%)"
+msgstr "Nejauša necaurspīdīguma variācija (%)"
+
+msgid "Random draw"
+msgstr "Nejauša izvēle"
+
+msgid "Generate"
+msgstr "Ģenerēt"
+
+msgid "Pattern offset X"
+msgstr "Raksta X nobīde"
+
+msgid "Pattern offset Y"
+msgstr "Raksta Y nobīde"
+
+msgid "Choose pattern A..."
+msgstr "Izvēlēties rakstu A..."
+
+msgid "Choose pattern B..."
+msgstr "Izvēlēties rakstu B..."
+
+msgid "Pattern A active: click to switch it off"
+msgstr "Raksts A aktīvs: noklikšķiniet, lai izslēgtu"
+
+msgid "Pattern A inactive: click to switch it on"
+msgstr "Raksts A neaktīvs: noklikšķiniet, lai ieslēgtu"
+
+msgid "Pattern B active: click to switch it off"
+msgstr "Raksts B aktīvs: noklikšķiniet, lai izslēgtu"
+
+msgid "Pattern B inactive: click to switch it on"
+msgstr "Raksts B neaktīvs: noklikšķiniet, lai ieslēgtu"
+
+msgid "No pattern (plain colours)"
+msgstr "Bez raksta (vienkrāsaini)"
+
+msgid "Audio ..."
+msgstr "Audio ..."
+
+msgid "Audio track"
+msgstr "Audio celiņš"
+
+msgid "No audio"
+msgstr "Bez audio"
+
+msgid "Open"
+msgstr "Atvērt"
+
+msgid "Audio files (WAV, MP3, FLAC, OGG)"
+msgstr "Audio faili (WAV, MP3, FLAC, OGG)"
+
+msgid "This audio file cannot be played"
+msgstr "Šo audio failu nevar atskaņot"
+
+msgid "Audio track for the preview: none"
+msgstr "Priekšskatījuma audio celiņš: nav"
+
+msgid "Audio track played with the preview (WAV, MP3, FLAC or OGG); the preview always starts it with the first image"
+msgstr "Audio celiņš, kas tiek atskaņots ar priekšskatījumu (WAV, MP3, FLAC vai OGG); priekšskatījums to vienmēr sāk ar pirmo attēlu"
+
+msgid "///Halftone Gradient ..."
+msgstr "///Pustoņu gradients ..."
+
+msgid "Halftone Gradient"
+msgstr "Pustoņu gradients"
+
+msgid "Light to dark, left to right"
+msgstr "No gaiša uz tumšu, no kreisās uz labo"
+
+msgid "Light to dark, right to left"
+msgstr "No gaiša uz tumšu, no labās uz kreiso"
+
+msgid "Light to dark, top to bottom"
+msgstr "No gaiša uz tumšu, no augšas uz leju"
+
+msgid "Light to dark, bottom to top"
+msgstr "No gaiša uz tumšu, no apakšas uz augšu"
+
+msgid "Light to dark, diagonal"
+msgstr "No gaiša uz tumšu, pa diagonāli"
+
+msgid "Dark in the centre"
+msgstr "Tumšs centrā"
+
+msgid "Light in the centre"
+msgstr "Gaišs centrā"
+
+msgid "Unchecked: the gradient follows the stroke you paint. The middle of the image is only used for the preview."
+msgstr "Neatzīmēts: gradients seko triepienam, ko krāsojat. Attēla vidus tiek izmantots tikai priekšskatījumam."
+
+msgid "Save pattern"
+msgstr "Saglabāt rakstu"
+
+msgid "Delete pattern"
+msgstr "Dzēst rakstu"
+
+msgid "The pattern library is full."
+msgstr "Rakstu bibliotēka ir pilna."
+
+msgid "No more room in the pattern grid: the pattern is saved but not shown."
+msgstr "Rakstu režģī vairs nav vietas: raksts tiek saglabāts, bet netiek rādīts."
+
+msgid "The pattern A is not one of your saved patterns."
+msgstr "Raksts A nav viens no jūsu saglabātajiem rakstiem."
+
+msgid "//Pattern Generator ..."
+msgstr "//Rakstu ģenerators ..."
+
+msgid "//Gradient Generator ..."
+msgstr "//Gradientu ģenerators ..."
+
+msgid "Ctrl + click or Shift + click on the thumbnails selects several images; drag them to move them; the Delete key deletes them (it asks first)"
+msgstr "Ctrl + klikšķis vai Shift + klikšķis uz sīktēliem atlasa vairākus attēlus; velciet tos, lai pārvietotu; taustiņš Delete tos dzēš (vispirms tiks jautāts)"
+
+msgid "Click: choose a pattern. To create one: Edit > Pattern Generator (F2)"
+msgstr "Klikšķis: izvēlēties rakstu. Lai izveidotu jaunu: Rediģēt > Rakstu ģenerators (F2)"
+
+msgid "Presets"
+msgstr "Sagataves"
+
+msgid "The list of presets is full."
+msgstr "Sagatavju saraksts ir pilns."
+
+msgid "Choose a preset first."
+msgstr "Vispirms izvēlieties sagatavi."
+
+msgid "Unchecked: the pattern is fixed to the image, so that strokes join up. Checked: the pattern starts again at the beginning of each stroke. Only seen when painting."
+msgstr "Neatzīmēts: raksts ir piesaistīts attēlam, tāpēc triepieni savienojas. Atzīmēts: raksts sākas no jauna katra triepiena sākumā. Redzams tikai krāsojot."
+
+msgid "Gradient. Left click: gradient mode on / off. Right click: gradient settings"
+msgstr "Gradients. Kreisais klikšķis: gradienta režīms ieslēgts / izslēgts. Labais klikšķis: gradienta iestatījumi"
+
+msgid "Colours, brush and pattern. Bottom (pattern): left click = pattern mode on / off, right click = pattern generator"
+msgstr "Krāsas, ota un raksti. Apakšā (raksti): kreisais klikšķis = rakstu režīms ieslēgts / izslēgts, labais klikšķis = rakstu ģenerators"
+
+msgid "Open image"
+msgstr "Atvērt attēlu"
+
+msgid "An image is already open. What do you want to do with the new one?"
+msgstr "Attēls jau ir atvērts. Ko vēlaties darīt ar jauno?"
+
+msgid "Add as layer"
+msgstr "Pievienot kā slāni"
+
+msgid "Too many layers"
+msgstr "Pārāk daudz slāņu"
+
+msgid "Position of the source layer (it is moved for real, in the layers too); Cancel puts it back."
+msgstr "Avota slāņa pozīcija (tas tiek pārvietots patiešām, arī slāņos); Atcelt to atgriež vietā."
+
+msgid "Opacity of the tool: the same setting as in the toolbar."
+msgstr "Rīka necaurspīdīgums: tāds pats iestatījums kā rīkjoslā."
+
+msgid "Replace"
+msgstr "Aizstāt"
+
+msgid "Checkerboard"
+msgstr "Šaha dēlis"
+
+msgid "Bricks"
+msgstr "Ķieģeļi"
+
+msgid "Diamonds and squares"
+msgstr "Rombi un kvadrāti"
+
+msgid "Zigzag"
+msgstr "Zigzags"
+
+msgid "Direction"
+msgstr "Virziens"
+
+msgid "Slope 1:2 /"
+msgstr "Slīpums 1:2 /"
+
+msgid "Slope 1:2 \\"
+msgstr "Slīpums 1:2 \\"
+
+msgid "Slope 2:1 /"
+msgstr "Slīpums 2:1 /"
+
+msgid "Slope 2:1 \\"
+msgstr "Slīpums 2:1 \\"
+
+msgid "Choose pattern..."
+msgstr "Izvēlēties rakstu..."
+
+msgid "Replace the current image"
+msgstr "Aizstāt pašreizējo attēlu"
+
+msgid "Replace (lose changes)"
+msgstr "Aizstāt (zaudēt izmaiņas)"
+
+msgid "The current image is NOT saved: replacing it loses its changes."
+msgstr "Pašreizējais attēls NAV saglabāts: aizstājot to, tā izmaiņas tiks zaudētas."
+
+msgid "The current image is already saved."
+msgstr "Pašreizējais attēls jau ir saglabāts."
+
+msgid "Gradient mode"
+msgstr "Gradienta režīms"
+
+msgid "Pattern mode"
+msgstr "Rakstu režīms"
+
+msgid "Colour mode"
+msgstr "Krāsu režīms"
+
+msgid "Blend"
+msgstr "Sajaukšana"
+
+msgid "Shadow"
+msgstr "Ēna"
+
+msgid "Black"
+msgstr "Melns"
+
+msgid "Colour A"
+msgstr "Krāsa A"
+
+msgid "Colour B"
+msgstr "Krāsa B"
+
+msgid "White"
+msgstr "Balts"
+
+msgid "Blur"
+msgstr "Aizmiglošana"
+
+msgid "Colour Editor: colour A is that of the text"
+msgstr "Krāsu redaktors: krāsa A ir teksta krāsa"
+
+msgid "Dark preview"
+msgstr "Tumšs priekšskatījums"
+
+msgid "Outline"
+msgstr "Kontūra"
+
+msgid "Offset X, Y"
+msgstr "Nobīde X, Y"
+
+msgid "Blur / Thickness"
+msgstr "Aizmiglošana / Biezums"
+
+msgid "Stored"
+msgstr "Saglabāts"
+
+msgid "Bitmap size"
+msgstr "Bitkartes izmērs"
+
+msgid "Insert Text"
+msgstr "Ievietot tekstu"
+
+msgid "Pixmap size"
+msgstr "Pikseļkartes izmērs"
+
+msgid "Bitmap geometry"
+msgstr "Bitkartes ģeometrija"
+
+msgid "Text colour"
+msgstr "Teksta krāsa"
+
+msgid "Click to choose a colour"
+msgstr "Noklikšķiniet, lai izvēlētos krāsu"
+
+msgid "V. Copovi - Lead developer and maintainer of AndyPop from version 4.0."
+msgstr "V. Copovi - AndyPop galvenais izstrādātājs un uzturētājs kopš versijas 4.0."
+
+msgid "Claude (Anthropic) - AI programming assistant, working with V. Copovi over roughly 800 to 1,000 successive iterations."
+msgstr "Claude (Anthropic) - mākslīgā intelekta programmēšanas asistents, kas kopā ar V. Copovi strādāja aptuveni 800 līdz 1000 secīgu iterāciju laikā."
+
+msgid "Layer 0 (background): its size sets the size of the final composition. It cannot be deleted."
+msgstr "Slānis 0 (fons): tā izmērs nosaka gala kompozīcijas izmēru. To nevar dzēst."
+
+msgid "Hide the font \"%s\""
+msgstr "Slēpt fontu \"%s\""
+
+msgid "Show hidden fonts (%d)"
+msgstr "Rādīt slēptos fontus (%d)"
+
+#~ msgid "//Solid Noise ..."
+#~ msgstr "//Viengabala troksnis..."
+
+#~ msgid "//Bacteria ..."
+#~ msgstr "//Baktērijas..."
+
+#~ msgid "0: full colour, perfect image. Otherwise one palette shared by all images: much smaller file"
+#~ msgstr "0: visas krāsas, perfekts attēls. Citādi viena palete visiem attēliem: daudz mazāks fails"
+
+#~ msgid "0: full colour. Otherwise one palette shared by all images, saved without loss: much smaller file"
+#~ msgstr "0: visas krāsas. Citādi viena palete visiem attēliem, saglabāta bez zudumiem: daudz mazāks fails"
+
+#~ msgid "Sound added to the video (mp3, ogg, wav, flac, m4a ...); none by default"
+#~ msgstr "Videoklipam pievienotā skaņa (mp3, ogg, wav, flac, m4a ...); pēc noklusējuma nav"
+
+#~ msgid "Excerpt: %.2f s at %.2f images/s = %i images. One image out of %i is kept: %i layers (with the background %i), delay %i ms per layer"
+#~ msgstr "Fragments: %.2f s ar %.2f kadri/s = %i kadri. Tiek paturēts viens kadrs no %i: %i slāņi (ar fonu %i), aizture %i ms uz slāni"
+
+#~ msgid "Film grain"
+#~ msgstr "Filmas grauds"
+
+#~ msgid "Colour grain"
+#~ msgstr "Krāsains grauds"
+
+#~ msgid "New grain"
+#~ msgstr "Jauns grauds"
+
+msgid "Arabic"
+msgstr "Arābu"
+
+msgid "Layered file"
+msgstr "Fails ar slāņiem"
+
+#, c-format
+msgid "This is a layered %s file."
+msgstr "Šis ir %s fails ar slāņiem."
+
+msgid "Load Flattened Image"
+msgstr "Ielādēt saplacināto attēlu"
+
+msgid "Add its layers"
+msgstr "Pievienot tā slāņus"
+
+msgid "Replace with flattened image"
+msgstr "Aizstāt ar saplacināto attēlu"
+
+msgid "Replace with its layers"
+msgstr "Aizstāt ar tā slāņiem"
+
+msgid "Corner radius"
+msgstr "Stūru rādiuss"
+
+msgid "Corner radius of rectangles, in pixels: 0 = square corners. Not used for ellipses"
+msgstr "Taisnstūru stūru rādiuss pikseļos: 0 = taisni stūri. Neattiecas uz elipsēm"
+
+msgid "Replace the current layer"
+msgstr "Aizstāt pašreizējo slāni"
+
+msgid "Replace the whole composition"
+msgstr "Aizstāt visu kompozīciju"
+
+msgid "Replace the whole composition with the flattened image"
+msgstr "Aizstāt visu kompozīciju ar saplacināto attēlu"
+
+msgid "Replace the whole composition with its layers"
+msgstr "Aizstāt visu kompozīciju ar tā slāņiem"
+
+msgid "//Distort ..."
+msgstr "//Deformēt ..."
+
+msgid "Distort"
+msgstr "Deformēt"
+
+msgid "Perspective"
+msgstr "Perspektīva"
+
+msgid "Arc"
+msgstr "Loks"
+
+msgid "Supersampling"
+msgstr "Supersampling"
+
+msgid "Horizontal perspective (%)"
+msgstr "Horizontālā perspektīva (%)"
+
+msgid "Vertical perspective (%)"
+msgstr "Vertikālā perspektīva (%)"
+
+msgid "Arc angle (degrees)"
+msgstr "Loka leņķis (grādi)"
+
+msgid "Arc direction"
+msgstr "Loka virziens"
+
+msgid "The image is too large for this distortion."
+msgstr "Attēls ir pārāk liels šai deformācijai."
+
+msgid "PDF Resolution (dpi)"
+msgstr "PDF izšķirtspēja (dpi)"
+
+msgid "PDF JPEG Quality (0=Lossless)"
+msgstr "PDF JPEG kvalitāte (0=bez zudumiem)"
+
+msgid "//Export to PDF ..."
+msgstr "//Eksportēt uz PDF ..."
+
+msgid "Export to PDF"
+msgstr "Eksportēt uz PDF"
+
+msgid "PDF type"
+msgstr "PDF veids"
+
+msgid "Screen (RGB)"
+msgstr "Ekrāns (RGB)"
+
+msgid "PDF/X-4 (print, ICC profiles)"
+msgstr "PDF/X-4 (druka, ICC profili)"
+
+msgid "PDF intent"
+msgstr "PDF nolūks"
+
+msgid "PDF/X-1a (print, CMYK)"
+msgstr "PDF/X-1a (druka, CMYK)"
+
+msgid "%s - output intent: %s"
+msgstr "%s - izvades nolūks: %s"
+
+msgid "Intent"
+msgstr "Nolūks"
+
+msgid "Resol. (dpi)"
+msgstr "Izšķ. (dpi)"
+
+msgid "JPEG quality (0=lossless)"
+msgstr "JPEG kvalitāte (0=bez zudumiem)"
+
+msgid "Pages"
+msgstr "Lapas"
+
+msgid "Current image"
+msgstr "Pašreizējais attēls"
+
+msgid "One page per layer"
+msgstr "Viena lapa katram slānim"
+
+msgid "No visible layer to export."
+msgstr "Nav redzamu slāņu eksportam."
+
+msgid "Loops (0 = forever)"
+msgstr ""
+
+msgid "0 = the animation loops forever. Otherwise it plays this number of times"
+msgstr ""
+
+msgid "The player can loop a video by itself. This repeats the animation inside the file, which becomes that many times longer and heavier"
+msgstr ""
+
+msgid "Animation saved  -  %s"
+msgstr "Animācija saglabāta  -  %s"
+
+
+msgid "The audio track of this composition was not found: %s"
+msgstr ""
+
+msgid "Colour. Left click: colour mode (no pattern, no gradient). Right click: colours A and B"
+msgstr ""
+
+msgid "Pattern. Left click: pattern mode on / off. Right click: pattern generator"
+msgstr ""
+
+msgid "Blend mode. Left click: blend mode on / off. Right click: blend mode settings"
+msgstr ""
+
+msgid "%d ppp - %.1f x %.1f cm"
+msgstr "%d ppp - %.1f x %.1f cm"
+
+msgid "%d pages - %d ppp - %.1f x %.1f cm each"
+msgstr ""
+
+msgid "%d pages - %d ppp - various sizes (first page: %.1f x %.1f cm)"
+msgstr ""
+
+msgid "With layer 0"
+msgstr ""
+
+msgid "Untick it to leave the layer 0 (often the blank layer that sets the dimensions) out of the PDF"
+msgstr ""
+
+msgid "Line height"
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "Opacity reset to 255"
+msgstr ""
