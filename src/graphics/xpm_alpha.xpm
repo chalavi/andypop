@@ -1,0 +1,28 @@
+/* XPM */
+char *xpm_alpha_xpm[] = {
+"20 20 4 1",
+" 	c None",
+"*	c #020202",
+".	c #6B6B6B",
+"o	c #D2C8C8",
+"                    ",
+" ****************** ",
+" *...oooo....oooo.* ",
+" *...oooo....oooo.* ",
+" *...oooo....oooo.* ",
+" *ooo....oooo....o* ",
+" *ooo....oooo....o* ",
+" *ooo....oooo....o* ",
+" *ooo....oooo....o* ",
+" *...oooo....oooo.* ",
+" *...oooo....oooo.* ",
+" *...oooo....oooo.* ",
+" *...oooo....oooo.* ",
+" *ooo....oooo....o* ",
+" *ooo....oooo....o* ",
+" *ooo....oooo....o* ",
+" *ooo....oooo....o* ",
+" *...oooo....oooo.* ",
+" ****************** ",
+"                    "
+};

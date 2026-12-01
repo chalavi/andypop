@@ -1,0 +1,24 @@
+/* XPM */
+static char *xpm_fx_curves_xpm[] = {
+"16 16 4 1",
+"a c #FFFFFF",
+"b c #606060",
+"c c #D4D4D4",
+"d c #1F5FD0",
+"bbbbbbbbbbbbbbbb",
+"baaaacaaaacaaddb",
+"baaaacaaaacadddb",
+"baaaacaaaacddaab",
+"baaaacaaaaddaaab",
+"bccccccccddccccb",
+"baaaacaaadcaaaab",
+"baaaacaadacaaaab",
+"baaaacaddacaaaab",
+"baaaacadaacaaaab",
+"bcccccdccccccccb",
+"baaaaddaaacaaaab",
+"baaaddaaaacaaaab",
+"baaddcaaaacaaaab",
+"bdddacaaaacaaaab",
+"bbbbbbbbbbbbbbbb"
+};

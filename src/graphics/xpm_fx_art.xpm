@@ -1,0 +1,28 @@
+/* XPM */
+static char *xpm_fx_art_xpm[] = {
+"16 16 8 1",
+"  c None",
+"a c #8A5A2B",
+"b c #D9B37A",
+"c c #F0D020",
+"d c #E02020",
+"e c #2080E0",
+"f c #30B040",
+"g c #A030C0",
+"                ",
+"                ",
+"      aaaa      ",
+"    aabccbaa    ",
+"  aaddbccbeeaa  ",
+"  abddbbbbeeba  ",
+" abbbbbbbbbbbba ",
+" abbbbbbbbbbbba ",
+" abffbbbbbbbbba ",
+" abffbbbbbbbbba ",
+" abbbbbbb   bba ",
+"  abbggbb   ba  ",
+"  aabggbbb  aa  ",
+"    aabbbbaa    ",
+"      aaaa      ",
+"                "
+};
