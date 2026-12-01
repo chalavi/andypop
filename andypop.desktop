@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=AndyPop
+GenericName=Painting program
+GenericName[fr]=Programme de dessin
+Comment=Pixel art and image editing
+Comment[fr]=Dessin pixel art et retouche d'images
+Exec=andypop %F
+Icon=andypop
+Terminal=false
+Categories=Graphics;RasterGraphics;
+MimeType=image/png;image/jpeg;image/gif;image/bmp;image/tiff;image/webp;application/x-andypop-composition;
+StartupWMClass=andypop

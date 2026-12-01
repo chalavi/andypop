@@ -1,0 +1,10 @@
+Auto-Adjust (aaRGB) pour mtPaint
+
+src/ : autoadjust.c autoadjust.h canvas.c canvas.h mainwindow.c mainwindow.h
+       toolbar.c icons.c icons.h
+src/Makefile : remplacer par Makefile_src (ajout de autoadjust.o)
+src/icons1/ : xpm_fx_autoadjust.xpm (le configure le recopie dans src/graphics, comme les autres icônes)
+po/ : fr.po es.po lv.po
+
+Optionnel, src/help.c, avant la ligne "Xiaolin Wu ..." :
+_("Andras Horvath - Wrote the aaRGB automatic correction engine (from aaphoto) - see autoadjust.c for more information.\n"),

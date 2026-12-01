@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-andypop-composition">
+    <comment>AndyPop Comp.</comment>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="image-x-generic"/>
+    <glob pattern="*.apop" weight="80"/>
+    <glob pattern="*.hpop" weight="80"/>
+    <glob pattern="*.mtpz" weight="80"/>
+  </mime-type>
+</mime-info>
