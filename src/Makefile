@@ -1,0 +1,30 @@
+include ../_conf.txt
+
+# Generate identical object files if possible
+CFLAGS = $(CFLAG) $(SET_RANDSEED)
+LDFLAGS = $(LDFLAG) -ldl -rdynamic
+
+BIN = andypop$(EXEEXT)
+
+OBJS = main.o mainwindow.o inifile.o png.o memory.o canvas.o otherwindow.o mygtk.o\
+	viewer.o polygon.o layer.o info.o wu.o prefs.o ani.o mtlib.o\
+	toolbar.o channels.o csel.o shifter.o spawn.o font.o fpick.o icons.o\
+	cpick.o thread.o vcode.o autoadjust.o selpoly.o zipfile.o framewin.o lut.o cspline.o audio.o music.o
+
+$(BIN): $(OBJS)
+	$(CC) $(OBJS) -o $(BIN) $(LDFLAGS)
+
+$(OBJS): *.h graphics/*
+
+.c.o:
+	$(CC) $(CFLAGS) -c -o $*.o $*.c
+
+clean:
+	rm -f *.o $(BIN)* $(LIBNAME) $(LIBNAME2) $(SLIBNAME)
+
+install:
+	mkdir -p $(DESTDIR)$(BIN_INSTALL)
+	cp $(BIN) $(DESTDIR)$(BIN_INSTALL)
+
+uninstall:
+	rm $(DESTDIR)$(BIN_INSTALL)/$(BIN)
