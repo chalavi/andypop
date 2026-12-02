@@ -49,6 +49,8 @@ GNU General Public License, version 3 ou ultérieure. Voir le fichier [`LICENSE`
 
 [Français](#andypop-40) · **English**
 
+<p align="center"><a href="andypop-menus.webp"><img src="andypop-menus.webp" alt="AndyPop 4.0 – interface and menus" width="900"></a></p>
+
 AndyPop is a GTK+3 graphics program for everyday graphic work: retouching and colour correction, compositions with layers, posters with text, simple animations (GIF, WebP, MP4, WebM), and CMYK and PDF export for a "Print" workflow (PDF for screen, or PDF/X-4 and PDF/X-1a for print, one page per layer if wanted).
 
 It does not try to match GIMP or Krita where they excel, but it does a lot, quickly, with graphic effects that need no external library, and it runs well on GNU/Linux, including older PC hardware. Inherited from mtPaint, it still edits indexed palette or 24 bit RGB images pixel by pixel, which makes it a good pixel art tool as well.
