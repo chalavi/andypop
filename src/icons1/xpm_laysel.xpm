@@ -1,0 +1,27 @@
+/* XPM */
+char *xpm_laysel_xpm[] = {
+"20 20 3 1",
+" 	c None",
+"*	c #1C3C56",
+"o	c #4F89BA",
+"                    ",
+"                    ",
+"                    ",
+"   **************   ",
+"   *oooooooooooo*   ",
+"   *oooooooooooo*   ",
+"   **************   ",
+"                    ",
+"   **************   ",
+"   *oooooooooooo*   ",
+"   *oooooooooooo*   ",
+"   **************   ",
+"                    ",
+"   **************   ",
+"   *oooooooooooo*   ",
+"   *oooooooooooo*   ",
+"   **************   ",
+"                    ",
+"                    ",
+"                    "
+};
