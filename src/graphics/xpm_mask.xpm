@@ -1,0 +1,28 @@
+/* XPM */
+char *xpm_mask_xpm[] = {
+"20 20 4 1",
+" 	c None",
+"*	c #E66E0A",
+".	c #1C3C56",
+"o	c #4F89BA",
+"                    ",
+"         ***        ",
+"       **...**      ",
+"     **...o...**    ",
+"   **..ooooooo..**  ",
+"   *ooooooooooooo*  ",
+"   *ooooooooooooo*  ",
+"   *ooooooooooooo*  ",
+"   *ooooooooooooo*  ",
+"   *ooooooooooooo*  ",
+"   *ooooooooooooo*  ",
+"    *ooooooooooo*   ",
+"     *ooooooooo*    ",
+"     *.ooooooo.*    ",
+"      *ooooooo*     ",
+"       *ooooo*      ",
+"        *ooo*       ",
+"        *.o.*       ",
+"         *.*        ",
+"          *         "
+};

@@ -1,0 +1,26 @@
+/* XPM */
+static char *xpm_tolerance_xpm[] = {
+"16 16 6 1",
+"  c None",
+"B c #1E50C8",
+"b c #5A8CE6",
+"l c #A9CBEA",
+"W c #FFFFFF",
+"R c #E61414",
+"                ",
+"                ",
+" BBBBBBBBBBBBBB ",
+" BBbbbblllWWWWB ",
+" BBbbbblllWWWWB ",
+" BBbbbblllWWWWB ",
+" BBbbbblllWWWWB ",
+" BBbbbblllWWWWB ",
+" BBbbbblllWWWWB ",
+" BBBBBBBBBBBBBB ",
+"                ",
+"   R        R   ",
+"  RRRRRRRRRRRR  ",
+"   R        R   ",
+"                ",
+"                "
+};
