@@ -1,0 +1,105 @@
+/*	otherwindow.h
+	Copyright (C) 2004-2020 Mark Tyler and Dmitry Groshev
+
+	This file is part of mtPaint.
+
+	mtPaint is free software; you can redistribute it and/or modify
+	it under the terms of the GNU General Public License as published by
+	the Free Software Foundation; either version 3 of the License, or
+	(at your option) any later version.
+
+	mtPaint is distributed in the hope that it will be useful,
+	but WITHOUT ANY WARRANTY; without even the implied warranty of
+	MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+	GNU General Public License for more details.
+
+	You should have received a copy of the GNU General Public License
+	along with mtPaint in the file COPYING.
+*/
+
+
+#define COLSEL_OVERLAYS  1
+#define COLSEL_EDIT_AB   2
+#define COLSEL_EDIT_CSEL 3
+#define COLSEL_GRID      4
+#define COLSEL_EDIT_ALL  256
+
+typedef void (*colpick_fn)(int rgb, int which);
+void colour_pick(int rgb, colpick_fn fn, int which); // Free colour, via the colour editor
+
+#define CHOOSE_PATTERN 0
+#define CHOOSE_BRUSH   1
+#define CHOOSE_COLOR   2
+#define CHOOSE_GENERATOR 3	/* Not a chooser: the pattern generator */
+
+/// Generic V-code to handle UI needs of common image transform tasks
+
+typedef int (*filterwindow_fn)(void *ddata, void **wdata);
+#define FW_FN(X) (filterwindow_fn)(X)
+
+typedef struct {
+	char *name;
+	void **code;
+	filterwindow_fn evt;
+} filterwindow_dd;
+
+extern void *filterwindow_code[];
+void new_image_fill();
+
+typedef struct {
+	filterwindow_dd fw;
+	int n[3];
+} spin1_dd;
+
+extern void *spin1_code[];
+
+
+int mem_preview, mem_preview_clip, brcosa_auto;
+void proof_rows(unsigned char *buf, int step, int cnt);	// Print proof of the preview, when on
+transform_state def_bcsp;
+int sharper_reduce;
+int spal_mode;
+seg_state *seg_preview;
+int xhold_preview;
+int noise_preview;
+
+void generic_new_window(int type);
+
+void pressed_add_cols();
+void pressed_brcosa(void **xb);
+int fx_preview;	// Photo effects are in the preview of the canvas
+void fx_rows(unsigned char *dst, const unsigned char *src, int step, int cnt, int x0, int y);
+void pressed_photofx(void);
+int art_preview;	// An artistic effect is in the preview of the canvas
+void art_rows(unsigned char *dst, const unsigned char *src, int step, int cnt, int x0, int y);
+void pressed_artfx(int kind);
+int brcosa_save_look(char *path);	// Write the settings of Transform Colour as a .cube look
+void pressed_bacteria();
+void pressed_scale_size(int mode);
+
+void pressed_sort_pal();
+void pressed_pal_from_layer();	// Palette of another layer
+void pressed_quantize(int palette);
+void pressed_pick_gradient();
+
+void choose_pattern(int typ);				// Bring up pattern chooser
+
+void colour_selector( int cs_type );			// Bring up GTK+ colour wheel
+
+int do_new_one(int nw, int nh, int nc, png_color *pal, int bpp, int undo);
+void do_new_chores(int undo);
+void reset_tools();
+
+void memory_errors(int type);
+
+void gradient_setup(int mode);
+
+void pressed_skew();
+
+void bkg_setup();
+
+void pressed_segment();
+
+void pressed_xhold();
+
+void pressed_noise();
