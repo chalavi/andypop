@@ -15,11 +15,19 @@ AndyPop lit aussi les fichiers Photoshop (.psd) et GIMP (.xcf), en import seulem
 
 ## Installation
 
-**Ubuntu / Debian** : téléchargez le paquet `.deb` dans l'onglet [Releases](../../releases), puis :
+**Ubuntu 24.04** : téléchargez le fichier dont le nom contient `ubuntu2404` dans l'onglet [Releases](../../releases), puis :
 
 ```
-sudo apt install ./andypop_*.deb
+sudo apt install ./andypop_*ubuntu2404*.deb
 ```
+
+**Debian testing** : téléchargez le fichier dont le nom contient `testing` (paquet fabriqué en décembre 2026 ; Debian testing évolue, il peut cesser de s'installer plus tard), puis :
+
+```
+sudo apt install ./andypop_*testing*.deb
+```
+
+Les deux paquets ne sont pas interchangeables : ils dépendent de versions de bibliothèques différentes.
 
 **Depuis les sources** (GTK+3, libpng et zlib sont nécessaires ; libjpeg, libtiff, libwebp, etc. pour les formats correspondants ; gettext pour les traductions) :
 
@@ -62,11 +70,19 @@ AndyPop can also open Photoshop (.psd) and GIMP (.xcf) files (import only).
 
 ## Installation
 
-**Ubuntu / Debian**: download the `.deb` package from the [Releases](../../releases) tab, then:
+**Ubuntu 24.04**: download the file whose name contains `ubuntu2404` from the [Releases](../../releases) tab, then:
 
 ```
-sudo apt install ./andypop_*.deb
+sudo apt install ./andypop_*ubuntu2404*.deb
 ```
+
+**Debian testing**: download the file whose name contains `testing` (package built in December 2026; Debian testing keeps moving, so it may stop installing later), then:
+
+```
+sudo apt install ./andypop_*testing*.deb
+```
+
+The two packages are not interchangeable: they depend on different library versions.
 
 **From source** (GTK+3, libpng and zlib are required; libjpeg, libtiff, libwebp, etc. for the matching file formats; gettext for translations):
 
