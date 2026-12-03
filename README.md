@@ -32,12 +32,12 @@ Les deux paquets ne sont pas interchangeables : ils dépendent de versions de bi
 **Depuis les sources** (GTK+3, libpng et zlib sont nécessaires ; libjpeg, libtiff, libwebp, etc. pour les formats correspondants ; gettext pour les traductions) :
 
 ```
-./configure
+sh ./configure
 make
 sudo make install
 ```
 
-Pour GTK+2 : `./configure gtk2`. Le script `make-deb.sh` construit un paquet Debian.
+Pour GTK+2 : `sh ./configure gtk2`. Le script `make-deb.sh` (à lancer avec `bash make-deb.sh`) construit un paquet Debian.
 
 ## Origine et remerciements
 
@@ -87,12 +87,12 @@ The two packages are not interchangeable: they depend on different library versi
 **From source** (GTK+3, libpng and zlib are required; libjpeg, libtiff, libwebp, etc. for the matching file formats; gettext for translations):
 
 ```
-./configure
+sh ./configure
 make
 sudo make install
 ```
 
-For GTK+2: `./configure gtk2`. The `make-deb.sh` script builds a Debian package.
+For GTK+2: `sh ./configure gtk2`. The `make-deb.sh` script (run it with `bash make-deb.sh`) builds a Debian package.
 
 ## Origin and credits
 
